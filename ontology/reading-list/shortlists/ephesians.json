@@ -3,6 +3,38 @@
 "chapters": [
 {
 "chapter": 1,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Ephesians 1:4-6",
+"side": "both",
+"subject": "election"
+},
+{
+"on_hold": false,
+"ref": "Ephesians 1:11",
+"side": "unconditional-election",
+"subject": "election"
+},
+{
+"on_hold": false,
+"ref": "Ephesians 1:13-14",
+"side": "kept-to-the-end",
+"subject": "perseverance"
+},
+{
+"on_hold": true,
+"ref": "Ephesians 1:4-6",
+"side": "hold-only",
+"subject": "held:free-will"
+},
+{
+"on_hold": true,
+"ref": "Ephesians 1:11",
+"side": "hold-only",
+"subject": "held:free-will"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -2043,6 +2075,26 @@
 },
 {
 "chapter": 2,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Ephesians 2:20",
+"side": "cessation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
+"ref": "Ephesians 2:14-16",
+"side": "discontinuity",
+"subject": "covenant-continuity"
+},
+{
+"on_hold": false,
+"ref": "Ephesians 2:11-22",
+"side": "one-people",
+"subject": "israel-and-the-church"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -3691,6 +3743,14 @@
 },
 {
 "chapter": 3,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Ephesians 3:4-6",
+"side": "one-people",
+"subject": "israel-and-the-church"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -4877,6 +4937,20 @@
 },
 {
 "chapter": 4,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Ephesians 4:11-13",
+"side": "continuation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
+"ref": "Ephesians 4:30",
+"side": "kept-to-the-end",
+"subject": "perseverance"
+}
+],
 "new_themes_the_sweep_proposed": [
 {
 "listed_theme": null,
@@ -7262,6 +7336,26 @@
 },
 {
 "chapter": 5,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Ephesians 5:21-33",
+"side": "both",
+"subject": "gender-roles-in-church-and-home"
+},
+{
+"on_hold": false,
+"ref": "Ephesians 5:18",
+"side": "both",
+"subject": "alcohol"
+},
+{
+"on_hold": false,
+"ref": "Ephesians 5:25-26",
+"side": "baptism-as-means",
+"subject": "baptism-and-salvation"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -9057,6 +9151,14 @@
 },
 {
 "chapter": 6,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Ephesians 6:1-3",
+"side": "continuity",
+"subject": "covenant-continuity"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -10884,5 +10986,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold, by its theme (held-marks.json) or by its tag: any record for it is held. `disputed_or_held_passages` lists the ranges of disputed-passages.yaml that touch the chapter: a graded record that touches one carries the subject and a side (or not-cited-for-a-side), and where `on_hold` is true the record is held. A chapter with no such block touches no listed range."
 }

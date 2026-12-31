@@ -3,6 +3,20 @@
 "chapters": [
 {
 "chapter": 1,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 1:6-7",
+"side": "premillennial",
+"subject": "millennial-views"
+},
+{
+"on_hold": false,
+"ref": "Acts 1:6-7",
+"side": "national-restoration",
+"subject": "israel-and-the-church"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -1196,6 +1210,59 @@
 },
 {
 "chapter": 2,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 2:38-39",
+"side": [
+"believers-only",
+"believers-and-their-children"
+],
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "Acts 2:41",
+"side": "believers-only",
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "Acts 2:16-18",
+"side": "continuation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
+"ref": "Acts 2:22",
+"side": "cessation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
+"ref": "Acts 2:43",
+"side": "cessation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
+"ref": "Acts 2:17-18",
+"side": "egalitarian",
+"subject": "gender-roles-in-church-and-home"
+},
+{
+"on_hold": false,
+"ref": "Acts 2:38",
+"side": "baptism-as-means",
+"subject": "baptism-and-salvation"
+},
+{
+"on_hold": false,
+"ref": "Acts 2:29-36",
+"side": "one-people",
+"subject": "israel-and-the-church"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -3741,6 +3808,23 @@
 },
 {
 "chapter": 3,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 3:21",
+"side": [
+"spiritual-presence",
+"memorial"
+],
+"subject": "christs-presence-in-the-supper"
+},
+{
+"on_hold": false,
+"ref": "Acts 3:19-21",
+"side": "national-restoration",
+"subject": "israel-and-the-church"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -5176,6 +5260,14 @@
 },
 {
 "chapter": 4,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 4:32-35",
+"side": "free-giving",
+"subject": "tithing"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -6778,6 +6870,20 @@
 },
 {
 "chapter": 5,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 5:12",
+"side": "cessation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
+"ref": "Acts 5:15-16",
+"side": "promised-in-the-atonement",
+"subject": "healing-promised-now"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -8776,6 +8882,14 @@
 },
 {
 "chapter": 6,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 6:1-6",
+"side": "congregational",
+"subject": "church-polity"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -9481,6 +9595,20 @@
 },
 {
 "chapter": 7,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 7:51",
+"side": "conditional-election",
+"subject": "election"
+},
+{
+"on_hold": true,
+"ref": "Acts 7:51",
+"side": "hold-only",
+"subject": "held:free-will"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -11932,6 +12060,20 @@
 },
 {
 "chapter": 8,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 8:12",
+"side": "believers-only",
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "Acts 8:38-39",
+"side": "immersion",
+"subject": "baptism-mode-or-subjects"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -13580,6 +13722,14 @@
 },
 {
 "chapter": 9,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 9:18",
+"side": "pouring-or-sprinkling",
+"subject": "baptism-mode-or-subjects"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -15463,6 +15613,26 @@
 },
 {
 "chapter": 10,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 10:9-16",
+"side": "discontinuity",
+"subject": "covenant-continuity"
+},
+{
+"on_hold": false,
+"ref": "Acts 10:44-48",
+"side": "sign-of-faith",
+"subject": "baptism-and-salvation"
+},
+{
+"on_hold": false,
+"ref": "Acts 10:1-2",
+"side": "just-war",
+"subject": "war-and-peace"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -20013,6 +20183,20 @@
 },
 {
 "chapter": 13,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 13:48",
+"side": "unconditional-election",
+"subject": "election"
+},
+{
+"on_hold": true,
+"ref": "Acts 13:48",
+"side": "hold-only",
+"subject": "held:free-will"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -22529,6 +22713,17 @@
 },
 {
 "chapter": 14,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 14:23",
+"side": [
+"presbyterian",
+"congregational"
+],
+"subject": "church-polity"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -23654,6 +23849,46 @@
 },
 {
 "chapter": 15,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 15:2-6",
+"side": [
+"episcopal",
+"presbyterian",
+"congregational"
+],
+"subject": "church-polity"
+},
+{
+"on_hold": false,
+"ref": "Acts 15:22-29",
+"side": [
+"episcopal",
+"presbyterian",
+"congregational"
+],
+"subject": "church-polity"
+},
+{
+"on_hold": false,
+"ref": "Acts 15:5-11",
+"side": "discontinuity",
+"subject": "covenant-continuity"
+},
+{
+"on_hold": false,
+"ref": "Acts 15:19-29",
+"side": "discontinuity",
+"subject": "covenant-continuity"
+},
+{
+"on_hold": false,
+"ref": "Acts 15:13-18",
+"side": "one-people",
+"subject": "israel-and-the-church"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -25469,6 +25704,35 @@
 },
 {
 "chapter": 16,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 16:14-15",
+"side": "believers-and-their-children",
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "Acts 16:31-34",
+"side": [
+"believers-and-their-children",
+"believers-only"
+],
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "Acts 16:4",
+"side": "presbyterian",
+"subject": "church-polity"
+},
+{
+"on_hold": false,
+"ref": "Acts 16:30-34",
+"side": "sign-of-faith",
+"subject": "baptism-and-salvation"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -27061,6 +27325,14 @@
 },
 {
 "chapter": 17,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 17:2",
+"side": "seventh-day",
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -28626,6 +28898,26 @@
 },
 {
 "chapter": 18,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 18:8",
+"side": "believers-only",
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "Acts 18:26",
+"side": "egalitarian",
+"subject": "gender-roles-in-church-and-home"
+},
+{
+"on_hold": false,
+"ref": "Acts 18:4",
+"side": "seventh-day",
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -30995,6 +31287,26 @@
 },
 {
 "chapter": 20,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 20:17",
+"side": "presbyterian",
+"subject": "church-polity"
+},
+{
+"on_hold": false,
+"ref": "Acts 20:28",
+"side": "presbyterian",
+"subject": "church-polity"
+},
+{
+"on_hold": false,
+"ref": "Acts 20:7",
+"side": "lords-day-sabbath",
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -33865,6 +34177,14 @@
 },
 {
 "chapter": 22,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 22:16",
+"side": "baptism-as-means",
+"subject": "baptism-and-salvation"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -36700,6 +37020,14 @@
 },
 {
 "chapter": 25,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Acts 25:11",
+"side": "permitted",
+"subject": "capital-punishment"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -40630,5 +40958,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold, by its theme (held-marks.json) or by its tag: any record for it is held. `disputed_or_held_passages` lists the ranges of disputed-passages.yaml that touch the chapter: a graded record that touches one carries the subject and a side (or not-cited-for-a-side), and where `on_hold` is true the record is held. A chapter with no such block touches no listed range."
 }

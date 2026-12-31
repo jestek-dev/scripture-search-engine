@@ -25,7 +25,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { loadLists } from '../src/readingList/load.js';
+import { loadLists, readDisputed, type DisputedDoc } from '../src/readingList/load.js';
 import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
 import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type SpeakerRange, type ThemeEntry } from '../src/readingList/records.js';
 
@@ -43,8 +43,8 @@ function lists(over: Partial<Lists> = {}): Lists {
       card: {
         acceptsConnections: !id.startsWith('remembered-'),
         crisis: id === 'god-of-all-comfort',
-        ...(id === 'election-and-predestination' ? { disputedSubject: 'election-and-free-will' } : {}),
-        ...(id === 'baptism' ? { disputedSubject: 'baptism' } : {}),
+        ...(id === 'election-and-predestination' ? { disputedSubjects: ['election-and-free-will'] } : {}),
+        ...(id === 'baptism' ? { disputedSubjects: ['baptism'] } : {}),
       },
     });
   }
@@ -753,8 +753,14 @@ describe('reading records: eligibility and the batch result file', () => {
 });
 
 describe('reading records: a check that cannot run says so, and never passes', () => {
-  // the real lists as they stand today: no cards, no speakers, no disputed passages, no questions, no names
-  const today: Lists = { ...real, readerBatches: lists().readerBatches };
+  // the lists as they stood before any list file was built: no cards, no speakers, no disputed passages, no questions, no names
+  const today: Lists = {
+    ...real,
+    themes: new Map([...real.themes].map(([id, t]) => [id, { ...t, card: null }])),
+    subjects: null,
+    disputed: null,
+    readerBatches: lists().readerBatches,
+  };
   const plain = { ...without(without(without(without(lukeCentral, 'names'), 'answers_question'), 'safe_in_distress'), 'web_witness') };
 
   it('reports each unrun check with its reason', () => {
@@ -783,6 +789,100 @@ describe('reading records: a check that cannot run says so, and never passes', (
   });
   it('a label cannot be accepted before the list of disputed subjects exists', () => {
     expect(fieldsOf([rom9], today)).toContain('disputed_question');
+  });
+});
+
+describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
+  const withReal = lists({ themes: real.themes, subjects: real.subjects, disputed: real.disputed });
+  const bare = without(without(without(rom9Mercy, 'disputed_question'), 'side'), 'released_by');
+
+  it('every listed theme has its card, and a card may name more than one subject', () => {
+    expect(real.themes.size).toBe(295);
+    for (const t of real.themes.values()) expect(t.card).not.toBeNull();
+    expect(real.themes.get('legalism')?.card?.acceptsConnections).toBe(false);
+    expect(real.themes.get('baptism')?.card?.disputedSubjects).toEqual(['baptism-mode-or-subjects', 'baptism-and-salvation']);
+    // a theme that IS a held subject carries it; a theme with a held subject only nearby does not (it is held by passage)
+    expect(real.themes.get('election-and-predestination')?.card?.disputedSubjects).toEqual(['election', 'held:free-will']);
+    expect(real.themes.get('image-of-god')?.card?.disputedSubjects).toEqual(['capital-punishment']);
+    expect(real.themes.get('sexual-purity')?.card?.disputedSubjects).toBeUndefined();
+  });
+  it('there are 25 subjects, five on hold, and a subject on hold names no reading', () => {
+    const subjects = [...(real.subjects ?? new Map()).values()];
+    expect(subjects.length).toBe(25);
+    const held = subjects.filter((s) => s.onHold);
+    expect(held.map((s) => s.id).sort()).toEqual(['held:abortion', 'held:end-times', 'held:free-will', 'held:gender-identity', 'held:sexual-ethics']);
+    for (const s of held) expect(s.readings).toEqual([]);
+    for (const s of subjects.filter((x) => !x.onHold)) expect(s.readings.length).toBeGreaterThanOrEqual(2);
+  });
+  it('every reading has a range, every held range is hold-only, and a list of sides is one range a side', () => {
+    const ranges = real.disputed ?? [];
+    for (const s of (real.subjects ?? new Map()).values()) {
+      const mine = ranges.filter((d) => d.subject === s.id);
+      expect(mine.length).toBeGreaterThan(0);
+      if (s.onHold) for (const d of mine) expect(d.side).toBe('hold-only');
+      for (const r of s.readings) expect(mine.some((d) => d.side === r || d.side === 'both')).toBe(true);
+    }
+    const acts2 = ranges.filter((d) => d.subject === 'baptism-mode-or-subjects' && d.passage.book === 'Acts' && d.passage.from.chapter === 2 && d.passage.from.verse === 38);
+    expect(acts2.map((d) => d.side).sort()).toEqual(['believers-and-their-children', 'believers-only']);
+    expect(ranges.some((d) => d.subject === 'held:gender-identity' && d.passage.book === 'Genesis' && d.passage.from.chapter === 1 && d.passage.from.verse === 27)).toBe(true);
+  });
+  it('Romans 9:14-18 under mercy needs the label, and is held because the passage is also a held one', () => {
+    expect(fieldsOf([{ ...bare, status: 'held' }], withReal)).toContain('disputed_question');
+    const labelled = { ...bare, disputed_question: 'election', side: 'unconditional-election' };
+    expect(errorsOf([{ ...labelled, status: 'proposed' }], withReal).join(' ')).toMatch(/held/);
+    const fields = fieldsOf([{ ...labelled, status: 'held' }], withReal);
+    for (const f of ['disputed_question', 'side', 'status']) expect(fields).not.toContain(f);
+  });
+  it('a side borrowed from another subject is refused; the held subject itself takes only not-cited-for-a-side', () => {
+    expect(fieldsOf([{ ...bare, disputed_question: 'election', side: 'continuity', status: 'held' }], withReal)).toContain('side');
+    expect(fieldsOf([{ ...bare, disputed_question: 'held:free-will', side: 'unconditional-election', status: 'held' }], withReal)).toContain('side');
+    const fields = fieldsOf([{ ...bare, disputed_question: 'held:free-will', side: 'not-cited-for-a-side', status: 'held' }], withReal);
+    for (const f of ['disputed_question', 'side', 'status']) expect(fields).not.toContain(f);
+  });
+  describe('a list that is present and wrong stops the run', () => {
+    const subjects = new Map([
+      ['alcohol', { id: 'alcohol', onHold: false, readings: ['moderation', 'abstinence'] }],
+      ['sabbath', { id: 'sabbath', onHold: false, readings: ['a', 'b', 'c'] }],
+      ['held:abortion', { id: 'held:abortion', onHold: true, readings: [] }],
+    ]);
+    const hasVerse = (book: string, chapter: number, verse: number): boolean => real.verseText(book, chapter, verse) !== undefined;
+    const good = (): DisputedDoc => ({
+      subjects: [
+        { id: 'alcohol', ranges: [{ ref: 'Proverbs 20:1', side: 'abstinence' }, { ref: 'John 2:1-11', side: 'moderation' }] },
+        { id: 'sabbath', ranges: [{ ref: 'Genesis 1:31-2:3', side: ['a', 'b'] }, { ref: 'Acts 20:7', side: 'c' }] },
+        { id: 'held:abortion', ranges: [{ ref: 'Psalms 139:13-16', side: 'hold-only' }] },
+      ],
+    });
+    const read = (doc: DisputedDoc): unknown => readDisputed(doc, subjects, real.books, hasVerse);
+    const change = (f: (d: DisputedDoc) => void): DisputedDoc => {
+      const d = good();
+      f(d);
+      return d;
+    };
+    it('reads a good list, one range for each side of a list, across a chapter break', () => {
+      const ranges = readDisputed(good(), subjects, real.books, hasVerse);
+      expect(ranges.length).toBe(6);
+      expect(ranges.find((d) => d.side === 'a')?.passage).toEqual({ book: 'Genesis', from: { chapter: 1, verse: 31 }, to: { chapter: 2, verse: 3 } });
+    });
+    it.each([
+      ['a side that is not a reading', (d: DisputedDoc) => (d.subjects[0]!.ranges![0]!.side = 'teetotal'), /side teetotal is not allowed/],
+      ['both on a subject with three readings', (d: DisputedDoc) => (d.subjects[1]!.ranges![1]!.side = 'both'), /side both is not allowed/],
+      ['hold-only on a disputed subject', (d: DisputedDoc) => (d.subjects[0]!.ranges![0]!.side = 'hold-only'), /side hold-only is not allowed/],
+      ['a reading on a held subject', (d: DisputedDoc) => (d.subjects[2]!.ranges![0]!.side = 'moderation'), /side moderation is not allowed/],
+      ['a reading with no range', (d: DisputedDoc) => d.subjects[0]!.ranges!.pop(), /alcohol: the reading moderation has no range/],
+      ['a held subject with no range', (d: DisputedDoc) => (d.subjects[2]!.ranges = []), /held:abortion has no range/],
+      ['a subject that is not listed', (d: DisputedDoc) => (d.subjects[0]!.id = 'wine'), /wine is not in themes.yaml/],
+      ['a verse that is not in the text', (d: DisputedDoc) => (d.subjects[0]!.ranges![0]!.ref = 'Proverbs 20:99'), /Proverbs 20:99 is not in the text/],
+      ['a verse this text leaves out, at the end of a range', (d: DisputedDoc) => (d.subjects[0]!.ranges![0]!.ref = 'Acts 8:36-37'), /Acts 8:37 is not in the text/],
+      ['a book that does not exist', (d: DisputedDoc) => (d.subjects[0]!.ranges![0]!.ref = 'Psalm 20:1'), /Psalm is not a book/],
+      ['a range that ends before it begins', (d: DisputedDoc) => (d.subjects[0]!.ranges![0]!.ref = 'Proverbs 20:5-1'), /ends before it begins/],
+      ['a reference that cannot be read', (d: DisputedDoc) => (d.subjects[0]!.ranges![0]!.ref = 'Proverbs 20'), /cannot read the reference/],
+    ])('%s', (_name, f, message) => {
+      expect(() => read(change(f))).toThrow(message);
+    });
+  });
+  it('a subject the passage is not listed under is refused', () => {
+    expect(fieldsOf([{ ...bare, disputed_question: 'tithing', side: 'free-giving', status: 'held' }], withReal)).toContain('disputed_question');
   });
 });
 

@@ -3,6 +3,20 @@
 "chapters": [
 {
 "chapter": 1,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 1:12-13",
+"side": "both",
+"subject": "election"
+},
+{
+"on_hold": true,
+"ref": "John 1:12-13",
+"side": "hold-only",
+"subject": "held:free-will"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -2020,6 +2034,14 @@
 },
 {
 "chapter": 2,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 2:1-11",
+"side": "moderation",
+"subject": "alcohol"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -2493,6 +2515,20 @@
 },
 {
 "chapter": 3,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 3:23",
+"side": "immersion",
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "John 3:5",
+"side": "baptism-as-means",
+"subject": "baptism-and-salvation"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
@@ -5635,6 +5671,23 @@
 },
 {
 "chapter": 5,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 5:28-29",
+"side": [
+"amillennial",
+"postmillennial"
+],
+"subject": "millennial-views"
+},
+{
+"on_hold": false,
+"ref": "John 5:24",
+"side": "kept-to-the-end",
+"subject": "perseverance"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -7364,6 +7417,68 @@
 },
 {
 "chapter": 6,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 6:37-40",
+"side": "unconditional-election",
+"subject": "election"
+},
+{
+"on_hold": false,
+"ref": "John 6:44",
+"side": "unconditional-election",
+"subject": "election"
+},
+{
+"on_hold": false,
+"ref": "John 6:65",
+"side": "unconditional-election",
+"subject": "election"
+},
+{
+"on_hold": false,
+"ref": "John 6:37-40",
+"side": "kept-to-the-end",
+"subject": "perseverance"
+},
+{
+"on_hold": false,
+"ref": "John 6:47-58",
+"side": [
+"bodily-presence",
+"spiritual-presence"
+],
+"subject": "christs-presence-in-the-supper"
+},
+{
+"on_hold": false,
+"ref": "John 6:63",
+"side": [
+"spiritual-presence",
+"memorial"
+],
+"subject": "christs-presence-in-the-supper"
+},
+{
+"on_hold": true,
+"ref": "John 6:37-40",
+"side": "hold-only",
+"subject": "held:free-will"
+},
+{
+"on_hold": true,
+"ref": "John 6:44",
+"side": "hold-only",
+"subject": "held:free-will"
+},
+{
+"on_hold": true,
+"ref": "John 6:65",
+"side": "hold-only",
+"subject": "held:free-will"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
@@ -10051,6 +10166,14 @@
 },
 {
 "chapter": 8,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 8:3-11",
+"side": "not-for-today",
+"subject": "capital-punishment"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -11929,6 +12052,14 @@
 },
 {
 "chapter": 9,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 9:1-3",
+"side": "as-god-wills",
+"subject": "healing-promised-now"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -13045,6 +13176,20 @@
 },
 {
 "chapter": 10,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 10:26",
+"side": "unconditional-election",
+"subject": "election"
+},
+{
+"on_hold": false,
+"ref": "John 10:27-29",
+"side": "kept-to-the-end",
+"subject": "perseverance"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -16049,6 +16194,14 @@
 },
 {
 "chapter": 12,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 12:32",
+"side": "conditional-election",
+"subject": "election"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -19135,6 +19288,20 @@
 },
 {
 "chapter": 14,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 14:12",
+"side": "continuation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
+"ref": "John 14:13-14",
+"side": "promised-in-the-atonement",
+"subject": "healing-promised-now"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -20826,6 +20993,20 @@
 },
 {
 "chapter": 15,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 15:16",
+"side": "unconditional-election",
+"subject": "election"
+},
+{
+"on_hold": false,
+"ref": "John 15:1-6",
+"side": "may-fall-away",
+"subject": "perseverance"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -24782,6 +24963,26 @@
 },
 {
 "chapter": 18,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 18:36",
+"side": "amillennial",
+"subject": "millennial-views"
+},
+{
+"on_hold": false,
+"ref": "John 18:10-11",
+"side": "nonviolence",
+"subject": "war-and-peace"
+},
+{
+"on_hold": false,
+"ref": "John 18:36",
+"side": "nonviolence",
+"subject": "war-and-peace"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -26715,6 +26916,26 @@
 },
 {
 "chapter": 20,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "John 20:30-31",
+"side": "cessation",
+"subject": "continuation-or-cessation-of-gifts"
+},
+{
+"on_hold": false,
+"ref": "John 20:19",
+"side": "lords-day-sabbath",
+"subject": "sabbath"
+},
+{
+"on_hold": false,
+"ref": "John 20:26",
+"side": "lords-day-sabbath",
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -28779,5 +29000,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold, by its theme (held-marks.json) or by its tag: any record for it is held. `disputed_or_held_passages` lists the ranges of disputed-passages.yaml that touch the chapter: a graded record that touches one carries the subject and a side (or not-cited-for-a-side), and where `on_hold` is true the record is held. A chapter with no such block touches no listed range."
 }

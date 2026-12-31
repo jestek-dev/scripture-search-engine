@@ -167,9 +167,11 @@ try:
     r3 = subprocess.run([sys.executable, '-I', os.path.join(here, 'build_shortlists.py'), R, tmp], capture_output=True, text=True)
     if r3.returncode != 0: bad('A8 build_shortlists.py failed in the scratch build: ' + r3.stderr[-300:])
     # Files the shortlist scripts do not build: hand-written inputs, and the files of the theme cards (Part 5), which
-    # build_cards.py, build_draft_themes.py and crisis-themes.mts build and check_cards.py checks.
+    # build_cards.py, build_draft_themes.py and crisis-themes.mts build and check_cards.py checks; and the list files of
+    # Part 6 (disputed-passages.yaml by hand, checked by check_disputed.py; themes.yaml built by build_themes.py).
     HAND = {'': {'README.md', 'tag-aliases.json', 'held-marks.json', 'passage-notes.json',
-                 'cards.jsonl', 'crisis-by-hand.json', 'disputed-by-theme.json', 'draft-theme-additions.json'},
+                 'cards.jsonl', 'crisis-by-hand.json', 'disputed-by-theme.json', 'draft-theme-additions.json',
+                 'disputed-passages.yaml', 'themes.yaml'},
             'extracts': {'crisis-themes.json'}}
     compared = 0
     for sub in ('', 'extracts', 'shortlists'):
@@ -181,6 +183,28 @@ try:
             elif not filecmp.cmp(os.path.join(L, sub, f), os.path.join(tmp, sub, f), shallow=False): bad('A8 %s differs from what the scripts build from the sources' % os.path.join(sub, f))
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
+
+# ---- A11: the marks by passage. Read here from disputed-passages.yaml itself, not from what build_shortlists.py
+# made of it: every range is on the shortlist of every chapter it touches, with its subject, side and hold mark,
+# and no shortlist carries a range the file does not hold.
+_dp = yaml.safe_load(open(os.path.join(L, 'disputed-passages.yaml')))
+_want11 = collections.Counter()
+for _s in _dp['subjects']:
+    for _g in _s['ranges']:
+        _m = re.match(r'^(.+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d+))?$', _g['ref'])
+        for _c in range(int(_m.group(2)), int(_m.group(4) or _m.group(2)) + 1):
+            _want11[(_m.group(1), _c, _g['ref'], _s['id'], json.dumps(_g['side']), _s['on_hold'])] += 1
+_got11 = collections.Counter()
+for _f in sorted(glob.glob(os.path.join(L, 'shortlists', '*.json'))):
+    _d = json.load(open(_f))
+    for _ch in _d['chapters']:
+        for _x in _ch.get('disputed_or_held_passages', []):
+            _got11[(_d['book'], _ch['chapter'], _x['ref'], _x['subject'], json.dumps(_x['side']), _x['on_hold'])] += 1
+for _k in _want11:
+    if _got11[_k] != _want11[_k]: bad('A11 %s %d: the listed range %s (%s) is not on the chapter shortlist' % _k[:4])
+for _k in _got11:
+    if _k not in _want11: bad('A11 %s %d: the shortlist carries %s (%s), which disputed-passages.yaml does not hold' % _k[:4])
+print('A11 %d listed ranges on %d chapter shortlists' % (sum(_want11.values()), len({k[:2] for k in _want11})))
 
 # ---- A10: every passage note is on the shortlist of its chapter
 for _n in json.load(open(os.path.join(L, 'passage-notes.json')))['notes']:

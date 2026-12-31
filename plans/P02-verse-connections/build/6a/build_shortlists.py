@@ -8,12 +8,25 @@ what each source said in its own words; the tags that name no listed theme; them
 on the list; and Torrey's references as heading plus verse. A reader rules on every theme line, every tag with no
 theme and every Torrey line of a chapter. The engine build reads none of this.
 """
-import sys, os, json, sqlite3
+import sys, os, re, json, sqlite3, yaml
 R = sys.argv[1]; L = os.path.join(R, 'ontology', 'reading-list'); D = sys.argv[2] if len(sys.argv) > 2 else L
 X = os.path.join(D, 'extracts'); OUT = os.path.join(D, 'shortlists')     # hand-written files are always read from the repository
 os.makedirs(OUT, exist_ok=True)
 def rows(name): return [json.loads(l) for l in open(os.path.join(X, name)) if l.strip()]
 HELD = json.load(open(os.path.join(L, 'held-marks.json')))
+# Marks by theme: held-marks.json only (a theme that IS a held subject). A card that names a held subject near its
+# theme is a warning on the card and holds nothing by itself (README, the theme cards, choice 4): a record is held
+# by its passage, below.
+HELD_THEMES = dict(HELD['themes'])
+# Marks by passage: the ranges of disputed-passages.yaml, printed on the shortlist of every chapter they touch.
+_REF = re.compile(r'^(.+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d+))?$')
+LISTED = {}
+for _s in yaml.safe_load(open(os.path.join(L, 'disputed-passages.yaml')))['subjects']:
+    for _g in _s['ranges']:
+        _m = _REF.match(_g['ref'])
+        _c1 = int(_m.group(2)); _c2 = int(_m.group(4) or _c1)
+        for _c in range(_c1, _c2 + 1):
+            LISTED.setdefault((_m.group(1), _c), []).append({'ref': _g['ref'], 'subject': _s['id'], 'side': _g['side'], 'on_hold': _s['on_hold']})
 # notes on single passages (passage-notes.json): printed on the shortlist of the chapter, only where a note exists
 PNOTES = {}
 for _n in json.load(open(os.path.join(L, 'passage-notes.json')))['notes']:
@@ -62,8 +75,10 @@ NOTE = ('P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/b
         'most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). '
         '`strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey\'s own '
         'outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that '
-        'touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), '
-        'so an unmarked line is not thereby clear.')
+        'touches a subject Jesse has on hold, by its theme (held-marks.json) or by its tag: any record for it is '
+        'held. `disputed_or_held_passages` lists the ranges of disputed-passages.yaml that touch the chapter: a graded record that '
+        'touches one carries the subject and a side (or not-cited-for-a-side), and where `on_hold` is true the record is held. A '
+        'chapter with no such block touches no listed range.')
 ORDER = ['hand', 'sweep', 'august', 'alias', 'wording']
 load = []; tiers = {k: 0 for k in ORDER}; held_lines = 0
 for b in BOOKS:
@@ -76,15 +91,17 @@ for b in BOOKS:
             if src == ['sweep'] and all(x['status'] in ('declined', 'already-anchored') or x['kind'] == 'drop' for x in f['sweep']): strongest = 'sweep-not-proposed'
             else: strongest = src[0]
             e = {'theme': k, 'strongest': strongest, 'from': f}
-            if k in HELD['themes']: e['held_subject'] = HELD['themes'][k]
+            if k in HELD_THEMES: e['held_subject'] = HELD_THEMES[k]
             elif (b, c, k) in HELD_BY_ALIAS: e['held_subject'] = HELD_BY_ALIAS[(b, c, k)]
             if e.get('held_subject'): held_lines += 1
             themes.append(e); tiers[src[0]] += 1
         torrey = sorted(s['torrey'], key=lambda r: (r['verseStart'], r['verseEnd'], r['heading'], r['point']))
         chapters.append({'chapter': c, 'themes': themes, 'tags_with_no_theme': s['none'], 'new_themes_the_sweep_proposed': s['new'], 'torrey': torrey})
         if (b, c) in PNOTES: chapters[-1]['reader_notes'] = PNOTES.pop((b, c))
+        if (b, c) in LISTED: chapters[-1]['disputed_or_held_passages'] = LISTED.pop((b, c))
         load.append((len(themes) + len(torrey) + len(s['none']), '%s %d' % (b, c)))
     json.dump({'book': b, 'note': NOTE, 'chapters': chapters}, open(os.path.join(OUT, b.lower().replace(' ', '-') + '.json'), 'w'), ensure_ascii=False, indent=0, sort_keys=True)
+if LISTED: raise SystemExit('disputed-passages.yaml names a chapter that does not exist: %s' % sorted(LISTED))
 if PNOTES: raise SystemExit('passage-notes.json names a chapter that does not exist: %s' % sorted(PNOTES))
 load.sort(); n = [x[0] for x in load]
 stats = {'chapters': len(n), 'lines_to_rule_on': sum(n), 'median_per_chapter': n[len(n) // 2], 'ninetieth_percentile': n[int(.9 * len(n))], 'heaviest': load[-3:], 'theme_lines_by_strongest_source': tiers, 'theme_lines_marked_held': held_lines, 'tag_lines_marked_held': sum(1 for v in S.values() for n in v['none'] if n.get('held_subject'))}

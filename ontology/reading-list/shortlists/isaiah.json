@@ -1673,6 +1673,24 @@
 },
 {
 "chapter": 2,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Isaiah 2:2-4",
+"side": [
+"premillennial",
+"amillennial",
+"postmillennial"
+],
+"subject": "millennial-views"
+},
+{
+"on_hold": false,
+"ref": "Isaiah 2:4",
+"side": "nonviolence",
+"subject": "war-and-peace"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -8532,6 +8550,23 @@
 },
 {
 "chapter": 11,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Isaiah 11:1-10",
+"side": [
+"premillennial",
+"amillennial"
+],
+"subject": "millennial-views"
+},
+{
+"on_hold": false,
+"ref": "Isaiah 11:11-12",
+"side": "national-restoration",
+"subject": "israel-and-the-church"
+}
+],
 "new_themes_the_sweep_proposed": [
 {
 "listed_theme": null,
@@ -42333,6 +42368,14 @@
 },
 {
 "chapter": 53,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Isaiah 53:4-5",
+"side": "both",
+"subject": "healing-promised-now"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -44910,6 +44953,14 @@
 },
 {
 "chapter": 56,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Isaiah 56:1-7",
+"side": "seventh-day",
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -46881,6 +46932,17 @@
 },
 {
 "chapter": 58,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Isaiah 58:13-14",
+"side": [
+"lords-day-sabbath",
+"seventh-day"
+],
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -53792,6 +53854,17 @@
 },
 {
 "chapter": 65,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Isaiah 65:17-25",
+"side": [
+"premillennial",
+"amillennial"
+],
+"subject": "millennial-views"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -55169,6 +55242,20 @@
 },
 {
 "chapter": 66,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Isaiah 66:24",
+"side": "both",
+"subject": "nature-of-hell"
+},
+{
+"on_hold": false,
+"ref": "Isaiah 66:22-23",
+"side": "seventh-day",
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -56972,5 +57059,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold, by its theme (held-marks.json) or by its tag: any record for it is held. `disputed_or_held_passages` lists the ranges of disputed-passages.yaml that touch the chapter: a graded record that touches one carries the subject and a side (or not-cited-for-a-side), and where `on_hold` is true the record is held. A chapter with no such block touches no listed range."
 }

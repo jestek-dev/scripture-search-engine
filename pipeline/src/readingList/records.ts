@@ -35,8 +35,8 @@ export interface ThemeCard {
   acceptsConnections: boolean;
   /** true when a person in distress may reach the theme */
   crisis: boolean;
-  /** the disputed subject the theme belongs to, if any */
-  disputedSubject?: string;
+  /** the disputed or held subjects the theme belongs to, if any (a theme may sit on more than one: `baptism` on two) */
+  disputedSubjects?: readonly string[];
 }
 export interface ThemeEntry {
   id: string;
@@ -657,7 +657,7 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     }
 
     // ---- disputed subjects and subjects on hold (rule 6, Decision 13)
-    const cardSubject = theme?.card?.disputedSubject;
+    const cardSubjects = theme?.card?.disputedSubjects ?? [];
     const labelled = grade !== null && grade !== 'not-about';
     let touchesHold = false;
     if (!lists.disputed || !lists.subjects) {
@@ -667,12 +667,13 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     } else {
       const hit = passage ? lists.disputed.filter((d) => overlaps(d.passage, passage!)) : [];
       const subjects = new Set(hit.map((d) => d.subject));
-      if (cardSubject) subjects.add(cardSubject);
+      for (const s of cardSubjects) subjects.add(s);
       touchesHold = [...subjects].some((s) => lists.subjects!.get(s)?.onHold);
       if (!labelled) {
         for (const f of ['disputed_question', 'side']) if (r[f] !== undefined) err(f, 'a not-about record carries no label');
-        if (grade === 'not-about' && cardSubject && hit.some((d) => d.subject === cardSubject))
-          err('grade', `"not about" under the disputed subject\u2019s own theme, on a passage a side appeals to, is itself one side\u2019s reading (${cardSubject}): write no record, or a held one`);
+        const own = hit.find((d) => cardSubjects.includes(d.subject));
+        if (grade === 'not-about' && own)
+          err('grade', `"not about" under the disputed subject\u2019s own theme, on a passage a side appeals to, is itself one side\u2019s reading (${own.subject}): write no record, or a held one`);
       } else {
         if (subjects.size > 0) {
           if (r.disputed_question === undefined) err('disputed_question', `is required: ${hit.length ? 'the range overlaps a listed passage' : 'the theme\u2019s card names a disputed subject'} (${[...subjects].join(', ')}). The label follows the passage, whatever the theme`);

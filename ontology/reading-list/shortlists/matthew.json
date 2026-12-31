@@ -1493,6 +1493,20 @@
 },
 {
 "chapter": 3,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 3:16",
+"side": "immersion",
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "Matthew 3:12",
+"side": "conditional-immortality",
+"subject": "nature-of-hell"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -3519,6 +3533,35 @@
 },
 {
 "chapter": 5,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 5:31-32",
+"side": [
+"permanence",
+"unfaithfulness-and-desertion"
+],
+"subject": "divorce-and-remarriage"
+},
+{
+"on_hold": false,
+"ref": "Matthew 5:17-19",
+"side": "both",
+"subject": "covenant-continuity"
+},
+{
+"on_hold": false,
+"ref": "Matthew 5:38-48",
+"side": "nonviolence",
+"subject": "war-and-peace"
+},
+{
+"on_hold": false,
+"ref": "Matthew 5:38-39",
+"side": "not-for-today",
+"subject": "capital-punishment"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -7077,6 +7120,20 @@
 },
 {
 "chapter": 7,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 7:21-23",
+"side": "kept-to-the-end",
+"subject": "perseverance"
+},
+{
+"on_hold": false,
+"ref": "Matthew 7:13-14",
+"side": "conditional-immortality",
+"subject": "nature-of-hell"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -8124,6 +8181,20 @@
 },
 {
 "chapter": 8,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 8:5-10",
+"side": "just-war",
+"subject": "war-and-peace"
+},
+{
+"on_hold": false,
+"ref": "Matthew 8:16-17",
+"side": "promised-in-the-atonement",
+"subject": "healing-promised-now"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -10604,6 +10675,14 @@
 },
 {
 "chapter": 10,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 10:28",
+"side": "conditional-immortality",
+"subject": "nature-of-hell"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -12326,6 +12405,14 @@
 },
 {
 "chapter": 11,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 11:18-19",
+"side": "moderation",
+"subject": "alcohol"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
@@ -13614,6 +13701,18 @@
 },
 {
 "chapter": 12,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 12:1-12",
+"side": [
+"lords-day-sabbath",
+"seventh-day",
+"fulfilled-in-christ"
+],
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
@@ -15494,6 +15593,26 @@
 },
 {
 "chapter": 13,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 13:31-33",
+"side": "postmillennial",
+"subject": "millennial-views"
+},
+{
+"on_hold": false,
+"ref": "Matthew 13:40-42",
+"side": "both",
+"subject": "nature-of-hell"
+},
+{
+"on_hold": false,
+"ref": "Matthew 13:49-50",
+"side": "eternal-conscious-punishment",
+"subject": "nature-of-hell"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -19187,6 +19306,14 @@
 },
 {
 "chapter": 16,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 16:18-19",
+"side": "episcopal",
+"subject": "church-polity"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -21085,6 +21212,20 @@
 },
 {
 "chapter": 18,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 18:15-20",
+"side": "congregational",
+"subject": "church-polity"
+},
+{
+"on_hold": false,
+"ref": "Matthew 18:8-9",
+"side": "eternal-conscious-punishment",
+"subject": "nature-of-hell"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -22267,6 +22408,53 @@
 },
 {
 "chapter": 19,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 19:13-15",
+"side": "believers-and-their-children",
+"subject": "baptism-mode-or-subjects"
+},
+{
+"on_hold": false,
+"ref": "Matthew 19:3-9",
+"side": [
+"permanence",
+"unfaithfulness-and-desertion"
+],
+"subject": "divorce-and-remarriage"
+},
+{
+"on_hold": false,
+"ref": "Matthew 19:4",
+"side": "ordinary-days",
+"subject": "creation-days"
+},
+{
+"on_hold": false,
+"ref": "Matthew 19:28",
+"side": "national-restoration",
+"subject": "israel-and-the-church"
+},
+{
+"on_hold": true,
+"ref": "Matthew 19:4-6",
+"side": "hold-only",
+"subject": "held:sexual-ethics"
+},
+{
+"on_hold": true,
+"ref": "Matthew 19:4",
+"side": "hold-only",
+"subject": "held:gender-identity"
+},
+{
+"on_hold": true,
+"ref": "Matthew 19:12",
+"side": "hold-only",
+"subject": "held:gender-identity"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -24479,6 +24667,14 @@
 },
 {
 "chapter": 21,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 21:43",
+"side": "one-people",
+"subject": "israel-and-the-church"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -26225,6 +26421,14 @@
 },
 {
 "chapter": 22,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 22:13",
+"side": "eternal-conscious-punishment",
+"subject": "nature-of-hell"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -27855,6 +28059,32 @@
 },
 {
 "chapter": 23,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 23:37",
+"side": "conditional-election",
+"subject": "election"
+},
+{
+"on_hold": false,
+"ref": "Matthew 23:23",
+"side": "tithe-binding",
+"subject": "tithing"
+},
+{
+"on_hold": false,
+"ref": "Matthew 23:37-39",
+"side": "national-restoration",
+"subject": "israel-and-the-church"
+},
+{
+"on_hold": true,
+"ref": "Matthew 23:37",
+"side": "hold-only",
+"subject": "held:free-will"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -29391,6 +29621,14 @@
 },
 {
 "chapter": 24,
+"disputed_or_held_passages": [
+{
+"on_hold": true,
+"ref": "Matthew 24:1-51",
+"side": "hold-only",
+"subject": "held:end-times"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [
 {
@@ -30950,6 +31188,20 @@
 },
 {
 "chapter": 25,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 25:41",
+"side": "eternal-conscious-punishment",
+"subject": "nature-of-hell"
+},
+{
+"on_hold": false,
+"ref": "Matthew 25:46",
+"side": "both",
+"subject": "nature-of-hell"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -32325,6 +32577,29 @@
 },
 {
 "chapter": 26,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 26:26-28",
+"side": [
+"bodily-presence",
+"spiritual-presence"
+],
+"subject": "christs-presence-in-the-supper"
+},
+{
+"on_hold": false,
+"ref": "Matthew 26:29",
+"side": "memorial",
+"subject": "christs-presence-in-the-supper"
+},
+{
+"on_hold": false,
+"ref": "Matthew 26:51-54",
+"side": "nonviolence",
+"subject": "war-and-peace"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -36873,6 +37148,17 @@
 },
 {
 "chapter": 28,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Matthew 28:19",
+"side": [
+"believers-only",
+"believers-and-their-children"
+],
+"subject": "baptism-mode-or-subjects"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -37932,5 +38218,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold, by its theme (held-marks.json) or by its tag: any record for it is held. `disputed_or_held_passages` lists the ranges of disputed-passages.yaml that touch the chapter: a graded record that touches one carries the subject and a side (or not-cited-for-a-side), and where `on_hold` is true the record is held. A chapter with no such block touches no listed range."
 }

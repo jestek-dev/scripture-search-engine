@@ -10,7 +10,9 @@ run yet.)
 |---|---|---|
 | `theme-ids.json` | the themes a reader may use: 289 shipped (id, file name, label) and the six new themes Jesse agreed to (`not-shipped`). The August notes name themes by **file name**; 14 `pastoral-…` files have an id without the prefix | `build_extracts.py` |
 | `tag-aliases.json` | written by hand: for each of the 21 tag names that match no theme, the listed themes a reader should also weigh, and why. The original name always stays on the line | hand, reviewed |
-| `held-marks.json` | written by hand: the themes and tag names that touch a subject on hold. Marks by passage are not made yet | hand, reviewed |
+| `held-marks.json` | written by hand: the tag names that touch a subject on hold, and the one theme that is itself a held subject. Marks by passage come from `disputed-passages.yaml` | hand, reviewed |
+| `disputed-passages.yaml` | written by hand: the 20 disputed subjects and the 5 on hold, each disputed one with its question and named readings, and 490 passages by chapter and verse with the side that appeals to each (see "The disputed and held passages") | hand; `check_disputed.py` |
+| `themes.yaml` | the theme ids with the rule-bearing fields of each card, the file-name table, and the subjects with their readings | `build_themes.py` |
 | `extracts/hand-links.jsonl` | every hand-chosen passage of every theme file (1,821) | `build_extracts.py` |
 | `extracts/august-tags.jsonl` | every chapter tag of the August rollout with its reason: 4,927 from the 65 book documents and 196 from the Genesis pilot document. 86 tags use 20 names that match no theme (65 of them point to a listed theme through `tag-aliases.json`). 36 chapters' tag line says "none". 140 tags name a `pastoral-…` file (the plan's 128, plus 12 in Genesis) | same |
 | `extracts/sweep-candidates.jsonl` | what the 66 August sweep ledgers said, with the ledger's verdict on each row. Changes to a chapter's tags: 401 ADDs, 13 DROPs, 1 ADD written down and not applied. Passages for a theme: proposed (2,209, of which 145 stand under a "corpus-blocked" heading because their book was not in the test text then), routed to the corpus-blocked list (566; the theme is taken from the roster row the ledger names), noted as already hand-linked (21), looked at and not proposed (80). 82 rows name a subject that is not a listed theme | same |
@@ -72,10 +74,10 @@ Known limits, stated so nobody takes more from this than is there:
   another chapter is not shown (2 Corinthians 10, Psalm 53, Lamentations 3).
 - `tag-aliases.json` is judgement. Each line says which kind (`ledger`,
   `lexicon`, `judgement`).
-- Held subjects are marked by theme and tag name only (`held-marks.json`: 32 theme lines and 28 tag lines; a theme offered in place of a held tag carries the mark too).
-  Until `disputed-passages.yaml` exists, an unmarked line is not thereby
-  clear, and **no book that contains a passage a held subject turns on is to
-  be read** (a go-condition for the pilot). Torrey's lines quote his outline words; several stand on disputed
+- Held subjects are marked on a line by theme and tag name (`held-marks.json`: 32 theme lines and 28 tag lines; a theme offered in place of a held tag carries the mark too),
+  and by passage: each chapter's `disputed_or_held_passages` block lists the
+  ranges of `disputed-passages.yaml` that touch it (493 entries on 257
+  chapters). That file now exists, which was a go-condition for the pilot. Torrey's lines quote his outline words; several stand on disputed
   ground (his "Election" headings in Romans 9, for one).
 - The six `not-shipped` themes have no theme file, so only the alias table
   and a reader's own judgement bring them in.
@@ -111,9 +113,10 @@ critic wrote against the third draft (Matthew 28:18-20 and Romans 9:14-18
 with no label are refused, whatever their theme), and a Torrey heading with
 no theme (a coverage-log line, never a record).
 
-**A check that cannot run says so.** The cards, `questions.yaml`,
-`names.yaml`, `speakers.yaml`, `disputed-passages.yaml`, the exposition texts
-and Item 7's trigger do not exist yet. Each check that needs one is reported
+**A check that cannot run says so.** `questions.yaml`, `names.yaml`,
+`speakers.yaml`, the Torrey heading table, the exposition texts and Item 7's
+trigger do not exist yet. (The cards and the disputed passages do, since
+Part 6a: `load.ts` reads `themes.yaml` and `disputed-passages.yaml`.) Each check that needs one is reported
 as NOT APPLICABLE with its reason, never as passed, and a record marked
 `eligible` fails while any check on it could not be run. A named speaker, or
 a disputed-subject label, is refused outright until its list exists.
@@ -367,9 +370,10 @@ reason (24 faults, 24 refused).
 4. *Subjects on hold* are recorded beside disputed subjects, with ids beginning `held:`. On a theme such a mark is a
    warning to the reader that a held subject lies close by; it holds nothing by itself (the one exception is
    `election-and-predestination`, which `held-marks.json` holds as a theme). A record is held by its passage:
-   `disputed-passages.yaml`, which is to be built from the hand-written list of the passages each held subject turns
-   on that the plan requires ("Why the held subjects need a hand-written list"). `held-marks.json` contains no
-   passage list. Until `disputed-passages.yaml` exists no passage is held, so no book holding such passages is read.
+   `disputed-passages.yaml` (Part 6a, below), which holds the hand-written list of the passages each held subject
+   turns on that the plan requires ("Why the held subjects need a hand-written list"). `themes.yaml` keeps the three
+   kinds apart: `disputed_subjects` (every record of the theme carries the label), `held_as_theme` (labelled and
+   held) and `held_nearby` (the warning; the validator is not given it).
    The end-times themes admitted in August carry no held mark.
 5. *Cards do not import golden exclusions* (the plan's rule): `rules_out` comes only from the theme file's own words.
 6. *A theme file that is out of date about another theme.* Where a file says a passage belongs to, or "went to", a
@@ -401,3 +405,84 @@ subject. The own-anchor check is also loose in one way: one "kept" or "anchored 
 reference in that sentence.
 The word-overlap test only shows that a sentence is made of the file's words. Those are for the critical reader,
 whose rounds are in `plans/P02-verse-connections/evidence/rev2/reading-prep/critic-ledger.md`.
+
+## The disputed and held passages (Item 6a, "Done when" 1)
+
+`disputed-passages.yaml` is written by hand. It lists, for the 20 disputed subjects (the six of
+`docs/DOCTRINAL-BASIS.md` section 4 and the fourteen the plan adds) and the five subjects Jesse has on hold, the
+passages the readings appeal to. **It takes no side, decides nothing, and adds no wording or passage to any search.**
+The file's own header states what it is, the four rules that keep it short, and the allowed values of `side`.
+
+```
+python3 plans/P02-verse-connections/build/6a/check_disputed.py .            # Problems: 0, faults refused 23 of 23
+python3 plans/P02-verse-connections/build/6a/check_disputed.py . --links    # + the hand links no range covers
+python3 plans/P02-verse-connections/build/6a/build_themes.py . --check      # themes.yaml is current
+```
+
+**What it holds.** 25 subjects, 490 ranges (435 on the disputed subjects, 55 on the held ones). Each disputed
+subject has a question and two to four named readings, each stated as those who hold it would state it; each range
+has the reading or readings that appeal to it and a one-line reason. Each held subject names no reading, and every
+range of it is `hold-only`.
+
+**What the check enforces** (`check_disputed.py`, D1 to D10): the subjects are exactly the plan's; a disputed subject
+has a question and two or more stated readings, and a held subject none; every range is in the text (a verse this
+text leaves out may lie inside a range, never at its ends); every side is allowed where it stands; every reading has a
+range and every held subject has one; no two ranges of a subject overlap; every passage the plan names is held by a
+range of its subject, and a reason that says "the plan names" is true; a `not_listed` passage is not also listed;
+every range has a reason; and **every phrase a reason puts in quotation marks stands in the passage's own text**.
+The self-test plants 23 faults in a copy held in memory and requires each to be refused for its own reason.
+`load.ts` reads the file again in TypeScript (`readDisputed`) and stops on the same faults; twelve tests plant them.
+
+**What it does once loaded.** `load.ts` gives the validator the subjects and ranges, and the cards from
+`themes.yaml`. A graded record that touches a range must carry the subject and a side; on a held range it must be
+`held` or carry Jesse's release. `build_shortlists.py` prints the ranges that touch a chapter on that chapter's
+shortlist, and `check_shortlists.py` (A11) checks every one against the file.
+
+**Where the plan was silent, or says something else, and what was chosen** (each is the preparation thread's
+reading, open to correction):
+
+1. *One file by hand, one generated.* The plan puts the subjects' questions and readings in `themes.yaml` and the
+   ranges in `disputed-passages.yaml`. Both are written in `disputed-passages.yaml`, so that a reading and the
+   passages that appeal to it are reviewed together; `build_themes.py` copies the questions and readings into
+   `themes.yaml`.
+2. *A list of sides.* The plan allows a reading, `both` or `hold-only`. Seven subjects have three or four readings,
+   where "both" has no meaning; there a range may carry a list of readings, and `both` is refused. `load.ts` turns
+   a list into one range for each side, which is what the balance test counts.
+3. *A held subject names no reading.* The plan's worked example treats "election and free will" as ONE subject, on
+   hold, with named readings. The cards (Part 5) and this file use two: `election` (section 4's "Election:
+   Calvinism and Arminianism", disputed, with two readings and 27 ranges) and `held:free-will` (on hold, no reading,
+   13 ranges: those whose own words are about whether the human will or God's choice decides who comes to Christ).
+   The plan's own example comes out the same (a record on Romans 9:14-18 under `mercy` needs the label and is
+   held; a test proves it). The difference: a record on 2 Peter 3:9, 1 Timothy 2:3-6 or Ezekiel 33:11 carries the
+   election label and is **not** held; under the plan's one-subject model it would be. Nothing sided is shown
+   either way until Jesse approves the balance (Decision 15). For the other four held subjects no reading is named
+   at all: naming the sides of a subject he has held is his to do.
+4. *How wide a held list is.* Every held range holds back every new record that touches it, whatever its theme,
+   until Jesse has seen it. So the lists are short (the plan's word, Decision 7) and keep to passages whose own
+   words speak to the subject. The cost is stated where it is paid: Genesis 1:27, Genesis 2:24, Matthew 24 whole,
+   Jeremiah 1:5, Luke 1:41-44 and 1 Corinthians 6:9-11 are held, though each is loved for other reasons. Passages
+   weighed and left out are in each subject's `not_listed`, with the reason (Psalm 51:5, Joshua 24:15, the seals
+   and trumpets of Revelation, Ezekiel 16:49-50, Galatians 3:28 among them), so a reviewer can overrule a choice
+   without having to find it.
+5. *What "appeals to" means.* A passage is listed for a reading when that reading cites it as a proof text in the
+   ordinary literature of the dispute. A passage a reading must explain, but does not cite, is not listed for it
+   (Romans 9:6-24 is listed for the unconditional reading only). Well-known verses that both readings confess are
+   left out even where one side cites them (John 3:16, Ephesians 2:8-9): a label on them would tell a reader
+   nothing and would sit on the gospel's best-known words.
+6. *Universal salvation is not a named reading* of the nature of hell: it denies point 9 of the shared core, and
+   the plan rejects a connection that denies the core.
+7. *One label a record.* A passage may be listed under several subjects (Jeremiah 31:31-34 under three). The
+   validator asks for one `disputed_question`, which must be one of them; it does not ask for all.
+8. *The timing of the gathering of the church* (1 Thessalonians 4:15-17) is not given readings under
+   `millennial-views`; it is held by passage under `held:end-times`.
+
+**What the report shows.** For each reading, how many of its ranges a theme hand-links today. Every reading of
+every disputed subject has at least one hand-linked range, so no subject is one-sided by that count alone; the
+thinnest are `immersion` (1 of 6), `free-giving` (1 of 7), and `wider-grounds`, `memorial` and
+`literary-framework` (2 each). Whether a subject's hand links are balanced in what a person actually sees is Item
+5's batch report, not this file.
+
+**What no script can check:** whether a reading is stated fairly; whether a passage is truly a main appeal of the
+side named; whether a held list is too wide or too narrow. Those are the theological critic's, and then Jesse's
+when he freezes the lists (Decision 7).
+

@@ -3,6 +3,26 @@
 "chapters": [
 {
 "chapter": 1,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 1:15",
+"side": "abstinence",
+"subject": "alcohol"
+},
+{
+"on_hold": false,
+"ref": "Luke 1:31-33",
+"side": "national-restoration",
+"subject": "israel-and-the-church"
+},
+{
+"on_hold": true,
+"ref": "Luke 1:41-44",
+"side": "hold-only",
+"subject": "held:abortion"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -4822,6 +4842,14 @@
 },
 {
 "chapter": 3,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 3:14",
+"side": "just-war",
+"subject": "war-and-peace"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -5747,6 +5775,14 @@
 },
 {
 "chapter": 4,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 4:16",
+"side": "seventh-day",
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -8580,6 +8616,14 @@
 },
 {
 "chapter": 6,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 6:27-36",
+"side": "nonviolence",
+"subject": "war-and-peace"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -10770,6 +10814,14 @@
 },
 {
 "chapter": 7,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 7:33-34",
+"side": "moderation",
+"subject": "alcohol"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -12651,6 +12703,14 @@
 },
 {
 "chapter": 8,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 8:13",
+"side": "may-fall-away",
+"subject": "perseverance"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -18522,6 +18582,14 @@
 },
 {
 "chapter": 11,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 11:42",
+"side": "tithe-binding",
+"subject": "tithing"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -23200,6 +23268,20 @@
 },
 {
 "chapter": 13,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 13:34",
+"side": "conditional-election",
+"subject": "election"
+},
+{
+"on_hold": true,
+"ref": "Luke 13:34",
+"side": "hold-only",
+"subject": "held:free-will"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -26516,6 +26598,20 @@
 },
 {
 "chapter": 16,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 16:18",
+"side": "permanence",
+"subject": "divorce-and-remarriage"
+},
+{
+"on_hold": false,
+"ref": "Luke 16:19-31",
+"side": "eternal-conscious-punishment",
+"subject": "nature-of-hell"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -27938,6 +28034,20 @@
 },
 {
 "chapter": 17,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 17:20-21",
+"side": "amillennial",
+"subject": "millennial-views"
+},
+{
+"on_hold": true,
+"ref": "Luke 17:22-37",
+"side": "hold-only",
+"subject": "held:end-times"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -29066,6 +29176,14 @@
 },
 {
 "chapter": 18,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 18:15-17",
+"side": "believers-and-their-children",
+"subject": "baptism-mode-or-subjects"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -33973,6 +34091,14 @@
 },
 {
 "chapter": 21,
+"disputed_or_held_passages": [
+{
+"on_hold": true,
+"ref": "Luke 21:5-36",
+"side": "hold-only",
+"subject": "held:end-times"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -35302,6 +35428,24 @@
 },
 {
 "chapter": 22,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 22:19-20",
+"side": [
+"bodily-presence",
+"spiritual-presence",
+"memorial"
+],
+"subject": "christs-presence-in-the-supper"
+},
+{
+"on_hold": false,
+"ref": "Luke 22:35-38",
+"side": "both",
+"subject": "war-and-peace"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -37687,6 +37831,20 @@
 },
 {
 "chapter": 23,
+"disputed_or_held_passages": [
+{
+"on_hold": false,
+"ref": "Luke 23:42-43",
+"side": "sign-of-faith",
+"subject": "baptism-and-salvation"
+},
+{
+"on_hold": false,
+"ref": "Luke 23:56",
+"side": "seventh-day",
+"subject": "sabbath"
+}
+],
 "new_themes_the_sweep_proposed": [],
 "tags_with_no_theme": [],
 "themes": [
@@ -41411,5 +41569,5 @@
 ]
 }
 ],
-"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold: any record for it is held. Marks by passage are not applied yet (see held-marks.json), so an unmarked line is not thereby clear."
+"note": "P02 chapter shortlists. Built by plans/P02-verse-connections/build/6a/build_shortlists.py; do not edit by hand. Every line is a CANDIDATE, not a connection: a reader rules on each theme line, each tag with no theme and each Torrey line (yes with a grade, or a recorded no with a reason). Under `from`: `hand` = the theme already hand-links these verses; `august` = the August chapter notes tagged the chapter with the theme, with their reason; `sweep` = the August sweep ledger, with its verdict (`add`/`drop` change the chapter tags; `anchor` proposes a passage; status proposed, routed (sent to the corpus-blocked list then), declined, already-anchored); `alias` = a tag that names no listed theme points here through tag-aliases.json (weaker); `wording` = one of the theme's wordings has all its key words in the chapter (a word match only, most are not connections; `verses` are the verses holding all the key words, empty when the words are scattered). `strongest` names the best source on the line (hand, sweep, august, alias, wording). Torrey lines quote Torrey's own outline words: they are his headings, not rulings, and several stand on disputed ground. `held_subject` marks a line that touches a subject Jesse has on hold, by its theme (held-marks.json) or by its tag: any record for it is held. `disputed_or_held_passages` lists the ranges of disputed-passages.yaml that touch the chapter: a graded record that touches one carries the subject and a side (or not-cited-for-a-side), and where `on_hold` is true the record is held. A chapter with no such block touches no listed range."
 }

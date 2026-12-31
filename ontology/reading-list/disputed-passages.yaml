@@ -1,0 +1,863 @@
+# The disputed and held passages (P02 Item 6a). Written by hand; checked by
+# plans/P02-verse-connections/build/6a/check_disputed.py and by the theological critic.
+#
+# WHAT THIS FILE IS. For each subject on which Christians who hold the shared core
+# (docs/DOCTRINAL-BASIS.md, section 2) read Scripture differently, and for each of the
+# five subjects Jesse has on hold: the question, the named readings, and the passages
+# the readings appeal to, by chapter and verse.
+#
+# WHAT IT IS NOT. It is not a connection, a theme or a ruling. It takes no side and
+# decides nothing. It adds no wording and no passage to any search. The engine build
+# does not read it. Its `says` lines state each reading as those who hold it would,
+# and its `why` lines say who appeals to the passage and how; neither is this
+# project's judgement that the appeal is sound.
+#
+# WHAT A LISTED RANGE DOES (DESIGN.md, Items 5 and 6). A reader's graded record that
+# touches a listed range must carry the subject (`disputed_question`) and a `side`:
+# one of the named readings, or `not-cited-for-a-side` when the record's own point is
+# not the point in dispute. For a subject on hold the record is also `held` until
+# Jesse has seen it. So every range here has a cost, and the list is kept to:
+#   R1  passages a named reading appeals to as a proof text in the ordinary
+#       literature of that dispute, not every passage that could be pressed in;
+#   R2  the verses of the appeal, not the chapter around them;
+#   R3  for a subject on hold, the short list of passages the subject turns on;
+#   R4  the parallel passages of the Gospels together.
+#
+# `side` is one of the subject's readings, a list of them, `both` (only where the
+# subject has exactly two readings and each claims the passage), or `hold-only`
+# (only on a subject on hold: the range is listed so that it is held back, and no
+# reading is named, because naming readings for a held subject is Jesse's to do).
+#
+# `not_listed` records passages that were weighed and left out, with the reason,
+# so that a reviewer can overrule the choice instead of having to find it.
+#
+# The subject ids are those of disputed-by-theme.json and of the theme cards.
+# The six subjects a critic proposed (the fate of those who never heard, justification
+# and works, the state of the dead, the extent of the atonement, whether God changes
+# his mind, original sin) are NOT here: the list of subjects is the plan's and Jesse's.
+
+subjects:
+
+- id: baptism-mode-or-subjects
+  name: "Baptism: mode or subjects"
+  on_hold: false
+  question: "Who is to be baptised, and how is the water to be applied?"
+  readings:
+    believers-only: "Baptism is for those who themselves profess faith."
+    believers-and-their-children: "Baptism is for believers and for their children, as the sign of the covenant."
+    immersion: "Baptism is by immersion in water."
+    pouring-or-sprinkling: "Baptism may be given by pouring or sprinkling."
+  ranges:
+    - {ref: "Matthew 28:19", side: [believers-only, believers-and-their-children], why: "believers-only: disciples are made, then baptised; the other reading: the nations are discipled by baptising and teaching"}
+    - {ref: "Acts 2:38-39", side: [believers-only, believers-and-their-children], why: "'repent and be baptised' (believers-only); 'the promise is to you and to your children' (the other reading)"}
+    - {ref: "Acts 2:41", side: believers-only, why: "those who received his word were baptised"}
+    - {ref: "Acts 8:12", side: believers-only, why: "when they believed they were baptised, both men and women"}
+    - {ref: "Acts 18:8", side: believers-only, why: "hearing, they believed and were baptised"}
+    - {ref: "Jeremiah 31:31-34", side: believers-only, why: "in the new covenant all its members know the Lord, so its sign is for those who believe"}
+    - {ref: "1 Peter 3:21", side: believers-only, why: "baptism as 'the answer of a good conscience toward God'"}
+    - {ref: "Genesis 17:9-14", side: believers-and-their-children, why: "the covenant sign was given to infants; baptism is read as its successor"}
+    - {ref: "Colossians 2:11-12", side: [believers-and-their-children, believers-only, immersion], why: "baptism set beside circumcision (children); 'through faith' (believers-only); 'buried with him in baptism' (immersion)"}
+    - {ref: "Acts 16:14-15", side: believers-and-their-children, why: "Lydia 'and her household' were baptised"}
+    - {ref: "Acts 16:31-34", side: [believers-and-their-children, believers-only], why: "the jailer 'and all his household' baptised (children); the word was spoken to all and all rejoiced, having believed (believers-only)"}
+    - {ref: "1 Corinthians 1:16", side: believers-and-their-children, why: "the household of Stephanas"}
+    - {ref: "1 Corinthians 7:14", side: believers-and-their-children, why: "the children of a believer are called holy"}
+    - {ref: "Matthew 19:13-15", side: believers-and-their-children, why: "'allow the little children, and don't forbid them to come to me'"}
+    - {ref: "Mark 10:13-16", side: believers-and-their-children, why: "the same saying"}
+    - {ref: "Luke 18:15-17", side: believers-and-their-children, why: "the same saying; Luke says 'babies'"}
+    - {ref: "Romans 6:3-4", side: immersion, why: "'buried therefore with him through baptism into death'"}
+    - {ref: "Matthew 3:16", side: immersion, why: "Jesus 'went up directly from the water'"}
+    - {ref: "Mark 1:9-10", side: immersion, why: "baptised 'in the Jordan', 'coming up from the water'"}
+    - {ref: "John 3:23", side: immersion, why: "John baptised at Aenon 'because there was much water there'"}
+    - {ref: "Acts 8:38-39", side: immersion, why: "both 'went down into the water' and 'came up out of the water'"}
+    - {ref: "Ezekiel 36:25", side: pouring-or-sprinkling, why: "'I will sprinkle clean water on you'"}
+    - {ref: "Hebrews 10:22", side: pouring-or-sprinkling, why: "hearts sprinkled and bodies washed"}
+    - {ref: "Hebrews 9:10", side: pouring-or-sprinkling, why: "the law's 'various washings' are called baptisms in the Greek, and were sprinklings"}
+    - {ref: "Mark 7:4", side: pouring-or-sprinkling, why: "the 'washings' of cups and vessels are called baptisms in the Greek"}
+    - {ref: "Titus 3:5-6", side: pouring-or-sprinkling, why: "the washing set beside the Spirit 'poured out'"}
+    - {ref: "Acts 9:18", side: pouring-or-sprinkling, why: "Saul 'arose and was baptised', in the house"}
+  not_listed:
+    - {ref: "Acts 2:17", why: "the Spirit 'poured out' is argued from, but the verse is about the Spirit, not water"}
+    - {ref: "Galatians 3:27", why: "hand-linked to the baptism theme; it is listed under baptism-and-salvation, where the appeal is made"}
+
+- id: election
+  name: "Election: Calvinism and Arminianism"
+  on_hold: false
+  question: "On what ground does God choose those who are saved, and can his grace be refused?"
+  readings:
+    unconditional-election: "God chose particular persons for salvation by his own will alone, not for anything foreseen in them, and brings them to faith."
+    conditional-election: "God chose those he foreknew would believe (or chose Christ and all who are in him by faith); his grace is offered to all and may be resisted."
+  ranges:
+    - {ref: "Romans 9:6-24", side: unconditional-election, why: "'not of him who wills, nor of him who runs, but of God who has mercy'; the plan names this range"}
+    - {ref: "Romans 9:30-33", side: conditional-election, why: "Israel stumbled 'because they didn't seek it by faith'"}
+    - {ref: "Romans 8:29-30", side: both, why: "the chain from predestined to glorified (unconditional); 'whom he foreknew' (conditional)"}
+    - {ref: "Ephesians 1:4-6", side: both, why: "chosen before the foundation of the world by his good pleasure (unconditional); chosen 'in him' (conditional)"}
+    - {ref: "Ephesians 1:11", side: unconditional-election, why: "'who does all things after the counsel of his will'"}
+    - {ref: "John 6:37-40", side: unconditional-election, why: "'all those whom the Father gives me will come to me'"}
+    - {ref: "John 6:44", side: unconditional-election, why: "'no one can come to me unless the Father who sent me draws him'"}
+    - {ref: "John 6:65", side: unconditional-election, why: "'unless it is given to him by my Father'"}
+    - {ref: "John 10:26", side: unconditional-election, why: "'you don't believe, because you are not of my sheep'"}
+    - {ref: "John 15:16", side: unconditional-election, why: "'you didn't choose me, but I chose you'"}
+    - {ref: "John 1:12-13", side: both, why: "'as many as received him' (conditional); born not of 'the will of man, but of God' (unconditional)"}
+    - {ref: "Acts 13:48", side: unconditional-election, why: "'as many as were appointed to eternal life believed'"}
+    - {ref: "2 Thessalonians 2:13", side: both, why: "'God chose you from the beginning' (unconditional); through 'belief in the truth' (conditional)"}
+    - {ref: "2 Timothy 1:9", side: unconditional-election, why: "called 'not according to our works, but according to his own purpose and grace'"}
+    - {ref: "Ezekiel 36:26-27", side: unconditional-election, why: "'I will also give you a new heart ... and cause you to walk in my statutes'"}
+    - {ref: "Romans 11:5-7", side: unconditional-election, why: "'a remnant according to the election of grace'"}
+    - {ref: "1 Peter 1:1-2", side: conditional-election, why: "chosen 'according to the foreknowledge of God the Father'"}
+    - {ref: "1 Timothy 2:3-6", side: conditional-election, why: "God 'desires all people to be saved'; Christ 'a ransom for all'"}
+    - {ref: "2 Peter 3:9", side: conditional-election, why: "'not wishing that anyone should perish'"}
+    - {ref: "Ezekiel 18:23", side: conditional-election, why: "no pleasure in the death of the wicked"}
+    - {ref: "Ezekiel 18:30-32", side: conditional-election, why: "'turn yourselves, and live'"}
+    - {ref: "Ezekiel 33:11", side: conditional-election, why: "'turn, turn from your evil ways! For why will you die?'"}
+    - {ref: "John 12:32", side: conditional-election, why: "'will draw all people to myself'"}
+    - {ref: "Matthew 23:37", side: conditional-election, why: "'how often I would have gathered your children together ... and you would not'"}
+    - {ref: "Luke 13:34", side: conditional-election, why: "the same saying"}
+    - {ref: "Acts 7:51", side: conditional-election, why: "'you always resist the Holy Spirit'"}
+    - {ref: "Titus 2:11", side: conditional-election, why: "'the grace of God has appeared, bringing salvation to all men'"}
+  not_listed:
+    - {ref: "John 3:16", why: "both readings confess it; listing it would put a dispute label on the best-known verse of the gospel for no gain"}
+    - {ref: "Joshua 24:15", why: "a call to choose, cited in popular argument; its own point is not the dispute"}
+    - {ref: "Deuteronomy 30:19", why: "as Joshua 24:15"}
+    - {ref: "Exodus 9:16", why: "the hardening of Pharaoh is argued from Romans 9:17-18, which is listed; the Exodus verses are narrative, and listing them would hold back the story of the exodus"}
+    - {ref: "1 Thessalonians 1:4", why: "hand-linked to the election theme; neither reading rests on it"}
+    - {ref: "1 John 2:2", why: "belongs to the extent of the atonement, a proposed subject that is not in use"}
+
+- id: continuation-or-cessation-of-gifts
+  name: "Continuation or cessation of spiritual gifts"
+  on_hold: false
+  question: "Do the miraculous gifts of the Spirit (tongues, prophecy, healing) continue in the church today?"
+  readings:
+    continuation: "The gifts continue until Christ returns and are to be desired."
+    cessation: "The sign gifts confirmed the apostles' witness and ceased with the apostolic age."
+  ranges:
+    - {ref: "1 Corinthians 13:8-12", side: both, why: "tongues will cease 'when that which is complete has come': the completed Scriptures or maturity (cessation), or Christ's return (continuation)"}
+    - {ref: "1 Corinthians 12:4-11", side: continuation, why: "the gifts are given 'to each one' as the Spirit wills"}
+    - {ref: "1 Corinthians 12:28-31", side: continuation, why: "'earnestly desire the best gifts'"}
+    - {ref: "1 Corinthians 14:1-5", side: continuation, why: "'earnestly desire spiritual gifts, but especially that you may prophesy'"}
+    - {ref: "1 Corinthians 14:39", side: continuation, why: "'don't forbid speaking with other languages'"}
+    - {ref: "1 Corinthians 1:7", side: continuation, why: "'you come behind in no gift, waiting for the revelation of our Lord'"}
+    - {ref: "1 Thessalonians 5:19-21", side: continuation, why: "'don't quench the Spirit. Don't despise prophecies.'"}
+    - {ref: "Acts 2:16-18", side: continuation, why: "'in the last days ... your sons and your daughters will prophesy'"}
+    - {ref: "Joel 2:28-29", side: continuation, why: "the promise Peter quotes"}
+    - {ref: "Mark 16:17-18", side: continuation, why: "'these signs will accompany those who believe'"}
+    - {ref: "John 14:12", side: continuation, why: "'he who believes in me, the works that I do, he will do also'"}
+    - {ref: "Ephesians 4:11-13", side: continuation, why: "the gifts are given 'until we all attain to the unity of the faith'"}
+    - {ref: "1 Corinthians 14:29", side: continuation, why: "prophecy in the church is weighed, not held to the test of Deuteronomy 18"}
+    - {ref: "Mark 16:20", side: cessation, why: "the signs confirmed the word"}
+    - {ref: "Acts 2:22", side: cessation, why: "signs were God's witness to the one he sent"}
+    - {ref: "Acts 2:43", side: cessation, why: "'many wonders and signs were done through the apostles'"}
+    - {ref: "Acts 5:12", side: cessation, why: "'by the hands of the apostles'"}
+    - {ref: "John 20:30-31", side: cessation, why: "the signs are written 'that you may believe'"}
+    - {ref: "Deuteronomy 18:20-22", side: cessation, why: "a prophet whose word fails has not spoken from the Lord"}
+    - {ref: "Hebrews 2:3-4", side: cessation, why: "the message 'was confirmed to us by those who heard', God bearing witness by signs"}
+    - {ref: "Ephesians 2:20", side: cessation, why: "apostles and prophets are the foundation, laid once"}
+    - {ref: "2 Corinthians 12:12", side: cessation, why: "'the signs of an apostle'"}
+    - {ref: "Hebrews 1:1-2", side: cessation, why: "God 'has at the end of these days spoken to us by his Son'"}
+  not_listed:
+    - {ref: "James 5:14-16", why: "both readings pray for the sick by it; it is listed under healing-promised-now"}
+    - {ref: "Hebrews 13:8", why: "a popular appeal; the verse is about Christ, not the gifts"}
+    - {ref: "Revelation 22:18-19", why: "about the book of Revelation; one step removed from the dispute"}
+
+- id: gender-roles-in-church-and-home
+  name: "Gender roles in church and home"
+  on_hold: false
+  question: "Does Scripture give men and women different roles in marriage and in the leadership of the church?"
+  readings:
+    complementarian: "Men and women are equal in worth and distinct in role: the husband is head of the home, and the office of elder is for qualified men."
+    egalitarian: "Men and women are equal in worth and in role: marriage is mutual submission, and every office is open to those God has gifted."
+  ranges:
+    - {ref: "Ephesians 5:21-33", side: both, why: "'subjecting yourselves to one another' (egalitarian); 'the husband is the head of the wife' (complementarian); the plan names this range"}
+    - {ref: "1 Corinthians 11:2-16", side: both, why: "'the head of the woman is man' (complementarian); women pray and prophesy, and 'neither is the woman independent of the man, nor the man independent of the woman' (egalitarian)"}
+    - {ref: "1 Corinthians 14:33-35", side: complementarian, why: "'let the wives be quiet in the assemblies'"}
+    - {ref: "1 Timothy 2:11-15", side: complementarian, why: "'I don't permit a woman to teach, nor to exercise authority over a man', grounded in creation"}
+    - {ref: "1 Timothy 3:1-7", side: complementarian, why: "the overseer 'the husband of one wife'"}
+    - {ref: "Titus 1:5-9", side: complementarian, why: "the elder 'the husband of one wife'"}
+    - {ref: "Colossians 3:18-19", side: complementarian, why: "'wives, be in subjection to your husbands'"}
+    - {ref: "Titus 2:3-5", side: complementarian, why: "young wives 'in subjection to their own husbands'"}
+    - {ref: "1 Peter 3:1-7", side: both, why: "'wives, be in subjection' (complementarian); 'joint heirs of the grace of life' (egalitarian)"}
+    - {ref: "Genesis 2:18-24", side: both, why: "the man formed first and the woman as helper (complementarian); 'helper' is used of God, and the two are one flesh (egalitarian)"}
+    - {ref: "Genesis 3:16", side: both, why: "'he will rule over you' as an order confirmed (complementarian) or as a result of the fall (egalitarian)"}
+    - {ref: "Genesis 1:26-28", side: egalitarian, why: "the image and the rule over creation are given to male and female together"}
+    - {ref: "Galatians 3:28", side: egalitarian, why: "'there is neither male nor female; for you are all one in Christ Jesus'"}
+    - {ref: "Acts 2:17-18", side: egalitarian, why: "'your sons and your daughters will prophesy'"}
+    - {ref: "Romans 16:1-2", side: egalitarian, why: "Phoebe, 'a servant of the assembly'"}
+    - {ref: "Romans 16:3-5", side: egalitarian, why: "Prisca, Paul's fellow worker, with a church in her house"}
+    - {ref: "Romans 16:7", side: egalitarian, why: "Junia, 'notable among the apostles'"}
+    - {ref: "Acts 18:26", side: egalitarian, why: "Priscilla and Aquila 'explained to him the way of God more accurately'"}
+    - {ref: "Judges 4:4-5", side: egalitarian, why: "Deborah, a prophetess, judged Israel"}
+    - {ref: "1 Corinthians 7:3-5", side: egalitarian, why: "husband and wife each have authority over the other's body"}
+  not_listed:
+    - {ref: "1 Timothy 2:8-10", why: "hand-linked to men-and-women-in-the-church; it is about prayer and dress, not the point in dispute"}
+    - {ref: "2 Kings 22:14", why: "Huldah, with Miriam, Anna and Philip's daughters: supporting examples; Deborah stands for them"}
+
+- id: millennial-views
+  name: "Millennial views"
+  on_hold: false
+  question: "How do the thousand years of Revelation 20 stand to Christ's return?"
+  readings:
+    premillennial: "Christ returns before the thousand years and then reigns on the earth."
+    amillennial: "The thousand years is a figure for Christ's present reign with his saints, between his first coming and his return."
+    postmillennial: "The gospel will prevail among the nations in a long age of blessing, after which Christ returns."
+  ranges:
+    - {ref: "Revelation 20:1-10", side: [premillennial, amillennial, postmillennial], why: "the thousand years itself; every reading claims it; the plan names Revelation 20"}
+    - {ref: "Revelation 19:11-21", side: premillennial, why: "the return is told before the thousand years"}
+    - {ref: "1 Corinthians 15:22-28", side: [premillennial, amillennial, postmillennial], why: "'then the end' after an interval (premillennial); 'he must reign until' as his present reign (the other two)"}
+    - {ref: "Isaiah 2:2-4", side: [premillennial, amillennial, postmillennial], why: "peace among the nations: on the earth after the return, in the church now, or by the gospel's advance"}
+    - {ref: "Micah 4:1-4", side: [premillennial, amillennial, postmillennial], why: "the same oracle"}
+    - {ref: "Isaiah 11:1-10", side: [premillennial, amillennial], why: "the peaceable kingdom: an earthly reign, or the new creation"}
+    - {ref: "Isaiah 65:17-25", side: [premillennial, amillennial], why: "death still named in verse 20 (premillennial); 'new heavens and a new earth' (amillennial)"}
+    - {ref: "Zechariah 14:4-9", side: premillennial, why: "the Lord's feet on the Mount of Olives, and his reign over all the earth"}
+    - {ref: "Zechariah 14:16-19", side: premillennial, why: "the nations go up year by year, and some refuse"}
+    - {ref: "Acts 1:6-7", side: premillennial, why: "the kingdom restored to Israel is delayed, not denied"}
+    - {ref: "John 5:28-29", side: [amillennial, postmillennial], why: "one hour in which all who are in the tombs come out"}
+    - {ref: "2 Peter 3:10-13", side: amillennial, why: "the day of the Lord brings the new heavens and earth directly"}
+    - {ref: "Luke 17:20-21", side: amillennial, why: "'God's Kingdom doesn't come with observation'"}
+    - {ref: "John 18:36", side: amillennial, why: "'my Kingdom is not of this world'"}
+    - {ref: "Matthew 13:31-33", side: postmillennial, why: "the mustard seed and the leaven: growth until the whole is leavened"}
+    - {ref: "Habakkuk 2:14", side: postmillennial, why: "the earth filled with the knowledge of the Lord's glory"}
+    - {ref: "Psalms 72:8-11", side: postmillennial, why: "'all nations shall serve him'"}
+    - {ref: "Psalms 22:27-28", side: postmillennial, why: "'all the ends of the earth shall remember and turn to the LORD'"}
+  not_listed:
+    - {ref: "Psalms 110:1", why: "the present reign is argued from it by two readings, but it is first the chief text for who Christ is; 1 Corinthians 15:25 carries the appeal"}
+    - {ref: "Matthew 28:18-20", why: "a postmillennial appeal, but the commission's own point is not the dispute"}
+    - {ref: "1 Thessalonians 4:15-17", why: "the timing of the gathering of the church is a dispute among premillennial readers; it is held by passage under held:end-times"}
+
+- id: church-polity
+  name: "Church polity and denominational structure"
+  on_hold: false
+  question: "How is the church to be governed, and by whom?"
+  readings:
+    episcopal: "Bishops, in succession from the apostles, oversee the elders and churches."
+    presbyterian: "Elders govern, in the congregation and in wider courts that bind the churches."
+    congregational: "Each gathered church governs itself under Christ; its members hold the final say."
+  ranges:
+    - {ref: "Acts 15:2-6", side: [episcopal, presbyterian, congregational], why: "a question is sent up to the apostles and elders at Jerusalem"}
+    - {ref: "Acts 15:22-29", side: [episcopal, presbyterian, congregational], why: "the decision: James gives judgement (episcopal); apostles and elders decide for the churches (presbyterian); 'with the whole assembly' (congregational)"}
+    - {ref: "Acts 16:4", side: presbyterian, why: "the decrees of the apostles and elders are delivered to the churches to keep"}
+    - {ref: "Matthew 16:18-19", side: episcopal, why: "the keys given to Peter"}
+    - {ref: "Matthew 18:15-20", side: congregational, why: "'tell it to the assembly'; binding and loosing given to the gathered church"}
+    - {ref: "1 Corinthians 5:4-5", side: congregational, why: "the assembled church is to act"}
+    - {ref: "1 Corinthians 5:12-13", side: congregational, why: "'don't you judge those who are within?'"}
+    - {ref: "2 Corinthians 2:6", side: congregational, why: "'this punishment which was inflicted by the many'"}
+    - {ref: "Acts 6:1-6", side: congregational, why: "the multitude chose the seven"}
+    - {ref: "Acts 14:23", side: [presbyterian, congregational], why: "elders appointed in every assembly; the verb can mean by a show of hands"}
+    - {ref: "Titus 1:5-7", side: [episcopal, presbyterian], why: "Titus is left to appoint elders in every city (episcopal); elder and overseer are one office (presbyterian)"}
+    - {ref: "Acts 20:17", side: presbyterian, why: "Paul sends for the elders of the church"}
+    - {ref: "Acts 20:28", side: presbyterian, why: "the same elders are called overseers"}
+    - {ref: "Philippians 1:1", side: [presbyterian, congregational], why: "overseers and servants, in the plural, in one church"}
+    - {ref: "1 Timothy 4:14", side: presbyterian, why: "'the laying on of the hands of the elders'"}
+    - {ref: "1 Timothy 5:17", side: presbyterian, why: "elders who rule, and those who labour in the word"}
+    - {ref: "1 Peter 5:1-4", side: presbyterian, why: "Peter writes as 'a fellow elder'"}
+    - {ref: "Hebrews 13:17", side: [episcopal, presbyterian], why: "'obey your leaders and submit to them'"}
+    - {ref: "2 Timothy 2:2", side: episcopal, why: "what Timothy received he is to commit to faithful men"}
+    - {ref: "1 Peter 2:5", side: congregational, why: "all believers 'a holy priesthood'"}
+    - {ref: "1 Peter 2:9", side: congregational, why: "'a royal priesthood'"}
+  not_listed:
+    - {ref: "1 Timothy 3:1-7", why: "every reading uses the qualifications; none rests its form of government on them"}
+    - {ref: "Ephesians 4:11-12", why: "names gifts of ministry, not a form of government"}
+
+- id: perseverance
+  name: "Perseverance"
+  on_hold: false
+  question: "Can one who has truly believed finally fall away and be lost?"
+  readings:
+    kept-to-the-end: "Those truly born of God are kept by him and will not finally be lost; those who leave were never truly his."
+    may-fall-away: "A true believer can turn from faith and be lost; the warnings are spoken to believers and mean what they say."
+  ranges:
+    - {ref: "Hebrews 6:4-6", side: may-fall-away, why: "those once enlightened who fall away; the plan names it"}
+    - {ref: "Hebrews 10:26-31", side: may-fall-away, why: "'if we sin wilfully after we have received the knowledge of the truth'; the plan names 10:26-27"}
+    - {ref: "Hebrews 10:35-39", side: both, why: "'if he shrinks back' (may fall away); 'we are not of those who shrink back' (kept)"}
+    - {ref: "Hebrews 3:12-14", side: both, why: "a warning to brothers (may fall away); partakers 'if we hold the beginning of our confidence firm to the end', read as the mark of the true (kept)"}
+    - {ref: "Hebrews 2:1-3", side: may-fall-away, why: "'lest perhaps we drift away'"}
+    - {ref: "Hebrews 12:15", side: may-fall-away, why: "'lest there be any man who falls short of the grace of God'"}
+    - {ref: "Hebrews 12:25", side: may-fall-away, why: "'see that you don't refuse him who speaks'"}
+    - {ref: "John 15:1-6", side: may-fall-away, why: "a branch 'in me' that bears no fruit is taken away and burned"}
+    - {ref: "Romans 11:19-22", side: may-fall-away, why: "'otherwise you also will be cut off'"}
+    - {ref: "Galatians 5:4", side: may-fall-away, why: "'you have fallen away from grace'"}
+    - {ref: "1 Corinthians 9:27", side: may-fall-away, why: "'lest ... I myself should be disqualified'"}
+    - {ref: "1 Corinthians 10:12", side: may-fall-away, why: "'let him who thinks he stands be careful that he doesn't fall'"}
+    - {ref: "2 Peter 2:20-22", side: may-fall-away, why: "having escaped, entangled again and overcome"}
+    - {ref: "1 Timothy 1:19-20", side: may-fall-away, why: "some 'made a shipwreck concerning the faith'"}
+    - {ref: "1 Timothy 4:1", side: may-fall-away, why: "'some will fall away from the faith'"}
+    - {ref: "Luke 8:13", side: may-fall-away, why: "'they believe for a while, then fall away'"}
+    - {ref: "Ezekiel 18:24", side: may-fall-away, why: "the righteous who turns away shall die"}
+    - {ref: "James 5:19-20", side: may-fall-away, why: "a brother who wanders from the truth, and a soul saved from death"}
+    - {ref: "Jude 1:21", side: may-fall-away, why: "'keep yourselves in God's love'"}
+    - {ref: "Colossians 1:21-23", side: both, why: "'if it is so that you continue in the faith': a condition (may fall away) or the mark of the reconciled (kept)"}
+    - {ref: "2 Timothy 2:11-13", side: both, why: "'if we deny him, he also will deny us' (may fall away); 'he remains faithful' (kept)"}
+    - {ref: "2 Timothy 2:17-19", side: both, why: "some have erred and overthrow the faith of some (may fall away); 'the Lord knows those who are his' (kept)"}
+    - {ref: "John 10:27-29", side: kept-to-the-end, why: "'they will never perish, and no one will snatch them out of my hand'; the plan names 10:28-29"}
+    - {ref: "Romans 8:35-39", side: kept-to-the-end, why: "nothing 'will be able to separate us from God's love'; the plan names 8:38-39"}
+    - {ref: "Romans 8:29-30", side: kept-to-the-end, why: "'whom he justified, those he also glorified'"}
+    - {ref: "Philippians 1:6", side: kept-to-the-end, why: "'he who began a good work in you will complete it'"}
+    - {ref: "John 6:37-40", side: kept-to-the-end, why: "'that of all he has given to me I should lose nothing'"}
+    - {ref: "John 5:24", side: kept-to-the-end, why: "'has eternal life, and doesn't come into judgment'"}
+    - {ref: "1 Peter 1:3-5", side: kept-to-the-end, why: "'who by the power of God are guarded through faith'"}
+    - {ref: "Jude 1:24-25", side: kept-to-the-end, why: "'to him who is able to keep them from stumbling'"}
+    - {ref: "1 John 2:19", side: kept-to-the-end, why: "'they went out from us, but they didn't belong to us'"}
+    - {ref: "Ephesians 1:13-14", side: kept-to-the-end, why: "sealed with the Spirit, 'a pledge of our inheritance'"}
+    - {ref: "Ephesians 4:30", side: kept-to-the-end, why: "'sealed for the day of redemption'"}
+    - {ref: "1 Corinthians 1:8-9", side: kept-to-the-end, why: "'who will also confirm you until the end'"}
+    - {ref: "1 Thessalonians 5:23-24", side: kept-to-the-end, why: "'he who calls you is faithful, who will also do it'"}
+    - {ref: "Jeremiah 32:40", side: kept-to-the-end, why: "'I will put my fear in their hearts, that they may not depart from me'"}
+    - {ref: "Matthew 7:21-23", side: kept-to-the-end, why: "'I never knew you'"}
+  not_listed:
+    - {ref: "1 John 5:11-13", why: "hand-linked to assurance-of-salvation; both readings teach assurance from it"}
+    - {ref: "Matthew 24:13", why: "inside Matthew 24, which is held by passage under held:end-times"}
+    - {ref: "2 Timothy 4:10", why: "hand-linked to backsliding (Demas); the text does not say what became of him"}
+    - {ref: "Acts 16:30-31", why: "hand-linked to salvation; neither reading rests on it"}
+
+- id: divorce-and-remarriage
+  name: "Divorce and remarriage"
+  on_hold: false
+  question: "On what grounds, if any, may a marriage be ended, and may the divorced marry again?"
+  readings:
+    permanence: "Marriage lasts while both live; there may be separation, but no remarriage."
+    unfaithfulness-and-desertion: "Divorce and remarriage are permitted for sexual unfaithfulness and for desertion by an unbeliever."
+    wider-grounds: "Those two, and other grave breaking of the marriage covenant, such as abuse and abandonment."
+  ranges:
+    - {ref: "Matthew 19:3-9", side: [permanence, unfaithfulness-and-desertion], why: "'what therefore God has joined together, don't let man tear apart' (permanence); 'except for sexual immorality' (the exception)"}
+    - {ref: "Matthew 5:31-32", side: [permanence, unfaithfulness-and-desertion], why: "the same saying with its exception"}
+    - {ref: "Mark 10:2-12", side: permanence, why: "no exception is stated"}
+    - {ref: "Luke 16:18", side: permanence, why: "no exception is stated"}
+    - {ref: "Romans 7:1-3", side: permanence, why: "a wife 'is bound by law to the husband while he lives'"}
+    - {ref: "1 Corinthians 7:39", side: permanence, why: "'a wife is bound by law for as long as her husband lives'"}
+    - {ref: "Genesis 2:24", side: permanence, why: "'they will be one flesh', the ground Jesus gives"}
+    - {ref: "Malachi 2:13-16", side: permanence, why: "the Lord's witness against the man who deals treacherously with the wife of his youth"}
+    - {ref: "1 Corinthians 7:10-16", side: [permanence, unfaithfulness-and-desertion, wider-grounds], why: "'remain unmarried, or else be reconciled' (permanence); 'not under bondage in such cases' (desertion); the same principle carried to other abandonment (wider grounds)"}
+    - {ref: "1 Corinthians 7:27-28", side: [unfaithfulness-and-desertion, wider-grounds], why: "'are you free from a wife? ... if you marry, you have not sinned'"}
+    - {ref: "Deuteronomy 24:1-4", side: [unfaithfulness-and-desertion, wider-grounds], why: "the law regulates divorce and assumes remarriage"}
+    - {ref: "Jeremiah 3:8", side: [unfaithfulness-and-desertion, wider-grounds], why: "the Lord gives faithless Israel a certificate of divorce"}
+    - {ref: "Exodus 21:10-11", side: wider-grounds, why: "a wife denied food, clothing and marital rights goes free"}
+  not_listed:
+    - {ref: "Ezra 10:2-3", why: "the putting away of foreign wives is a singular case that no reading rests on"}
+    - {ref: "1 Timothy 3:2", why: "'husband of one wife' is argued over, but for office, not for the grounds of divorce"}
+
+- id: alcohol
+  name: "Alcohol"
+  on_hold: false
+  question: "May a Christian drink alcohol at all?"
+  readings:
+    moderation: "Wine is a gift of God; the sin is drunkenness."
+    abstinence: "A Christian should abstain, for the sake of wisdom, witness and the weak."
+  ranges:
+    - {ref: "Psalms 104:14-15", side: moderation, why: "'wine that makes the heart of man glad'"}
+    - {ref: "John 2:1-11", side: moderation, why: "the Lord made wine at Cana"}
+    - {ref: "1 Timothy 5:23", side: moderation, why: "'use a little wine for your stomach's sake'"}
+    - {ref: "1 Timothy 3:8", side: moderation, why: "'not addicted to much wine'"}
+    - {ref: "Ecclesiastes 9:7", side: moderation, why: "'drink your wine with a merry heart'"}
+    - {ref: "Deuteronomy 14:26", side: moderation, why: "wine and strong drink at the feast before the Lord"}
+    - {ref: "Matthew 11:18-19", side: moderation, why: "'the Son of Man came eating and drinking'"}
+    - {ref: "Luke 7:33-34", side: moderation, why: "the same saying"}
+    - {ref: "Colossians 2:16", side: moderation, why: "'let no one therefore judge you in eating or drinking'"}
+    - {ref: "Ephesians 5:18", side: both, why: "forbids drunkenness, not wine (moderation); 'don't be drunken with wine' as a call away from it (abstinence)"}
+    - {ref: "Romans 14:14-21", side: both, why: "'nothing is unclean of itself' (moderation); 'it is good to not ... drink wine' where a brother stumbles (abstinence)"}
+    - {ref: "Proverbs 20:1", side: abstinence, why: "'wine is a mocker'"}
+    - {ref: "Proverbs 23:29-35", side: abstinence, why: "'don't look at the wine when it is red'"}
+    - {ref: "Proverbs 31:4-7", side: abstinence, why: "'it is not for kings to drink wine'"}
+    - {ref: "Leviticus 10:9", side: abstinence, why: "no wine for the priest who serves"}
+    - {ref: "Numbers 6:2-4", side: abstinence, why: "the Nazirite's vow"}
+    - {ref: "Jeremiah 35:5-8", side: abstinence, why: "the Rechabites, commended"}
+    - {ref: "Luke 1:15", side: abstinence, why: "John 'will drink no wine nor strong drink'"}
+    - {ref: "Habakkuk 2:15", side: abstinence, why: "'woe to him who gives his neighbour drink'"}
+    - {ref: "1 Thessalonians 5:6-8", side: abstinence, why: "'let's be sober'"}
+  not_listed:
+    - {ref: "1 Corinthians 6:9-10", why: "hand-linked to drunkenness; both readings condemn drunkenness by it"}
+    - {ref: "Matthew 26:27-29", why: "the cup of the Supper; what was in it is argued, but the passage belongs to the Supper"}
+
+- id: covenant-continuity
+  name: "Covenant continuity"
+  on_hold: false
+  question: "How far does the law given to Israel continue to bind the church?"
+  readings:
+    continuity: "There is one covenant of grace; the moral law, summed up in the Ten Commandments, abides as the rule of life, and the old signs pass over into the new."
+    discontinuity: "The covenant made at Sinai has ended as a whole in Christ; believers are under the law of Christ and the new covenant."
+  ranges:
+    - {ref: "Matthew 5:17-19", side: both, why: "'I didn't come to destroy, but to fulfil': the law abides (continuity), or reaches its goal in him (discontinuity)"}
+    - {ref: "Romans 10:4", side: both, why: "'Christ is the fulfilment of the law': its goal (continuity) or its end (discontinuity)"}
+    - {ref: "Romans 13:8-10", side: both, why: "the commandments are quoted as binding (continuity); 'love therefore is the fulfilment of the law' (discontinuity)"}
+    - {ref: "Jeremiah 31:31-34", side: both, why: "'I will put my law in their inward parts' (continuity); 'not according to the covenant that I made with their fathers' (discontinuity)"}
+    - {ref: "Romans 3:31", side: continuity, why: "'we establish the law'"}
+    - {ref: "Exodus 20:1-17", side: continuity, why: "the Ten Commandments as the abiding moral law"}
+    - {ref: "Deuteronomy 5:6-21", side: continuity, why: "the same"}
+    - {ref: "1 Corinthians 7:19", side: continuity, why: "'what matters is keeping God's commandments'"}
+    - {ref: "James 2:8-12", side: continuity, why: "the commandments quoted as the law believers will be judged by"}
+    - {ref: "Ephesians 6:1-3", side: continuity, why: "the fifth commandment laid on children in the church, with its promise"}
+    - {ref: "Genesis 17:7", side: continuity, why: "'an everlasting covenant' with Abraham and his offspring"}
+    - {ref: "Galatians 3:15-18", side: continuity, why: "the law, coming later, does not annul the covenant of promise"}
+    - {ref: "Colossians 2:11-12", side: continuity, why: "circumcision answered by baptism"}
+    - {ref: "Romans 2:28-29", side: continuity, why: "the true Jew and the true circumcision are inward"}
+    - {ref: "Romans 6:14-15", side: discontinuity, why: "'you are not under law, but under grace'"}
+    - {ref: "Romans 7:4-6", side: discontinuity, why: "'you also were made dead to the law'"}
+    - {ref: "Galatians 3:19-25", side: discontinuity, why: "the law 'our tutor to bring us to Christ'; 'we are no longer under a tutor'"}
+    - {ref: "Galatians 4:21-31", side: discontinuity, why: "two covenants; 'throw out the servant and her son'"}
+    - {ref: "2 Corinthians 3:6-11", side: discontinuity, why: "the service 'written engraved on stones' was passing away"}
+    - {ref: "Hebrews 8:6-13", side: discontinuity, why: "'he has made the first obsolete'"}
+    - {ref: "Hebrews 7:11-12", side: discontinuity, why: "'the priesthood being changed, there is of necessity a change made also in the law'"}
+    - {ref: "Hebrews 7:18-19", side: discontinuity, why: "'an annulling of a foregoing commandment'"}
+    - {ref: "Ephesians 2:14-16", side: discontinuity, why: "'having abolished ... the law of commandments contained in ordinances'"}
+    - {ref: "Colossians 2:13-17", side: discontinuity, why: "feast, new moon and Sabbath 'a shadow of the things to come'"}
+    - {ref: "Acts 15:5-11", side: discontinuity, why: "the Gentiles are not put under the law of Moses"}
+    - {ref: "Acts 15:19-29", side: discontinuity, why: "the council's letter lays no such burden"}
+    - {ref: "Mark 7:14-23", side: discontinuity, why: "'making all foods clean'"}
+    - {ref: "Acts 10:9-16", side: discontinuity, why: "'what God has cleansed, you must not call unclean'"}
+    - {ref: "1 Corinthians 9:20-21", side: discontinuity, why: "'not being without law toward God, but under law toward Christ'"}
+  not_listed:
+    - {ref: "Leviticus 11:1-47", why: "hand-linked to clean-and-unclean; the law itself, which neither reading cites against the other"}
+    - {ref: "Leviticus 23:1-44", why: "hand-linked to appointed-feasts; as above"}
+    - {ref: "Luke 22:20", why: "hand-linked to covenant; both readings confess the new covenant in his blood"}
+
+- id: baptism-and-salvation
+  name: "Baptism and salvation"
+  on_hold: false
+  question: "Is water baptism the means by which God gives forgiveness and new birth, or the sign of a salvation received through faith?"
+  readings:
+    baptism-as-means: "God gives forgiveness and new birth in and through baptism, received in faith."
+    sign-of-faith: "A person is saved through faith apart from the rite; baptism is its commanded sign and confession."
+  ranges:
+    - {ref: "Acts 2:38", side: baptism-as-means, why: "'be baptised ... for the forgiveness of sins'; the plan names it"}
+    - {ref: "Acts 22:16", side: baptism-as-means, why: "'be baptised, and wash away your sins'"}
+    - {ref: "John 3:5", side: baptism-as-means, why: "'born of water and Spirit'"}
+    - {ref: "Titus 3:5", side: baptism-as-means, why: "'the washing of regeneration'"}
+    - {ref: "Romans 6:3-4", side: baptism-as-means, why: "'baptised into his death'"}
+    - {ref: "Ephesians 5:25-26", side: baptism-as-means, why: "cleansed 'by the washing of water with the word'"}
+    - {ref: "1 Peter 3:20-21", side: both, why: "'baptism, which now saves you' (means); 'not the putting away of the filth of the flesh, but the answer of a good conscience' (sign); the plan names 3:21"}
+    - {ref: "Mark 16:16", side: both, why: "'he who believes and is baptised will be saved' (means); 'he who disbelieves will be condemned' (sign)"}
+    - {ref: "Galatians 3:26-27", side: both, why: "'children of God, through faith' (sign); 'as many of you as were baptised into Christ have put on Christ' (means)"}
+    - {ref: "Colossians 2:11-12", side: both, why: "'buried with him in baptism' (means); 'through faith in the working of God' (sign)"}
+    - {ref: "Luke 23:42-43", side: sign-of-faith, why: "the dying thief, promised paradise unbaptised"}
+    - {ref: "Acts 10:44-48", side: sign-of-faith, why: "the Spirit fell on those who heard, and then they were baptised"}
+    - {ref: "1 Corinthians 1:14-17", side: sign-of-faith, why: "'Christ sent me not to baptise, but to preach the Good News'"}
+    - {ref: "Romans 4:9-11", side: sign-of-faith, why: "Abraham was counted righteous before he received the sign, 'a seal of the righteousness of the faith'"}
+    - {ref: "Acts 16:30-34", side: sign-of-faith, why: "'believe in the Lord Jesus Christ, and you will be saved'; baptism follows"}
+  not_listed:
+    - {ref: "Ephesians 2:8-9", why: "the sign reading cites it, but both readings confess it and it is the shared core's own text (point 5)"}
+    - {ref: "Acts 3:19", why: "hand-linked to repentance; no baptism is named"}
+
+- id: christs-presence-in-the-supper
+  name: "Christ's presence in the Supper"
+  on_hold: false
+  question: "In what way is Christ present in the bread and the cup?"
+  readings:
+    bodily-presence: "His body and blood are truly present in, with or as the bread and wine."
+    spiritual-presence: "He is truly present and received by faith through the Spirit, not in the elements."
+    memorial: "The Supper remembers and proclaims his death; the bread and cup are signs."
+  ranges:
+    - {ref: "Matthew 26:26-28", side: [bodily-presence, spiritual-presence], why: "'this is my body'"}
+    - {ref: "Mark 14:22-24", side: [bodily-presence, spiritual-presence], why: "the same words"}
+    - {ref: "Luke 22:19-20", side: [bodily-presence, spiritual-presence, memorial], why: "'this is my body' and 'do this in memory of me'"}
+    - {ref: "1 Corinthians 11:23-26", side: [bodily-presence, spiritual-presence, memorial], why: "the same, with 'you proclaim the Lord's death until he comes'"}
+    - {ref: "1 Corinthians 10:16-17", side: [bodily-presence, spiritual-presence], why: "'a sharing of the body of Christ'"}
+    - {ref: "1 Corinthians 11:27-29", side: [bodily-presence, spiritual-presence], why: "'guilty of the body and the blood of the Lord'; discerning the body"}
+    - {ref: "John 6:47-58", side: [bodily-presence, spiritual-presence], why: "'my flesh is food indeed' (bodily); 'he who believes in me has eternal life' (spiritual)"}
+    - {ref: "John 6:63", side: [spiritual-presence, memorial], why: "'the flesh profits nothing. The words that I speak to you are spirit'"}
+    - {ref: "Matthew 26:29", side: memorial, why: "he still calls the cup 'this fruit of the vine'"}
+    - {ref: "Acts 3:21", side: [spiritual-presence, memorial], why: "'whom heaven must receive until the times of restoration'"}
+  not_listed:
+    - {ref: "Acts 2:42", why: "hand-linked to lords-supper; the practice, with nothing on the manner of his presence"}
+    - {ref: "Acts 20:7", why: "as Acts 2:42"}
+
+- id: creation-days
+  name: "Creation days"
+  on_hold: false
+  question: "How are the days of Genesis 1 to be read, and how old is the creation?"
+  readings:
+    ordinary-days: "Six ordinary days, and a creation some thousands of years old."
+    long-ages: "The days are long ages, or follow a long age; the creation is old."
+    literary-framework: "The week is the account's way of ordering what God made; it is not given as a sequence in time."
+  ranges:
+    - {ref: "Genesis 1:1-5", side: [ordinary-days, long-ages, literary-framework], why: "the beginning and the first day: 'there was evening and there was morning, the first day'"}
+    - {ref: "Genesis 1:14-19", side: [long-ages, literary-framework, ordinary-days], why: "sun and moon on the fourth day, three days after the light"}
+    - {ref: "Genesis 1:31-2:3", side: [ordinary-days, long-ages, literary-framework], why: "the sixth day, and the seventh, which has no evening"}
+    - {ref: "Genesis 2:4-6", side: [long-ages, literary-framework], why: "'in the day that the LORD God made the earth and the heavens'"}
+    - {ref: "Exodus 20:8-11", side: ordinary-days, why: "'in six days the LORD made heaven and earth'"}
+    - {ref: "Exodus 31:15-17", side: ordinary-days, why: "the same"}
+    - {ref: "Mark 10:6", side: ordinary-days, why: "male and female 'from the beginning of the creation'"}
+    - {ref: "Matthew 19:4", side: ordinary-days, why: "the same saying"}
+    - {ref: "Romans 5:12", side: ordinary-days, why: "death entered through sin, so there was none before"}
+    - {ref: "Psalms 90:4", side: long-ages, why: "'a thousand years in your sight are just like yesterday'"}
+    - {ref: "2 Peter 3:8", side: long-ages, why: "'one day is with the Lord as a thousand years'"}
+    - {ref: "Hebrews 4:3-5", side: [long-ages, literary-framework], why: "God's seventh-day rest still stands open"}
+    - {ref: "Job 40:15-19", side: ordinary-days, why: "Behemoth read as a great beast that lived beside man"}
+    - {ref: "Job 41:1-10", side: ordinary-days, why: "Leviathan read likewise"}
+  not_listed:
+    - {ref: "Genesis 1:26-28", why: "inside the sixth day; the making of man in God's image is not the point in dispute"}
+    - {ref: "Psalms 19:1", why: "hand-linked to creation; every reading confesses it"}
+
+- id: nature-of-hell
+  name: "The nature of hell"
+  on_hold: false
+  question: "What is the final state of those who are lost?"
+  readings:
+    eternal-conscious-punishment: "The lost suffer conscious punishment without end."
+    conditional-immortality: "Immortality is God's gift to the saved; the lost are raised, judged and finally destroyed."
+  note: "That all will finally be saved is not a named reading: it denies point 9 of the shared core (judgment; eternal states), and a connection that denies the core is rejected."
+  ranges:
+    - {ref: "Matthew 25:41", side: eternal-conscious-punishment, why: "'the eternal fire which is prepared for the devil and his angels'"}
+    - {ref: "Matthew 25:46", side: both, why: "'eternal punishment' set beside 'eternal life' (conscious punishment); a punishment whose result is for ever (conditional)"}
+    - {ref: "Mark 9:43-48", side: both, why: "'the unquenchable fire', 'their worm doesn't die' (conscious punishment); the words are Isaiah's, of dead bodies (conditional)"}
+    - {ref: "Isaiah 66:24", side: both, why: "the verse Mark 9 quotes"}
+    - {ref: "Matthew 18:8-9", side: eternal-conscious-punishment, why: "'the eternal fire'"}
+    - {ref: "Revelation 14:9-11", side: eternal-conscious-punishment, why: "'the smoke of their torment goes up forever and ever. They have no rest day and night'"}
+    - {ref: "Revelation 20:10", side: eternal-conscious-punishment, why: "'tormented day and night forever and ever'"}
+    - {ref: "Revelation 20:14-15", side: both, why: "the lake of fire (conscious punishment); 'this is the second death' (conditional)"}
+    - {ref: "Revelation 21:8", side: both, why: "the same"}
+    - {ref: "2 Thessalonians 1:8-9", side: both, why: "'eternal destruction from the face of the Lord': ruin without end, or an end that is for ever"}
+    - {ref: "Luke 16:19-31", side: eternal-conscious-punishment, why: "the rich man in torment, conscious"}
+    - {ref: "Daniel 12:2", side: eternal-conscious-punishment, why: "'some to shame and everlasting contempt'"}
+    - {ref: "Matthew 13:40-42", side: both, why: "'the furnace of fire. There will be weeping and gnashing of teeth' (conscious punishment); the weeds are burned up (conditional)"}
+    - {ref: "Matthew 13:49-50", side: eternal-conscious-punishment, why: "the same furnace"}
+    - {ref: "Matthew 22:13", side: eternal-conscious-punishment, why: "'the outer darkness'"}
+    - {ref: "Jude 1:13", side: eternal-conscious-punishment, why: "'the blackness of darkness has been reserved forever'"}
+    - {ref: "Matthew 10:28", side: conditional-immortality, why: "'him who is able to destroy both soul and body in Gehenna'"}
+    - {ref: "Matthew 3:12", side: conditional-immortality, why: "'the chaff he will burn up'"}
+    - {ref: "Malachi 4:1-3", side: conditional-immortality, why: "the wicked burned up, 'ashes under the soles of your feet'"}
+    - {ref: "Psalms 37:20", side: conditional-immortality, why: "'the wicked shall perish ... vanish like smoke'"}
+    - {ref: "2 Peter 2:6", side: conditional-immortality, why: "Sodom turned to ashes, 'an example to those who would live in an ungodly way'"}
+    - {ref: "Jude 1:7", side: conditional-immortality, why: "Sodom 'suffering the punishment of eternal fire', a fire that consumed"}
+    - {ref: "2 Peter 3:7", side: conditional-immortality, why: "'the day of judgment and destruction of ungodly men'"}
+    - {ref: "Romans 6:23", side: conditional-immortality, why: "'the wages of sin is death'"}
+    - {ref: "Ezekiel 18:4", side: conditional-immortality, why: "'the soul who sins, he shall die'"}
+    - {ref: "1 Timothy 6:16", side: conditional-immortality, why: "God 'alone has immortality'"}
+    - {ref: "Philippians 3:19", side: conditional-immortality, why: "'whose end is destruction'"}
+    - {ref: "Matthew 7:13-14", side: conditional-immortality, why: "the way 'that leads to destruction'"}
+  not_listed:
+    - {ref: "John 3:16", why: "'should not perish' is cited for the conditional reading; left out for the reason given under election"}
+    - {ref: "Genesis 2:7", why: "belongs to the state of the dead, a proposed subject that is not in use"}
+    - {ref: "Revelation 1:18", why: "hand-linked to hell; Christ's keys, with nothing on the state of the lost"}
+
+- id: war-and-peace
+  name: "War and peace"
+  on_hold: false
+  question: "May a Christian take part in war or use deadly force?"
+  readings:
+    just-war: "God gives the sword to the ruler, and a Christian may serve under it in a just cause."
+    nonviolence: "Christ calls his disciples to refuse violence, even in a just cause."
+  ranges:
+    - {ref: "Romans 13:1-7", side: just-war, why: "the ruler 'doesn't bear the sword in vain'"}
+    - {ref: "1 Peter 2:13-14", side: just-war, why: "governors 'sent by him for vengeance on evildoers'"}
+    - {ref: "Luke 3:14", side: just-war, why: "soldiers are told how to serve, not to leave"}
+    - {ref: "Matthew 8:5-10", side: just-war, why: "a centurion's faith praised, with no word against his calling"}
+    - {ref: "Acts 10:1-2", side: just-war, why: "Cornelius, a centurion and a devout man"}
+    - {ref: "Ecclesiastes 3:8", side: just-war, why: "'a time for war'"}
+    - {ref: "Deuteronomy 20:1-4", side: just-war, why: "the Lord goes with Israel to battle"}
+    - {ref: "Deuteronomy 20:10-12", side: just-war, why: "war under rule: peace is offered first"}
+    - {ref: "Psalms 144:1", side: just-war, why: "'who trains my hands to war'"}
+    - {ref: "Hebrews 11:32-34", side: just-war, why: "by faith they 'grew mighty in war'"}
+    - {ref: "Luke 22:35-38", side: both, why: "'let him sell his cloak, and buy a sword' (just war); 'that is enough', and the rebuke that follows (nonviolence)"}
+    - {ref: "Matthew 5:38-48", side: nonviolence, why: "'don't resist him who is evil'; 'love your enemies'"}
+    - {ref: "Luke 6:27-36", side: nonviolence, why: "the same teaching"}
+    - {ref: "Matthew 26:51-54", side: nonviolence, why: "'all those who take the sword will die by the sword'"}
+    - {ref: "John 18:10-11", side: nonviolence, why: "'put the sword into its sheath'"}
+    - {ref: "John 18:36", side: nonviolence, why: "'if my Kingdom were of this world, then my servants would fight'"}
+    - {ref: "Romans 12:17-21", side: nonviolence, why: "'repay no one evil for evil'; 'overcome evil with good'"}
+    - {ref: "1 Peter 2:21-23", side: nonviolence, why: "Christ, who 'when he suffered, he didn't threaten', left as an example"}
+    - {ref: "1 Thessalonians 5:15", side: nonviolence, why: "'see that no one returns evil for evil to anyone'"}
+    - {ref: "2 Corinthians 10:3-4", side: nonviolence, why: "'the weapons of our warfare are not of the flesh'"}
+    - {ref: "Isaiah 2:4", side: nonviolence, why: "swords into ploughshares, as the church's calling now"}
+    - {ref: "Micah 4:3", side: nonviolence, why: "the same oracle"}
+    - {ref: "Exodus 20:13", side: nonviolence, why: "'you shall not murder', taken to forbid all killing"}
+  not_listed:
+    - {ref: "Ephesians 6:12", why: "cited for nonviolence, but its own subject is the spiritual battle, and it is among the most used texts on that"}
+    - {ref: "Deuteronomy 20:19-20", why: "hand-linked to warfare; a rule about trees in a siege"}
+    - {ref: "Leviticus 19:18", why: "hand-linked to vengeance; both readings confess it"}
+
+- id: sabbath
+  name: "Sabbath"
+  on_hold: false
+  question: "Is a weekly Sabbath binding on Christians, and on which day?"
+  readings:
+    lords-day-sabbath: "The fourth commandment abides, and the first day of the week is the Christian Sabbath."
+    seventh-day: "The seventh-day Sabbath still binds."
+    fulfilled-in-christ: "The Sabbath command was a shadow fulfilled in Christ; no day binds the conscience, though meeting on the Lord's Day is good."
+  ranges:
+    - {ref: "Genesis 2:1-3", side: [lords-day-sabbath, seventh-day], why: "the seventh day blessed at creation, before Israel"}
+    - {ref: "Exodus 20:8-11", side: [lords-day-sabbath, seventh-day], why: "the fourth commandment"}
+    - {ref: "Deuteronomy 5:12-15", side: [lords-day-sabbath, seventh-day], why: "the fourth commandment"}
+    - {ref: "Exodus 31:13-17", side: [seventh-day, fulfilled-in-christ], why: "'a perpetual covenant' (seventh day); 'a sign between me and the children of Israel' (fulfilled)"}
+    - {ref: "Isaiah 58:13-14", side: [lords-day-sabbath, seventh-day], why: "'call the Sabbath a delight'"}
+    - {ref: "Isaiah 56:1-7", side: seventh-day, why: "the foreigner who keeps the Sabbath is welcomed"}
+    - {ref: "Isaiah 66:22-23", side: seventh-day, why: "'from one Sabbath to another, all flesh will come to worship'"}
+    - {ref: "Mark 2:23-28", side: [lords-day-sabbath, seventh-day, fulfilled-in-christ], why: "'the Sabbath was made for man' (the first two); 'the Son of Man is lord even of the Sabbath' (fulfilled)"}
+    - {ref: "Matthew 12:1-12", side: [lords-day-sabbath, seventh-day, fulfilled-in-christ], why: "the same dispute; 'it is lawful to do good on the Sabbath day'"}
+    - {ref: "Luke 4:16", side: seventh-day, why: "'as was his custom' he went to the synagogue on the Sabbath"}
+    - {ref: "Luke 23:56", side: seventh-day, why: "'on the Sabbath they rested according to the commandment'"}
+    - {ref: "Acts 17:2", side: seventh-day, why: "Paul, 'as was his custom', for three Sabbath days"}
+    - {ref: "Acts 18:4", side: seventh-day, why: "'he reasoned in the synagogue every Sabbath'"}
+    - {ref: "Hebrews 4:1-11", side: [lords-day-sabbath, fulfilled-in-christ], why: "'there remains therefore a Sabbath rest' (a day still kept); the rest is entered by faith (fulfilled)"}
+    - {ref: "Acts 20:7", side: lords-day-sabbath, why: "gathered 'on the first day of the week' to break bread"}
+    - {ref: "1 Corinthians 16:1-2", side: lords-day-sabbath, why: "'on the first day of every week'"}
+    - {ref: "Revelation 1:10", side: lords-day-sabbath, why: "'the Lord's day'"}
+    - {ref: "John 20:19", side: lords-day-sabbath, why: "the risen Lord meets them on the first day"}
+    - {ref: "John 20:26", side: lords-day-sabbath, why: "and again eight days later"}
+    - {ref: "Colossians 2:16-17", side: fulfilled-in-christ, why: "'a Sabbath day, which are a shadow of the things to come'"}
+    - {ref: "Romans 14:5-6", side: fulfilled-in-christ, why: "'one man esteems one day as more important. Another esteems every day alike'"}
+    - {ref: "Galatians 4:9-11", side: fulfilled-in-christ, why: "'you observe days, months, seasons, and years'"}
+  not_listed:
+    - {ref: "Leviticus 19:3", why: "hand-linked to sabbath-rest; the command restated, which no reading cites against another"}
+    - {ref: "Matthew 24:20", why: "a seventh-day appeal, inside Matthew 24, which is held by passage"}
+
+- id: tithing
+  name: "Tithing"
+  on_hold: false
+  question: "Is the tithe, a tenth, required of Christians?"
+  readings:
+    tithe-binding: "The tenth is still God's requirement, or his standing measure, for his people."
+    free-giving: "The tithe belonged to Israel's law and temple; Christians give freely and generously, as each has purposed."
+  ranges:
+    - {ref: "Malachi 3:8-12", side: tithe-binding, why: "'bring the whole tithe into the storehouse'"}
+    - {ref: "Leviticus 27:30-32", side: tithe-binding, why: "'all the tithe of the land ... is the LORD's'"}
+    - {ref: "Genesis 14:18-20", side: tithe-binding, why: "Abram gave a tenth before the law"}
+    - {ref: "Genesis 28:20-22", side: tithe-binding, why: "Jacob vowed a tenth before the law"}
+    - {ref: "Hebrews 7:1-10", side: tithe-binding, why: "Melchizedek, whose order is Christ's, received tithes"}
+    - {ref: "Matthew 23:23", side: tithe-binding, why: "'you ought to have done these, and not to have left the other undone'"}
+    - {ref: "Luke 11:42", side: tithe-binding, why: "the same saying"}
+    - {ref: "Proverbs 3:9-10", side: tithe-binding, why: "'honour the LORD with ... the first fruits of all your increase'"}
+    - {ref: "1 Corinthians 9:13-14", side: tithe-binding, why: "'even so the Lord ordained' that the gospel's servants live as the temple's did"}
+    - {ref: "Numbers 18:21-28", side: free-giving, why: "the tithe was the portion of the Levites for the service of the tent"}
+    - {ref: "Deuteronomy 14:22-29", side: free-giving, why: "Israel's tithes were several, tied to its feasts, land and poor"}
+    - {ref: "2 Corinthians 9:6-7", side: free-giving, why: "'as he has determined in his heart, not grudgingly or under compulsion'"}
+    - {ref: "2 Corinthians 8:1-5", side: free-giving, why: "'of their own accord'"}
+    - {ref: "2 Corinthians 8:8-12", side: free-giving, why: "'I speak not by way of commandment'; 'according to what you have'"}
+    - {ref: "1 Corinthians 16:1-2", side: free-giving, why: "'as he may prosper', with no tenth named"}
+    - {ref: "Acts 4:32-35", side: free-giving, why: "the first church gave as any had need"}
+  not_listed:
+    - {ref: "Luke 6:38", why: "hand-linked to generosity; neither reading rests on it. Its use as a promise of return is the named exclusion of DOCTRINAL-BASIS section 3, which is not a dispute within the core"}
+    - {ref: "Acts 20:35", why: "hand-linked to generosity; both readings confess it"}
+
+- id: israel-and-the-church
+  name: "Israel and the church"
+  on_hold: false
+  question: "Do God's promises to Israel of land, nation and kingdom await a future fulfilment for Israel as a people, or are they fulfilled in Christ and his one people?"
+  readings:
+    national-restoration: "The promises to Israel stand for Israel as a people and will be kept to them."
+    one-people: "The promises are fulfilled in Christ and inherited by his one people, Jew and Gentile together."
+  ranges:
+    - {ref: "Romans 11:1-32", side: both, why: "'God didn't reject his people'; 'all Israel will be saved': a future for the nation, or the full number of the one people"}
+    - {ref: "Romans 9:6-8", side: one-people, why: "'they are not all Israel that are of Israel'"}
+    - {ref: "Galatians 6:15-16", side: both, why: "'God's Israel': the church, or believing Jews"}
+    - {ref: "Jeremiah 31:31-34", side: both, why: "the new covenant made 'with the house of Israel': kept to the nation, or kept in the church"}
+    - {ref: "Jeremiah 31:35-37", side: national-restoration, why: "Israel will not 'cease from being a nation before me forever'"}
+    - {ref: "Hebrews 8:8-13", side: both, why: "the same promise, applied to those in Christ"}
+    - {ref: "2 Samuel 7:12-16", side: both, why: "David's throne for ever: on earth for Israel, or Christ's reign now"}
+    - {ref: "1 Chronicles 17:11-14", side: both, why: "the same promise"}
+    - {ref: "Amos 9:11-15", side: both, why: "David's fallen tent raised and Israel planted in its land"}
+    - {ref: "Acts 15:13-18", side: one-people, why: "James applies Amos 9 to the gathering of the Gentiles"}
+    - {ref: "Genesis 15:18-21", side: national-restoration, why: "the land sworn to Abram's offspring, with its borders"}
+    - {ref: "Genesis 17:7-8", side: national-restoration, why: "'all the land of Canaan, for an everlasting possession'"}
+    - {ref: "Deuteronomy 30:1-5", side: national-restoration, why: "gathered back to the land after scattering"}
+    - {ref: "Ezekiel 36:24-28", side: both, why: "brought into their own land and given a new heart: for the nation, or in the new birth"}
+    - {ref: "Ezekiel 37:11-14", side: national-restoration, why: "'I will bring you into the land of Israel'"}
+    - {ref: "Ezekiel 37:21-28", side: national-restoration, why: "one nation in the land, under one king"}
+    - {ref: "Isaiah 11:11-12", side: national-restoration, why: "the Lord sets his hand 'again the second time' to recover the remnant"}
+    - {ref: "Zechariah 12:10-13:1", side: national-restoration, why: "the house of David looks on him whom they pierced"}
+    - {ref: "Luke 1:31-33", side: national-restoration, why: "'the throne of his father David'; 'over the house of Jacob forever'"}
+    - {ref: "Matthew 19:28", side: national-restoration, why: "the twelve 'judging the twelve tribes of Israel'"}
+    - {ref: "Acts 1:6-7", side: national-restoration, why: "the kingdom restored to Israel: the time withheld, the hope left standing"}
+    - {ref: "Acts 3:19-21", side: national-restoration, why: "'the times of restoration of all things' spoken to Israel"}
+    - {ref: "Matthew 23:37-39", side: national-restoration, why: "'until you say, Blessed is he who comes in the name of the Lord'"}
+    - {ref: "Galatians 3:7-9", side: one-people, why: "'those who are of faith are children of Abraham'"}
+    - {ref: "Galatians 3:16", side: one-people, why: "the promises were to Abraham's one offspring, Christ"}
+    - {ref: "Galatians 3:26-29", side: one-people, why: "'if you are Christ's, then you are Abraham's offspring and heirs according to promise'"}
+    - {ref: "Ephesians 2:11-22", side: one-people, why: "'one new man'; no more strangers to the covenants"}
+    - {ref: "Ephesians 3:4-6", side: one-people, why: "the Gentiles 'fellow heirs and fellow members of the body'"}
+    - {ref: "Romans 2:28-29", side: one-people, why: "'he is a Jew who is one inwardly'"}
+    - {ref: "Philippians 3:3", side: one-people, why: "'we are the circumcision'"}
+    - {ref: "1 Peter 2:9-10", side: one-people, why: "Israel's titles given to the church"}
+    - {ref: "Romans 4:13-16", side: one-people, why: "Abraham 'heir of the world', the promise sure 'to all the offspring'"}
+    - {ref: "Matthew 21:43", side: one-people, why: "the kingdom 'given to a nation producing its fruit'"}
+    - {ref: "Acts 2:29-36", side: one-people, why: "David's throne fulfilled in Christ raised and seated"}
+    - {ref: "Hebrews 12:22-24", side: one-people, why: "'you have come to Mount Zion'"}
+  not_listed:
+    - {ref: "Isaiah 43:5-7", why: "hand-linked to restoration-of-israel with Jeremiah 29:14, Jeremiah 31:8-11 and Psalms 147:2: the return from exile, read by both readings as fulfilled then"}
+    - {ref: "Luke 21:24", why: "inside the Olivet discourse, which is held by passage under held:end-times"}
+    - {ref: "Romans 10:1", why: "hand-linked to gods-plan-for-israel; Paul's prayer, which both readings share"}
+
+- id: healing-promised-now
+  name: "Whether healing is promised to every believer now"
+  on_hold: false
+  question: "Has God promised bodily healing now to every believer who asks in faith?"
+  readings:
+    promised-in-the-atonement: "Christ bore sickness as he bore sin, so healing may be received now by faith."
+    as-god-wills: "God heals and we are to ask; but healing is not promised to all in this age, and the body's redemption waits for the resurrection."
+  ranges:
+    - {ref: "Isaiah 53:4-5", side: both, why: "'by his wounds we are healed': of sickness (promised), or of sin, as Peter applies it (as God wills)"}
+    - {ref: "1 Peter 2:24", side: both, why: "the same words, set beside 'that we, having died to sins, might live to righteousness'"}
+    - {ref: "Matthew 8:16-17", side: promised-in-the-atonement, why: "the healings fulfil 'he took our infirmities and bore our diseases'"}
+    - {ref: "James 5:14-16", side: both, why: "'the prayer of faith will heal him who is sick' (promised); the prayer every church is given, with the outcome the Lord's (as God wills)"}
+    - {ref: "Psalms 103:2-3", side: promised-in-the-atonement, why: "'who heals all your diseases'"}
+    - {ref: "Exodus 15:26", side: promised-in-the-atonement, why: "'I am the LORD who heals you'"}
+    - {ref: "Mark 16:17-18", side: promised-in-the-atonement, why: "'they will lay hands on the sick, and they will recover'"}
+    - {ref: "Mark 11:22-24", side: promised-in-the-atonement, why: "'believe that you have received them, and you shall have them'"}
+    - {ref: "John 14:13-14", side: promised-in-the-atonement, why: "'if you will ask anything in my name, I will do it'"}
+    - {ref: "3 John 1:2", side: promised-in-the-atonement, why: "'that you may prosper in all things and be healthy'"}
+    - {ref: "Acts 5:15-16", side: promised-in-the-atonement, why: "'they were all healed'"}
+    - {ref: "Galatians 3:13-14", side: promised-in-the-atonement, why: "redeemed 'from the curse of the law', which is taken to include sickness"}
+    - {ref: "Mark 1:40-42", side: promised-in-the-atonement, why: "'if you want to, you can make me clean' ... 'I want to'"}
+    - {ref: "2 Corinthians 12:7-10", side: as-god-wills, why: "the thorn stays: 'my grace is sufficient for you'"}
+    - {ref: "1 Timothy 5:23", side: as-god-wills, why: "Timothy's 'frequent infirmities'"}
+    - {ref: "2 Timothy 4:20", side: as-god-wills, why: "'I left Trophimus at Miletus sick'"}
+    - {ref: "Philippians 2:25-27", side: as-god-wills, why: "Epaphroditus 'sick nearly to death'"}
+    - {ref: "Galatians 4:13-14", side: as-god-wills, why: "Paul preached 'because of weakness in the flesh'"}
+    - {ref: "Romans 8:22-25", side: as-god-wills, why: "'waiting for adoption, the redemption of our body'"}
+    - {ref: "John 9:1-3", side: as-god-wills, why: "a man blind from birth, 'that the works of God might be revealed in him'"}
+    - {ref: "1 John 5:14-15", side: as-god-wills, why: "'if we ask anything according to his will'"}
+  not_listed:
+    - {ref: "Jeremiah 17:14", why: "hand-linked to prayer-for-healing; a prayer, which both readings pray"}
+    - {ref: "Hebrews 13:8", why: "a popular appeal; the verse is about Christ"}
+    - {ref: "Revelation 21:4", why: "the promise of the age to come, which both readings confess"}
+
+- id: capital-punishment
+  name: "Capital punishment"
+  on_hold: false
+  question: "Does God give the ruler authority to put murderers to death today?"
+  readings:
+    permitted: "The ruler may justly take the life of a murderer."
+    not-for-today: "The law's death penalties have passed, and Christ's mercy and the worth of every life call the ruler to spare."
+  ranges:
+    - {ref: "Genesis 9:5-6", side: permitted, why: "'whoever sheds man's blood, his blood will be shed by man', given to Noah before the law"}
+    - {ref: "Romans 13:1-4", side: permitted, why: "'he doesn't bear the sword in vain'"}
+    - {ref: "Acts 25:11", side: permitted, why: "'if I ... have committed anything worthy of death, I don't refuse to die'"}
+    - {ref: "Exodus 21:12-14", side: permitted, why: "the murderer is put to death; the manslayer is given a place to flee"}
+    - {ref: "Leviticus 24:17-21", side: permitted, why: "'he who kills a man shall be put to death'"}
+    - {ref: "Numbers 35:16-21", side: permitted, why: "'the murderer shall surely be put to death'"}
+    - {ref: "Numbers 35:30-34", side: permitted, why: "no ransom for a murderer's life; blood defiles the land"}
+    - {ref: "Deuteronomy 19:11-13", side: permitted, why: "the murderer is handed over from the city of refuge"}
+    - {ref: "Deuteronomy 17:6-7", side: both, why: "death on the word of two or three witnesses: the penalty stands (permitted); a bar no court can now be sure of meeting (not for today)"}
+    - {ref: "John 8:3-11", side: not-for-today, why: "'he who is without sin among you, let him throw the first stone'"}
+    - {ref: "Matthew 5:38-39", side: not-for-today, why: "'an eye for an eye' answered by 'don't resist him who is evil'"}
+    - {ref: "Genesis 4:13-15", side: not-for-today, why: "the Lord guards the life of Cain, the first murderer"}
+    - {ref: "Ezekiel 33:11", side: not-for-today, why: "'I have no pleasure in the death of the wicked'"}
+    - {ref: "Exodus 20:13", side: not-for-today, why: "'you shall not murder', taken to bind the ruler too"}
+    - {ref: "Romans 12:17-21", side: not-for-today, why: "'vengeance belongs to me; I will repay, says the Lord'"}
+    - {ref: "2 Samuel 12:13", side: not-for-today, why: "David, guilty of a capital crime, is told 'you will not die'"}
+  not_listed:
+    - {ref: "Joshua 20:2-3", why: "hand-linked to cities-of-refuge with Numbers 35:11-12, Deuteronomy 19:2-4 and Deuteronomy 4:41-43: the refuge for the manslayer, which both readings confess"}
+    - {ref: "Leviticus 6:4-5", why: "hand-linked to restitution; repayment for theft, not the penalty for murder"}
+
+# ---------------------------------------------------------------------------
+# The five subjects on hold (Decision 13). Every range is `hold-only`: it names
+# no reading and takes no side. A record that touches one is held until Jesse
+# has seen it; he need never answer. Rule R3: the SHORT list of passages the
+# subject turns on, whose own words speak to it, so that showing the passage
+# under another theme would show the engine's hand on a subject he has held.
+# ---------------------------------------------------------------------------
+
+- id: "held:sexual-ethics"
+  name: "Sexual ethics (homosexuality and sexual ethics)"
+  on_hold: true
+  question: "On hold by Jesse. No question is put and no reading is named."
+  readings: {}
+  ranges:
+    - {ref: "Romans 1:24-27", side: hold-only, why: "the plan names 1:26-27; verses 24-25 are the same sentence"}
+    - {ref: "Leviticus 18:22", side: hold-only, why: "the plan names it"}
+    - {ref: "Leviticus 20:13", side: hold-only, why: "the same law with its penalty"}
+    - {ref: "1 Corinthians 6:9-11", side: hold-only, why: "the plan names it"}
+    - {ref: "1 Timothy 1:9-10", side: hold-only, why: "the same word as 1 Corinthians 6:9"}
+    - {ref: "Genesis 19:1-11", side: hold-only, why: "the men of Sodom at Lot's door"}
+    - {ref: "Judges 19:22-25", side: hold-only, why: "the like account at Gibeah"}
+    - {ref: "Jude 1:7", side: hold-only, why: "Sodom's sin named as going 'after strange flesh'"}
+    - {ref: "Deuteronomy 23:17-18", side: hold-only, why: "the law against cult prostitutes, male and female"}
+    - {ref: "Genesis 2:24", side: hold-only, why: "the making of marriage, which the debate argues from"}
+    - {ref: "Matthew 19:4-6", side: hold-only, why: "the use Jesus makes of Genesis 1:27 and 2:24"}
+    - {ref: "Mark 10:6-9", side: hold-only, why: "the same saying"}
+  not_listed:
+    - {ref: "Ezekiel 16:49-50", why: "Sodom's sin named as pride and neglect of the poor; cited in the debate, but its own words are not on the subject"}
+    - {ref: "1 Samuel 18:1-4", why: "David and Jonathan, with 2 Samuel 1:26: friendship; an appeal made from them, not their own subject"}
+    - {ref: "1 Corinthians 6:18-20", why: "hand-linked to sexual-purity, a shipped theme whose card names this subject; every new record on that theme is held by its card"}
+    - {ref: "Hebrews 13:4", why: "hand-linked to godly-marriage; teaching all sides of the held debate confess"}
+    - {ref: "Matthew 5:27-28", why: "as 1 Corinthians 6:18-20"}
+
+- id: "held:abortion"
+  name: "Abortion"
+  on_hold: true
+  question: "On hold by Jesse. No question is put and no reading is named."
+  readings: {}
+  ranges:
+    - {ref: "Psalms 139:13-16", side: hold-only, why: "the plan names it"}
+    - {ref: "Jeremiah 1:5", side: hold-only, why: "'before I formed you in the womb, I knew you'"}
+    - {ref: "Exodus 21:22-25", side: hold-only, why: "the law on a blow to a woman with child, the most argued text"}
+    - {ref: "Luke 1:41-44", side: hold-only, why: "the baby leaped in the womb"}
+    - {ref: "Numbers 5:11-31", side: hold-only, why: "the ordeal of the suspected wife, cited in the debate; kept as one unit, with no label on pregnancy (the word-page ruling of 2026-12-31)"}
+  not_listed:
+    - {ref: "Psalms 51:5", why: "cited for life from conception, but its own subject is sin, and holding it would hold back the psalm of repentance"}
+    - {ref: "Psalms 127:3", why: "children as the Lord's gift; confessed by all and not the point argued"}
+    - {ref: "Genesis 2:7", why: "the breath of life is argued from; its own subject is the making of man"}
+    - {ref: "Isaiah 49:1", why: "called from the womb, with Isaiah 49:5 and Galatians 1:15: of the same kind as Jeremiah 1:5 but seldom the text argued; a reviewer may add them"}
+    - {ref: "Job 10:8-12", why: "Job on being formed by God; as Isaiah 49:1"}
+    - {ref: "Exodus 20:13", why: "the commandment itself, which every side confesses"}
+
+- id: "held:gender-identity"
+  name: "Gender identity"
+  on_hold: true
+  question: "On hold by Jesse. No question is put and no reading is named."
+  readings: {}
+  ranges:
+    - {ref: "Genesis 1:27", side: hold-only, why: "the plan names it: 'male and female he created them'"}
+    - {ref: "Genesis 5:2", side: hold-only, why: "the same words"}
+    - {ref: "Deuteronomy 22:5", side: hold-only, why: "the law on a woman wearing men's clothing and a man women's"}
+    - {ref: "Matthew 19:4", side: hold-only, why: "Jesus quotes Genesis 1:27"}
+    - {ref: "Mark 10:6", side: hold-only, why: "the same saying"}
+    - {ref: "Matthew 19:12", side: hold-only, why: "'eunuchs who were born that way from their mother's womb'"}
+  not_listed:
+    - {ref: "Galatians 3:28", why: "'neither male nor female' is cited; it is listed under gender roles, and its own point is unity in Christ"}
+    - {ref: "Isaiah 56:3-5", why: "the eunuch welcomed, with Acts 8:26-39: cited in the debate; their own subject is the welcome of the outsider"}
+    - {ref: "Psalms 139:13-16", why: "cited here too; already held under held:abortion"}
+
+- id: "held:end-times"
+  name: "An end-times theme"
+  on_hold: true
+  question: "On hold by Jesse. No question is put and no reading is named."
+  readings: {}
+  ranges:
+    - {ref: "Matthew 24:1-51", side: hold-only, why: "the plan names Matthew 24"}
+    - {ref: "Mark 13:1-37", side: hold-only, why: "the same discourse"}
+    - {ref: "Luke 21:5-36", side: hold-only, why: "the same discourse"}
+    - {ref: "Luke 17:22-37", side: hold-only, why: "the days of the Son of Man: 'one will be taken and the other will be left'"}
+    - {ref: "Revelation 20:1-15", side: hold-only, why: "the plan names Revelation 20"}
+    - {ref: "Revelation 13:1-18", side: hold-only, why: "the beast and its mark"}
+    - {ref: "Revelation 11:1-13", side: hold-only, why: "the two witnesses and the forty-two months"}
+    - {ref: "Revelation 7:1-8", side: hold-only, why: "the 144,000"}
+    - {ref: "Revelation 14:1-5", side: hold-only, why: "the 144,000"}
+    - {ref: "Revelation 16:12-16", side: hold-only, why: "the kings gathered at Armageddon"}
+    - {ref: "Revelation 3:10", side: hold-only, why: "'I also will keep you from the hour of testing'"}
+    - {ref: "Daniel 9:24-27", side: hold-only, why: "the seventy weeks"}
+    - {ref: "Daniel 12:1", side: hold-only, why: "'a time of trouble, such as never was'"}
+    - {ref: "Daniel 12:5-13", side: hold-only, why: "the counted days"}
+    - {ref: "2 Thessalonians 2:1-12", side: hold-only, why: "the man of sin and what restrains him"}
+    - {ref: "1 Thessalonians 4:15-17", side: hold-only, why: "caught up together: when, and whether apart from the return"}
+    - {ref: "1 Corinthians 15:51-52", side: hold-only, why: "the same change at the last trumpet"}
+    - {ref: "Ezekiel 38:1-39:16", side: hold-only, why: "Gog of the land of Magog"}
+    - {ref: "Zechariah 14:1-5", side: hold-only, why: "the nations against Jerusalem and the Lord's feet on the mount"}
+  not_listed:
+    - {ref: "1 Thessalonians 4:13-14", why: "the comfort for those who grieve, hand-linked to resurrection-of-the-dead; the dispute is over verses 15 to 17"}
+    - {ref: "Revelation 6:1-17", why: "the seals, with the trumpets (8 and 9) and bowls (16:1-11, 17-21), chapters 12, 17 and 18 and 19:11-21: each is read differently by the schools, but the list is to be short (Decision 7), and these chapters hold scenes of worship that would be held back with them; a reviewer may add them"}
+    - {ref: "Daniel 7:1-28", why: "the four beasts and the Son of Man; as Revelation 6, and it is first a text on Christ's kingdom"}
+    - {ref: "Daniel 12:2-3", why: "the resurrection, hand-linked and confessed by every reading"}
+    - {ref: "2 Peter 3:10-13", why: "the day of the Lord; listed under millennial-views, and not what an end-times theme is held for"}
+
+- id: "held:free-will"
+  name: "Free will"
+  on_hold: true
+  question: "On hold by Jesse. No question is put and no reading is named."
+  readings: {}
+  note: "The plan rules that the election dispute touches this held subject (Romans 9:14-18 under `mercy` is held). The ranges are the passages of the election list whose own words are about whether the human will or God's choice decides who comes to Christ."
+  ranges:
+    - {ref: "Romans 9:6-24", side: hold-only, why: "the plan names it"}
+    - {ref: "Romans 8:29-30", side: hold-only, why: "foreknown and predestined"}
+    - {ref: "Ephesians 1:4-6", side: hold-only, why: "chosen before the foundation of the world"}
+    - {ref: "Ephesians 1:11", side: hold-only, why: "predestined by the counsel of his will"}
+    - {ref: "John 6:37-40", side: hold-only, why: "all whom the Father gives will come"}
+    - {ref: "John 6:44", side: hold-only, why: "no one can come unless drawn"}
+    - {ref: "John 6:65", side: hold-only, why: "unless it is given"}
+    - {ref: "John 1:12-13", side: hold-only, why: "born not of the will of man"}
+    - {ref: "Acts 13:48", side: hold-only, why: "as many as were appointed believed"}
+    - {ref: "Matthew 23:37", side: hold-only, why: "'and you would not'"}
+    - {ref: "Luke 13:34", side: hold-only, why: "the same saying"}
+    - {ref: "Acts 7:51", side: hold-only, why: "'you always resist the Holy Spirit'"}
+    - {ref: "Philippians 2:12-13", side: hold-only, why: "'work out your own salvation ... for it is God who works in you both to will and to work'"}
+  not_listed:
+    - {ref: "1 Timothy 2:3-6", why: "with 2 Peter 3:9, Ezekiel 18:23, 18:30-32, 33:11, John 12:32 and Titus 2:11: on how wide God's saving will is, which is the election dispute but not the freedom of the will; they carry the election label and are not held"}
+    - {ref: "Joshua 24:15", why: "with Deuteronomy 30:19: calls to choose, whose own point is not the dispute; holding them would hold back two of the best-known calls to serve the Lord"}
+    - {ref: "Exodus 9:12", why: "the hardening of Pharaoh, with the other Exodus verses: narrative; Romans 9:17-18, which argues from them, is held"}
+    - {ref: "Proverbs 16:9", why: "hand-linked to providence; God's rule over events, not the will's freedom in coming to Christ"}

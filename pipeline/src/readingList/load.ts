@@ -18,7 +18,7 @@ import { pathToFileURL } from 'node:url';
 
 import { parse } from 'yaml';
 
-import { validateRecordFiles, type Lists, type Passage, type ThemeEntry, type TorreyRef } from './records.js';
+import { validateRecordFiles, type DisputedRange, type Lists, type Passage, type Subject, type ThemeCard, type ThemeEntry, type TorreyRef } from './records.js';
 
 interface SubsetVerse {
   book_name: string;
@@ -31,6 +31,57 @@ const jsonl = (path: string): Record<string, unknown>[] =>
     .split('\n')
     .filter((l) => l.trim().length > 0)
     .map((l) => JSON.parse(l) as Record<string, unknown>);
+
+const REF = /^(.+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d+))?$/;
+/** `Book C:V`, `Book C:V-V` or `Book C:V-C:V`; both ends must be verses of the text. */
+function parseRef(ref: string, books: readonly string[], hasVerse: (book: string, chapter: number, verse: number) => boolean): Passage {
+  const m = REF.exec(ref);
+  if (!m) throw new Error(`cannot read the reference "${ref}"`);
+  const book = m[1]!;
+  const from = { chapter: Number(m[2]), verse: Number(m[3]) };
+  const to = m[5] === undefined ? from : { chapter: m[4] === undefined ? from.chapter : Number(m[4]), verse: Number(m[5]) };
+  if (!books.includes(book)) throw new Error(`"${ref}": ${book} is not a book of the text`);
+  // each end must itself be a verse of this text: Acts 8:37 is inside its chapter's count and is not in the WEB
+  for (const end of [from, to]) if (!hasVerse(book, end.chapter, end.verse)) throw new Error(`"${ref}": ${book} ${end.chapter}:${end.verse} is not in the text`);
+  if (to.chapter < from.chapter || (to.chapter === from.chapter && to.verse < from.verse)) throw new Error(`"${ref}" ends before it begins`);
+  return { book, from, to };
+}
+
+export interface DisputedDoc {
+  subjects: { id: string; ranges?: { ref: string; side: string | string[] }[] }[];
+}
+/**
+ * The ranges of disputed-passages.yaml. Throws on a subject that is not listed, a reference that is not in the
+ * text, a side that is not allowed, a reading with no range, or a subject with no range: a list that is present
+ * and wrong must stop the run, never pass as an empty list.
+ */
+export function readDisputed(
+  doc: DisputedDoc,
+  subjects: ReadonlyMap<string, Subject>,
+  books: readonly string[],
+  hasVerse: (book: string, chapter: number, verse: number) => boolean,
+): DisputedRange[] {
+  const disputed: DisputedRange[] = [];
+  for (const s of doc.subjects) {
+    const subject = subjects.get(s.id);
+    if (!subject) throw new Error(`disputed-passages.yaml: the subject ${s.id} is not in themes.yaml`);
+    for (const g of s.ranges ?? []) {
+      const passage = parseRef(g.ref, books, hasVerse);
+      // a list of sides is one range a side: the balance counts a passage once for each reading that appeals to it
+      for (const side of Array.isArray(g.side) ? g.side : [g.side]) {
+        const ok = subject.onHold ? side === 'hold-only' : subject.readings.includes(side) || (side === 'both' && subject.readings.length === 2);
+        if (!ok) throw new Error(`disputed-passages.yaml: ${s.id}, ${g.ref}: the side ${String(side)} is not allowed here`);
+        disputed.push({ subject: s.id, passage, side });
+      }
+    }
+  }
+  for (const [id, s] of subjects) {
+    const mine = disputed.filter((d) => d.subject === id);
+    if (mine.length === 0) throw new Error(`disputed-passages.yaml: the subject ${id} has no range`);
+    for (const r of s.readings) if (!mine.some((d) => d.side === r || d.side === 'both')) throw new Error(`disputed-passages.yaml: ${id}: the reading ${r} has no range`);
+  }
+  return disputed;
+}
 
 export function loadLists(repo: string): Lists {
   const list = join(repo, 'ontology', 'reading-list');
@@ -55,6 +106,31 @@ export function loadLists(repo: string): Lists {
     hand.set(String(h.theme), [...(hand.get(String(h.theme)) ?? []), p]);
   }
   const ids = JSON.parse(readFileSync(join(list, 'theme-ids.json'), 'utf8')) as { themes: { id: string; file: string; status: string }[] };
+
+  // themes.yaml (generated): each theme's card, and the disputed and held subjects with their readings.
+  // disputed-passages.yaml (by hand): the ranges. Either file missing leaves its lists null, and the validator
+  // then reports the checks that need them as not applicable. A file that is present and wrong is an error, not a null.
+  const cards = new Map<string, ThemeCard>();
+  let subjects: Map<string, Subject> | null = null;
+  const themesPath = join(list, 'themes.yaml');
+  if (existsSync(themesPath)) {
+    const doc = parse(readFileSync(themesPath, 'utf8')) as {
+      themes: { id: string; status: string; accepts_connections: boolean; crisis: boolean; disputed_subjects?: string[]; held_as_theme?: string[]; held_nearby?: string[] }[];
+      subjects: { id: string; on_hold: boolean; readings: Record<string, string> | null }[];
+    };
+    subjects = new Map(doc.subjects.map((s) => [s.id, { id: s.id, onHold: s.on_hold === true, readings: Object.keys(s.readings ?? {}) }]));
+    for (const t of doc.themes) {
+      if (typeof t.accepts_connections !== 'boolean' || typeof t.crisis !== 'boolean') throw new Error(`themes.yaml: ${t.id} has no card fields`);
+      for (const s of [...(t.disputed_subjects ?? []), ...(t.held_as_theme ?? []), ...(t.held_nearby ?? [])]) if (!subjects.has(s)) throw new Error(`themes.yaml: ${t.id} names the subject ${s}, which is not listed`);
+      // `held_nearby` is a warning to the reader and is not carried here: a record is held by its passage, or because
+      // its theme is itself a held subject (`held_as_theme`). See the README, "The theme cards", choice 4.
+      const mine = [...(t.disputed_subjects ?? []), ...(t.held_as_theme ?? [])];
+      cards.set(t.id, { acceptsConnections: t.accepts_connections, crisis: t.crisis, ...(mine.length ? { disputedSubjects: mine } : {}) });
+    }
+    for (const t of ids.themes) if (!cards.has(t.id)) throw new Error(`themes.yaml: the listed theme ${t.id} has no card`);
+  }
+  const disputedPath = join(list, 'disputed-passages.yaml');
+  const disputed = existsSync(disputedPath) && subjects ? readDisputed(parse(readFileSync(disputedPath, 'utf8')) as DisputedDoc, subjects, books, (b, c, v) => text.has(`${b}\u0000${c}\u0000${v}`)) : null;
   const themes = new Map<string, ThemeEntry>();
   for (const t of ids.themes) {
     const path = join(repo, 'ontology', 'concepts', `${t.file}.yaml`);
@@ -63,7 +139,7 @@ export function loadLists(repo: string): Lists {
       const doc = parse(readFileSync(path, 'utf8')) as { lexicon?: unknown[] };
       for (const w of doc.lexicon ?? []) if (typeof w === 'string') wordings.push(w);
     }
-    themes.set(t.id, { id: t.id, notShipped: t.status !== 'shipped', wordings, handLinks: hand.get(t.id) ?? [], card: null });
+    themes.set(t.id, { id: t.id, notShipped: t.status !== 'shipped', wordings, handLinks: hand.get(t.id) ?? [], card: cards.get(t.id) ?? null });
   }
   const torrey = jsonl(join(list, 'extracts', 'torrey-refs.jsonl'))
     .filter((t) => !t.not_in_this_text)
@@ -76,9 +152,9 @@ export function loadLists(repo: string): Lists {
     themes,
     torrey,
     torreyThemes: null,
+    subjects,
+    disputed,
     // not built yet: each makes the validator report its checks as not applicable, with the reason
-    subjects: null,
-    disputed: null,
     speakers: null,
     questions: null,
     names: null,
