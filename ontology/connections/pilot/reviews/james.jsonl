@@ -1,0 +1,191 @@
+{"record_id":"james/1.2-1.4/spiritual-growth","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.2-1.4/spiritual-growth","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Tested faith brings endurance, and endurance makes complete; trials are the setting"}
+{"record_id":"james/1.2-1.4/why-god-allows-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/1.2-1.4/why-god-allows-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gives one purpose of trials; \"count it joy\" alone can wound the grieving","safe":"no","unsafe_for":["illness-and-loss","suicide-and-self-harm"]}
+{"record_id":"james/1.5-1.8/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.5-1.8/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Faith is the manner of asking; asking God for wisdom is the subject"}
+{"record_id":"james/1.5-1.8/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/1.5-1.8/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Teaches asking God in faith; the doubter is told he will receive nothing","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"james/1.5-1.8/wisdom-from-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/1.5-1.8/wisdom-from-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Whoever lacks wisdom should ask God, who gives liberally"}
+{"record_id":"james/1.9-1.11/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/1.9-1.11/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The lowly brother glories in being raised, the rich in being brought low"}
+{"record_id":"james/1.9-1.11/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/1.9-1.11/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The rich man fades like a flower in the midst of his pursuits"}
+{"record_id":"james/1.10-1.11/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.10-1.11/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Man passes away like a flower in the grass; said of the rich","safe":"yes"}
+{"record_id":"james/1.12-1.12/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.12-1.12/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Says who is blessed: the one who endures and receives life"}
+{"record_id":"james/1.12-1.12/do-not-lose-heart","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/1.12-1.12/do-not-lose-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Endure the trial; the crown of life is promised","safe":"yes"}
+{"record_id":"james/1.12-1.12/loving-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.12-1.12/loving-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Those who love him\" names the heirs of the promise only"}
+{"record_id":"james/1.13-1.15/sin","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/1.13-1.15/sin","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Lust conceives, bears sin, and sin brings death; temptation is the first subject","safe":"yes"}
+{"record_id":"james/1.17-1.17/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.17-1.17/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God gives every good gift; point is his goodness, not needs met"}
+{"record_id":"james/1.17-1.18/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.17-1.18/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Gift and birth \"of his own will\"; earning is not in view"}
+{"record_id":"james/1.18-1.18/new-creation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/1.18-1.18/new-creation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God gave us birth to be first fruits of his creatures","safe":"yes"}
+{"record_id":"james/1.18-1.18/power-of-gods-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.18-1.18/power-of-gods-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The word of truth is the means; God's act of giving birth is subject"}
+{"record_id":"james/1.19-1.20/human-anger","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/1.19-1.20/human-anger","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Be slow to anger; man's anger does not produce God's righteousness","safe":"yes"}
+{"record_id":"james/1.19-1.20/self-control","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.19-1.20/self-control","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Restraint of tongue and temper is commanded, though the term is absent","safe":"yes"}
+{"record_id":"james/1.21-1.21/power-of-gods-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.21-1.21/power-of-gods-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The implanted word is able to save souls: its efficacy"}
+{"record_id":"james/1.21-1.21/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.21-1.21/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The word can save souls; receiving it humbly is the command"}
+{"record_id":"james/1.21-1.25/studying-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.21-1.25/studying-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Receiving and looking into the word, but the point is doing it"}
+{"record_id":"james/1.22-1.25/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.22-1.25/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The doer is blessed, a closing clause; doing is the subject"}
+{"record_id":"james/1.25-1.25/freedom-from-bondage","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.25-1.25/freedom-from-bondage","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Law of freedom\" is named, not explained; doing is the point"}
+{"record_id":"james/1.25-1.27/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.25-1.27/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Doer of the work; pure religion cares for orphans and widows"}
+{"record_id":"james/1.26-1.27/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/1.26-1.27/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Religion judged worthless or pure by tongue, care and conduct"}
+{"record_id":"james/1.26-1.27/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"why: 'for all its show' is not in the text; say the religion is worthless because the man does not bridle his tongue and deceives his heart"}
+{"record_id":"james/1.26-1.26/self-deception","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.26-1.26/self-deception","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"He thinks himself religious but deceives his own heart"}
+{"record_id":"james/1.26-1.26/taming-the-tongue","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/1.26-1.26/taming-the-tongue","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"An unbridled tongue makes a man's religion worthless"}
+{"record_id":"james/1.26-1.26/taming-the-tongue","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: verse 26 says nothing of the tongue's power; use 'guard my mouth'"}
+{"record_id":"james/1.27-1.27/comforting-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.27-1.27/comforting-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Visiting orphans and widows in affliction is care; consoling is not described"}
+{"record_id":"james/1.27-1.27/holiness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.27-1.27/holiness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Pure, undefiled religion includes keeping oneself unstained by the world","safe":"yes"}
+{"record_id":"james/1.27-1.27/love-not-the-world","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.27-1.27/love-not-the-world","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Unstained by the world\" is one clause of two"}
+{"record_id":"james/1.27-1.27/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/1.27-1.27/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Care for orphans and widows is love in practice; love is unnamed"}
+{"record_id":"james/2.1-2.1/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.1-2.1/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Our glorious Lord Jesus Christ\" honours him; the point is partiality"}
+{"record_id":"james/2.5-2.5/gods-surprising-choice","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/2.5-2.5/gods-surprising-choice","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"God chose the world's poor to be rich in faith"}
+{"record_id":"james/2.5-2.5/good-news-for-the-poor","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.5-2.5/good-news-for-the-poor","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God's favour and kingdom for the poor; James rather than Luke's announcement"}
+{"record_id":"james/2.5-2.5/identity-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.5-2.5/identity-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Chosen and heirs, but said of the poor against favouritism, not self-worth"}
+{"record_id":"james/2.5-2.5/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.5-2.5/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The kingdom is what the poor inherit; it is not expounded"}
+{"record_id":"james/2.5-2.5/loving-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.5-2.5/loving-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Those who love him\" receives the promise; loving God is not taught"}
+{"record_id":"james/2.5-2.7/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.5-2.7/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Rich oppressors are named to rebuke favouritism, not to teach riches' danger"}
+{"record_id":"james/2.8-2.9/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/2.8-2.9/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Love your neighbour as the royal law, applied against partiality","safe":"yes"}
+{"record_id":"james/2.9-2.11/sin","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/2.9-2.11/sin","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Partiality is sin; one breach makes guilty. Range stops before mercy in 2:13","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"james/2.9-2.11/sin","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"range: stops before the mercy the text gives; widen to 2:9-13, 'Mercy triumphs over judgment', and ask safe again"}
+{"record_id":"james/2.10-2.11/the-ten-commandments","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.10-2.11/the-ten-commandments","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Card wants the Decalogue itself; this quotes two commandments to argue"}
+{"record_id":"james/2.12-2.13/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.12-2.13/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Speak and act as those to be judged; mercy triumphs over judgment","safe":"yes"}
+{"record_id":"james/2.12-2.12/freedom-from-bondage","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.12-2.12/freedom-from-bondage","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Law of freedom\" is the standard of judgment; freedom is not expounded"}
+{"record_id":"james/2.14-2.17/generosity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.14-2.17/generosity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Withheld help illustrates dead faith; giving is not the subject"}
+{"record_id":"james/2.19-2.20/no-other-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.19-2.20/no-other-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"God is one\" is affirmed, but as an example of bare belief"}
+{"record_id":"james/2.26-2.26/the-breath-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/2.26-2.26/the-breath-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Body without spirit is dead: a comparison for faith without works"}
+{"record_id":"james/3.1-3.1/leadership","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/3.1-3.1/leadership","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Would-be teachers warned of heavier judgment; teaching, one part of leadership","safe":"yes"}
+{"record_id":"james/3.2-3.2/self-control","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/3.2-3.2/self-control","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Bridling the whole body is mentioned; the tongue is the subject"}
+{"record_id":"james/3.2-3.2/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/3.2-3.2/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"We all stumble in many things\" states it; speech is the point"}
+{"record_id":"james/3.2-3.12/taming-the-tongue","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/3.2-3.12/taming-the-tongue","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The tongue's power, harm and contradiction is the whole subject"}
+{"record_id":"james/3.6-3.6/hell","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/3.6-3.6/hell","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Gehenna is named as the tongue's fire source; hell is not taught"}
+{"record_id":"james/3.13-3.17/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/3.13-3.17/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Deeds show wisdom; the subject is two kinds of wisdom"}
+{"record_id":"james/3.13-3.18/wisdom-from-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/3.13-3.18/wisdom-from-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Wisdom from above contrasted with earthly wisdom, and its fruits"}
+{"record_id":"james/3.14-3.18/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/3.14-3.18/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jealousy brings confusion; wisdom is peaceable and peacemakers sow righteousness","safe":"yes"}
+{"record_id":"james/4.1-4.3/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/4.1-4.3/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Traces quarrels to desires; could blame someone harmed, or whose prayer went unanswered","safe":"no","unsafe_for":["abuse","illness-and-loss"]}
+{"record_id":"james/4.1-4.3/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"quotes: the question is quoted without its answer; add 'Don’t they come from your pleasures that war in your members'"}
+{"record_id":"james/4.2-4.3/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.2-4.3/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Not asking, and asking with wrong motives; could blame the grieving for unanswered prayer","safe":"no","unsafe_for":["illness-and-loss","spiritual-despair"]}
+{"record_id":"james/4.2-4.3/unanswered-prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.2-4.3/unanswered-prayer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gives one reason for not receiving; alone it blames every unanswered person","safe":"no","unsafe_for":["illness-and-loss","spiritual-despair"]}
+{"record_id":"james/4.5-4.5/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.5-4.5/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Says the Spirit lives in us; hard verse, its point is God's jealousy"}
+{"record_id":"james/4.6-4.6/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.6-4.6/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God gives more grace, to the humble; \"not earned\" is not the point"}
+{"record_id":"james/4.6-4.10/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/4.6-4.10/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"God resists the proud, gives grace to humble, exalts those who bow"}
+{"record_id":"james/4.7-4.7/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/4.7-4.7/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Be subject therefore to God\", joined to resisting the devil","safe":"yes"}
+{"record_id":"james/4.7-4.7/victory-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.7-4.7/victory-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The devil flees when resisted; victory in Christ is not named"}
+{"record_id":"james/4.8-4.8/holiness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.8-4.8/holiness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Cleanse hands, purify hearts: call to purity, joined to drawing near","safe":"yes"}
+{"record_id":"james/4.8-4.10/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/4.8-4.10/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Sinners called to draw near, cleanse, mourn and humble themselves","safe":"yes"}
+{"record_id":"james/4.8-4.8/seeking-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/4.8-4.8/seeking-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Draw near to God and he will draw near to you"}
+{"record_id":"james/4.11-4.12/taming-the-tongue","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/4.11-4.12/taming-the-tongue","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Do not speak against a brother; judging him is the companion subject"}
+{"record_id":"james/4.13-4.16/guidance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.13-4.16/guidance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Plans submit to the Lord's will; how he guides is not said"}
+{"record_id":"james/4.13-4.16/providence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/4.13-4.16/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Life and plans stand only \"if the Lord wills\"; target is boasting","safe":"yes"}
+{"record_id":"james/4.13-4.17/stewardship-of-days","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.13-4.17/stewardship-of-days","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Life is a vapour, so plan humbly; using time well is not taught"}
+{"record_id":"james/4.17-4.17/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/4.17-4.17/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Knowing the good and not doing it is sin"}
+{"record_id":"james/4.17-4.17/sin","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/4.17-4.17/sin","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Defines sin of omission: good known and left undone","safe":"yes"}
+{"record_id":"james/5.1-5.6/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/5.1-5.6/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Miseries coming on rich oppressors, a day of slaughter","safe":"yes"}
+{"record_id":"james/5.1-5.6/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/5.1-5.6/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Woe to the rich: rotted wealth, withheld wages, luxury"}
+{"record_id":"james/5.1-5.6/prosperity-of-the-wicked","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.1-5.6/prosperity-of-the-wicked","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Oppressors live in luxury, but their miseries are coming; grievance answered","safe":"yes"}
+{"record_id":"james/5.4-5.4/god-sees-my-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.4-5.4/god-sees-my-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Cries of defrauded workers reached the ears of the Lord","safe":"yes"}
+{"record_id":"james/5.7-5.11/patience","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/5.7-5.11/patience","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Be patient until the Lord comes; follows wrongs by the rich, verses 1-6","safe":"no","unsafe_for":"abuse"}
+{"record_id":"james/5.7-5.9/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/5.7-5.9/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Lord's coming is at hand, ground for patience under wrongdoers","safe":"no","unsafe_for":"abuse"}
+{"record_id":"james/5.9-5.9/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.9-5.9/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Do not grumble against one another; could silence someone being harmed","safe":"no","unsafe_for":"abuse"}
+{"record_id":"james/5.10-5.11/do-not-lose-heart","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"james/5.10-5.11/do-not-lose-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Prophets and Job persevered, the Lord is merciful; bids bearing ill-treatment","safe":"no","unsafe_for":"abuse"}
+{"record_id":"james/5.10-5.11/do-not-lose-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"why: the Lord's compassionate outcome is said of Job, not of the prophets; say the prophets are examples of perseverance and Job's outcome shows the Lord's compassion"}
+{"record_id":"james/5.10-5.10/persecuted-for-gods-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.10-5.10/persecuted-for-gods-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Prophets who spoke in the Lord's name are the example of suffering"}
+{"record_id":"james/5.10-5.11/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.10-5.11/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Prophets and Job suffered though faithful; held up for endurance under wrong","safe":"no","unsafe_for":"abuse"}
+{"record_id":"james/5.11-5.11/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.11-5.11/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"We call them blessed who endured\" opens it; perseverance and mercy lead"}
+{"record_id":"james/5.11-5.11/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.11-5.11/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Job's outcome shows the Lord full of compassion and mercy","safe":"yes"}
+{"record_id":"james/5.12-5.12/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.12-5.12/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Let yes be yes; oaths are the topic, truthfulness the point"}
+{"record_id":"james/5.13-5.13/praise","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.13-5.13/praise","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The cheerful should sing praises: half the verse, prayer the other"}
+{"record_id":"james/5.13-5.18/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/5.13-5.18/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Prayer in suffering, sickness and sin; says prayer of faith will heal","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"james/5.14-5.16/comforting-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.14-5.16/comforting-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Elders pray over the sick; care is shown, comforting is not the subject"}
+{"record_id":"james/5.15-5.15/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.15-5.15/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Prayer of faith\" names it; healing through prayer is the subject"}
+{"record_id":"james/5.15-5.16/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.15-5.16/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Forgiveness and confession are included; prayer for the sick is the point"}
+{"record_id":"james/5.17-5.18/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.17-5.18/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Elijah's drought and rain illustrate prayer, not signs as attestation"}
+{"record_id":"james/5.19-5.20/backsliding","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"james/5.19-5.20/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"One wanders from the truth and is turned back; disputed, so labelled","safe":"yes"}
+{"record_id":"james/5.19-5.20/church-discipline","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.19-5.20/church-discipline","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Restoring a wandering believer, by \"someone\"; no church procedure given","safe":"yes"}
+{"record_id":"james/5.19-5.20/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"james/5.19-5.20/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Turning a sinner from his error saves a soul from death","safe":"yes"}

@@ -1,0 +1,40 @@
+{"record_id":"1-timothy/2.1-2.2/governing-authorities","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.1-2.2/governing-authorities","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Card leaves the prayer-for-rulers register to praying-for-leaders"}
+{"record_id":"1-timothy/2.1-2.4/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-timothy/2.1-2.4/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Urges every kind of prayer for all people, and says why","safe":"yes"}
+{"record_id":"1-timothy/2.1-2.4/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"label: the why rests on God desiring all to be saved, and Clarke argues from it that he wills all men's salvation; should be election: conditional-election, as at 1-132 and 1-133"}
+{"record_id":"1-timothy/2.1-2.2/praying-for-leaders","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-timothy/2.1-2.2/praying-for-leaders","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Commands prayer for kings and all in high places"}
+{"record_id":"1-timothy/2.1-2.2/thanksgiving","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.1-2.2/thanksgiving","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Thanksgivings are one of four kinds of prayer listed"}
+{"record_id":"1-timothy/2.3-2.6/jesus-the-only-way","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-timothy/2.3-2.6/jesus-the-only-way","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"One mediator, a ransom for all, from God who desires all saved","safe":"yes"}
+{"record_id":"1-timothy/2.3-2.6/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-timothy/2.3-2.6/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God our Savior desires all saved; Christ gave himself a ransom","safe":"yes"}
+{"record_id":"1-timothy/2.3-2.4/truth","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.3-2.4/truth","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Knowledge of the truth is part of what God desires for all"}
+{"record_id":"1-timothy/2.5-2.7/gentile-inclusion","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.5-2.7/gentile-inclusion","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Paul is teacher of the Gentiles; the law question is not raised"}
+{"record_id":"1-timothy/2.5-2.5/incarnation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.5-2.5/incarnation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"The man Christ Jesus\" states his humanity, not the becoming flesh"}
+{"record_id":"1-timothy/2.5-2.6/mediator","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-timothy/2.5-2.6/mediator","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"One mediator between God and men, who gave himself as ransom"}
+{"record_id":"1-timothy/2.5-2.5/no-other-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.5-2.5/no-other-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"There is one God\" is stated outright, as ground for one mediator"}
+{"record_id":"1-timothy/2.5-2.6/redeemer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.5-2.6/redeemer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ gave himself as a ransom for all: the redeemer's ransom vocabulary","safe":"yes"}
+{"record_id":"1-timothy/2.5-2.6/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-timothy/2.5-2.6/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gave himself as a ransom for all; mediation is the wider subject","safe":"yes"}
+{"record_id":"1-timothy/2.7-2.7/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.7-2.7/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Paul vouches for his appointment; nothing is taught about honesty"}
+{"record_id":"1-timothy/2.8-2.8/holiness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.8-2.8/holiness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Holy hands\" is a phrase within a charge to pray"}
+{"record_id":"1-timothy/2.8-2.8/human-anger","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.8-2.8/human-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Anger is to be absent in prayer; prayer is the subject"}
+{"record_id":"1-timothy/2.8-2.15/men-and-women-in-the-church","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-timothy/2.8-2.15/men-and-women-in-the-church","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Instructs men and women in the church; whole paragraph given; disputed"}
+{"record_id":"1-timothy/2.8-2.8/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-timothy/2.8-2.8/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Men are to pray everywhere, with holy hands, without anger and doubting","safe":"yes"}
+{"record_id":"1-timothy/2.8-2.8/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"why: 'disputing' is not the printed text, which says 'doubting'; use its word or say it can also mean disputing"}
+{"record_id":"1-timothy/2.9-2.10/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-timothy/2.9-2.10/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Good works are the right adornment; modest dress is the subject"}

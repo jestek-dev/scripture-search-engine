@@ -19,9 +19,7 @@ records:
     treated: affirmed
     mode: teaching
     polarity: supports
-    sources:
-      - {id: torrey, locator: Divorce, point: "Could obtain."}
-      - {id: mhc, locator: "10:6", sentence: "That the account which Moses, in this history, gives of the institution of marriage, affords such a reason against divorce, as amounts to a prohibition of it."}
+    sources: [{"id": "mhc", "locator": "10:6", "sentence": "That the account which Moses, in this history, gives of the institution of marriage, affords such a reason against divorce, as amounts to a prohibition of it."}]
     consulted: {clarke: "reads it differently: he would allow divorce where both wish it"}
     search: what does the bible say about divorce
     question: marriage.divorce-and-remarriage
@@ -71,7 +69,7 @@ records:
     grade: central
     quotes: ["whoever will not receive God’s Kingdom like a little child, he will in no way enter into it"]
     why: Jesus welcomes the children his disciples turned away, and says God's Kingdom belongs to such as these and is received as a child receives.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -134,7 +132,7 @@ records:
     grade: central
     quotes: ["How difficult it is for those who have riches to enter into God’s Kingdom!"]
     why: A man loved by Jesus walks away sad because he cannot leave his wealth, and Jesus says how hard riches make it to enter, though not for God.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     to: a rich man who asked how to inherit eternal life, and the disciples who watched him go
@@ -150,7 +148,7 @@ records:
     grade: direct
     quotes: ["Then who can be saved?", "With men it is impossible, but not with God"]
     why: A man asks what he must do to inherit eternal life, fails at the one thing lacking, and Jesus says that only God can save.
-    speakers: [christ, narrator]
+    speakers: ["christ", "faithful-person"]
     treated: affirmed
     mode: narrative
     to: a rich man who trusted in what he had kept, and the astonished disciples
@@ -246,8 +244,7 @@ records:
     to: whoever has left home or family for Jesus' sake and the gospel's
     reach: Jesus says "there is no one who", so it is for every follower; it is spoken of losses for him, not of gifts given in order to gain.
     polarity: supports
-    sources:
-      - {id: clarke, locator: "10:30", sentence: "But thus far is plain, that those who have left all for the sake of Christ do find, among genuine Christians, spiritual relatives, which are as dear to them as fathers, mothers, etc.; yet they have the promise of receiving a hundredfold often literally fulfilled: for, wherever a Christian travels among Christians, the shelter of their houses, and the product of their lands, are at his service as far as they are requisite."}
+    sources: [{"id": "mhc", "locator": "10:28", "sentence": "It is easy to such a one to forsake a lust for Christ, for he hath that within him, that rises against it; but to forsake a father, a brother, a wife, for Christ, that is, to forsake those whom he knows he must love, is hard."}]
     consulted: {barnes: "agrees; says the hundredfold cannot be taken literally"}
     search: cost of discipleship
     not_for: ["hundredfold blessing", "leave my family for god"]
@@ -296,7 +293,7 @@ records:
     grade: direct
     quotes: ["They will mock him, spit on him, scourge him, and kill him."]
     why: Walking ahead towards Jerusalem, Jesus tells the twelve step by step how he will be condemned and killed, and that he will rise.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -359,13 +356,11 @@ records:
     grade: central
     quotes: ["whoever wants to become great among you shall be your servant"]
     why: Two disciples ask for the highest seats, and Jesus tells them all that greatness among his people is service, as he himself came to serve.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports
-    sources:
-      - {id: torrey, locator: Selfishness, point: "James and John."}
-      - {id: mhc, locator: "10:44", sentence: "\" Or rather, \"He that would be truly great and chief, he must lay out himself to do good to all, must stoop to the meanest services, and labour in the hardest services."}
+    sources: [{"id": "mhc", "locator": "10:44", "sentence": "\" Or rather, \"He that would be truly great and chief, he must lay out himself to do good to all, must stoop to the meanest services, and labour in the hardest services."}]
     search: greatness through serving
     not_for: ["my husband treats me like a servant"]
   - at: 10:42-45
@@ -409,7 +404,7 @@ records:
     grade: direct
     quotes: ["Jesus, you son of David, have mercy on me!"]
     why: A blind beggar whom the crowd tries to silence cries twice for mercy, and Jesus stops, calls him and gives him his sight.
-    speakers: [faithful-person, christ, narrator]
+    speakers: ["faithful-person", "christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -426,7 +421,7 @@ records:
     grade: direct
     quotes: ["Your faith has made you well."]
     why: Bartimaeus trusts that the Son of David can help him, will not be silenced, and Jesus says his faith has made him well.
-    speakers: [christ, faithful-person, narrator]
+    speakers: ["christ", "faithful-person"]
     treated: affirmed
     mode: narrative
     to: Bartimaeus
@@ -434,7 +429,7 @@ records:
     polarity: supports
     sources:
       - {id: mhc, locator: "10:52", sentence: "\" Thy faith hath made thee whole; faith in Christ as the Son of David, and in his pity and power; not thy importunity, but thy faith, setting Christ on work, or rather Christ setting thy faith on work.\""}
-    search: what is faith
+    search: "faith"
     names: [blind bartimaeus]
     label: [healing-promised-now, not-cited-for-a-side]
     safe: no
@@ -444,7 +439,7 @@ records:
     grade: direct
     quotes: ["Rabboni, that I may see again."]
     why: Asked what he wants, a blind man tells Jesus plainly, and Jesus gives him his sight.
-    speakers: [faithful-person, christ, narrator]
+    speakers: ["faithful-person", "christ"]
     treated: affirmed
     mode: narrative
     to: Bartimaeus

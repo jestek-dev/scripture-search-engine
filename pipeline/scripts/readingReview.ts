@@ -10,6 +10,8 @@
  *   npx tsx pipeline/scripts/readingReview.ts rows <out dir>
  *       after every `blind-<n>.answers.jsonl` is in: `rows-<n>.txt`, the row as it would be shown and what the record
  *       says of it, for every record that both readings leave at central or direct. Its grade is still not shown.
+ *   npx tsx pipeline/scripts/readingReview.ts paper <out.txt> <items.json>
+ *       one paper of [{id, ref, theme}], for the third reading of the miss check
  *   npx tsx pipeline/scripts/readingReview.ts merge <out dir> <second reader's model>
  *       writes `<pilot>/reviews/<book>.jsonl` and prints how the two readings compare.
  */
@@ -115,6 +117,25 @@ function answers(out: string, name: 'blind' | 'rows', wanted: readonly string[])
 }
 const stillShown = (r: Obj, a: Obj): boolean => a.g !== 'doubt' && rank(lower(str(r.grade), str(a.g))) <= 1;
 
+/** a paper for a third reading: the given pairs, grouped by chapter, with nothing that tells who proposed them */
+function paper(file: string, items: string): void {
+  const byChapter = new Map<string, { id: string; passage: Passage; theme: string }[]>();
+  for (const x of JSON.parse(readFileSync(resolve(items), 'utf8')) as Obj[]) {
+    const p = parseRef(str(x.ref), lists);
+    if (!p) throw new Error(`${str(x.ref)} is not a passage of the text`);
+    const k = `${p.book} ${p.from.chapter}`;
+    byChapter.set(k, [...(byChapter.get(k) ?? []), { id: str(x.id), passage: p, theme: str(x.theme) }]);
+  }
+  const lines: string[] = [];
+  for (const [k, xs] of byChapter) {
+    const p = xs[0]!.passage;
+    lines.push(`\n=================== ${k}`, ...textOf({ book: p.book, from: { chapter: p.from.chapter, verse: 1 }, to: { chapter: p.from.chapter, verse: lists.lastVerse(p.book, p.from.chapter)! } }, 3, 3));
+    lines.push('\n--- the themes asked about here', ...[...new Set(xs.map((x) => x.theme))].sort().map((t) => cardText(t, false)), '\n--- grade each');
+    for (const x of xs.sort((a, b) => a.passage.from.verse - b.passage.from.verse || a.theme.localeCompare(b.theme))) lines.push(`${x.id} | ${k.replace(/ \d+$/, '')} ${range(x.passage)} | ${x.theme}`);
+  }
+  writeFileSync(file, `${lines.join('\n')}\n`);
+}
+
 function rows(out: string): void {
   const key = keyOf(out);
   const said = answers(out, 'blind', key.map((k) => k.n));
@@ -166,7 +187,8 @@ function merge(out: string, model: string): void {
     put({ record_id: r.id, role: 'second-reader', model, grade: second, reason: a.r, ...(a.s !== undefined ? { safe: a.s } : {}), ...(a.for !== undefined ? { unsafe_for: a.for } : {}) });
     if (b && b.ok !== true) {
       count(`row check: ${str(b.verdict)}`);
-      if (b.verdict === 'drop' || b.verdict === 'lower') put({ record_id: r.id, role: 'second-reader', model, grade: b.verdict === 'drop' ? 'doubt' : 'supporting', reason: arr(b.wrong).map(str).join('; ') });
+      const grade = b.verdict === 'drop' ? 'doubt' : b.verdict === 'lower' ? lower('supporting', second) : second;
+      put({ record_id: r.id, role: 'second-reader', model, grade, row_check: b.verdict, reason: arr(b.wrong).map(str).join('; '), ...(b.verdict === 'unsafe' ? { safe: 'no' } : {}) });
     }
   }
   mkdirSync(join(PILOT, 'reviews'), { recursive: true });
@@ -176,9 +198,10 @@ function merge(out: string, model: string): void {
 
 const [command, out, ...rest] = process.argv.slice(2);
 if (command === 'blind' && out && rest.length === 2) blind(resolve(out), Number(rest[0]), rest[1]!);
+else if (command === 'paper' && out && rest.length === 1) paper(resolve(out), rest[0]!);
 else if (command === 'rows' && out) rows(resolve(out));
 else if (command === 'merge' && out && rest.length === 1) merge(resolve(out), rest[0]!);
 else {
-  console.error('usage: readingReview.ts blind <dir> <readers> <extra.json> | rows <dir> | merge <dir> <model>');
+  console.error('usage: readingReview.ts blind <dir> <readers> <extra.json> | rows <dir> | paper <file> <items.json> | merge <dir> <model>');
   process.exitCode = 2;
 }

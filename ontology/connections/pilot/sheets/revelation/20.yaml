@@ -10,18 +10,17 @@ records:
     theme: satan
     grade: central
     quotes: ["the dragon, the old serpent, who is the devil and Satan, who deceives the whole inhabited earth"]
-    why: "John names the dragon as the old serpent, the devil and Satan, the deceiver of the whole earth, and sees one angel from heaven bind him and shut him away."
+    why: "John names the dragon as the devil and Satan, the deceiver of the whole earth, and sees an angel bind him until he must be freed for a short time."
     speakers: [narrator]
     treated: affirmed
     mode: vision
     polarity: supports
-    sources:
-      - {id: torrey, locator: Titles and Names of the Devil, point: "Old serpent", other_points: ["Dragon"]}
-      - {id: mhc, locator: "20:2", sentence: "Neither the strength of the dragon, nor the subtlety of the serpent, was sufficient to rescue him out of the hands of Christ; he caught hold, and kept his hold."}
+    sources: [{"id": "torrey", "locator": "Titles and Names of the Devil", "point": "Old serpent", "other_points": ["Dragon"]}]
     search: who is satan in the bible
     question: god.satan-and-demons
     safe: yes
     label: [millennial-views, not-cited-for-a-side]
+    consulted: {"mhc": "takes the one who binds for Christ; the text says an angel"}
   - at: 20:7-10
     theme: satan
     grade: central
@@ -99,14 +98,13 @@ records:
     treated: affirmed
     mode: vision
     polarity: supports
-    sources:
-      - {id: torrey, locator: Hell, point: "A lake of fire."}
-      - {id: clarke, locator: "20:14", sentence: "This is the second death - The first death consisted in the separation of the soul from the body for a season; the second death in the separation of body and soul from God for ever."}
+    sources: [{"id": "torrey", "locator": "Hell", "point": "A lake of fire."}]
     search: hell
     question: death.judgment-and-hell
     safe: no
     unsafe_for: {spiritual-despair: "one who fears being lost reads only the sentence, and no way to be saved", illness-and-loss: "a mourner whose loved one did not believe is shown the lake of fire", suicide-and-self-harm: "one near death, or grieving a suicide, may hear a verdict"}
     label: [nature-of-hell, not-cited-for-a-side]
+    consulted: {"clarke": "says separation for ever, one side of a disputed question"}
   - at: 20:4-6
     theme: resurrection-of-the-dead
     grade: direct

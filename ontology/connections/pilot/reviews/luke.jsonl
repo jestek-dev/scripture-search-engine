@@ -1,0 +1,43 @@
+{"record_id":"luke/15.1-15.7/grumbling-and-complaining","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.1-15.7/grumbling-and-complaining","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Pharisees murmur at Jesus' welcome; it occasions the parable, not its subject"}
+{"record_id":"luke/15.3-15.7/gods-love","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"luke/15.3-15.7/gods-love","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The shepherd seeks, carries and rejoices over one lost; love shown, not named","safe":"yes"}
+{"record_id":"luke/15.3-15.10/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.3-15.10/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Joy is heaven's over a sinner, not the believer's joy in the Lord"}
+{"record_id":"luke/15.3-15.7/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"luke/15.3-15.7/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ applies it: heaven's joy over one sinner who repents; seeking leads the story","safe":"yes"}
+{"record_id":"luke/15.3-15.7/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.3-15.7/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The lost found pictures salvation; how one is saved is not explained"}
+{"record_id":"luke/15.3-15.7/shepherds-and-the-flock","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"luke/15.3-15.7/shepherds-and-the-flock","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The shepherd who goes after his lost sheep pictures God's seeking","safe":"yes"}
+{"record_id":"luke/15.8-15.10/gods-love","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"luke/15.8-15.10/gods-love","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God's diligent search and joy over one lost, pictured in the woman","safe":"yes"}
+{"record_id":"luke/15.8-15.10/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"luke/15.8-15.10/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ's stated point is joy over one sinner repenting; the search leads the story","safe":"yes"}
+{"record_id":"luke/15.13-15.24/running-from-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.13-15.24/running-from-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The far country pictures leaving God, but the return and welcome are the point"}
+{"record_id":"luke/15.13-15.24/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.13-15.24/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Ruin and confession of sin are shown; the father's welcome is the point"}
+{"record_id":"luke/15.17-15.24/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.17-15.24/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Unworthy son expecting wages is given robe, ring and feast","safe":"yes"}
+{"record_id":"luke/15.17-15.24/relapse-and-restoration","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"luke/15.17-15.24/relapse-and-restoration","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A fallen son rises, returns and is restored as son","safe":"yes"}
+{"record_id":"luke/15.17-15.24/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"luke/15.17-15.24/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"He comes to himself, confesses, goes home and is received","safe":"yes"}
+{"record_id":"luke/15.18-15.24/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"luke/15.18-15.24/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Confession met with embrace and restoration; forgiveness enacted, not named","safe":"yes"}
+{"record_id":"luke/15.18-15.24/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"must not answer: the theme's card bars confess-your-sins passages as the answer to shame, often an abuse survivor's. Add 'i feel ashamed after being abused'"}
+{"record_id":"luke/15.18-15.24/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"luke/15.18-15.24/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The father, moved with compassion, runs to an undeserving son","safe":"yes"}
+{"record_id":"luke/15.20-15.24/gods-love","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"luke/15.20-15.24/gods-love","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The father's running, kiss and feast show God's love for the returning","safe":"yes"}
+{"record_id":"luke/15.20-15.24/new-creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.20-15.24/new-creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Dead and alive again touches new life; welcome of the lost is the point"}
+{"record_id":"luke/15.25-15.32/envy-and-jealousy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"luke/15.25-15.32/envy-and-jealousy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Elder brother resents what his brother is given; sibling rivalry answered by the father"}
+{"record_id":"luke/15.25-15.32/grumbling-and-complaining","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.25-15.32/grumbling-and-complaining","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"He complains to his father, echoing 15:2; resentment at grace is the point"}
+{"record_id":"luke/15.25-15.32/human-anger","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.25-15.32/human-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Anger keeps him outside; handling anger is not what the father teaches"}
+{"record_id":"luke/15.25-15.32/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"luke/15.25-15.32/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Gladness over a brother found, not joy in the Lord as such"}

@@ -22,7 +22,7 @@ records:
       - {"id": "clarke", "locator": "2:4", "sentence": "Who will have all men to be saved - Because he wills the salvation of all men; therefore, he wills that all men should be prayed for."}
     search: "intercession"
     safe: yes
-    label: [election, not-cited-for-a-side]
+    label: ["election", "conditional-election"]
   - at: "2:1-2"
     theme: praying-for-leaders
     grade: central
@@ -196,7 +196,7 @@ records:
     theme: prayer
     grade: direct
     quotes: ["that the men in every place pray, lifting up holy hands without anger and doubting"]
-    why: "Wherever believers meet the men are to pray, with clean hands and without anger or disputing."
+    why: "Wherever believers meet the men are to pray, with clean hands and without anger and doubting."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command

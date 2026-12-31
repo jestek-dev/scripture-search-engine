@@ -48,7 +48,7 @@ records:
       - {id: torrey, locator: "Scriptures, The", point: "Make, of none effect through their traditions."}
       - {id: mhc, locator: "7:8", sentence: "He reproves them for laying aside the commandment of God, and overlooking that, not urging that in their preaching, and in their discipline conniving at the violation of that, as if that were no longer of force, v. 8 ."}
     consulted: {clarke: "keeping your traditions you have annihilated God's commandments"}
-    search: keep my commandments
+    search: "obey the word"
     question: walk.obedience
   - at: 7:9-13
     theme: trustworthiness-of-scripture
@@ -71,13 +71,12 @@ records:
     to: the Pharisees and scribes, about grown children and their parents
     reach: The command is repeated to Christians in Ephesians 6:2.
     polarity: supports
-    sources:
-      - {id: torrey, locator: "Children", point: "Sometimes devoted their property to avoid supporting parents"}
-      - {id: mhc, locator: "7:10", sentence: "Hence it is easy to infer, that it is the duty of children, if their parents be poor, to relieve them, according to their ability; and if those children are worthy to die, that curse their parents, much more those that starve them."}
+    sources: [{"id": "torrey", "locator": "Children", "point": "Sometimes devoted their property to avoid supporting parents"}]
     search: honoring your father and mother
     question: family.honouring-parents
     safe: "no"
     unsafe_for: {abuse: "one harmed by a parent reads a death sentence for speaking evil of a father or mother"}
+    consulted: {"mhc": "turns the penalty for cursing parents into a threat to children"}
   - at: 7:9-13
     theme: caring-for-aging-parents
     grade: supporting
@@ -93,7 +92,7 @@ records:
     grade: central
     quotes: ["There is nothing from outside of the man that going into him can defile him", "All these evil things come from within and defile the man"]
     why: Asked why his disciples eat with unwashed hands, Jesus teaches that nothing entering from outside defiles a person, but the evil that comes from the heart.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     to: the Pharisees and scribes, then the crowd, then the disciples
@@ -233,7 +232,7 @@ records:
     theme: signs-and-wonders
     grade: central
     quotes: ["Immediately his ears were opened, and the impediment of his tongue was released", "He makes even the deaf hear and the mute speak"]
-    why: Jesus takes a deaf man aside, opens his ears and frees his tongue, and the people are astonished at what he has done.
+    why: "Jesus takes a deaf man aside, opens his ears and frees his tongue, and the crowd says in astonishment that he has done all things well."
     speakers: [narrator]
     treated: affirmed
     mode: narrative

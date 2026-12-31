@@ -38,9 +38,10 @@ records:
       - {id: torrey, locator: "Mercy of God, The", point: "To whom he will."}
       - {id: mhc, locator: "9:16", sentence: "Whatever good comes from God to man, the glory of it is not to be ascribed to the most generous desire, nor to the most industrious endeavour, of man, but only and purely to the free grace and mercy of God."}
     search: gods mercy
-    safe: yes
+    safe: no
     not_for: ["am i one of the elect", "has god rejected me"]
     label: [election, unconditional-election]
+    unsafe_for: {"spiritual-despair": "a person who fears God has passed them over is shown \"I will have mercy on whom I have mercy\" with no answer beside it"}
   - at: 9:14-16
     theme: grace-not-earned
     grade: direct
@@ -111,17 +112,16 @@ records:
     treated: affirmed
     mode: teaching
     polarity: supports
-    sources:
-      - {id: torrey, locator: "Jews, The", point: "A spiritual seed of true believers always among", other_points: ["Descendants of Abraham"]}
-      - {id: mhc, locator: "9:6", sentence: "The apostle, having made his way to that which he had to say, concerning the rejection of the body of his countrymen, with a protestation of his own affection for them and a concession of their undoubted privileges, comes in these verses, and the following part of the chapter, to prove that the rejection of the Jews, by the establishment of the gospel dispensation, did not at all invalidate the word of God's promise to the patriarchs: Not as though the word of God hath taken no effect ( v. 6 ), which, considering the present state of the Jews, which created to Paul so much heaviness and continual sorrow ( v. 2 ), might be suspected."}
+    sources: [{"id": "torrey", "locator": "Jews, The", "point": "A spiritual seed of true believers always among", "other_points": ["Descendants of Abraham"]}]
     search: gods plan for israel
     label: [israel-and-the-church, one-people]
+    consulted: {"mhc": "speaks of the rejection of the Jews, against 11:1-2"}
   - at: 9:6-9
     theme: gods-faithfulness
     grade: direct
     quotes: ["it is not as though the word of God has come to nothing"]
     why: Israel's unbelief does not mean that God's word failed, for he kept it in the son he had promised to Sarah.
-    speakers: [prophet-or-apostle-teaching, god]
+    speakers: ["prophet-or-apostle-teaching"]
     treated: affirmed
     mode: teaching
     polarity: supports

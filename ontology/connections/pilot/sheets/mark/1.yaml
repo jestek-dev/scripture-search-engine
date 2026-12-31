@@ -16,7 +16,7 @@ records:
     grade: central
     quotes: ["After me comes he who is mightier than I", "the voice of one crying in the wilderness"]
     why: The prophets' voice in the wilderness is John, who prepares the Lord's way and tells the crowds that one mightier than he is coming, who will baptize in the Holy Spirit.
-    speakers: [narrator, prophet-or-apostle-teaching]
+    speakers: ["prophet-or-apostle-teaching"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -99,7 +99,7 @@ records:
     treated: affirmed
     mode: promise
     to: the crowds from Judea and Jerusalem who came to John
-    reach: "The risen Christ repeats it to his disciples (Acts 1:5), and Paul says it of all believers (1 Corinthians 12:13)"
+    reach: "The risen Christ repeats it to his disciples (Acts 1:5), and Peter remembers it when the Spirit falls on Gentile believers (Acts 11:16)."
     polarity: supports
     sources:
       - {id: clarke, locator: "1:8", sentence: "It is he only who can communicate the Holy Spirit; and water baptism is nothing, but as it points out, and leads to, the baptism of the Holy Ghost."}
@@ -126,7 +126,7 @@ records:
     grade: direct
     quotes: ["was baptized by John in the Jordan"]
     why: Jesus himself comes from Nazareth and is baptized by John, and there the Spirit descends and the Father speaks.
-    speakers: [narrator, god]
+    speakers: ["narrator"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -242,7 +242,7 @@ records:
     grade: central
     quotes: ["Come after me, and I will make you into fishers for men."]
     why: Jesus calls two pairs of brothers from their nets, and at once they leave work, boat and father to go after him.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -287,7 +287,7 @@ records:
     grade: direct
     quotes: ["For with authority he commands even the unclean spirits, and they obey him!"]
     why: The people already marvel at Jesus' teaching, and when an unclean spirit obeys his word they see the same authority in it.
-    speakers: [narrator, christ]
+    speakers: ["narrator"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -348,9 +348,7 @@ records:
     treated: affirmed
     mode: narrative
     polarity: supports
-    sources:
-      - {id: torrey, locator: "Miracles of Christ, The", point: "Many and divers diseases healed"}
-      - {id: mhc, locator: "1:32", sentence: "And that miracle particularly which he wrought in the synagogue, he repeated in the house at night; for he cast out many devils, and suffered not the devils to speak, for he made them know who he was, and that silenced them."}
+    sources: [{"id": "mhc", "locator": "1:32", "sentence": "And that miracle particularly which he wrought in the synagogue, he repeated in the house at night; for he cast out many devils, and suffered not the devils to speak, for he made them know who he was, and that silenced them."}]
     search: casting out demons
     safe: yes
   - at: 1:32-34
@@ -394,7 +392,7 @@ records:
     grade: direct
     quotes: ["Being moved with compassion, he stretched out his hand, and touched him"]
     why: A leper kneels and says Jesus can cleanse him if he will, and Jesus, moved with compassion, touches him and says he will.
-    speakers: [christ, faithful-person, narrator]
+    speakers: ["narrator"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -411,7 +409,7 @@ records:
     grade: direct
     quotes: ["offer for your cleansing the things which Moses commanded"]
     why: Jesus touches a leper, whom the law counts unclean, makes him clean, and sends him to the priest with the offering Moses commanded.
-    speakers: [christ, faithful-person, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports

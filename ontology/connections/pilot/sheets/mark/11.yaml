@@ -12,7 +12,7 @@ records:
     grade: direct
     quotes: ["Hosanna! Blessed is he who comes in the name of the Lord!"]
     why: As Jesus rides towards Jerusalem the people spread garments and branches before him and shout praise to the one who comes in the Lord's name.
-    speakers: [faithful-person, narrator]
+    speakers: ["faithful-person"]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
@@ -47,7 +47,7 @@ records:
     grade: central
     quotes: ["My house will be called a house of prayer for all the nations"]
     why: Jesus drives the trade out of the temple and teaches from Isaiah what God's house is for, prayer and for all the nations.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports

@@ -1,0 +1,140 @@
+{"record_id":"hebrews/10.1-10.4/sacrifice-and-atonement","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.1-10.4/sacrifice-and-atonement","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Yearly sacrifices, a shadow, remind of sins but cannot remove them; limits, not ritual."}
+{"record_id":"hebrews/10.5-10.10/incarnation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.5-10.10/incarnation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ comes into the world with a prepared body; serves the argument on offering."}
+{"record_id":"hebrews/10.5-10.10/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.5-10.10/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Reads Psalm 40 as Christ's own words on coming; the argument is about sacrifice."}
+{"record_id":"hebrews/10.5-10.10/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.5-10.10/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"God's will done through the offering of Jesus' body once for all.","safe":"yes"}
+{"record_id":"hebrews/10.10-10.14/holiness","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/10.10-10.14/holiness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sanctified by the one offering; Christ's sacrifice is the subject, not the holy life."}
+{"record_id":"hebrews/10.11-10.14/priesthood","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/10.11-10.14/priesthood","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Standing priests with repeated sacrifices, against Christ who offered once and sat down."}
+{"record_id":"hebrews/10.11-10.14/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.11-10.14/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"One sacrifice for sins for ever perfects those being sanctified.","safe":"yes"}
+{"record_id":"hebrews/10.12-10.13/ascension","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.12-10.13/ascension","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ sat down at God's right hand, waiting; the ascent itself is not told."}
+{"record_id":"hebrews/10.15-10.18/covenant","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/10.15-10.18/covenant","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Quotes the new covenant promise, used to prove that sins are remitted."}
+{"record_id":"hebrews/10.15-10.18/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.15-10.18/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Sins remembered no more, so no more offering: remission is the conclusion.","safe":"yes"}
+{"record_id":"hebrews/10.15-10.17/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.15-10.17/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Spirit testifies in Scripture; the promise he states is the subject."}
+{"record_id":"hebrews/10.15-10.17/trustworthiness-of-scripture","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.15-10.17/trustworthiness-of-scripture","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Treats Jeremiah's words as the Spirit's testimony; Scripture's truth is not argued."}
+{"record_id":"hebrews/10.19-10.23/assurance-of-salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.19-10.23/assurance-of-salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Boldness to enter, fullness of faith, a faithful promiser; assurance grounded in Christ.","safe":"yes"}
+{"record_id":"hebrews/10.19-10.22/conscience","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.19-10.22/conscience","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Hearts cleansed from an evil conscience; one ground for drawing near."}
+{"record_id":"hebrews/10.19-10.22/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.19-10.22/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Fullness of faith is the manner of drawing near, not the subject."}
+{"record_id":"hebrews/10.19-10.22/jesus-the-only-way","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.19-10.22/jesus-the-only-way","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The way through his flesh is taught; that it is the only way is unsaid."}
+{"record_id":"hebrews/10.19-10.22/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.19-10.22/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Drawing near includes prayer, but prayer is not named."}
+{"record_id":"hebrews/10.19-10.22/presence-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.19-10.22/presence-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Boldness to enter the holy place, so let us draw near to God.","safe":"yes"}
+{"record_id":"hebrews/10.19-10.22/presence-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"label: 10:22 is listed as pouring-or-sprinkling only; rule 6 asks for that side, as 2-086 does, or change both"}
+{"record_id":"hebrews/10.19-10.22/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.19-10.22/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus' blood and flesh open the way; access to God is the main point.","safe":"yes"}
+{"record_id":"hebrews/10.23-10.23/do-not-lose-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.23-10.23/do-not-lose-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Holding fast without wavering is near; discouragement is not named."}
+{"record_id":"hebrews/10.23-10.23/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/10.23-10.23/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Hold fast the confession of our hope, because he who promised is faithful.","safe":"yes"}
+{"record_id":"hebrews/10.24-10.25/day-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.24-10.25/day-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"The Day approaching\" is a motive for meeting together, in a closing clause."}
+{"record_id":"hebrews/10.24-10.24/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/10.24-10.24/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Consider how to stir one another to love; good works stand beside it.","safe":"yes"}
+{"record_id":"hebrews/10.26-10.39/backsliding","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.26-10.39/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Warns against wilful sin and shrinking back, then encourages to endure in faith.","safe":"no","unsafe_for":"spiritual-despair, addiction"}
+{"record_id":"hebrews/10.26-10.39/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"question: a warning should not answer god.assurance (rule 10); remove the question, keep the theme"}
+{"record_id":"hebrews/10.26-10.31/covenant","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.26-10.31/covenant","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Blood of the covenant\" shows the offence's weight; covenant is not the subject."}
+{"record_id":"hebrews/10.26-10.31/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.26-10.31/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Fearful expectation of judgment: the Lord will judge his people. Stops before encouragement.","safe":"no","unsafe_for":"spiritual-despair, addiction, suicide-and-self-harm"}
+{"record_id":"hebrews/10.26-10.31/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.26-10.31/sin","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Wilful sin after knowing the truth, and its consequence.","safe":"no","unsafe_for":"spiritual-despair, addiction, suicide-and-self-harm"}
+{"record_id":"hebrews/10.32-10.34/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.32-10.34/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"They took plunder joyfully for a better possession; joy is one detail."}
+{"record_id":"hebrews/10.32-10.34/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.32-10.34/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Compassion on prisoners is reported and approved; endurance is the subject."}
+{"record_id":"hebrews/10.32-10.36/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.32-10.36/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Recalls reproach, prison and plunder borne for the faith; calls for more endurance.","safe":"no","unsafe_for":"abuse"}
+{"record_id":"hebrews/10.34-10.36/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.34-10.36/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Better possession in heaven, great reward, promise received; given as motive to endure."}
+{"record_id":"hebrews/10.35-10.36/do-not-lose-heart","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/10.35-10.36/do-not-lose-heart","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Do not throw away boldness; you need endurance. Follows wrongs they suffered.","safe":"no","unsafe_for":"abuse"}
+{"record_id":"hebrews/10.35-10.37/patience","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/10.35-10.37/patience","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Endurance and waiting for the promise; the wrongs borne stand just before.","safe":"no","unsafe_for":"abuse"}
+{"record_id":"hebrews/10.36-10.37/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.36-10.37/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"He who comes will come soon; given as the reason to endure.","safe":"no","unsafe_for":"abuse"}
+{"record_id":"hebrews/10.38-10.39/faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/10.38-10.39/faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The righteous live by faith and do not shrink back; faith saves the soul.","safe":"yes"}
+{"record_id":"hebrews/10.38-10.39/faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"why: 'the righteous do not shrink back' turns the warning of verse 38 into a statement and leans to one side on perseverance; should say God has no pleasure in one who shrinks back, and the writer counts his readers among those who believe"}
+{"record_id":"hebrews/10.38-10.39/justification-by-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.38-10.39/justification-by-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Live by faith\" here urges persevering faith; being declared righteous is not argued."}
+{"record_id":"hebrews/10.38-10.39/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/10.38-10.39/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Faith leads to the saving of the soul; perseverance is the point."}
+{"record_id":"hebrews/6.1-6.2/baptism","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.1-6.2/baptism","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Teaching of baptisms\" is one item in a foundation list; nothing is said of it"}
+{"record_id":"hebrews/6.1-6.2/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.1-6.2/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Eternal judgment\" is named as a first principle, not taught here"}
+{"record_id":"hebrews/6.1-6.2/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.1-6.2/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Faith toward God\" is one foundation named in passing; pressing on is the point"}
+{"record_id":"hebrews/6.1-6.2/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.1-6.2/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Repentance from dead works is named as foundation; the point is going beyond it"}
+{"record_id":"hebrews/6.1-6.2/resurrection-of-the-dead","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.1-6.2/resurrection-of-the-dead","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Resurrection of the dead is one listed first principle, not expounded"}
+{"record_id":"hebrews/6.1-6.3/spiritual-growth","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/6.1-6.3/spiritual-growth","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The exhortation itself: leave first principles and press on to maturity"}
+{"record_id":"hebrews/6.4-6.9/backsliding","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/6.4-6.9/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Falling away after tasting is the subject, with verse 9's better hope kept","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"hebrews/6.4-6.9/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"question: god.assurance is wrong for a warning (rule 10); leave the question out"}
+{"record_id":"hebrews/6.4-6.9/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.4-6.9/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Partakers of the Holy Spirit\" describes those warned; the Spirit is not the subject"}
+{"record_id":"hebrews/6.4-6.9/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.4-6.9/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Says renewal to repentance is impossible for them; warning is about falling away"}
+{"record_id":"hebrews/6.7-6.8/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.7-6.8/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Field picture of blessing or burning; judgment shown by image, not the main teaching"}
+{"record_id":"hebrews/6.9-6.12/assurance-of-salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.9-6.12/assurance-of-salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Writer is persuaded of their salvation and urges full hope; 6:9 is disputed","safe":"yes"}
+{"record_id":"hebrews/6.9-6.12/faith-and-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.9-6.12/faith-and-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Work and faith both appear, but their relation is not the question"}
+{"record_id":"hebrews/6.9-6.10/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.9-6.10/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Things that accompany salvation\" names it; the verses encourage by remembered service"}
+{"record_id":"hebrews/6.10-6.12/do-not-lose-heart","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/6.10-6.12/do-not-lose-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God does not forget your work; keep on to the end, not sluggish","safe":"yes"}
+{"record_id":"hebrews/6.10-6.10/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/6.10-6.10/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Verse is about work and service God will not forget; no earning claimed"}
+{"record_id":"hebrews/6.10-6.10/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.10-6.10/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Love is shown toward his name through serving saints; God's remembering is the point"}
+{"record_id":"hebrews/6.10-6.10/servanthood","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.10-6.10/servanthood","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Past and present serving of the saints is what God remembers"}
+{"record_id":"hebrews/6.10-6.12/work-and-diligence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.10-6.12/work-and-diligence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Diligence here is in hope and faith, not labour or work ethic"}
+{"record_id":"hebrews/6.11-6.12/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.11-6.12/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Faith is how others inherited; diligence and hope are what is urged"}
+{"record_id":"hebrews/6.11-6.12/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.11-6.12/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Desires diligence to the fullness of hope, even to the end","safe":"yes"}
+{"record_id":"hebrews/6.11-6.15/patience","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/6.11-6.15/patience","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Imitate those who by faith and perseverance inherited; Abraham patiently endured","safe":"yes"}
+{"record_id":"hebrews/6.13-6.15/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.13-6.15/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Quotes God's blessing of Abraham, but the point is the oath's certainty"}
+{"record_id":"hebrews/6.13-6.18/gods-faithfulness","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/6.13-6.18/gods-faithfulness","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"God swears by himself and cannot lie; his promise is sure"}
+{"record_id":"hebrews/6.17-6.20/assurance-of-salvation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/6.17-6.20/assurance-of-salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Strong encouragement and sure hope rest on God's oath and Christ's entry","safe":"yes"}
+{"record_id":"hebrews/6.17-6.18/god-of-all-comfort","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.17-6.18/god-of-all-comfort","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Strong encouragement\" is the result; affliction and comfort are not the subject"}
+{"record_id":"hebrews/6.17-6.18/gods-unchanging-nature","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"hebrews/6.17-6.18/gods-unchanging-nature","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The immutability of God's counsel; he cannot lie. Counsel more than nature"}
+{"record_id":"hebrews/6.17-6.20/hope-in-despair","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.17-6.20/hope-in-despair","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A sure hope for the soul, but despair is not spoken of"}
+{"record_id":"hebrews/6.17-6.20/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"hebrews/6.17-6.20/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Hope as anchor of the soul, sure because of God's oath and Jesus","safe":"yes"}
+{"record_id":"hebrews/6.17-6.18/inheritance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.17-6.18/inheritance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Heirs of the promise\" only names the people assured by the oath"}
+{"record_id":"hebrews/6.18-6.19/refuge-in-trouble","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.18-6.19/refuge-in-trouble","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Fled for refuge\" is an image for taking hold of hope, the subject"}
+{"record_id":"hebrews/6.19-6.20/ascension","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"hebrews/6.19-6.20/ascension","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus entered within the veil for us as forerunner; hope rests there"}

@@ -1,0 +1,86 @@
+{"record_id":"1-corinthians/11.1-11.1/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/11.1-11.1/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Paul commands the imitation chain itself: follow me as I follow Christ"}
+{"record_id":"1-corinthians/11.1-11.1/leadership","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.1-11.1/leadership","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A leader's example is implied; the command is to imitate, not about leading"}
+{"record_id":"1-corinthians/11.2-11.16/men-and-women-in-the-church","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/11.2-11.16/men-and-women-in-the-church","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Whole passage instructs men and women praying and prophesying in the assembly; disputed"}
+{"record_id":"1-corinthians/11.2-11.16/supremacy-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.2-11.16/supremacy-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Only verse 3 names Christ as head; the point is head coverings"}
+{"record_id":"1-corinthians/11.2-11.16/worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.2-11.16/worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sets conduct while praying and prophesying; worship is the setting, not subject"}
+{"record_id":"1-corinthians/11.8-11.12/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.8-11.12/creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Creation of man and woman serves the argument about head coverings"}
+{"record_id":"1-corinthians/11.17-11.22/gathering-together","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/11.17-11.22/gathering-together","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Rebukes how they come together; the good of gathering is not taught here","safe":"yes"}
+{"record_id":"1-corinthians/11.17-11.34/lords-supper","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/11.17-11.34/lords-supper","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Abuse, institution, self-examination and remedy: the whole range is about the Supper"}
+{"record_id":"1-corinthians/11.17-11.22/unity-of-the-church","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/11.17-11.22/unity-of-the-church","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Divisions when they assemble are what Paul rebukes, shown at the table"}
+{"record_id":"1-corinthians/11.20-11.22/drunkenness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.20-11.22/drunkenness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One clause, \"another is drunken\", within a rebuke about the Supper"}
+{"record_id":"1-corinthians/11.20-11.22/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/11.20-11.22/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Meal is not the Lord's while the poor are shamed; Supper is the subject"}
+{"record_id":"1-corinthians/11.20-11.22/favoritism","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.20-11.22/favoritism","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Those who have nothing are shamed; partiality is not named or taught"}
+{"record_id":"1-corinthians/11.23-11.24/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.23-11.24/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"The night in which he was betrayed\" only dates the Supper"}
+{"record_id":"1-corinthians/11.23-11.25/covenant","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/11.23-11.25/covenant","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The cup clause names the new covenant; the range is about the Supper"}
+{"record_id":"1-corinthians/11.23-11.26/remembrance-and-memorials","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/11.23-11.26/remembrance-and-memorials","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ twice commands a meal kept in memory of him"}
+{"record_id":"1-corinthians/11.23-11.26/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.23-11.26/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Until he comes\" is one closing clause"}
+{"record_id":"1-corinthians/11.23-11.24/thanksgiving","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.23-11.24/thanksgiving","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ gave thanks over the bread; a passing act, not the point"}
+{"record_id":"1-corinthians/11.23-11.26/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/11.23-11.26/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Body, blood and \"proclaim the Lord's death\" give the Supper its meaning","safe":"yes"}
+{"record_id":"1-corinthians/11.29-11.32/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.29-11.32/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Judgment here is fatherly correction of believers, expressly not condemnation with the world"}
+{"record_id":"1-corinthians/11.29-11.32/the-lords-discipline","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/11.29-11.32/the-lords-discipline","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Judged now, \"disciplined by the Lord\", so as not to be condemned","safe":"no","unsafe_for":"illness-and-loss, spiritual-despair"}
+{"record_id":"1-corinthians/11.33-11.34/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/11.33-11.34/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Wait for one another\" is table courtesy; peaceable relations only touched"}
+{"record_id":"1-corinthians/14.1-14.5/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.1-14.5/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Follow after love\" opens; the verses compare prophecy and tongues"}
+{"record_id":"1-corinthians/14.2-14.3/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.2-14.3/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"In the Spirit he speaks mysteries\" is a clause; gifts are the subject"}
+{"record_id":"1-corinthians/14.3-14.3/comforting-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.3-14.3/comforting-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Consolation is one fruit of prophecy, not teaching on comforting the afflicted"}
+{"record_id":"1-corinthians/14.6-14.19/spiritual-gifts","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/14.6-14.19/spiritual-gifts","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Teaches that tongues need interpretation and gifts must build up the assembly"}
+{"record_id":"1-corinthians/14.13-14.17/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/14.13-14.17/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Praying with spirit and understanding illustrates the need for intelligible tongues"}
+{"record_id":"1-corinthians/14.15-14.17/praise","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/14.15-14.17/praise","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Singing with understanding is one clause in the argument about tongues"}
+{"record_id":"1-corinthians/14.16-14.17/thanksgiving","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.16-14.17/thanksgiving","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Giving of thanks is the example; the point is the hearer's understanding"}
+{"record_id":"1-corinthians/14.20-14.25/spiritual-gifts","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/14.20-14.25/spiritual-gifts","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Explains what tongues and prophecy do to unbelievers who come in"}
+{"record_id":"1-corinthians/14.20-14.20/spiritual-growth","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/14.20-14.20/spiritual-growth","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"In thoughts be mature\" is the whole command, aimed at their view of tongues"}
+{"record_id":"1-corinthians/14.23-14.25/presence-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.23-14.25/presence-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"God is among you indeed\" is the visitor's closing confession"}
+{"record_id":"1-corinthians/14.23-14.25/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.23-14.25/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Unbeliever is convicted in the assembly; believers' witnessing is not taught"}
+{"record_id":"1-corinthians/14.23-14.25/worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.23-14.25/worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The convicted visitor worships; the point is what prophecy does"}
+{"record_id":"1-corinthians/14.24-14.25/god-looks-at-the-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.24-14.25/god-looks-at-the-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Heart's secrets are laid bare through prophecy; God's weighing hearts is not taught"}
+{"record_id":"1-corinthians/14.26-14.26/gathering-together","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/14.26-14.26/gathering-together","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"What to bring when you come together, and why: build each other up","safe":"yes"}
+{"record_id":"1-corinthians/14.26-14.33/spiritual-gifts","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/14.26-14.33/spiritual-gifts","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Orders the use of tongues, interpretation and prophecy in the assembly"}
+{"record_id":"1-corinthians/14.29-14.33/false-prophets","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.29-14.33/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Let the others discern\" touches testing; false prophets are not the subject"}
+{"record_id":"1-corinthians/14.31-14.33/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.31-14.33/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God of peace is said of orderly meetings, not of getting along"}
+{"record_id":"1-corinthians/14.33-14.36/godly-marriage","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-corinthians/14.33-14.36/godly-marriage","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Ask their own husbands at home\" is a detail; subject is assembly speech"}
+{"record_id":"1-corinthians/14.33-14.36/men-and-women-in-the-church","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/14.33-14.36/men-and-women-in-the-church","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Speaks directly to wives' talking in the assemblies; disputed, whole paragraph given"}
+{"record_id":"1-corinthians/14.37-14.37/trustworthiness-of-scripture","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/14.37-14.37/trustworthiness-of-scripture","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Claims the Lord's authority for Paul's instructions; not Scripture's reliability in general"}
+{"record_id":"1-corinthians/14.39-14.40/spiritual-gifts","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-corinthians/14.39-14.40/spiritual-gifts","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Paul's closing rule on prophecy and tongues: desire, do not forbid, keep order"}
+{"record_id":"1-corinthians/14.40-14.40/worship","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-corinthians/14.40-14.40/worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Orderliness in the assembly; the verse alone does not name worship"}

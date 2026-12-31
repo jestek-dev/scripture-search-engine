@@ -176,9 +176,7 @@ records:
     treated: affirmed
     mode: teaching
     polarity: supports
-    sources:
-      - {id: torrey, locator: "Titles and Names of Saints", point: "Peculiar people", other_points: ["Chosen generation", "Holy nation", "Royal priesthood", "People of God"]}
-      - {id: clarke, locator: "2:9", sentence: "And they had these privileges that they might show forth the praises of Him who had thus called them; αρετας, the virtues, those perfections of the wisdom, justice, truth, and goodness of God, that shone most illustriously in the Christian dispensation."}
+    sources: [{"id": "torrey", "locator": "Titles and Names of Saints", "point": "Peculiar people", "other_points": ["Chosen generation", "Holy nation", "Royal priesthood", "People of God"]}]
     consulted: {mhc: "agrees: Christians generally are a holy priesthood, sacred to God"}
     search: "identity in christ"
     safe: yes
@@ -259,7 +257,7 @@ records:
     theme: self-control
     grade: direct
     quotes: ["abstain from fleshly lusts which war against the soul"]
-    why: "Peter pleads with believers to hold back from bodily desires, because these desires fight against the soul."
+    why: "Peter pleads with believers to hold back from fleshly lusts, the sinful desires that war against the soul."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
@@ -387,7 +385,7 @@ records:
     theme: bondservants-and-masters
     grade: central
     quotes: ["not only to the good and gentle, but also to the wicked", "if someone endures pain, suffering unjustly"]
-    why: "Peter tells household slaves to submit even to cruel masters; he calls the beatings unjust, and sets Christ, who suffered for them, beside them."
+    why: "Peter tells household slaves to submit even to cruel masters; he calls such suffering unjust, and sets Christ, who suffered for them, beside them."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
@@ -433,7 +431,7 @@ records:
     theme: suffering-for-christ
     grade: central
     quotes: ["For you were called to this, because Christ also suffered for us", "this is commendable with God"]
-    why: "Those who suffer unjustly for doing good have God's approval, for Christ suffered for them in the same way and left an example."
+    why: "Those who suffer unjustly for doing good have God's approval; Christ also suffered for them, and left them an example."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
@@ -465,13 +463,13 @@ records:
     treated: affirmed
     mode: teaching
     polarity: supports
-    sources:
-      - {id: torrey, locator: "Example of Christ, The", point: "Suffering wrongfully.", other_points: ["Being guileless."]}
-      - {id: clarke, locator: "2:21", sentence: "Ye cannot expect to fare better than your master; imitate his example, and his Spirit shall comfort and sustain you."}
+    sources: [{"id": "torrey", "locator": "Example of Christ, The", "point": "Suffering wrongfully.", "other_points": ["Being guileless."]}]
     consulted: {mhc: "agrees: Christ became our example that we should follow his steps"}
     search: "follow jesus"
     label: [war-and-peace, not-cited-for-a-side]
     not_for: ["should i stay with someone who hurts me"]
+    safe: no
+    unsafe_for: {"abuse": "tells a person being wronged to bear it as Christ did, under the plain search \"follow jesus\""}
   - at: "2:21-22"
     theme: honesty
     grade: supporting

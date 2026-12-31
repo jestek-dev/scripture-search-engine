@@ -1,0 +1,72 @@
+{"record_id":"psalms/109.1-109.5/slander-and-false-accusation","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"psalms/109.1-109.5/slander-and-false-accusation","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Complaint is wholly of lying tongues, deceit, hatred without cause, brought to God.","safe":"yes"}
+{"record_id":"psalms/109.1-109.5/wrestling-with-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.1-109.5/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Only \"don't remain silent\" touches it; the complaint is against men, not God."}
+{"record_id":"psalms/109.4-109.5/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.4-109.5/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"I am in prayer\" answers hatred; true, but one clause and no teaching."}
+{"record_id":"psalms/109.4-109.20/vengeance","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/109.4-109.20/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Repayment is asked of the LORD, not taken; he prays it rather than teaches it.","safe":"no","unsafe_for":"illness-and-loss, spiritual-despair"}
+{"record_id":"psalms/109.6-109.8/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.6-109.8/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Acts 1:20 reads verse 8 of Judas; the range itself never mentions betrayal."}
+{"record_id":"psalms/109.16-109.20/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.16-109.20/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Asks the LORD's repayment on one cruel man; no judgment day announced."}
+{"record_id":"psalms/109.16-109.17/kindness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.16-109.17/kindness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Condemns the man who showed no kindness; the lack is named, kindness not taught."}
+{"record_id":"psalms/109.16-109.19/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.16-109.19/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Cursing returns on the curser; a plea about one man, not teaching on sin."}
+{"record_id":"psalms/109.21-109.25/fasting","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.21-109.25/fasting","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Knees weak through fasting: a passing detail of his affliction."}
+{"record_id":"psalms/109.21-109.21/gods-holy-name","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.21-109.21/gods-holy-name","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Plea rests on God acting \"for your name's sake\"; personal, not among nations."}
+{"record_id":"psalms/109.21-109.31/lament","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/109.21-109.31/lament","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Full lament turn: plea, wounded complaint, trust and vowed praise, all to God.","safe":"yes"}
+{"record_id":"psalms/109.21-109.26/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.21-109.26/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Loving kindness grounds the plea at both ends; the middle describes his affliction.","safe":"yes"}
+{"record_id":"psalms/109.21-109.31/near-to-the-brokenhearted","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.21-109.31/near-to-the-brokenhearted","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Wounded heart cries out; God stands at the needy one's right hand.","safe":"yes"}
+{"record_id":"psalms/109.26-109.28/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.26-109.28/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"They may curse, but you bless\": one true line inside a plea for rescue."}
+{"record_id":"psalms/109.26-109.31/deliverance","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/109.26-109.31/deliverance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Asks God to save and ends sure he stands to save the needy.","safe":"yes"}
+{"record_id":"psalms/109.26-109.31/slander-and-false-accusation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.26-109.31/slander-and-false-accusation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Cursing and condemning adversaries appear, but the lies themselves are in 109:1-5."}
+{"record_id":"psalms/109.28-109.31/refuge-and-justice-for-the-oppressed","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/109.28-109.31/refuge-and-justice-for-the-oppressed","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God blesses against cursers and stands beside the needy against those who condemn.","safe":"yes"}
+{"record_id":"psalms/109.28-109.31/refuge-and-justice-for-the-oppressed","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"quotes: only 109:31, which does not name the abuse; add \"They may curse, but you bless\" (109:28); why: \"worn down\" rests on 109:22-25, outside the range"}
+{"record_id":"psalms/109.30-109.31/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/109.30-109.31/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Court picture: God beside the condemned needy; the point is thanks, not civic justice."}
+{"record_id":"psalms/109.30-109.31/praise","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/109.30-109.31/praise","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Vows public praise with the mouth and gives the reason for it."}
+{"record_id":"psalms/109.30-109.31/thanksgiving","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/109.30-109.31/thanksgiving","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"\"I will give great thanks\", publicly, with God's defence of the needy as ground.","safe":"yes"}
+{"record_id":"psalms/137.1-137.9/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/137.1-137.9/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Babylon doomed and Edom remembered, only in 7-9; the psalm is exile's grief."}
+{"record_id":"psalms/137.1-137.9/lament","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"psalms/137.1-137.9/lament","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Communal lament of the exiles, whole; verse 9 on dashed infants wounds bereaved parents.","safe":"no","unsafe_for":"illness-and-loss, abuse"}
+{"record_id":"psalms/137.1-137.6/sojourners-and-strangers","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/137.1-137.6/sojourners-and-strangers","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Captives far from home, unable to sing in a foreign land.","safe":"yes"}
+{"record_id":"psalms/137.1-137.9/vengeance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/137.1-137.9/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Repayment longed for in 7-9 only; most of the range mourns Zion."}
+{"record_id":"psalms/137.1-137.4/worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/137.1-137.4/worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The LORD's song silenced in exile; touches worship by its loss."}
+{"record_id":"psalms/137.1-137.6/zion-city-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/137.1-137.6/zion-city-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Zion remembered, wept for, set above chief joy; longing rather than teaching about Zion."}
+{"record_id":"psalms/137.1-137.6/zion-city-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"quotes: half an oath that never names Zion; add \"we wept, when we remembered Zion\" (137:1)"}
+{"record_id":"psalms/137.7-137.7/gloating-over-downfall","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/137.7-137.7/gloating-over-downfall","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Edom cheered Jerusalem's ruin; the victim's plea, not the conscience question itself."}
+{"record_id":"psalms/88.1-88.18/lament","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"psalms/88.1-88.18/lament","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"A whole lament cried to God; includes 88:13-14, which the card gives elsewhere; ends dark.","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair, illness-and-loss"}
+{"record_id":"psalms/88.1-88.2/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/88.1-88.2/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Crying day and night, asking to be heard; a prayer, not teaching on prayer.","safe":"yes"}
+{"record_id":"psalms/88.3-88.9/hope-in-despair","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/88.3-88.9/hope-in-despair","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Despair voiced without hope; card forbids leading, and range omits 88:1-2."}
+{"record_id":"psalms/88.3-88.9/serious-illness-and-dying","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/88.3-88.9/serious-illness-and-dying","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Near Sheol and counted dead, but no presence in the valley and illness unnamed."}
+{"record_id":"psalms/88.8-88.9/grief-and-loss","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/88.8-88.9/grief-and-loss","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Eyes dim from grief; friends are estranged, not said to have died."}
+{"record_id":"psalms/88.8-88.9/loneliness","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/88.8-88.9/loneliness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Friends taken, shunned and shut in; loneliness is the complaint, laid at God's hand.","safe":"no","unsafe_for":"suicide-and-self-harm, abuse, spiritual-despair"}
+{"record_id":"psalms/88.9-88.14/wrestling-with-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"psalms/88.9-88.14/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Calls daily, asks why God hides his face; card forbids it to lead.","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair"}
+{"record_id":"psalms/88.13-88.18/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"psalms/88.13-88.18/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A praying man afflicted from youth, but he calls it God's wrath, unexplained."}

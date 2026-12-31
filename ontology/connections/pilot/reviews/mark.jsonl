@@ -1,0 +1,765 @@
+{"record_id":"mark/1.1-1.3/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.1-1.3/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Son of God, and the Lord's way applied to Jesus; deity implied, not argued"}
+{"record_id":"mark/1.1-1.3/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.1-1.3/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Mark cites the prophets for the messenger who prepares the Lord's way"}
+{"record_id":"mark/1.2-1.8/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/1.2-1.8/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"John, the voice in the wilderness, testifies to the mightier one coming"}
+{"record_id":"mark/1.4-1.5/baptism","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/1.4-1.5/baptism","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"John's baptism preached and received; reported, not explained"}
+{"record_id":"mark/1.4-1.5/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.4-1.5/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Forgiveness named as the aim of John's baptism; not the main subject"}
+{"record_id":"mark/1.4-1.5/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.4-1.5/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"John preaches a baptism of repentance and people confess their sins","safe":"yes"}
+{"record_id":"mark/1.7-1.8/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.7-1.8/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ will baptize in the Holy Spirit; John's point is Christ's greatness","safe":"yes"}
+{"record_id":"mark/1.7-1.8/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"reach: 1 Corinthians 12:13 as the same baptism 'of all believers' takes a side on whether baptism in the Spirit comes later than conversion, while the label says no side. Cite Acts 1:5 and 11:16 only"}
+{"record_id":"mark/1.9-1.11/baptism","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.9-1.11/baptism","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus' own baptism narrated; the voice and Spirit are its climax"}
+{"record_id":"mark/1.9-1.11/baptism","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: the words quoted are the narrator's only; God (1:11) is not quoted. Should be: narrator"}
+{"record_id":"mark/1.9-1.11/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.9-1.11/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Father's voice declares Jesus his beloved Son; Sonship declared, deity not argued"}
+{"record_id":"mark/1.9-1.11/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.9-1.11/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Spirit descends on Jesus; the Son's identity is the point"}
+{"record_id":"mark/1.9-1.11/trinity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.9-1.11/trinity","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Son in the water, Spirit descending, Father speaking: all three together"}
+{"record_id":"mark/1.9-1.11/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.9-1.11/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The voice testifies to Jesus' identity; the event is his baptism"}
+{"record_id":"mark/1.12-1.13/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.12-1.13/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Angels serve Jesus in the wilderness, one clause"}
+{"record_id":"mark/1.12-1.13/resisting-the-devil","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.12-1.13/resisting-the-devil","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Satan tempts Jesus; Mark tells neither resistance nor outcome"}
+{"record_id":"mark/1.14-1.15/faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.14-1.15/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Believe in the Good News is commanded; faith itself is not explained"}
+{"record_id":"mark/1.14-1.15/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/1.14-1.15/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ's opening summons is to repent, within his announcing of the Kingdom","safe":"yes"}
+{"record_id":"mark/1.14-1.15/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.14-1.15/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Good News with the response Christ calls for; saving not named","safe":"yes"}
+{"record_id":"mark/1.16-1.20/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/1.16-1.20/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Jesus calls, they leave nets and father and follow; fishers for men"}
+{"record_id":"mark/1.16-1.20/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"speakers: the words quoted are Christ's only. Should be: christ"}
+{"record_id":"mark/1.16-1.20/gods-surprising-choice","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.16-1.20/gods-surprising-choice","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Fishermen are called; the text draws no point about unlikeliness"}
+{"record_id":"mark/1.16-1.18/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.16-1.18/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Fishers for men promises the mission; the call to follow is the main point"}
+{"record_id":"mark/1.16-1.20/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.16-1.20/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"They leave all at his call; reported act, no lesson drawn here"}
+{"record_id":"mark/1.21-1.28/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.21-1.28/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Casting out the spirit shows the authority of Jesus' teaching; all amazed","safe":"yes"}
+{"record_id":"mark/1.21-1.28/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: the words quoted are the amazed crowd's, reported by Mark (1:27); Christ is not quoted. Should be: narrator, with the crowd named in why"}
+{"record_id":"mark/1.29-1.31/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.29-1.31/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"They tell Jesus of her fever and he heals her; no guarantee given","safe":"yes"}
+{"record_id":"mark/1.29-1.31/servanthood","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.29-1.31/servanthood","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"She serves them once healed; one clause, no lesson drawn"}
+{"record_id":"mark/1.32-1.34/deliverance-from-demons","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.32-1.34/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus casts out many demons and silences them, beside healing the sick","safe":"yes"}
+{"record_id":"mark/1.32-1.34/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"source: the Torrey point 'Many and divers diseases healed' speaks of diseases, not demons. Drop it; the mhc sentence carries the theme"}
+{"record_id":"mark/1.32-1.34/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.32-1.34/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The sick are brought and many healed; healing narrated, prayer not taught","safe":"yes"}
+{"record_id":"mark/1.32-1.34/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.32-1.34/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Many healings and exorcisms by Jesus; what they attest is barely stated","safe":"yes"}
+{"record_id":"mark/1.35-1.35/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.35-1.35/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus rises early to pray alone; his practice, no instruction added","safe":"yes"}
+{"record_id":"mark/1.36-1.39/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/1.36-1.39/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jesus' own mission to preach; not a charge to believers"}
+{"record_id":"mark/1.40-1.44/clean-and-unclean","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.40-1.44/clean-and-unclean","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A leper made clean, touched by Jesus, sent to the priest as Moses commanded"}
+{"record_id":"mark/1.40-1.44/clean-and-unclean","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: the words quoted are Christ's only (1:44). Should be: christ"}
+{"record_id":"mark/1.40-1.42/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/1.40-1.42/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Moved with compassion, Jesus touches and cleanses the leper","safe":"yes"}
+{"record_id":"mark/1.40-1.42/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: the words quoted are the narrator's only (1:41). Should be: narrator"}
+{"record_id":"mark/10.2-10.9/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.2-10.9/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Hardness of heart is named once, as why Moses wrote it; the subject is divorce."}
+{"record_id":"mark/10.2-10.12/marriage-divorce-teaching","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/10.2-10.12/marriage-divorce-teaching","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Jesus answers the divorce question outright: what God joined, let no man separate.","safe":"no","unsafe_for":"abuse, marriage-crisis"}
+{"record_id":"mark/10.2-10.12/marriage-divorce-teaching","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"source torrey: 'Could obtain' is his point on women obtaining divorce (v12); alone it reads against the passage. Drop it or print it whole; mhc 10:6 is enough"}
+{"record_id":"mark/10.6-10.6/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.6-10.6/creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Creation is stated truly, but only as ground for the marriage argument; a clipped clause."}
+{"record_id":"mark/10.6-10.9/godly-marriage","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.6-10.9/godly-marriage","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ says what marriage is, God's joining, though in order to answer about divorce.","safe":"no","unsafe_for":"abuse, marriage-crisis"}
+{"record_id":"mark/10.13-10.16/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.13-10.16/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jesus blesses the children in verse 16; the point is receiving the Kingdom."}
+{"record_id":"mark/10.13-10.16/gods-love","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.13-10.16/gods-love","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ's tender welcome shows love, but love is not named or taught."}
+{"record_id":"mark/10.13-10.16/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/10.13-10.16/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Whose the Kingdom is and how it is received: like a little child."}
+{"record_id":"mark/10.13-10.16/parenting","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.13-10.16/parenting","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"People bring children to Jesus; nothing on training or teaching them."}
+{"record_id":"mark/10.13-10.16/youth","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.13-10.16/youth","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ welcomes little children; spoken about them to disciples, not to the young."}
+{"record_id":"mark/10.17-10.27/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/10.17-10.27/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The rich man, the needle's eye, and God's possibility: the danger of riches itself."}
+{"record_id":"mark/10.17-10.27/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.17-10.27/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Asks how to inherit eternal life; answers that God alone can save; riches lead.","safe":"yes"}
+{"record_id":"mark/10.17-10.27/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: 'Then who can be saved?' is the astonished disciples' question (v26), not Christ's or the narrator's; add them"}
+{"record_id":"mark/10.21-10.22/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.21-10.22/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ calls one man to follow at full cost, and he turns away."}
+{"record_id":"mark/10.21-10.22/generosity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.21-10.22/generosity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Giving to the poor is commanded, but the point is what holds him back."}
+{"record_id":"mark/10.21-10.22/gods-love","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.21-10.22/gods-love","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Jesus looking at him loved him\": true and tender, one clause only."}
+{"record_id":"mark/10.21-10.22/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.21-10.22/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Give up all, take up the cross, follow: surrender asked of one man, refused.","safe":"yes"}
+{"record_id":"mark/10.23-10.27/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.23-10.27/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Entering God's Kingdom is said three times; the angle is riches as the hindrance."}
+{"record_id":"mark/10.26-10.27/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.26-10.27/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Salvation is impossible with men; speaks of power, and leaves grace and merit unsaid."}
+{"record_id":"mark/10.28-10.31/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.28-10.31/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Leaving all for Christ's sake, with its cost and promise, persecutions included."}
+{"record_id":"mark/10.28-10.31/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"source clarke: speaks of the hundredfold repaid in shelter and produce, not the cost of following; use mhc's 'It is easy to such a one to forsake a lust for Christ ... to forsake a father, a brother, a wife, for Christ ... is hard.'"}
+{"record_id":"mark/10.28-10.31/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.28-10.31/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Eternal life in the age to come is promised, but most reward named is present."}
+{"record_id":"mark/10.28-10.31/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.28-10.31/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Loss for Christ's sake and \"with persecutions\" are named; the promise is the point."}
+{"record_id":"mark/10.32-10.34/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.32-10.34/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Rising on the third day is the last clause; the suffering is the subject."}
+{"record_id":"mark/10.32-10.34/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.32-10.34/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ foretells his condemnation and death, without saying here what it achieves.","safe":"yes"}
+{"record_id":"mark/10.35-10.40/asking-in-gods-will","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.35-10.40/asking-in-gods-will","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Whatever we will ask\" is met with \"You don't know what you are asking\".","safe":"yes"}
+{"record_id":"mark/10.35-10.45/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.35-10.45/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Corrects ambition, but teaches greatness by serving, not God lifting the humble."}
+{"record_id":"mark/10.35-10.45/servanthood","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/10.35-10.45/servanthood","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Greatness is being servant of all, grounded in the Son of Man who serves."}
+{"record_id":"mark/10.35-10.45/servanthood","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"source torrey: heading Selfishness is about James and John's fault, not serving; drop it, mhc 10:44 ties the passage alone"}
+{"record_id":"mark/10.38-10.40/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.38-10.40/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The two will share his cup; range omits their request and leaves the cup unexplained."}
+{"record_id":"mark/10.42-10.45/leadership","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.42-10.45/leadership","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ contrasts rulers who lord it with leaders who serve.","safe":"yes"}
+{"record_id":"mark/10.45-10.45/redeemer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.45-10.45/redeemer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"A ransom for many\" is the ransom vocabulary; the verse's main point is his self-giving.","safe":"yes"}
+{"record_id":"mark/10.45-10.45/servant-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.45-10.45/servant-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Echoes Isaiah's servant who gives his life for many; no servant song is named."}
+{"record_id":"mark/10.45-10.45/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/10.45-10.45/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ states why he dies: to give his life as a ransom for many.","safe":"yes"}
+{"record_id":"mark/10.46-10.52/faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.46-10.52/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus names the beggar's faith; the story shows it but does not define faith.","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/10.46-10.52/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: 'what is faith' is not answered; the story shows a man's faith and does not define it. Use 'faith'"}
+{"record_id":"mark/10.46-10.52/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.46-10.52/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"He cries twice for mercy and Christ stops and gives it.","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/10.46-10.52/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.46-10.52/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A persistent cry to Jesus, but conduct reported, with no lesson on prayer drawn."}
+{"record_id":"mark/10.46-10.52/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/10.46-10.52/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A blind man asks for sight and Christ heals; tied to his faith.","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/10.46-10.52/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/10.46-10.52/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A healing miracle of Jesus; the text does not say what the sign attests.","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/11.7-11.10/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.7-11.10/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Psalm and donkey echo prophecy, but Mark names no Scripture as cited here."}
+{"record_id":"mark/11.7-11.10/praise","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/11.7-11.10/praise","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The crowd's Hosannas fill the range; its purpose is Jesus' entry as king."}
+{"record_id":"mark/11.9-11.10/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.9-11.10/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The crowd blesses David's coming kingdom; not Christ's announcement of God's Kingdom."}
+{"record_id":"mark/11.15-11.17/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.15-11.17/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Worship's house made a robbers' den; the point is the temple's misuse."}
+{"record_id":"mark/11.15-11.17/nations-and-peoples","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.15-11.17/nations-and-peoples","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"For all the nations\" states God's purpose in one phrase; the temple is the subject."}
+{"record_id":"mark/11.15-11.17/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.15-11.17/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"House of prayer\" says what the temple is for; no teaching on praying."}
+{"record_id":"mark/11.15-11.17/the-house-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/11.15-11.17/the-house-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ declares what God's house is for and clears out what defiles it."}
+{"record_id":"mark/11.15-11.17/zeal-for-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.15-11.17/zeal-for-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"His act shows zeal, but Mark does not name it; John does."}
+{"record_id":"mark/11.20-11.23/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.20-11.23/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The withered tree is a miracle; the range turns to faith; never miracles on demand."}
+{"record_id":"mark/11.22-11.24/faith","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/11.22-11.24/faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"\"Have faith in God\": Christ's own teaching on faith; easily misheard as guarantee.","safe":"no","unsafe_for":"illness-and-loss, spiritual-despair"}
+{"record_id":"mark/11.22-11.26/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/11.22-11.26/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ teaches how to pray: believing God and forgiving others.","safe":"no","unsafe_for":"illness-and-loss, abuse, spiritual-despair"}
+{"record_id":"mark/11.25-11.26/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.25-11.26/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Father's forgiveness appears as condition and warning; forgiving others is the command."}
+{"record_id":"mark/11.25-11.26/forgiving-others","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/11.25-11.26/forgiving-others","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Forgive anyone you hold something against when you pray: the command itself.","safe":"no","unsafe_for":"abuse"}
+{"record_id":"mark/11.27-11.33/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/11.27-11.33/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"John's baptism is raised to answer about authority; his testimony is only implied."}
+{"record_id":"mark/12.1-12.9/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.1-12.9/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The beloved son differs from the servants; deity is implied, not said."}
+{"record_id":"mark/12.1-12.12/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/12.1-12.12/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The parable ends in the owner's judgment on tenants who killed his son.","safe":"yes"}
+{"record_id":"mark/12.1-12.9/persecuted-for-gods-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.1-12.9/persecuted-for-gods-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Beaten and killed servants picture the prophets; the range does not name them so."}
+{"record_id":"mark/12.1-12.11/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.1-12.11/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The son is killed and the stone rejected; no word of atonement."}
+{"record_id":"mark/12.10-12.11/christ-the-cornerstone","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/12.10-12.11/christ-the-cornerstone","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The rejected stone made head of the corner, quoted by Christ himself."}
+{"record_id":"mark/12.10-12.11/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.10-12.11/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ cites Psalm 118; range alone does not say of whom."}
+{"record_id":"mark/12.13-12.17/governing-authorities","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/12.13-12.17/governing-authorities","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"\"Give to Caesar the things that are Caesar's\" answers the tax question itself."}
+{"record_id":"mark/12.18-12.27/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.18-12.27/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"About the dead being raised in general, not the rising of Jesus."}
+{"record_id":"mark/12.18-12.27/resurrection-of-the-dead","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/12.18-12.27/resurrection-of-the-dead","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ proves from Scripture that the dead are raised and says what it is like.","safe":"yes"}
+{"record_id":"mark/12.24-12.25/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.24-12.25/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The risen are \"like angels in heaven\": a true comparison in passing."}
+{"record_id":"mark/12.24-12.27/studying-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.24-12.27/studying-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Error comes from not knowing Scripture; the subject is resurrection."}
+{"record_id":"mark/12.28-12.34/loving-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/12.28-12.34/loving-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The greatest commandment: love God with all heart, soul, mind and strength."}
+{"record_id":"mark/12.28-12.34/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/12.28-12.34/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Love your neighbor as yourself is half of Christ's answer, and repeated.","safe":"yes"}
+{"record_id":"mark/12.28-12.34/no-other-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.28-12.34/no-other-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God is one and none other: said clearly, but as ground for the love command."}
+{"record_id":"mark/12.32-12.34/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.32-12.34/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Love outweighs offerings, and Jesus approves; nothing on worship for show."}
+{"record_id":"mark/12.32-12.34/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.32-12.34/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Not far from God's Kingdom\" is a verdict on one man, not explained."}
+{"record_id":"mark/12.35-12.37/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/12.35-12.37/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Christ is David's Lord, more than his son; deity is left to infer."}
+{"record_id":"mark/12.35-12.37/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.35-12.37/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"David spoke in the Holy Spirit: true of the Spirit, but said in passing."}
+{"record_id":"mark/12.35-12.37/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/12.35-12.37/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ expounds Psalm 110 as David's words about the Christ."}
+{"record_id":"mark/12.35-12.37/supremacy-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.35-12.37/supremacy-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ is David's Lord at God's right hand; supremacy over all is not argued."}
+{"record_id":"mark/12.35-12.37/trustworthiness-of-scripture","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.35-12.37/trustworthiness-of-scripture","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"David spoke in the Holy Spirit; Scripture's inspiration is assumed, not taught here."}
+{"record_id":"mark/12.38-12.44/care-for-widows","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.38-12.44/care-for-widows","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Those who devour widows' houses are condemned; care itself is not taught."}
+{"record_id":"mark/12.38-12.40/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.38-12.40/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Greater condemnation\" closes a warning whose subject is the scribes' hypocrisy."}
+{"record_id":"mark/12.38-12.40/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/12.38-12.40/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Robes, best seats and long prayers for a pretense: piety for show, condemned."}
+{"record_id":"mark/12.38-12.40/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.38-12.40/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Pride in rank is exposed; nothing about humility or God lifting the lowly."}
+{"record_id":"mark/12.38-12.40/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.38-12.40/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Leaders devour widows' houses: one true clause within a warning on show."}
+{"record_id":"mark/12.38-12.40/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.38-12.40/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Long prayers for a pretense: a warning about prayer, one clause only."}
+{"record_id":"mark/12.41-12.44/generosity","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/12.41-12.44/generosity","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ weighs giving by what it costs: the widow gave more than all."}
+{"record_id":"mark/12.41-12.44/god-looks-at-the-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/12.41-12.44/god-looks-at-the-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"He sees past the amounts to her cost; the heart itself is not named."}
+{"record_id":"mark/13.1-13.2/the-house-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.1-13.2/the-house-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The temple's fall is foretold; God's dwelling there is not spoken of."}
+{"record_id":"mark/13.2-13.2/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"not-about"}
+{"record_id":"mark/13.2-13.2/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The temple will be thrown down; the verse does not call it judgment."}
+{"record_id":"mark/13.5-13.6/false-prophets","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/13.5-13.6/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Warns of many deceivers claiming to be Christ; prophets as such not named."}
+{"record_id":"mark/13.7-13.8/fear-not","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.7-13.8/fear-not","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Don't be troubled\" is said once amid wars; the range ends in birth pains."}
+{"record_id":"mark/13.9-13.11/boldness-in-witness","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/13.9-13.11/boldness-in-witness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Witness before rulers without anxiety over words, for the Spirit will speak."}
+{"record_id":"mark/13.9-13.11/boldness-in-witness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: 'overcoming fear of evangelism' stretches a promise made to disciples on trial (v11); use 'boldness'"}
+{"record_id":"mark/13.9-13.13/do-not-lose-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.9-13.13/do-not-lose-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Endurance is urged under deadly persecution, not everyday discouragement."}
+{"record_id":"mark/13.9-13.13/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.9-13.13/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"He who endures to the end will be saved\" closes a passage on persecution."}
+{"record_id":"mark/13.9-13.13/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/13.9-13.13/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Beaten, tried and hated for Christ's sake: he foretells it and calls for endurance.","safe":"no","unsafe_for":"abuse"}
+{"record_id":"mark/13.10-13.10/nations-and-peoples","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.10-13.10/nations-and-peoples","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Good News must reach all nations; one sentence within a persecution warning."}
+{"record_id":"mark/13.10-13.10/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/13.10-13.10/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Good News must be preached to all; stated as necessity, not how to witness."}
+{"record_id":"mark/13.11-13.11/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/13.11-13.11/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Spirit speaks through those on trial: how he helps, promised to disciples.","safe":"yes"}
+{"record_id":"mark/13.11-13.11/peace-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.11-13.11/peace-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Don't be anxious\" concerns what to say in court, not peace generally."}
+{"record_id":"mark/13.12-13.13/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.12-13.13/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Brother, father and children hand over their own to death: betrayal by family.","safe":"no","unsafe_for":"abuse"}
+{"record_id":"mark/13.14-13.20/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"not-about"}
+{"record_id":"mark/13.14-13.20/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Unequalled oppression and flight; the text does not call it God's judgment."}
+{"record_id":"mark/13.19-13.19/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.19-13.19/creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"The creation which God created\" is true but passing."}
+{"record_id":"mark/13.19-13.20/providence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.19-13.20/providence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Lord shortens the days for his chosen; half the range describes the distress."}
+{"record_id":"mark/13.20-13.20/election-and-predestination","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.20-13.20/election-and-predestination","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"The chosen ones, whom he picked out\" is said in passing, to explain mercy."}
+{"record_id":"mark/13.21-13.23/false-prophets","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/13.21-13.23/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ warns against false christs and false prophets, and says do not believe."}
+{"record_id":"mark/13.21-13.23/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.21-13.23/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Signs here deceive: a caution about signs, inside a warning on false prophets."}
+{"record_id":"mark/13.24-13.27/day-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.24-13.27/day-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Uses the prophets' darkened sky, but never names the day of the Lord."}
+{"record_id":"mark/13.24-13.27/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/13.24-13.27/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The Son of Man comes in clouds with power and gathers his chosen.","safe":"yes"}
+{"record_id":"mark/13.26-13.27/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.26-13.27/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Angels are sent to gather the chosen; his coming is the subject."}
+{"record_id":"mark/13.26-13.27/supremacy-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.26-13.27/supremacy-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"His power, glory and command of angels appear; the subject is his coming."}
+{"record_id":"mark/13.31-13.31/power-of-gods-word","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/13.31-13.31/power-of-gods-word","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"\"My words will not pass away\": the permanence of Christ's word itself."}
+{"record_id":"mark/13.32-13.37/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.32-13.37/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Pray\" is one of three commands; watchfulness is the subject."}
+{"record_id":"mark/13.32-13.37/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/13.32-13.37/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"No one knows the day, so watch for the Lord's return.","safe":"yes"}
+{"record_id":"mark/13.34-13.37/stewardship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/13.34-13.37/stewardship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Servants are each given work, but the lesson is staying awake."}
+{"record_id":"mark/14.3-14.9/death-and-burial","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.3-14.9/death-and-burial","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"She anoints his body beforehand for burial; the subject is her devotion."}
+{"record_id":"mark/14.3-14.9/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.3-14.9/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jesus calls it \"a good work\"; the subject is honour to him, not good deeds."}
+{"record_id":"mark/14.3-14.9/honor-the-son","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/14.3-14.9/honor-the-son","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus receives and defends costly honour paid to himself."}
+{"record_id":"mark/14.3-14.9/worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.3-14.9/worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A costly act of devotion, not called worship in the text."}
+{"record_id":"mark/14.9-14.9/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.9-14.9/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Good News will be preached worldwide; the verse is about her memorial."}
+{"record_id":"mark/14.10-14.11/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/14.10-14.11/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Judas, one of the twelve, agrees to hand Jesus over for money.","safe":"yes"}
+{"record_id":"mark/14.10-14.11/betrayal-and-marriage-crisis","role":"first-reader","model":"claude-opus-5-6","grade":"not-about"}
+{"record_id":"mark/14.10-14.11/betrayal-and-marriage-crisis","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Judas sells Jesus to the priests; nothing of a spouse's betrayal."}
+{"record_id":"mark/14.12-14.16/passover","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/14.12-14.16/passover","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Preparing the Passover meal, feast named and lamb sacrificed; it does not explain it."}
+{"record_id":"mark/14.17-14.21/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/14.17-14.21/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Jesus foretells betrayal by one who eats with him.","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair"}
+{"record_id":"mark/14.17-14.21/betrayal-and-marriage-crisis","role":"first-reader","model":"claude-opus-5-6","grade":"not-about"}
+{"record_id":"mark/14.17-14.21/betrayal-and-marriage-crisis","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Judas's betrayal foretold; card is marriage-specific, and the woe would not comfort."}
+{"record_id":"mark/14.22-14.25/lords-supper","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/14.22-14.25/lords-supper","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ gives the bread and cup as his body and blood: the Supper's institution."}
+{"record_id":"mark/14.22-14.23/thanksgiving","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.22-14.23/thanksgiving","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"He gave thanks for the cup: true, but passing within the Supper."}
+{"record_id":"mark/14.22-14.24/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/14.22-14.24/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Blood \"poured out for many\" gives his death's meaning, within the Supper.","safe":"yes"}
+{"record_id":"mark/14.23-14.24/covenant","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/14.23-14.24/covenant","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The cup is \"my blood of the new covenant\": Christ names the covenant's ground."}
+{"record_id":"mark/14.25-14.25/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.25-14.25/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God's Kingdom is where he will drink anew; it is named, not taught."}
+{"record_id":"mark/14.26-14.26/praise","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.26-14.26/praise","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"They sang a hymn: a true but passing mention."}
+{"record_id":"mark/14.27-14.28/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.27-14.28/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ applies \"I will strike the shepherd\" to himself; the disciples' stumbling is the point."}
+{"record_id":"mark/14.27-14.28/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.27-14.28/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"After I am raised up\" is foretold in one clause; the scattering leads."}
+{"record_id":"mark/14.27-14.28/shepherds-and-the-flock","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.27-14.28/shepherds-and-the-flock","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shepherd struck and sheep scattered: the figure serves the disciples' stumbling."}
+{"record_id":"mark/14.32-14.42/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/14.32-14.42/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus prays three times and says \"watch and pray\"; his obedience is the purpose.","safe":"yes"}
+{"record_id":"mark/14.32-14.36/serious-illness-and-dying","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.32-14.36/serious-illness-and-dying","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jesus faces death in deep sorrow; nothing here of illness or the dying believer."}
+{"record_id":"mark/14.32-14.36/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/14.32-14.36/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"\"Not what I desire, but what you desire\": the Son yields to the Father.","safe":"yes"}
+{"record_id":"mark/14.35-14.36/asking-in-gods-will","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/14.35-14.36/asking-in-gods-will","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"He asks plainly and leaves the answer to the Father's will.","safe":"yes"}
+{"record_id":"mark/14.35-14.41/unanswered-prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.35-14.41/unanswered-prayer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"He asks three times that the cup pass, and the hour still comes.","safe":"yes"}
+{"record_id":"mark/14.37-14.38/freedom-from-bondage","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.37-14.38/freedom-from-bondage","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"Sleepy disciples warned of temptation; nothing about bondage, or freedom from it."}
+{"record_id":"mark/14.43-14.46/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/14.43-14.46/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Judas betrays Jesus with a kiss: the Judas narrative itself.","safe":"yes"}
+{"record_id":"mark/14.43-14.45/betrayal-and-marriage-crisis","role":"first-reader","model":"claude-opus-5-6","grade":"not-about"}
+{"record_id":"mark/14.43-14.45/betrayal-and-marriage-crisis","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Judas's kiss hands Jesus to a mob; not betrayal by a spouse."}
+{"record_id":"mark/14.48-14.50/loneliness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.48-14.50/loneliness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"They all left him, and fled\": one line; the arrest is the subject."}
+{"record_id":"mark/14.48-14.50/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.48-14.50/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jesus says the Scriptures are fulfilled, but names none."}
+{"record_id":"mark/14.53-14.65/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.53-14.65/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A council seeks false witnesses, but Jesus' confession and condemnation are the subject."}
+{"record_id":"mark/14.55-14.59/slander-and-false-accusation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/14.55-14.59/slander-and-false-accusation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"False witnesses speak against Jesus and disagree: told as event, not as teaching.","safe":"yes"}
+{"record_id":"mark/14.61-14.62/ascension","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.61-14.62/ascension","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"He will sit at the right hand of Power; the going up is not told."}
+{"record_id":"mark/14.61-14.62/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/14.61-14.62/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Are you the Son of the Blessed?\" \"I am\"; blasphemy charge lies outside range."}
+{"record_id":"mark/14.61-14.62/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.61-14.62/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Coming with the clouds is one clause; his identity is the subject."}
+{"record_id":"mark/14.61-14.62/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.61-14.62/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus himself testifies under trial who he is."}
+{"record_id":"mark/14.66-14.72/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/14.66-14.72/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Peter weeps over his denial; sorrow is shown, turning back is not told."}
+{"record_id":"mark/15.2-15.5/slander-and-false-accusation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.2-15.5/slander-and-false-accusation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Accused of many things, he is silent; the range does not say falsely."}
+{"record_id":"mark/15.6-15.15/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/15.6-15.15/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A judge frees a murderer and hands over the innocent to please a crowd.","safe":"yes"}
+{"record_id":"mark/15.6-15.15/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"source torrey: 'Immediately executed' is about how fast sentences were carried out, not injustice; drop it, mhc 15:14 is enough; polarity: the narrator reports the injustice and utters no lament; should be warns"}
+{"record_id":"mark/15.10-15.10/envy-and-jealousy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.10-15.10/envy-and-jealousy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Envy is named as the priests' motive in an aside, without teaching on it."}
+{"record_id":"mark/15.16-15.20/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.16-15.20/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The mockery and thorns belong to his passion; the crucifixion itself follows.","safe":"yes"}
+{"record_id":"mark/15.22-15.39/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/15.22-15.39/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The crucifixion itself, from Golgotha to the centurion's confession.","safe":"yes"}
+{"record_id":"mark/15.27-15.28/servant-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.27-15.28/servant-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Verse 28 applies Isaiah 53:12, \"counted with transgressors\", to Jesus between robbers."}
+{"record_id":"mark/15.33-15.39/lament","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.33-15.39/lament","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jesus cries a psalm of lament; the range is about his death."}
+{"record_id":"mark/15.33-15.37/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.33-15.37/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The cry is Psalm 22's opening, but Mark does not mark it as prophecy."}
+{"record_id":"mark/15.37-15.39/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/15.37-15.39/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"At his death the centurion says \"Son of God\"; full deity is not spelled out."}
+{"record_id":"mark/15.37-15.38/presence-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.37-15.38/presence-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The veil is torn; Mark does not say it opens the way to God."}
+{"record_id":"mark/15.37-15.39/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.37-15.39/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The centurion bears witness to who Jesus is, from watching him die."}
+{"record_id":"mark/15.40-15.41/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.40-15.41/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Women who followed and served are reported; no lesson on following is drawn."}
+{"record_id":"mark/15.42-15.47/death-and-burial","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/15.42-15.47/death-and-burial","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Joseph's burial of Jesus is told in detail; purpose is Jesus' death and tomb.","safe":"yes"}
+{"record_id":"mark/15.43-15.46/courage","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.43-15.46/courage","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Joseph went in boldly: one word on courage; the burial is the subject."}
+{"record_id":"mark/15.43-15.43/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.43-15.43/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Joseph was \"looking for God's Kingdom\": a passing description of him."}
+{"record_id":"mark/15.44-15.47/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/15.44-15.47/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Death confirmed, body buried, tomb closed; nothing yet of rising."}
+{"record_id":"mark/16.1-16.7/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/16.1-16.7/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The empty tomb announced: \"He has risen! He is not here\"","safe":"yes"}
+{"record_id":"mark/16.6-16.7/relapse-and-restoration","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.6-16.7/relapse-and-restoration","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"And Peter\" reaches the man who denied him, but the fall is not in range"}
+{"record_id":"mark/16.9-16.9/deliverance-from-demons","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.9-16.9/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One true clause about Mary's seven demons; the verse is about the risen Christ"}
+{"record_id":"mark/16.9-16.14/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/16.9-16.14/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Appearances of the risen Christ, disbelieved, then to the eleven; longer ending of Mark","safe":"yes"}
+{"record_id":"mark/16.14-16.14/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.14-16.14/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Hardness is named beside unbelief; the verse's point is refusing the resurrection witnesses"}
+{"record_id":"mark/16.15-16.16/baptism","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/16.15-16.16/baptism","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Baptism is named beside believing; the point is preaching and the answer to it"}
+{"record_id":"mark/16.15-16.16/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.15-16.16/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One clause, \"will be condemned\"; the range is the commission and its offer"}
+{"record_id":"mark/16.15-16.16/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.15-16.16/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Belief divides saved from condemned, but the commission leads; faith itself is not explained"}
+{"record_id":"mark/16.15-16.16/jesus-the-only-way","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.15-16.16/jesus-the-only-way","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Offer to all and condemnation for unbelief; does not itself state one way only"}
+{"record_id":"mark/16.15-16.15/nations-and-peoples","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.15-16.15/nations-and-peoples","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The commission reaches all the world; nations themselves are not named"}
+{"record_id":"mark/16.15-16.16/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/16.15-16.16/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Says who will be saved, within a charge to preach; baptism clause is disputed","safe":"yes"}
+{"record_id":"mark/16.15-16.16/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"addressed to: Christ says this to the eleven (16:15, \"He said to them\"); hearers belong under reach"}
+{"record_id":"mark/16.15-16.15/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/16.15-16.15/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ's own command to preach the Good News to the whole creation"}
+{"record_id":"mark/16.17-16.17/deliverance-from-demons","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.17-16.17/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Casting out demons is one item in a list of signs"}
+{"record_id":"mark/16.17-16.18/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.17-16.18/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Laying hands on the sick is one sign listed; must never read as guarantee"}
+{"record_id":"mark/16.17-16.18/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/16.17-16.18/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Signs are the subject, promised as accompanying believers; their attesting work comes in 16:20","safe":"no","unsafe_for":"illness-and-loss, suicide-and-self-harm"}
+{"record_id":"mark/16.17-16.18/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"addressed to: spoken to the eleven, about those who believe; put believers under reach"}
+{"record_id":"mark/16.17-16.18/spiritual-gifts","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.17-16.18/spiritual-gifts","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"New languages and healing appear as signs; gifts of the Spirit are not named"}
+{"record_id":"mark/16.19-16.19/ascension","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/16.19-16.19/ascension","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"States the event itself: received up into heaven, seated at God's right hand"}
+{"record_id":"mark/16.19-16.19/supremacy-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.19-16.19/supremacy-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Seated at God's right hand implies supremacy; the verse's point is the ascension"}
+{"record_id":"mark/16.20-16.20/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/16.20-16.20/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Reports that they preached everywhere; an act told, no lesson drawn here"}
+{"record_id":"mark/16.20-16.20/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/16.20-16.20/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Says what signs did: the Lord confirming the word; shares verse with the preaching","safe":"yes"}
+{"record_id":"mark/2.3-2.5/faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/2.3-2.5/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus sees the faith in what the four did, and answers it","safe":"yes"}
+{"record_id":"mark/2.3-2.5/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: \"what is faith\" asks for a definition; the passage shows faith acting. Should be \"faith\""}
+{"record_id":"mark/2.3-2.12/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/2.3-2.12/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ forgives, is challenged, and proves his authority on earth to forgive sins","safe":"yes"}
+{"record_id":"mark/2.3-2.12/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/2.3-2.12/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A paralytic is healed by Christ's word, though it serves the forgiveness claim","safe":"yes"}
+{"record_id":"mark/2.3-2.12/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/2.3-2.12/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"\"That you may know\": the miracle is worked expressly to attest his authority","safe":"yes"}
+{"record_id":"mark/2.5-2.12/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/2.5-2.12/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ does what the scribes say only God can do, and proves it"}
+{"record_id":"mark/2.14-2.14/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/2.14-2.14/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The call and the response: \"Follow me\", and he arose and followed"}
+{"record_id":"mark/2.14-2.14/gods-surprising-choice","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/2.14-2.14/gods-surprising-choice","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A tax collector is called, but the verse draws no point from his unlikeliness"}
+{"record_id":"mark/2.15-2.17/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/2.15-2.17/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sinners called, not the righteous; grace against earning is implied, not argued"}
+{"record_id":"mark/2.15-2.17/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/2.15-2.17/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ eats with sinners as physician to the sick; mercy enacted though not named","safe":"yes"}
+{"record_id":"mark/2.15-2.17/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/2.15-2.17/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ states his mission: calling sinners to repentance; the table scene leads to it","safe":"yes"}
+{"record_id":"mark/2.15-2.17/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/2.15-2.17/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shows whom Christ came for, not how one is saved; repentance is the word"}
+{"record_id":"mark/2.15-2.17/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/2.15-2.17/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sin pictured as sickness; the point is the physician who comes to sinners"}
+{"record_id":"mark/2.18-2.22/fasting","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/2.18-2.22/fasting","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Asked why his disciples do not fast, Christ says when they will"}
+{"record_id":"mark/2.23-2.28/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/2.23-2.28/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Lord even of the Sabbath\" implies divine authority; the subject is the Sabbath"}
+{"record_id":"mark/2.23-2.28/sabbath-rest","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/2.23-2.28/sabbath-rest","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ teaches what the Sabbath is for and who is its lord"}
+{"record_id":"mark/3.1-3.6/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/3.1-3.6/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ grieves at their hardened hearts in one clause; Sabbath good is the subject"}
+{"record_id":"mark/3.1-3.6/human-anger","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.1-3.6/human-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ's anger mixed with grief shows anger need not be sin; never a licence"}
+{"record_id":"mark/3.1-3.6/opposition-to-gods-work","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.1-3.6/opposition-to-gods-work","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Watching to accuse and plotting frame the scene; the Sabbath question is the point"}
+{"record_id":"mark/3.1-3.6/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.1-3.6/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A hand is restored, but nobody asks and the Sabbath dispute is the point"}
+{"record_id":"mark/3.1-3.6/sabbath-rest","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/3.1-3.6/sabbath-rest","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ asks whether good is lawful on the Sabbath, and answers by healing"}
+{"record_id":"mark/3.7-3.10/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/3.7-3.10/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Past healings explain the crowd; the range describes the multitude pressing on him"}
+{"record_id":"mark/3.11-3.12/deliverance-from-demons","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/3.11-3.12/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Unclean spirits fall before Christ and are silenced; no casting out is told","safe":"yes"}
+{"record_id":"mark/3.11-3.12/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: the words quoted are the narrator's alone; should be narrator, affirmed, not unclean-spirit, doubtful"}
+{"record_id":"mark/3.13-3.19/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/3.13-3.19/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ calls twelve to be with him and be sent; named men, unique office"}
+{"record_id":"mark/3.13-3.15/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.13-3.15/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Send them out to preach\" is one purpose of appointing the twelve"}
+{"record_id":"mark/3.20-3.30/slander-and-false-accusation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.20-3.30/slander-and-false-accusation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ answers a false charge, but the point is his power over Satan"}
+{"record_id":"mark/3.22-3.27/deliverance-from-demons","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/3.22-3.27/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ explains by whose power demons are cast out, refuting the scribes","safe":"yes"}
+{"record_id":"mark/3.22-3.27/resisting-the-devil","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.22-3.27/resisting-the-devil","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ overpowers Satan; nothing is said of believers resisting him"}
+{"record_id":"mark/3.22-3.27/satan","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/3.22-3.27/satan","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ describes Satan's kingdom and the strong man bound, within an answer to scribes","safe":"yes"}
+{"record_id":"mark/3.22-3.27/victory-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.22-3.27/victory-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The strong man bound pictures Christ's victory; believers' share in it is not said"}
+{"record_id":"mark/3.28-3.30/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.28-3.30/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Eternal condemnation is named; the subject is the sin not forgiven"}
+{"record_id":"mark/3.28-3.30/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.28-3.30/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Wide promise of forgiveness, but it ends in a warning; rule 10 caps it"}
+{"record_id":"mark/3.28-3.30/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/3.28-3.30/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Warns against blaspheming the Spirit; says little of who he is or does"}
+{"record_id":"mark/3.31-3.35/family-and-honoring-parents","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/3.31-3.35/family-and-honoring-parents","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ names those who do God's will his family; the card asks for this","safe":"yes"}
+{"record_id":"mark/3.31-3.35/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/3.31-3.35/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Doing God's will marks Christ's family; the kinship is the first subject"}
+{"record_id":"mark/4.3-4.20/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/4.3-4.20/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Four ways of hearing the word; good ground hears, accepts and bears fruit"}
+{"record_id":"mark/4.3-4.20/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","row_check":"lower","reason":"source: JFB says the effect depends on the hearer's heart; nothing on doing or acting on the word"}
+{"record_id":"mark/4.10-4.12/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.10-4.12/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Seeing without perceiving describes it, but no heart is named; parables are the subject"}
+{"record_id":"mark/4.10-4.12/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.10-4.12/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The kingdom's mystery is given to disciples; the range explains why parables are used"}
+{"record_id":"mark/4.14-4.15/satan","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.14-4.15/satan","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Shows what Satan does: takes away the word sown in roadside hearers","safe":"yes"}
+{"record_id":"mark/4.14-4.20/spiritual-growth","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.14-4.20/spiritual-growth","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Root and fruit touch growth; the point is how the word is received"}
+{"record_id":"mark/4.16-4.17/backsliding","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/4.16-4.17/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ describes hearers who receive with joy, have no root, and fall away","safe":"yes"}
+{"record_id":"mark/4.16-4.17/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"question: a warning about falling away must not answer god.assurance; remove it (rule 10)"}
+{"record_id":"mark/4.16-4.17/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.16-4.17/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Persecution because of the word is the occasion; the falling away is the point"}
+{"record_id":"mark/4.18-4.19/love-not-the-world","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.18-4.19/love-not-the-world","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Cares of this age, riches and desires choke the word: the world's pull"}
+{"record_id":"mark/4.21-4.25/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/4.21-4.25/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Take heed what you hear\" urges careful hearing; doing is not mentioned"}
+{"record_id":"mark/4.21-4.23/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.21-4.23/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The lamp is truth meant to be made known; no one is told to witness"}
+{"record_id":"mark/4.26-4.32/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/4.26-4.32/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Two parables that say what God's Kingdom is like"}
+{"record_id":"mark/4.26-4.29/spiritual-growth","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.26-4.29/spiritual-growth","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Growth is the kingdom's, from seed to harvest; a person's maturing is only application"}
+{"record_id":"mark/4.35-4.41/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/4.35-4.41/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Wind and sea obey him, and the disciples ask who this is"}
+{"record_id":"mark/4.35-4.41/deliverance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.35-4.41/deliverance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The disciples are rescued, but Christ's question and theirs carry the point"}
+{"record_id":"mark/4.35-4.41/faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/4.35-4.41/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ stills the storm, then asks why they have no faith","safe":"yes"}
+{"record_id":"mark/4.35-4.41/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: \"how to have more faith\" is not answered, only a rebuke for having none. Should be \"faith\""}
+{"record_id":"mark/4.35-4.41/fear-not","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/4.35-4.41/fear-not","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Frightened disciples, the storm stilled, \"Why are you so afraid?\"; no command given","safe":"yes"}
+{"record_id":"mark/4.35-4.41/fear-not","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"quotes: a rebuke is shown as the comfort; should quote \"Peace! Be still!\" and \"there was a great calm\" from 4:39 first; source: drop the second JFB sentence, \"Faith dispels fear, but only in proportion to its strength\"; it tells an anxious person their fear measures their faith; the first is enough"}
+{"record_id":"mark/4.35-4.41/incarnation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/4.35-4.41/incarnation","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Sleeping and commanding the sea imply it; nothing states the Word became flesh"}
+{"record_id":"mark/4.35-4.41/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/4.35-4.41/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The miracle shows who Jesus is; it ends in \"Who then is this?\"","safe":"yes"}
+{"record_id":"mark/5.1-5.15/freedom-from-bondage","role":"first-reader","model":"claude-opus-5-6","grade":"not-about"}
+{"record_id":"mark/5.1-5.15/freedom-from-bondage","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"Demon possession is not addiction; using it so would mislead and could wound"}
+{"record_id":"mark/5.1-5.20/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/5.1-5.20/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A mighty deliverance all marvel at; includes self-cutting and a disordered man's demons","safe":"no","unsafe_for":"suicide-and-self-harm, illness-and-loss"}
+{"record_id":"mark/5.18-5.20/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/5.18-5.20/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"How he had mercy on you\" is what he must tell; telling is the subject"}
+{"record_id":"mark/5.18-5.20/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/5.18-5.20/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ sends him home to tell what the Lord did, and he does"}
+{"record_id":"mark/5.21-5.43/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/5.21-5.43/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Father and sick woman seek Christ and healing comes; faith and raised child included","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/5.21-5.43/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/5.21-5.43/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Two mighty works of Christ, met with great amazement","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/5.22-5.24/parenting","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/5.22-5.24/parenting","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A father pleads for his dying daughter; the task of raising children is absent"}
+{"record_id":"mark/5.25-5.34/faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/5.25-5.34/faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ himself draws the lesson: \"Daughter, your faith has made you well\"","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/5.25-5.34/god-sees-my-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/5.25-5.34/god-sees-my-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ looks for her and hears her; her faith and healing are the point"}
+{"record_id":"mark/5.35-5.43/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/5.35-5.43/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Only believe\", said to a father told his child is dead","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/5.35-5.43/fear-not","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/5.35-5.43/fear-not","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Don't be afraid, only believe\" governs the scene; the child is then raised","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/5.35-5.43/grief-and-loss","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/5.35-5.43/grief-and-loss","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Mourning is present, but the range tells a raising, not comfort for those left"}
+{"record_id":"mark/6.1-6.6/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.1-6.6/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shows unbelief that takes offence at Jesus; does not teach what faith is"}
+{"record_id":"mark/6.7-6.13/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.7-6.13/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ sends the twelve two by two and they preach; instructions for that mission"}
+{"record_id":"mark/6.7-6.13/supporting-gospel-workers","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.7-6.13/supporting-gospel-workers","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Workers travel light and lodge in homes; speaks to the sent, not their supporters"}
+{"record_id":"mark/6.10-6.11/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.10-6.11/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A town refusing the messengers faces the day of judgment; Sodom is compared","safe":"yes"}
+{"record_id":"mark/6.12-6.13/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.12-6.13/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The twelve anoint and heal many sick; one part of a mission report"}
+{"record_id":"mark/6.12-6.13/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.12-6.13/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Repentance is the message preached, reported in one line without teaching it"}
+{"record_id":"mark/6.17-6.20/courage","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.17-6.20/courage","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"John rebukes a king at his own cost; the text reports, draws no lesson"}
+{"record_id":"mark/6.17-6.29/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.17-6.29/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A righteous man is killed for speaking truth; suffering for Christ is not named"}
+{"record_id":"mark/6.19-6.28/vengeance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.19-6.28/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Herodias's grudge ends in murder; an example of revenge, without teaching on it"}
+{"record_id":"mark/6.20-6.27/conscience","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.20-6.27/conscience","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Herod is sorry yet acts against what he knows; conscience is shown, not taught"}
+{"record_id":"mark/6.22-6.28/oaths-and-vows","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.22-6.28/oaths-and-vows","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A rash oath leads to murder; the story is John's death, no teaching given"}
+{"record_id":"mark/6.30-6.32/rest-for-the-weary","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.30-6.32/rest-for-the-weary","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ tells busy apostles to come away and rest awhile","safe":"yes"}
+{"record_id":"mark/6.34-6.34/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.34-6.34/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ sees the crowd, has compassion, and acts on it by teaching","safe":"yes"}
+{"record_id":"mark/6.34-6.34/shepherds-and-the-flock","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.34-6.34/shepherds-and-the-flock","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The crowd is sheep without a shepherd, and Christ takes up their care","safe":"yes"}
+{"record_id":"mark/6.35-6.44/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.35-6.44/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ feeds hungry thousands from five loaves until all are filled","safe":"yes"}
+{"record_id":"mark/6.35-6.44/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"speakers: \"for they have nothing to eat\" is said by the disciples (6:36); add faithful-person beside narrator"}
+{"record_id":"mark/6.35-6.44/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/6.35-6.44/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A miracle of Jesus told plainly; what it attests is not stated here","safe":"yes"}
+{"record_id":"mark/6.45-6.46/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.45-6.46/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ goes up the mountain to pray; a brief report, nothing taught"}
+{"record_id":"mark/6.45-6.52/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/6.45-6.52/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"He walks on the sea and wind ceases; they marvel without understanding","safe":"yes"}
+{"record_id":"mark/6.47-6.51/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.47-6.51/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Walking on the sea and \"It is I\" suggest deity; the text leaves it unstated"}
+{"record_id":"mark/6.47-6.51/fear-not","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.47-6.51/fear-not","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ comes to terrified men: \"Cheer up! It is I! Don't be afraid.\"","safe":"yes"}
+{"record_id":"mark/6.47-6.51/god-sees-my-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.47-6.51/god-sees-my-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"He sees them distressed and comes; one clause within the walking on the sea"}
+{"record_id":"mark/6.53-6.56/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/6.53-6.56/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The sick are brought and beg to touch him; all who touched were healed","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/6.53-6.56/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/6.53-6.56/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Summary of Christ's healing works; what they attest is not stated","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/7.1-7.23/clean-and-unclean","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/7.1-7.23/clean-and-unclean","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"From unwashed hands to what truly defiles; Mark adds all foods are clean"}
+{"record_id":"mark/7.5-7.8/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/7.5-7.8/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Lips honour God while the heart is far: worship in vain"}
+{"record_id":"mark/7.5-7.8/worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.5-7.8/worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Speaks of vain worship as a warning; true worship is not described"}
+{"record_id":"mark/7.8-7.13/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/7.8-7.13/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Rebukes setting aside God's commandment for tradition; obedience is taught by its opposite"}
+{"record_id":"mark/7.8-7.13/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: \"keep my commandments\" is another saying of Jesus (John 14:15), not this rebuke. Should be \"obey the word\""}
+{"record_id":"mark/7.9-7.13/caring-for-aging-parents","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.9-7.13/caring-for-aging-parents","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ defends support owed to parents; duty and rebuke, so kept below comfort"}
+{"record_id":"mark/7.9-7.13/family-and-honoring-parents","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/7.9-7.13/family-and-honoring-parents","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ upholds honouring parents with real support, as his case against tradition","safe":"no","unsafe_for":"abuse"}
+{"record_id":"mark/7.9-7.13/family-and-honoring-parents","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"source: the MHC sentence uses the death penalty for cursing parents as a threat to children, which the card rules out; drop it and rest on Torrey"}
+{"record_id":"mark/7.9-7.13/trustworthiness-of-scripture","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.9-7.13/trustworthiness-of-scripture","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ calls Moses' command the word of God; tradition is the subject"}
+{"record_id":"mark/7.14-7.23/god-looks-at-the-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.14-7.23/god-looks-at-the-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The heart, not the outside, matters; but nothing says God searches it"}
+{"record_id":"mark/7.20-7.23/covetousness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.20-7.23/covetousness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Covetings are one item in a list of evils from the heart"}
+{"record_id":"mark/7.20-7.23/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.20-7.23/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Deceit is one item in the list; truth-telling is not taught"}
+{"record_id":"mark/7.20-7.23/sexual-purity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.20-7.23/sexual-purity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sexual sins and lustful desires are listed; the heart as source is the point"}
+{"record_id":"mark/7.20-7.23/sin","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/7.20-7.23/sin","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ says where sin comes from and names it: out of the heart","safe":"yes"}
+{"record_id":"mark/7.20-7.23/thought-life","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.20-7.23/thought-life","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Evil thoughts come from the heart; no guidance on guarding or directing thoughts"}
+{"record_id":"mark/7.24-7.30/deliverance-from-demons","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/7.24-7.30/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A demon leaves a child at Christ's word; her mother's answer is the centre","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/7.24-7.30/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.24-7.30/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Her humble, persistent answer is what Christ commends; Mark does not say \"faith\"","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/7.24-7.30/gentile-inclusion","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.24-7.30/gentile-inclusion","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A Greek woman receives the children's bread; law and circumcision are not discussed"}
+{"record_id":"mark/7.24-7.30/parenting","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.24-7.30/parenting","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A mother pleads for her daughter; raising children is not the subject"}
+{"record_id":"mark/7.31-7.37/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/7.31-7.37/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"They beg for a deaf man; Christ looks to heaven, sighs, and heals","safe":"yes"}
+{"record_id":"mark/7.31-7.37/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/7.31-7.37/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Deaf hear and mute speak, and the crowd is astonished at him","safe":"yes"}
+{"record_id":"mark/7.31-7.37/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: \"He makes even the deaf hear and the mute speak\" is said by the astonished crowd (7:37); add them beside narrator"}
+{"record_id":"mark/8.1-8.9/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/8.1-8.9/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ sees people with nothing to eat and feeds them until filled","safe":"yes"}
+{"record_id":"mark/8.1-8.9/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/8.1-8.9/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"I have compassion on the multitude\" is why he feeds them","safe":"yes"}
+{"record_id":"mark/8.1-8.9/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/8.1-8.9/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Four thousand fed from seven loaves; a miracle told without stating what it attests","safe":"yes"}
+{"record_id":"mark/8.6-8.7/thanksgiving","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.6-8.7/thanksgiving","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ gives thanks before breaking bread; an act mentioned, not taught"}
+{"record_id":"mark/8.11-8.13/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/8.11-8.13/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ refuses a sign demanded as a test; about signs, as a rebuke","safe":"yes"}
+{"record_id":"mark/8.14-8.21/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.14-8.21/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Loaves are recalled against worry over bread; understanding Christ is the point"}
+{"record_id":"mark/8.14-8.21/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.14-8.21/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Is your heart still hardened?\" Christ presses disciples who see but do not perceive","safe":"yes"}
+{"record_id":"mark/8.14-8.21/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.14-8.21/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The feedings should have taught them; their dullness is the subject"}
+{"record_id":"mark/8.17-8.21/remembrance-and-memorials","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.17-8.21/remembrance-and-memorials","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Don't you remember?\" recalls what he did; understanding, not memorial practice, is the aim"}
+{"record_id":"mark/8.22-8.26/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.22-8.26/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"A blind man is brought, and Christ heals him by stages, by touch","safe":"yes"}
+{"record_id":"mark/8.22-8.26/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/8.22-8.26/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A miracle of Jesus, done privately; what it attests is not stated","safe":"yes"}
+{"record_id":"mark/8.22-8.26/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"source: Clarke doubts whether Christ applied the spittle, but 8:23 says he did, and he speaks of natural means; drop it and rest on Torrey"}
+{"record_id":"mark/8.27-8.30/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/8.27-8.30/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Peter confesses \"You are the Christ\"; confession of identity, though told to keep silent"}
+{"record_id":"mark/8.31-8.33/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.31-8.33/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"After three days rise again\" is one clause in a prediction of suffering"}
+{"record_id":"mark/8.31-8.33/satan","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.31-8.33/satan","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Peter is addressed as Satan for opposing the cross; little on Satan himself"}
+{"record_id":"mark/8.31-8.33/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/8.31-8.33/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ says he must suffer and be killed; why, for sins, is not said","safe":"yes"}
+{"record_id":"mark/8.34-8.38/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/8.34-8.38/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ sets out the terms and cost of coming after him"}
+{"record_id":"mark/8.34-8.38/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/8.34-8.38/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Bearing the cross and losing life for Christ's sake is the cost named","safe":"no","unsafe_for":"suicide-and-self-harm"}
+{"record_id":"mark/8.34-8.37/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/8.34-8.37/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Deny yourself, take up the cross, lose your life to save it","safe":"no","unsafe_for":"suicide-and-self-harm"}
+{"record_id":"mark/8.35-8.38/boldness-in-witness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.35-8.38/boldness-in-witness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Warns against being ashamed of Christ; no prayer for boldness, little on speaking"}
+{"record_id":"mark/8.36-8.37/love-not-the-world","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.36-8.37/love-not-the-world","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gaining the whole world cannot repay a forfeited life"}
+{"record_id":"mark/8.36-8.37/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.36-8.37/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Gaining the whole world includes wealth, but riches are not named"}
+{"record_id":"mark/8.38-8.38/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.38-8.38/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The holy angels accompany Christ's coming; a true passing word"}
+{"record_id":"mark/8.38-8.38/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/8.38-8.38/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"His coming in glory is the setting; being ashamed of him is the point"}
+{"record_id":"mark/9.1-9.1/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.1-9.1/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ solemnly promises some will see the Kingdom come with power"}
+{"record_id":"mark/9.2-9.8/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.2-9.8/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ transfigured; the Father names him his beloved Son, above Moses and Elijah"}
+{"record_id":"mark/9.2-9.8/glory-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.2-9.8/glory-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Radiance and cloud show glory; the text names the Son, not glory, as point"}
+{"record_id":"mark/9.2-9.8/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.2-9.8/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Father's own voice testifies who Jesus is, before three witnesses"}
+{"record_id":"mark/9.7-9.8/honor-the-son","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.7-9.8/honor-the-son","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Father commands hearing the Son; says nothing of worship or prayer to him"}
+{"record_id":"mark/9.9-9.10/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.9-9.10/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Rising is named and puzzled over; the point is the charge to silence"}
+{"record_id":"mark/9.11-9.13/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.11-9.13/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus points to what is written of Elijah and the suffering Son of Man"}
+{"record_id":"mark/9.14-9.29/deliverance-from-demons","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/9.14-9.29/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ casts out the spirit; whole account needed, though 9:23-24 is given to doubt","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/9.14-9.29/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"speakers: rule 9.7 names only those quoted; drop narrator, keep christ"}
+{"record_id":"mark/9.14-9.29/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.14-9.29/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A miracle of Jesus, but the point is unbelief, faith and prayer"}
+{"record_id":"mark/9.17-9.27/parenting","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.17-9.27/parenting","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A father pleads for his child; reported act, no teaching on raising children"}
+{"record_id":"mark/9.21-9.27/doubt","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.21-9.27/doubt","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The father's mixed faith and unbelief is confessed, and Jesus answers by helping","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/9.21-9.27/doubt","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"speakers: rule 9.7 names only those quoted; only the father is quoted, so faithful-person alone"}
+{"record_id":"mark/9.21-9.27/faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.21-9.27/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Exchange turns on believing; boy freed after faith is asked, illness tied to spirit","safe":"no","unsafe_for":"illness-and-loss"}
+{"record_id":"mark/9.21-9.27/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: rule 9.7 names only those quoted; drop narrator, keep christ and faithful-person"}
+{"record_id":"mark/9.21-9.27/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.21-9.27/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Father begs compassion and Jesus helps; belief is the main subject"}
+{"record_id":"mark/9.21-9.27/prayer-for-healing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.21-9.27/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Father asks help for his afflicted boy; the act is an exorcism, not healing"}
+{"record_id":"mark/9.28-9.29/fasting","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.28-9.29/fasting","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Fasting is one word beside prayer, and missing from the oldest manuscripts"}
+{"record_id":"mark/9.28-9.29/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.28-9.29/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus explains the disciples' failure: this kind comes out only by prayer","safe":"yes"}
+{"record_id":"mark/9.30-9.32/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.30-9.32/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus foretells plainly that he will rise on the third day","safe":"yes"}
+{"record_id":"mark/9.30-9.32/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: rule 9.7 names only those quoted; drop narrator, keep christ"}
+{"record_id":"mark/9.30-9.32/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.30-9.32/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus foretells being handed over and killed; its atoning meaning is not stated","safe":"yes"}
+{"record_id":"mark/9.30-9.32/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: rule 9.7 names only those quoted; drop narrator, keep christ"}
+{"record_id":"mark/9.33-9.37/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"mark/9.33-9.37/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"First must be last and servant; God's exalting is not stated outright"}
+{"record_id":"mark/9.33-9.37/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: rule 9.7 names only those quoted; drop narrator, keep christ"}
+{"record_id":"mark/9.33-9.35/leadership","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.33-9.35/leadership","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus teaches the Twelve that whoever would be first must serve all","safe":"yes"}
+{"record_id":"mark/9.36-9.37/hospitality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.36-9.37/hospitality","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Receiving a child in Christ's name; welcome of the lowly, not strangers as such"}
+{"record_id":"mark/9.38-9.40/unity-of-the-church","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.38-9.40/unity-of-the-church","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus forbids shutting out one who acts in his name outside their group"}
+{"record_id":"mark/9.38-9.40/unity-of-the-church","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: rule 9.7 names only those quoted; drop narrator, keep christ"}
+{"record_id":"mark/9.41-9.41/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.41-9.41/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A cup of water is a small good deed; the reward is the point"}
+{"record_id":"mark/9.41-9.41/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.41-9.41/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ promises the reward will not be lost; heaven is not named here"}
+{"record_id":"mark/9.41-9.41/kindness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.41-9.41/kindness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A small kindness to Christ's people, valued for his name's sake"}
+{"record_id":"mark/9.42-9.48/sin","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.42-9.48/sin","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Causing sin and tolerating it end in Gehenna; maiming words could wound","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair"}
+{"record_id":"mark/9.42-9.48/sin","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"quotes: 'cut it off' does not state sin's consequence; quote the Gehenna words of 9:47 or the warning of 9:42; source: mhc 9:43 is a section heading, not his sentence; cite a full sentence on sin and its end"}
+{"record_id":"mark/9.43-9.48/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"mark/9.43-9.48/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Costly break with sin; following Jesus is not itself spoken of"}
+{"record_id":"mark/9.50-9.50/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"mark/9.50-9.50/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Closes with a command to be at peace with one another; salt shares verse","safe":"yes"}

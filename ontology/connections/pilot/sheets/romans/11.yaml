@@ -97,9 +97,8 @@ records:
     treated: affirmed
     mode: teaching
     polarity: supports
-    sources:
-      - {id: mhc, locator: "11:17", sentence: "The Gentiles, being grafted into the church, partake of the same privileges that the Jews did, the root and fatness."}
-    consulted: {clarke: "calls the olive Israel's privileges, but says that Gentiles fill the Jews' place"}
+    sources: [{"id": "clarke", "locator": "11:24", "sentence": "And that this is the import of the phrase here is evident from the next clause of the verse. And wert grafted contrary to nature - Παρα φυσιν, contrary to all custom; for a scion taken from a barren or useless tree is scarcely ever known to be grafted into a good stock; but here the Gentiles, a fruitless and sinful race, are grafted on the ancient patriarchal stock."}]
+    consulted: {"mhc": "reads the tree as the church, one side of a disputed question"}
     search: gentile inclusion
     names: [{name: "the olive tree", proposed: true}]
     label: [israel-and-the-church, not-cited-for-a-side]

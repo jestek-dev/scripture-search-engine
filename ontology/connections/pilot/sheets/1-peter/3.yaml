@@ -11,7 +11,7 @@ records:
     theme: godly-marriage
     grade: central
     quotes: ["they may be won by the behavior of their wives without a word", "giving honor to the woman as to the weaker vessel, as also being joint heirs of the grace of life"]
-    why: "Wives may win an unbelieving husband by pure conduct more than words; husbands must live considerately with their wives and honor them as fellow heirs of life."
+    why: "Wives are told to be in subjection, so that an unbelieving husband may be won without a word by their conduct; husbands must honor their wives as joint heirs of life."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
@@ -151,6 +151,8 @@ records:
       - {id: mhc, locator: "3:9", sentence: "He warns them not to return evil for evil, nor railing for railing; but, on the contrary, \"when they rail at you, do you bless them; when they give you evil words, do you give them good ones; for Christ has both by his word and example called you to bless those that curse you, and has settled a blessing on you as your everlasting inheritance, though you were unworthy.\""}
     consulted: {clarke: "agrees: implore God's blessing even on enemies"}
     search: "what does it mean to be blessed"
+    safe: no
+    unsafe_for: {"abuse": "tells the person insulted to bless the one who does it"}
   - at: "3:9"
     theme: vengeance
     grade: central

@@ -103,7 +103,7 @@ records:
     grade: central
     quotes: ["I command you, come out of him, and never enter him again!"]
     why: Where his disciples had failed, Jesus commands the spirit that tormented a boy from childhood to leave for good, and raises him by the hand.
-    speakers: [narrator, christ]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -118,7 +118,7 @@ records:
     grade: direct
     quotes: ["If you can believe, all things are possible to him who believes.", "I believe. Help my unbelief!"]
     why: Jesus turns the father's "if you can" back into a call to believe, and answers a faith that admits its own weakness.
-    speakers: [christ, faithful-person, narrator]
+    speakers: ["christ", "faithful-person"]
     treated: affirmed
     mode: narrative
     to: the father of the tormented boy
@@ -137,7 +137,7 @@ records:
     grade: direct
     quotes: ["I believe. Help my unbelief!"]
     why: A father confesses with tears that his faith is mixed with unbelief, and Jesus does not send him away but frees his son.
-    speakers: [faithful-person, christ, narrator]
+    speakers: ["faithful-person"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -220,7 +220,7 @@ records:
     grade: direct
     quotes: ["on the third day he will rise again"]
     why: Jesus teaches his disciples that men will kill him and that on the third day he will rise, though they do not understand and dare not ask.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -233,7 +233,7 @@ records:
     grade: direct
     quotes: ["The Son of Man is being handed over to the hands of men, and they will kill him"]
     why: Jesus tells his disciples plainly, before it happens, that he will be handed over and killed, and will rise.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -247,7 +247,7 @@ records:
     grade: central
     quotes: ["If any man wants to be first, he shall be last of all, and servant of all."]
     why: The disciples have argued over who is greatest, and Jesus answers that whoever would be first must be last, setting a child among them.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -281,7 +281,7 @@ records:
     grade: direct
     quotes: ["For whoever is not against us is on our side."]
     why: John wanted to stop a man who worked in Jesus' name outside their company, and Jesus tells them not to forbid him.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -331,14 +331,13 @@ records:
   - at: 9:42-48
     theme: sin
     grade: direct
-    quotes: ["If your hand causes you to stumble, cut it off."]
+    quotes: ["rather than having two eyes to be cast into the Gehenna of fire"]
     why: Jesus warns that to lead a believer into sin, or to keep what leads oneself into it, is worse than losing one's life or limb.
     speakers: [christ]
     treated: affirmed
     mode: teaching
     polarity: warns
-    sources:
-      - {id: mhc, locator: "9:43", sentence: "Pain to Be Preferred to Sin."}
+    sources: [{"id": "mhc", "locator": "9:43", "sentence": "If we will lay this Delilah in our bosom, it will betray us; if we be ruled by sin, we shall inevitably be ruined by it; if we must keep our two hands, and two eyes, and two feet, we must with them be cast into hell."}]
     consulted: {barnes: "agrees; takes the worm and the fire as figures from Isaiah"}
     search: consequences of sin
     safe: no

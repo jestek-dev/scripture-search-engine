@@ -103,8 +103,8 @@ records:
     speakers: [christ]
     treated: affirmed
     mode: promise
-    to: all who hear the Good News preached
-    reach: "said of everyone who believes; John 3:16-18 says the same of belief and unbelief"
+    to: "the eleven, sent into all the world"
+    reach: "said of everyone who hears and believes; John 3:16-18 says the same of belief and unbelief"
     polarity: supports
     sources:
       - {id: torrey, locator: "Salvation", point: "Is through faith in Christ"}
@@ -187,7 +187,7 @@ records:
     speakers: [christ]
     treated: affirmed
     mode: promise
-    to: those who believe the Good News the eleven would preach
+    to: "the eleven, about those who would believe their message"
     reach: "Acts 2:4, 16:18 and 28:3-8 show such signs in the first mission; whether they continue is disputed"
     polarity: supports
     sources:

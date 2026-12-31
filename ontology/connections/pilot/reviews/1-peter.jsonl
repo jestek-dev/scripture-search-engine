@@ -1,0 +1,169 @@
+{"record_id":"1-peter/2.1-2.2/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.1-2.2/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Deceit is one item in a list of things put away"}
+{"record_id":"1-peter/2.1-2.3/spiritual-growth","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/2.1-2.3/spiritual-growth","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Put evil away, long for the milk, \"that with it you may grow\""}
+{"record_id":"1-peter/2.1-2.3/studying-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.1-2.3/studying-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Craving the word's milk; range omits 1:23-25, which names the word"}
+{"record_id":"1-peter/2.1-2.2/taming-the-tongue","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.1-2.2/taming-the-tongue","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Deceit and evil speaking are items in a longer list"}
+{"record_id":"1-peter/2.2-2.3/hunger-for-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.2-2.3/hunger-for-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Long like newborns, having tasted that the Lord is gracious","safe":"yes"}
+{"record_id":"1-peter/2.4-2.8/christ-the-cornerstone","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/2.4-2.8/christ-the-cornerstone","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ the living stone, chosen cornerstone, rejected by the builders"}
+{"record_id":"1-peter/2.4-2.5/identity-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.4-2.5/identity-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Believers are living stones and a holy priesthood through Christ","safe":"yes"}
+{"record_id":"1-peter/2.4-2.5/the-house-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.4-2.5/the-house-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Believers are built up as God's spiritual house, with its priesthood and sacrifices"}
+{"record_id":"1-peter/2.4-2.5/unity-of-the-church","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.4-2.5/unity-of-the-church","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One house of many stones implies unity; the verses do not say it"}
+{"record_id":"1-peter/2.6-2.8/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.6-2.8/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Isaiah's stone texts applied to Christ imply deity; not stated here"}
+{"record_id":"1-peter/2.6-2.7/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.6-2.7/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Believers will not be disappointed; the cornerstone is the subject"}
+{"record_id":"1-peter/2.6-2.8/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.6-2.8/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Peter cites three Old Testament stone texts of Christ, \"contained in Scripture\""}
+{"record_id":"1-peter/2.7-2.8/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.7-2.8/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Stumbling at the word through disobedience is a warning; the stone is the subject"}
+{"record_id":"1-peter/2.9-2.10/election-and-predestination","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.9-2.10/election-and-predestination","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Chosen race\", God's own people, is stated; how God chooses is not explained","safe":"yes"}
+{"record_id":"1-peter/2.9-2.10/holiness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.9-2.10/holiness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Holy nation\" is one title among several; no call to holiness"}
+{"record_id":"1-peter/2.9-2.10/identity-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/2.9-2.10/identity-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Tells believers who they are: chosen, royal priesthood, God's own people","safe":"yes"}
+{"record_id":"1-peter/2.9-2.10/identity-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"source clarke 2:9: speaks of showing God's perfections, not of who believers are; drop it, Torrey stands"}
+{"record_id":"1-peter/2.9-2.10/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.9-2.10/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Now have obtained mercy\" closes the passage; identity is its subject"}
+{"record_id":"1-peter/2.9-2.10/praise","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.9-2.10/praise","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Proclaiming his excellence is the purpose clause, not the main subject"}
+{"record_id":"1-peter/2.9-2.10/purpose-and-calling","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.9-2.10/purpose-and-calling","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Called out of darkness, made his people, \"that you may proclaim\"","safe":"yes"}
+{"record_id":"1-peter/2.9-2.10/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.9-2.10/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Proclaiming is one purpose clause; the subject is God's people"}
+{"record_id":"1-peter/2.11-2.12/glory-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.11-2.12/glory-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"That observers glorify God is the result; good conduct is the subject"}
+{"record_id":"1-peter/2.11-2.12/integrity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.11-2.12/integrity","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Upright conduct among hostile onlookers is the charge; integrity is not named"}
+{"record_id":"1-peter/2.11-2.11/self-control","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.11-2.11/self-control","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Urges abstaining from lusts that war against the soul","safe":"yes"}
+{"record_id":"1-peter/2.11-2.11/self-control","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"why: 'bodily desires' makes the body's desires themselves the enemy; the text says 'fleshly lusts'. Say 'sinful desires'"}
+{"record_id":"1-peter/2.11-2.12/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.11-2.12/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Conduct may win observers; speaking of Christ is not mentioned"}
+{"record_id":"1-peter/2.12-2.12/slander-and-false-accusation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.12-2.12/slander-and-false-accusation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Answer to being spoken against as evildoers: visible good works","safe":"yes"}
+{"record_id":"1-peter/2.15-2.15/guidance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.15-2.15/guidance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"States God's will to do good under rulers, not direction for decisions"}
+{"record_id":"1-peter/2.16-2.16/freedom-from-bondage","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.16-2.16/freedom-from-bondage","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christian freedom: free, not a cloak for wickedness, serving God","safe":"yes"}
+{"record_id":"1-peter/2.16-2.16/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.16-2.16/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Bondservants of God\" is one phrase; freedom's right use is the subject"}
+{"record_id":"1-peter/2.17-2.17/fear-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.17-2.17/fear-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Fear God\" is one of four short commands"}
+{"record_id":"1-peter/2.17-2.17/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.17-2.17/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Love the brotherhood\" is one of four short commands"}
+{"record_id":"1-peter/2.18-2.21/bondservants-and-masters","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/2.18-2.21/bondservants-and-masters","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Addresses servants under good and wicked masters; better run on to 2:25","safe":"no","unsafe_for":"abuse"}
+{"record_id":"1-peter/2.18-2.21/bondservants-and-masters","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"why: 'he calls the beatings unjust' says too much; verse 20 names beating for doing wrong. Say 'he calls such suffering unjust'"}
+{"record_id":"1-peter/2.19-2.20/conscience","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.19-2.20/conscience","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Conscience toward God\" is the motive; unjust suffering is the subject"}
+{"record_id":"1-peter/2.19-2.21/patience","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.19-2.21/patience","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Commends patient endurance of unjust suffering, with Christ as pattern","safe":"no","unsafe_for":"abuse"}
+{"record_id":"1-peter/2.19-2.23/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/2.19-2.23/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Suffering unjustly for doing well, following Christ who suffered","safe":"no","unsafe_for":"abuse"}
+{"record_id":"1-peter/2.19-2.23/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"why: 'suffered for them in the same way' likens Christ's suffering for us to theirs; the text does not. Say 'Christ also suffered for them, and left an example'"}
+{"record_id":"1-peter/2.19-2.23/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.19-2.23/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Well-doers do suffer, but this is the unjust-treatment register of suffering-for-christ"}
+{"record_id":"1-peter/2.21-2.23/discipleship","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.21-2.23/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Called to follow the steps of Christ in suffering; not for abuse searches"}
+{"record_id":"1-peter/2.21-2.23/discipleship","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"unsafe","reason":"safety: abuse. Same verses as 1-084, which is marked no: tells the wronged to bear it as Christ did, under the plain search 'follow jesus'; one must-not-answer wording does not cover it; source clarke 2:21: 'Ye cannot expect to fare better than your master' deepens the wound; prefer Torrey alone","safe":"no"}
+{"record_id":"1-peter/2.21-2.22/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.21-2.22/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"No deceit in Christ's mouth is one detail of his example"}
+{"record_id":"1-peter/2.21-2.25/servant-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.21-2.25/servant-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Peter tells Christ's suffering in Isaiah 53's words, without naming the servant"}
+{"record_id":"1-peter/2.21-2.23/trust-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.21-2.23/trust-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ entrusted himself to the righteous Judge; one clause in his example"}
+{"record_id":"1-peter/2.21-2.23/vengeance","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.21-2.23/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ did not curse back or threaten, but left judgment to God","safe":"no","unsafe_for":"abuse"}
+{"record_id":"1-peter/2.24-2.25/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.24-2.25/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ bore our sins: the remedy, which the card places elsewhere"}
+{"record_id":"1-peter/2.25-2.25/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/2.25-2.25/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Straying sheep who have now returned; describes turning, does not call for it","safe":"yes"}
+{"record_id":"1-peter/2.25-2.25/shepherds-and-the-flock","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/2.25-2.25/shepherds-and-the-flock","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ is Shepherd and Overseer of souls to whom strays returned","safe":"yes"}
+{"record_id":"1-peter/3.1-3.7/godly-marriage","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/3.1-3.7/godly-marriage","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Instructs wives and husbands together; disputed; submission to disobedient husbands","safe":"no","unsafe_for":"abuse, marriage-crisis"}
+{"record_id":"1-peter/3.1-3.7/godly-marriage","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"why: leaves out that wives are told to be in subjection, the disputed charge itself; say so; why: 'more than words' should be 'without a word', as verse 1 says"}
+{"record_id":"1-peter/3.1-3.2/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.1-3.2/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Husbands may be won by conduct; the charge is to wives"}
+{"record_id":"1-peter/3.3-3.4/god-looks-at-the-heart","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/3.3-3.4/god-looks-at-the-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Hidden person of the heart, not outward adornment, is precious to God","safe":"yes"}
+{"record_id":"1-peter/3.5-3.5/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.5-3.5/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Hoped in God\" describes the holy women; adornment and submission are the subject"}
+{"record_id":"1-peter/3.7-3.7/identity-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.7-3.7/identity-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Joint heirs of the grace of life\" grounds the husband's honor"}
+{"record_id":"1-peter/3.7-3.7/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.7-3.7/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Unhindered prayers are the reason given; honoring the wife is the subject"}
+{"record_id":"1-peter/3.8-3.9/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/3.8-3.9/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Bless instead of repaying insult, being called to inherit a blessing"}
+{"record_id":"1-peter/3.8-3.9/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"unsafe","reason":"safety: abuse. Tells the person insulted to bless the one who does it; the same words are marked no at 1-095 and 1-098; must not answer: none is given; the source's 'when they rail at you, do you bless them' sharpens the harm","safe":"no"}
+{"record_id":"1-peter/3.8-3.12/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/3.8-3.12/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Be like-minded, do not retaliate, seek peace and pursue it","safe":"no","unsafe_for":"abuse"}
+{"record_id":"1-peter/3.8-3.8/kindness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.8-3.8/kindness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Compassionate, tenderhearted, courteous: kindness in substance, though not named"}
+{"record_id":"1-peter/3.8-3.9/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.8-3.9/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Love as brothers and bless those who insult","safe":"no","unsafe_for":"abuse"}
+{"record_id":"1-peter/3.9-3.9/vengeance","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/3.9-3.9/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Forbids rendering evil for evil and commands blessing instead","safe":"no","unsafe_for":"abuse"}
+{"record_id":"1-peter/3.10-3.10/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.10-3.10/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Keep lips from deceit: half of a verse wholly about speech"}
+{"record_id":"1-peter/3.10-3.12/taming-the-tongue","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.10-3.12/taming-the-tongue","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Only verse 10 concerns the tongue; the range goes on to doing good"}
+{"record_id":"1-peter/3.12-3.12/god-sees-my-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.12-3.12/god-sees-my-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God's eyes on the righteous, ears open; suffering itself is unnamed here","safe":"yes"}
+{"record_id":"1-peter/3.12-3.12/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.12-3.12/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Ears open to prayer is one clause in God's regard for the righteous"}
+{"record_id":"1-peter/3.14-3.14/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.14-3.14/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"You are blessed\" is said of suffering for righteousness, which is the subject"}
+{"record_id":"1-peter/3.14-3.15/fear-not","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/3.14-3.15/fear-not","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Don't fear what they fear\": revere the Lord instead; then readiness to answer","safe":"yes"}
+{"record_id":"1-peter/3.14-3.17/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/3.14-3.17/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Blessed, ready and of good conscience when suffering for doing right","safe":"no","unsafe_for":"abuse"}
+{"record_id":"1-peter/3.15-3.15/fear-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.15-3.15/fear-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sanctifying the Lord touches reverence; readiness to answer is the main charge"}
+{"record_id":"1-peter/3.15-3.16/giving-an-answer","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/3.15-3.16/giving-an-answer","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Always be ready to give an answer, with humility and good conscience"}
+{"record_id":"1-peter/3.15-3.15/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.15-3.15/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The hope is what is asked about; giving an answer is the subject"}
+{"record_id":"1-peter/3.15-3.16/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.15-3.16/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Telling askers the reason for hope is witness, though in answer form"}
+{"record_id":"1-peter/3.16-3.16/conscience","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.16-3.16/conscience","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Keeping a good conscience is how slanderers are put to shame","safe":"yes"}
+{"record_id":"1-peter/3.17-3.18/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.17-3.18/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Suffering for doing right, but in the persecution register the card sets aside"}
+{"record_id":"1-peter/3.18-3.18/holy-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.18-3.18/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Made alive in the Spirit\" is a clause, and its sense is debated"}
+{"record_id":"1-peter/3.18-3.18/jesus-the-only-way","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.18-3.18/jesus-the-only-way","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ brings us to God; that he alone does is not said"}
+{"record_id":"1-peter/3.18-3.18/presence-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.18-3.18/presence-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Bring you to God\" is the purpose clause; Christ's suffering is the subject"}
+{"record_id":"1-peter/3.18-3.18/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.18-3.18/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Made alive\" is one closing clause; his death for sins is the subject"}
+{"record_id":"1-peter/3.18-3.18/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.18-3.18/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ suffered for sins to bring you to God: how salvation came","safe":"yes"}
+{"record_id":"1-peter/3.18-3.18/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/3.18-3.18/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ suffered once for sins, the righteous for the unrighteous","safe":"yes"}
+{"record_id":"1-peter/3.18-3.18/trinity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.18-3.18/trinity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ, God and Spirit appear together; the verse does not treat it"}
+{"record_id":"1-peter/3.20-3.21/baptism","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"1-peter/3.20-3.21/baptism","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Flood as symbol of baptism, with its own guard kept; disputed"}
+{"record_id":"1-peter/3.20-3.20/slow-to-anger","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.20-3.20/slow-to-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God \"waited patiently\" in Noah's days is a passing clause"}
+{"record_id":"1-peter/3.21-3.21/conscience","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.21-3.21/conscience","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Answer of a good conscience\" explains baptism, which is the subject"}
+{"record_id":"1-peter/3.21-3.22/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.21-3.22/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The resurrection is the means named; baptism and exaltation lead"}
+{"record_id":"1-peter/3.22-3.22/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"1-peter/3.22-3.22/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Angels are subject to Christ; Christ's exaltation is the subject"}
+{"record_id":"1-peter/3.22-3.22/ascension","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/3.22-3.22/ascension","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ has gone into heaven and is at God's right hand"}
+{"record_id":"1-peter/3.22-3.22/supremacy-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"1-peter/3.22-3.22/supremacy-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Angels, authorities and powers are made subject to the exalted Christ"}

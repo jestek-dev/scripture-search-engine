@@ -68,7 +68,7 @@ records:
     grade: direct
     quotes: ["Please come and lay your hands on her, that she may be made healthy, and live", "If I just touch his clothes, I will be made well"]
     why: A father begs for his dying child and a sick woman reaches for his clothes; Jesus turns neither away, and heals the one and raises the other.
-    speakers: [faithful-person, narrator]
+    speakers: ["faithful-person"]
     treated: affirmed
     mode: narrative
     polarity: supports

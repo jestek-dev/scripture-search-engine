@@ -344,7 +344,7 @@ records:
       - {id: torrey, locator: Slander, point: "Men shall give account for"}
       - {id: mhc, locator: "1:26", sentence: "There is no strength nor power in that religion which will not enable a man to bridle his tongue."}
     question: speech.the-tongue
-    search: the power of the tongue
+    search: "guard my mouth"
   - at: 1:26
     theme: self-deception
     grade: supporting
@@ -359,7 +359,7 @@ records:
     theme: empty-worship
     grade: central
     quotes: ["this man’s religion is worthless", "Pure religion and undefiled before our God and Father is this"]
-    why: James sets a religion that is worthless before God, for all its show, beside the pure religion God accepts, mercy to orphans and widows and an unstained life.
+    why: "A religion is worthless when a man does not bridle his tongue and deceives his heart; the pure religion God accepts is mercy to orphans and widows and an unstained life."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching

@@ -1,0 +1,259 @@
+{"record_id":"matthew/24.1-24.2/the-house-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.1-24.2/the-house-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Foretells the temple's ruin; says nothing of God dwelling there"}
+{"record_id":"matthew/24.3-24.8/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.3-24.8/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Disciples ask the sign of his coming; Jesus warns the end is not yet","safe":"yes"}
+{"record_id":"matthew/24.4-24.5/false-prophets","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.4-24.5/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Warns of many claiming to be Christ and leading many astray"}
+{"record_id":"matthew/24.4-24.5/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: these verses warn but give no way to recognize a false prophet; use 'false prophets'"}
+{"record_id":"matthew/24.6-24.8/fear-not","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/24.6-24.8/fear-not","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One clause says do not be troubled; the rest lists coming woes"}
+{"record_id":"matthew/24.6-24.8/providence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.6-24.8/providence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"All this must happen\" hints at God's rule; signs are the subject"}
+{"record_id":"matthew/24.9-24.13/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.9-24.13/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Believers will deliver up one another; one item in a larger warning"}
+{"record_id":"matthew/24.9-24.13/do-not-lose-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.9-24.13/do-not-lose-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Endurance is commended, but under persecution, not everyday discouragement"}
+{"record_id":"matthew/24.9-24.13/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.9-24.13/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The enduring will be saved; how one is saved is not taught"}
+{"record_id":"matthew/24.9-24.13/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.9-24.13/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Hatred and death for Christ's name foretold; endurance under persecutors asked","safe":"no","unsafe_for":"abuse, spiritual-despair"}
+{"record_id":"matthew/24.10-24.13/backsliding","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.10-24.13/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Many stumble and love grows cold; the one who endures is saved","safe":"no","unsafe_for":"spiritual-despair, abuse"}
+{"record_id":"matthew/24.10-24.13/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"question: a warning of falling away is not an answer to god.assurance; remove the question"}
+{"record_id":"matthew/24.10-24.13/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.10-24.13/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Love failing and hatred growing: a warning, not teaching on loving others"}
+{"record_id":"matthew/24.11-24.11/false-prophets","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/24.11-24.11/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Plainly foretells many false prophets who will lead many astray"}
+{"record_id":"matthew/24.12-24.13/complacency","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.12-24.13/complacency","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Love growing cold is near apathy, but wickedness is the stated cause"}
+{"record_id":"matthew/24.12-24.13/loving-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.12-24.13/loving-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Love grows cold; whether love for God or neighbour is not said"}
+{"record_id":"matthew/24.14-24.14/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.14-24.14/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Good News of the Kingdom will be announced to the whole world"}
+{"record_id":"matthew/24.14-24.14/nations-and-peoples","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.14-24.14/nations-and-peoples","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God's purpose that the gospel reach all the nations as a testimony"}
+{"record_id":"matthew/24.14-24.14/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/24.14-24.14/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gospel preached worldwide is the subject, though foretold rather than commanded"}
+{"record_id":"matthew/24.20-24.20/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.20-24.20/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One prayer about the time of flight; not teaching on how to pray"}
+{"record_id":"matthew/24.21-24.22/election-and-predestination","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.21-24.22/election-and-predestination","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Days shortened for the chosen ones' sake; election itself is not explained"}
+{"record_id":"matthew/24.23-24.27/false-prophets","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.23-24.27/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ warns against false christs and prophets, and tells how not to be deceived"}
+{"record_id":"matthew/24.23-24.26/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.23-24.26/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Deceivers' signs can mislead: a caution, not God's attesting miracles"}
+{"record_id":"matthew/24.26-24.27/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.26-24.27/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"His coming will be open to all like lightning, not hidden","safe":"yes"}
+{"record_id":"matthew/24.29-24.31/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.29-24.31/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Angels are sent to gather the chosen; Christ's coming is the subject"}
+{"record_id":"matthew/24.29-24.31/glory-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.29-24.31/glory-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"He comes with power and great glory, named in one phrase"}
+{"record_id":"matthew/24.29-24.31/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.29-24.31/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Daniel's Son of Man on the clouds is echoed; the coming is the subject"}
+{"record_id":"matthew/24.29-24.31/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.29-24.31/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The Son of Man comes on the clouds and gathers his chosen","safe":"yes"}
+{"record_id":"matthew/24.32-24.35/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/24.32-24.35/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Fig tree: these signs show he is near; his words will not fail","safe":"yes"}
+{"record_id":"matthew/24.36-24.36/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.36-24.36/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Passing word that angels do not know the day"}
+{"record_id":"matthew/24.36-24.44/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.36-24.44/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Unknown hour, days of Noah, the thief: watch, for your Lord comes","safe":"yes"}
+{"record_id":"matthew/24.37-24.41/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.37-24.41/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The flood is used for suddenness of his coming, judgment in the background"}
+{"record_id":"matthew/24.45-24.47/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.45-24.47/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Blessed is that servant\" is said of faithfulness, not blessing in general"}
+{"record_id":"matthew/24.45-24.47/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.45-24.47/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"At his coming the lord sets the faithful servant over all he has"}
+{"record_id":"matthew/24.45-24.51/leadership","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.45-24.51/leadership","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A servant set over the household; readiness for the lord is the point"}
+{"record_id":"matthew/24.45-24.51/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/24.45-24.51/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Faithful or evil, each servant is met by his lord's unexpected coming","safe":"no","unsafe_for":"addiction, spiritual-despair"}
+{"record_id":"matthew/24.45-24.51/stewardship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/24.45-24.51/stewardship","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A servant entrusted with the household is found faithful, or not"}
+{"record_id":"matthew/24.48-24.51/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/24.48-24.51/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The lord comes unexpectedly and punishes the evil servant severely","safe":"no","unsafe_for":"addiction, spiritual-despair"}
+{"record_id":"matthew/24.48-24.51/drunkenness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.48-24.51/drunkenness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Drinking with drunkards is one mark of the evil servant"}
+{"record_id":"matthew/24.48-24.51/hell","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/24.48-24.51/hell","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Names the place of weeping and grinding of teeth; graphic punishment","safe":"no","unsafe_for":"addiction, spiritual-despair"}
+{"record_id":"matthew/24.48-24.51/self-deception","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/24.48-24.51/self-deception","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"He presumes on delay; the text does not say he deceives himself"}
+{"record_id":"matthew/5.3-5.3/good-news-for-the-poor","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.3-5.3/good-news-for-the-poor","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Poor in spirit, not Luke's \"poor\"; card keeps to Luke's announcement"}
+{"record_id":"matthew/5.3-5.5/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/5.3-5.5/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God gives kingdom, comfort and earth to the lowly in spirit and gentle"}
+{"record_id":"matthew/5.4-5.4/grief-and-loss","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.4-5.4/grief-and-loss","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ promises comfort to those who mourn; cause of mourning not named","safe":"yes"}
+{"record_id":"matthew/5.4-5.4/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.4-5.4/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Mourning over sin fits the context, but the verse does not say so"}
+{"record_id":"matthew/5.5-5.5/inheritance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.5-5.5/inheritance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The gentle shall inherit the earth; inheritance is the promise itself"}
+{"record_id":"matthew/5.8-5.8/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.8-5.8/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Seeing God is the promise; reward language is absent"}
+{"record_id":"matthew/5.8-5.8/holiness","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/5.8-5.8/holiness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Purity of heart is what Christ blesses, with the promise of seeing God","safe":"yes"}
+{"record_id":"matthew/5.9-5.9/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.9-5.9/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Called children of God is the promise; peacemaking is the subject"}
+{"record_id":"matthew/5.9-5.9/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/5.9-5.9/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ blesses those who make peace","safe":"yes"}
+{"record_id":"matthew/5.11-5.12/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/5.11-5.12/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Great reward in heaven is the stated ground for joy under persecution"}
+{"record_id":"matthew/5.11-5.12/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.11-5.12/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Commands gladness, but the subject is being persecuted for Christ"}
+{"record_id":"matthew/5.11-5.12/slander-and-false-accusation","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/5.11-5.12/slander-and-false-accusation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Blesses those falsely spoken against for Christ's sake; tells them to rejoice","safe":"no","unsafe_for":"abuse"}
+{"record_id":"matthew/5.13-5.16/identity-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.13-5.16/identity-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"You are\" salt and light names a calling; self-worth is not the point"}
+{"record_id":"matthew/5.13-5.16/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/5.13-5.16/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Disciples are to shine before men; witness by deeds rather than telling"}
+{"record_id":"matthew/5.14-5.16/glory-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.14-5.16/glory-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Good works lead others to glorify the Father; shining is the subject"}
+{"record_id":"matthew/5.17-5.19/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/5.17-5.19/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ upholds the commandments and honours whoever does and teaches them"}
+{"record_id":"matthew/5.17-5.18/power-of-gods-word","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/5.17-5.18/power-of-gods-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Not the smallest letter passes away until all is accomplished"}
+{"record_id":"matthew/5.17-5.18/trustworthiness-of-scripture","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.17-5.18/trustworthiness-of-scripture","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ upholds every letter; permanence and fulfilment, not reliability, is the point"}
+{"record_id":"matthew/5.19-5.20/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.19-5.20/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Who is least, great, or enters the Kingdom; righteousness is required"}
+{"record_id":"matthew/5.21-5.24/human-anger","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/5.21-5.24/human-anger","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ traces murder to anger and urges reconciling; the Gehenna threat could wound","safe":"no","unsafe_for":"spiritual-despair, abuse"}
+{"record_id":"matthew/5.21-5.22/taming-the-tongue","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.21-5.22/taming-the-tongue","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Contemptuous words are condemned, but as fruit of anger"}
+{"record_id":"matthew/5.21-5.28/the-ten-commandments","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.21-5.28/the-ten-commandments","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Card wants the Decalogue itself, not teaching on single commandments"}
+{"record_id":"matthew/5.23-5.24/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.23-5.24/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Reconcile before offering; reconciliation, not hollow worship, is the subject"}
+{"record_id":"matthew/5.23-5.26/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/5.23-5.26/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Repairing an offence, which the card sets apart from peaceable living"}
+{"record_id":"matthew/5.27-5.28/thought-life","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.27-5.28/thought-life","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Lust in the heart counts as adultery; about lust, not thoughts generally"}
+{"record_id":"matthew/5.29-5.30/hell","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.29-5.30/hell","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gehenna is named twice as the stake; \"cut it off\" wording is dangerous","safe":"no","unsafe_for":"suicide-and-self-harm"}
+{"record_id":"matthew/5.29-5.30/temptation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/5.29-5.30/temptation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Drastic refusal of what causes stumbling; card puts the response side elsewhere"}
+{"record_id":"matthew/5.33-5.37/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/5.33-5.37/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"No oaths: let yes be yes and no be no"}
+{"record_id":"matthew/5.34-5.35/god-reigns","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.34-5.35/god-reigns","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God's throne and great King are named as reasons against swearing"}
+{"record_id":"matthew/5.34-5.35/zion-city-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.34-5.35/zion-city-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jerusalem is called city of the great King, in passing"}
+{"record_id":"matthew/5.38-5.42/harmony-with-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.38-5.42/harmony-with-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Not retaliating serves peace, but the subject is answering evil"}
+{"record_id":"matthew/5.38-5.42/vengeance","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/5.38-5.42/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ sets aside eye for eye: do not strike back","safe":"no","unsafe_for":"abuse"}
+{"record_id":"matthew/5.38-5.42/vengeance","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"why: 'as a rule for personal wrongs' (and 'personally' in addressed to) is the reading that limits the saying, against its label nonviolence; drop those words"}
+{"record_id":"matthew/5.43-5.48/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.43-5.48/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Loving enemies shows them children of the Father; love is the subject"}
+{"record_id":"matthew/5.43-5.45/forgiving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.43-5.45/forgiving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Loving and praying for enemies is near forgiveness, which is not named"}
+{"record_id":"matthew/5.43-5.48/gods-love","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.43-5.48/gods-love","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Father's sun and rain on all are the model, not the subject"}
+{"record_id":"matthew/5.43-5.48/holiness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.43-5.48/holiness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Be perfect\" as the Father closes a teaching on love"}
+{"record_id":"matthew/5.43-5.48/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/5.43-5.48/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ commands love of enemies as the Father does good to all","safe":"no","unsafe_for":"abuse"}
+{"record_id":"matthew/5.43-5.48/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.43-5.48/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Father's goodness to the unjust is mercy in deed, not named"}
+{"record_id":"matthew/5.43-5.45/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.43-5.45/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Praying for persecutors is one of four commands of enemy love"}
+{"record_id":"matthew/5.43-5.45/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/5.43-5.45/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Persecutors are mentioned; the subject is how to love them"}
+{"record_id":"matthew/6.1-6.4/generosity","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/6.1-6.4/generosity","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Give in secret for the Father's eyes, not for praise"}
+{"record_id":"matthew/6.1-6.4/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.1-6.4/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Merciful deeds are assumed; the motive of being seen is the point"}
+{"record_id":"matthew/6.1-6.6/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.1-6.6/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Reward from the Father set against the praise hypocrites already have"}
+{"record_id":"matthew/6.5-6.13/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/6.5-6.13/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ teaches how to pray, and gives the prayer itself","safe":"yes"}
+{"record_id":"matthew/6.7-6.8/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.7-6.8/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Empty many words, from misbelief about God, not show or injustice"}
+{"record_id":"matthew/6.9-6.9/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.9-6.9/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Praying to \"Our Father\" implies being his children; adoption is not taught"}
+{"record_id":"matthew/6.9-6.10/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.9-6.10/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Let your Kingdom come\" is one petition among three"}
+{"record_id":"matthew/6.10-6.10/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.10-6.10/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Prays God's will be done on earth; personal surrender is implied"}
+{"record_id":"matthew/6.12-6.12/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/6.12-6.12/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Asks God's forgiveness; alone, the \"as we forgive\" clause could wound","safe":"no","unsafe_for":"abuse"}
+{"record_id":"matthew/6.12-6.12/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"unsafe","reason":"safe: should be no, for abuse: shown alone, it ties God's pardon to forgiving the one who wronged them; the harm is to the person, not one wording","safe":"no"}
+{"record_id":"matthew/6.13-6.13/deliverance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.13-6.13/deliverance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Asks deliverance from the evil one, within a plea about temptation"}
+{"record_id":"matthew/6.13-6.13/glory-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.13-6.13/glory-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Doxology names God's glory; it is absent from the oldest manuscripts"}
+{"record_id":"matthew/6.13-6.13/resisting-the-devil","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.13-6.13/resisting-the-devil","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Asks rescue from the evil one; no command to resist"}
+{"record_id":"matthew/6.13-6.13/temptation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/6.13-6.13/temptation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A plea to be kept from temptation and the evil one","safe":"yes"}
+{"record_id":"matthew/6.16-6.18/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/6.16-6.18/empty-worship","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ condemns fasting performed to be seen by men"}
+{"record_id":"matthew/6.16-6.18/god-looks-at-the-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.16-6.18/god-looks-at-the-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Father sees in secret; showy fasting is the subject"}
+{"record_id":"matthew/6.19-6.21/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/6.19-6.21/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Lay up lasting treasure in heaven rather than on earth"}
+{"record_id":"matthew/6.24-6.24/idolatry","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.24-6.24/idolatry","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Mammon is a rival master to God; idol worship is not named"}
+{"record_id":"matthew/6.24-6.24/love-not-the-world","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.24-6.24/love-not-the-world","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Serving Mammon is a form of worldliness; the world is not named"}
+{"record_id":"matthew/6.24-6.24/loving-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/6.24-6.24/loving-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Two masters cannot both be loved; God requires undivided devotion"}
+{"record_id":"matthew/6.24-6.24/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.24-6.24/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Only one master can be served; surrender itself is not described"}
+{"record_id":"matthew/6.25-6.34/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.25-6.34/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Your heavenly Father\" grounds the comfort; adoption is not the subject"}
+{"record_id":"matthew/6.25-6.34/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/6.25-6.34/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The Father who feeds birds knows and gives what his children need","safe":"yes"}
+{"record_id":"matthew/6.25-6.27/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.25-6.27/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Worry cannot lengthen life; a passing word on life's limit"}
+{"record_id":"matthew/6.25-6.34/peace-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/6.25-6.34/peace-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ says three times not to be anxious, and gives the reason","safe":"yes"}
+{"record_id":"matthew/6.25-6.34/trust-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/6.25-6.34/trust-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Calls the anxious to rely on the Father's care and seek him first","safe":"yes"}
+{"record_id":"matthew/6.25-6.34/trust-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"quotes: 'you of little faith' is the rebuke, not the ground of trust, and stings an anxious reader; quote 6:32 'your heavenly Father knows that you need all these things'"}
+{"record_id":"matthew/6.26-6.26/gods-love","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.26-6.26/gods-love","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Father's care and valuing of people shows love, not named"}
+{"record_id":"matthew/6.26-6.26/identity-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.26-6.26/identity-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Of much more value\" speaks to worth; the point is provision"}
+{"record_id":"matthew/6.28-6.30/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/6.28-6.30/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Little faith\" is a gentle rebuke within teaching on worry"}
+{"record_id":"matthew/7.3-7.5/self-deception","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.3-7.5/self-deception","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"He sees another's speck and does not consider his own beam"}
+{"record_id":"matthew/7.7-7.11/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.7-7.11/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Father gives to his children who ask; asking is the subject"}
+{"record_id":"matthew/7.7-7.11/asking-in-gods-will","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.7-7.11/asking-in-gods-will","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Father gives good things; asking amiss or God's will is not addressed"}
+{"record_id":"matthew/7.7-7.11/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.7-7.11/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Father gives good things, as an encouragement to ask"}
+{"record_id":"matthew/7.7-7.11/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/7.7-7.11/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Christ urges asking, seeking, knocking, resting on the Father's goodness","safe":"yes"}
+{"record_id":"matthew/7.7-7.8/seeking-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.7-7.8/seeking-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Seek and find is about prayer here; seeking God himself is not stated"}
+{"record_id":"matthew/7.13-7.14/hell","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.13-7.14/hell","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The broad way leads to \"destruction\"; hell is not named"}
+{"record_id":"matthew/7.13-7.14/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.13-7.14/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Enter by the narrow gate that leads to life","safe":"yes"}
+{"record_id":"matthew/7.15-7.20/false-prophets","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"matthew/7.15-7.20/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Beware of false prophets; know them by their fruits"}
+{"record_id":"matthew/7.17-7.20/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.17-7.20/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Good fruit marks a good tree; the subject, false prophets, is cut off"}
+{"record_id":"matthew/7.21-7.23/deliverance-from-demons","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.21-7.23/deliverance-from-demons","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Casting out demons is claimed, and proves nothing; passing mention"}
+{"record_id":"matthew/7.21-7.23/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/7.21-7.23/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"In that day Christ sends away those who work iniquity","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"matthew/7.21-7.23/faith-and-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.21-7.23/faith-and-works","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Saying \"Lord, Lord\" without doing the Father's will does not suffice","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"matthew/7.21-7.23/false-prophets","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.21-7.23/false-prophets","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Some prophesied in his name yet were unknown; false profession is the subject"}
+{"record_id":"matthew/7.21-7.23/kingdom-of-heaven","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.21-7.23/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Who will and will not enter the Kingdom of Heaven"}
+{"record_id":"matthew/7.21-7.23/knowing-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.21-7.23/knowing-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"I never knew you\" is Christ's knowing of them, one clause"}
+{"record_id":"matthew/7.21-7.23/self-deception","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/7.21-7.23/self-deception","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Many are confident and wrong; that they deceived themselves is implied"}
+{"record_id":"matthew/7.21-7.23/signs-and-wonders","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.21-7.23/signs-and-wonders","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Mighty works do not prove that one belongs to Christ"}
+{"record_id":"matthew/7.21-7.23/spiritual-gifts","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.21-7.23/spiritual-gifts","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Prophecy and mighty works without obedience; gifts are not taught"}
+{"record_id":"matthew/7.28-7.29/supremacy-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"matthew/7.28-7.29/supremacy-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"Authority in teaching over scribes, not Christ's preeminence over creation and church"}

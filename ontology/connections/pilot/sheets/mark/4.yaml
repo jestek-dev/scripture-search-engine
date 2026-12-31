@@ -70,7 +70,6 @@ records:
     sources:
       - {id: jfb, locator: "4:16", sentence: "The great truth here taught is that hearts superficially impressed are apt to receive the truth with readiness, and even with joy ( Lu 8:13 ); but the heat of tribulation or persecution because of the word, or the trials which their new profession brings upon them quickly dries up their relish for the truth, and withers all the hasty promise of fruit which they showed."}
     search: falling away from the faith
-    question: god.assurance
     safe: yes
     not_for: ["have i lost my salvation"]
     label: [perseverance, not-cited-for-a-side]
@@ -160,15 +159,13 @@ records:
   - at: 4:35-41
     theme: fear-not
     grade: direct
-    quotes: ["Why are you so afraid? How is it that you have no faith?"]
+    quotes: ["Peace! Be still!", "there was a great calm"]
     why: Jesus stills the storm his disciples thought would kill them, and only then asks why they are so afraid.
     speakers: [christ, narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    sources:
-      - {id: jfb, locator: "4:40", sentence: "It is worthy of notice how considerately the Lord defers this rebuke till He had first removed the danger, in the midst of which they would not have been in a state to listen to anything. how is it that ye have no faith?-- next to none, or none in present exercise."}
-      - {id: jfb, locator: "4:40", sentence: "Faith dispels fear, but only in proportion to its strength."}
+    sources: [{"id": "jfb", "locator": "4:40", "sentence": "It is worthy of notice how considerately the Lord defers this rebuke till He had first removed the danger, in the midst of which they would not have been in a state to listen to anything. how is it that ye have no faith?-- next to none, or none in present exercise."}]
     search: do not be afraid
     question: emotions.fear-and-worry
     safe: yes
@@ -179,14 +176,14 @@ records:
     grade: direct
     quotes: ["How is it that you have no faith?"]
     why: In the storm the disciples wake Jesus as if he did not care; when he has calmed it he asks how it is that they have no faith.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
     sources:
       - {id: jfb, locator: "4:40", sentence: "Faith they had, for they applied to Christ for relief: but little, for they were afraid, though Christ was in the ship."}
     consulted: {clarke: "says they had already had proofs of Jesus' power and goodness"}
-    search: how to have more faith
+    search: "faith"
     safe: yes
     not_for: ["is my anxiety a lack of faith"]
     names: ["jesus calms the storm"]
@@ -195,7 +192,7 @@ records:
     grade: direct
     quotes: ["Who then is this, that even the wind and the sea obey him?"]
     why: Wind and sea obey Jesus' word, and the disciples are left in awe, asking who he is.
-    speakers: [narrator, christ]
+    speakers: ["faithful-person"]
     treated: affirmed
     mode: narrative
     polarity: supports

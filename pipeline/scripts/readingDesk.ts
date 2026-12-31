@@ -27,7 +27,7 @@ import { parse } from 'yaml';
 import { validateCoverage, validateReaderBatches, type ReaderBatchEntry } from '../src/readingList/coverage.js';
 import { commentAt, commentsOn, cutExpositions, expositionCheck, isScripture, missingSources, mostlyScripture, ownSentences } from '../src/readingList/expositions.js';
 import { loadLists } from '../src/readingList/load.js';
-import { overlaps, parseRef, recordId, slug, validateRecordFiles, within, type Issue, type Lists, type Passage } from '../src/readingList/records.js';
+import { GRADES, overlaps, parseRef, recordId, slug, validateRecordFiles, within, type Issue, type Lists, type Passage, type Review } from '../src/readingList/records.js';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const LIST = join(REPO, 'ontology', 'reading-list');
@@ -545,6 +545,49 @@ function sheetFiles(): string[] {
     : [];
 }
 
+type DeskReview = Review & { safe?: string; unsafe_for?: unknown; reason?: string };
+/** the second readers' answers, when there are any */
+function reviewsOf(books: readonly string[]): DeskReview[] {
+  return books
+    .map((b) => join(PILOT, 'reviews', `${slug(b)}.jsonl`))
+    .filter((p) => existsSync(p))
+    .flatMap((p) => readFileSync(p, 'utf8').split('\n').filter((l) => l.trim() !== '').map((l) => JSON.parse(l) as DeskReview));
+}
+/**
+ * Two readings become one record: the lower grade stands, a doubt or a
+ * second reader's "not about" drops the record, and a second reader's "not safe" sets it aside. It never raises a
+ * grade and never makes a record safe. Changes the records it is given, and
+ * returns what is wrong with the reviews themselves.
+ */
+function settle(records: readonly Obj[], reviews: readonly DeskReview[], setAside: Obj[] = []): Issue[] {
+  const errors: Issue[] = [];
+  const rank = (g: string): number => (GRADES as readonly string[]).indexOf(g);
+  const by = new Map<string, DeskReview[]>();
+  for (const v of reviews) by.set(v.record_id, [...(by.get(v.record_id) ?? []), v]);
+  for (const r of records) {
+    const id = str(r.id);
+    const mine = by.get(id) ?? [];
+    by.delete(id);
+    if (r.status === 'note' || mine.length === 0) continue;
+    if (mine.some((v) => v.role === 'first-reader' && v.grade !== r.grade)) {
+      errors.push({ record: id, field: 'review', message: 'the sheet was graded again after the review: merge the reviews again' });
+      continue;
+    }
+    const no = r.grade !== 'not-about' && mine.some((v) => v.grade === 'not-about');
+    if (no || mine.some((v) => v.grade === 'doubt')) r.status = 'rejected';
+    if (no) for (const f of ['disputed_question', 'side']) delete r[f];
+    for (const v of mine) {
+      if (rank(v.grade) > rank(str(r.grade))) r.grade = v.grade;
+      if (v.role !== 'second-reader' || v.safe !== 'no') continue;
+      if (r.safe_in_distress !== 'no') setAside.push({ record: id, grade: r.grade, family: v.unsafe_for ?? 'not said', reason: v.reason ?? '', by: 'second-reader' });
+      r.safe_in_distress = 'no';
+      r.status = 'rejected';
+    }
+  }
+  for (const id of by.keys()) errors.push({ record: id, field: 'review', message: 'is a review of a record that no sheet holds' });
+  return errors;
+}
+
 function run(paths: readonly string[], write: boolean): number {
   if (paths.length === 0) {
     console.log('No sheet was found: nothing was checked, which is not a pass.');
@@ -562,12 +605,21 @@ function run(paths: readonly string[], write: boolean): number {
   const full: Lists = { ...lists, readerBatches: new Map(batches.map((b) => [b.id, { id: b.id, checkBatch: b.check_batch }])), expositionHas: expositionCheck(REPO) };
   const books = [...new Set(compiled.map((c) => c.book))].filter((b) => lists.books.includes(b));
   const files = new Map(books.map((b) => [`${slug(b)}.jsonl`, compiled.filter((c) => c.book === b).sort((a, z) => a.chapter - z.chapter).flatMap((c) => c.records)]));
+  const here = new Set(compiled.map((c) => `${slug(c.book)}/${c.chapter}.`));
+  const reviews = reviewsOf(books).filter((v) => here.has(/^[^/]+\/\d+\./.exec(v.record_id)?.[0] ?? ''));
+  const second: Obj[] = [];
+  errors.push(...settle([...files.values()].flat(), reviews, second));
+  if (write) {
+    const read = new Set(reviews.filter((v) => v.role === 'second-reader').map((v) => v.record_id));
+    for (const r of [...files.values()].flat()) if (r.status !== 'note' && !read.has(str(r.id))) errors.push({ record: str(r.id), field: 'review', message: 'was not graded by a second reader' });
+  }
   const today = new Date().toISOString().slice(0, 10);
-  let report = validateRecordFiles(files, full, { today });
+  const options = { today, ...(reviews.length ? { reviews } : {}) };
+  let report = validateRecordFiles(files, full, options);
   const hold = new Set(report.errors.filter((e) => e.field === 'status' && e.message.includes('touches a subject on hold')).map((e) => e.record));
   if (hold.size) {
-    for (const rs of files.values()) for (const r of rs) if (hold.has(str(r.id))) r.status = 'held';
-    report = validateRecordFiles(files, full, { today });
+    for (const rs of files.values()) for (const r of rs) if (hold.has(str(r.id)) && r.status !== 'rejected') r.status = 'held';
+    report = validateRecordFiles(files, full, options);
   }
   errors.push(...report.errors);
   for (const b of books) {
@@ -603,6 +655,7 @@ function run(paths: readonly string[], write: boolean): number {
   console.log(
     `Chapters ${compiled.length}; records ${all.length}: central ${count((r) => r.grade === 'central')}, direct ${count((r) => r.grade === 'direct')}, supporting ${count((r) => r.grade === 'supporting')}, not-about ${count((r) => r.grade === 'not-about')}, notes ${count((r) => r.status === 'note')}; held ${count((r) => r.status === 'held')}, rejected ${count((r) => r.status === 'rejected')}. Problems: ${errors.length}`,
   );
+  if (reviews.length) console.log(`Two readings settled: the lower grade stands. Set aside on the second reader\u2019s word alone: ${second.length}.`);
   const tally = (xs: readonly string[]): string => [...new Set(xs)].sort().map((x) => `${x} ${xs.filter((y) => y === x).length}`).join(', ') || 'none';
   console.log(`Supporting because: ${tally(compiled.flatMap((c) => c.because))}. Set aside as unsafe: ${tally(compiled.flatMap((c) => c.setAside.map((x) => str(x.family))))}. Ruled out by a card (excluded): ${compiled.flatMap((c) => arr(c.coverage.rulings).map(obj).filter((g) => g.ruling === 'excluded')).length}. Linked by hand and ruled enough: ${compiled.flatMap((c) => arr(c.coverage.rulings).map(obj).filter((g) => g.ruling === 'record' && g.reason !== undefined)).length}`);
   for (const c of compiled) {
@@ -613,13 +666,13 @@ function run(paths: readonly string[], write: boolean): number {
     mkdirSync(join(PILOT, 'coverage'), { recursive: true });
     for (const [name, rs] of files) writeFileSync(join(PILOT, name), rs.map((r) => `${JSON.stringify(r)}\n`).join(''));
     for (const b of books) writeFileSync(join(PILOT, 'coverage', `${slug(b)}.jsonl`), compiled.filter((c) => c.book === b).sort((a, z) => a.chapter - z.chapter).map((c) => `${JSON.stringify(c.coverage)}\n`).join(''));
-    writeFileSync(join(PILOT, 'coverage', 'set-aside.json'), `${JSON.stringify(compiled.flatMap((c) => c.setAside), null, 1)}\n`);
+    writeFileSync(join(PILOT, 'coverage', 'set-aside.json'), `${JSON.stringify([...compiled.flatMap((c) => c.setAside), ...second], null, 1)}\n`);
     console.log('Written.');
   } else if (write) console.log('NOT written: the problems come first.');
   return errors.length === 0 ? 0 : 1;
 }
 
-export { arr, cardText, compile, lists, obj, PILOT, range, REPO, run as runDesk, sheetFiles, str };
+export { arr, cardText, compile, lists, obj, PILOT, range, REPO, run as runDesk, settle, sheetFiles, str };
 export type { Compiled, Obj };
 
 if (process.argv[1] !== undefined && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main(process.argv.slice(2));

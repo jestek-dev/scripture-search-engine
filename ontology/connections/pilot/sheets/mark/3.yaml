@@ -12,7 +12,7 @@ records:
     grade: central
     quotes: ["Is it lawful on the Sabbath day to do good or to do harm? To save a life or to kill?"]
     why: Watched by men who want to accuse him, Jesus asks whether the Sabbath is for doing good or harm, and answers by healing a man's hand.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -88,7 +88,7 @@ records:
     grade: direct
     quotes: ["The unclean spirits, whenever they saw him, fell down before him"]
     why: Unclean spirits fall down at the sight of Jesus and cry out who he is, and he sternly forbids them to make him known.
-    speakers: [narrator, unclean-spirit]
+    speakers: ["narrator", "unclean-spirit"]
     treated: doubtful
     mode: narrative
     polarity: supports
@@ -218,7 +218,7 @@ records:
     grade: central
     quotes: ["Behold, my mother and my brothers!"]
     why: With his mother and brothers waiting outside, Jesus looks at those sitting round him and calls whoever does God's will his family.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -234,7 +234,7 @@ records:
     grade: direct
     quotes: ["For whoever does the will of God is my brother, my sister, and mother."]
     why: Jesus names one mark of those who are his family, that they do the will of God.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports

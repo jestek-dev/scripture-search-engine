@@ -72,7 +72,7 @@ records:
     grade: direct
     quotes: ["Why does this generation seek a sign", "no sign will be given to this generation"]
     why: Pharisees who have come to test him demand a sign from heaven, and Jesus, sighing deeply, refuses to give one on demand.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     to: the Pharisees who came to test him
@@ -137,13 +137,12 @@ records:
     mode: narrative
     polarity: supports
     label: [healing-promised-now, not-cited-for-a-side]
-    sources:
-      - {id: torrey, locator: "Miracles of Christ, The", point: "The blind restored to sight"}
-      - {id: clarke, locator: "8:23", sentence: "It required a miracle to restore the sight, and this was done in consequence of Christ having laid his hands upon the blind man: it required no miracle to separate the eyelids, and, therefore, natural means only were employed - this was done by rubbing them with spittle; but whether by Christ, or by the blind man, is not absolutely certain."}
+    sources: [{"id": "torrey", "locator": "Miracles of Christ, The", "point": "The blind restored to sight"}]
     search: miracles of jesus
     question: god.jesus
     safe: yes
     not_for: ["why has god not healed me"]
+    consulted: {"clarke": "doubts whether Christ applied the spittle; 8:23 says he did"}
   - at: 8:22-26
     theme: prayer-for-healing
     grade: supporting

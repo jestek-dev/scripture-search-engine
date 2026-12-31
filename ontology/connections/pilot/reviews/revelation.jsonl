@@ -1,0 +1,41 @@
+{"record_id":"revelation/20.1-20.3/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.1-20.3/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"An angel carries out the binding; the dragon's binding is the subject."}
+{"record_id":"revelation/20.1-20.3/resisting-the-devil","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.1-20.3/resisting-the-devil","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shows God's power over Satan; no command or call to resist."}
+{"record_id":"revelation/20.1-20.3/satan","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"revelation/20.1-20.3/satan","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Names dragon, serpent, devil, Satan, the deceiver, and shows him bound.","safe":"yes"}
+{"record_id":"revelation/20.1-20.3/satan","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"source: mhc takes the binder for Christ, but text and why say an angel; rest on Torrey alone; why: leaves out that he must be freed for a short time (20:3)"}
+{"record_id":"revelation/20.1-20.3/spiritual-warfare","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.1-20.3/spiritual-warfare","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Heaven's angel seizes and binds the dragon; a binding rather than the battle."}
+{"record_id":"revelation/20.4-20.6/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.4-20.6/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One beatitude on the first resurrection; reigning and rising are the subject."}
+{"record_id":"revelation/20.4-20.6/heavenly-reward","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"revelation/20.4-20.6/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Reigning with Christ is promised, though never called reward or crown."}
+{"record_id":"revelation/20.4-20.6/priesthood","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.4-20.6/priesthood","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Priests of God and of Christ\" is one clause; card keeps believer-priesthood supporting."}
+{"record_id":"revelation/20.4-20.6/resurrection-of-the-dead","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"revelation/20.4-20.6/resurrection-of-the-dead","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"First resurrection and who shares it; its nature is disputed, so not central.","safe":"yes"}
+{"record_id":"revelation/20.4-20.6/suffering-for-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.4-20.6/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Those beheaded for Jesus live and reign; the reign, not suffering, is the point."}
+{"record_id":"revelation/20.5-20.6/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"not-about"}
+{"record_id":"revelation/20.5-20.6/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"The saints' first resurrection, not Christ's rising; belongs to resurrection-of-the-dead."}
+{"record_id":"revelation/20.7-20.10/antichrist","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.7-20.10/antichrist","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Beast and false prophet mentioned as already in the lake; Satan is the subject."}
+{"record_id":"revelation/20.7-20.10/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"revelation/20.7-20.10/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Fire from heaven and the devil's final doom: God's judgment on evil enacted.","safe":"yes"}
+{"record_id":"revelation/20.7-20.10/hell","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.7-20.10/hell","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Lake of fire ends the scene; the range is about Satan's last revolt."}
+{"record_id":"revelation/20.7-20.10/satan","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"revelation/20.7-20.10/satan","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Satan released, deceiving, defeated and thrown down for ever.","safe":"yes"}
+{"record_id":"revelation/20.7-20.10/spiritual-warfare","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"revelation/20.7-20.10/spiritual-warfare","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Satan's last assault on the saints, ended by God's fire."}
+{"record_id":"revelation/20.7-20.10/spiritual-warfare","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","row_check":"lower","reason":"source: Torrey's point is the devil's condemnation, not the conflict; search: the battle is on the earth (20:9), not in heavenly realms"}
+{"record_id":"revelation/20.11-20.15/individual-responsibility","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.11-20.15/individual-responsibility","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Each judged by his own works; the final judgment itself is the subject."}
+{"record_id":"revelation/20.11-20.15/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.11-20.15/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Death gives up its dead and is destroyed; not why or how we die."}
+{"record_id":"revelation/20.11-20.15/resurrection-of-the-dead","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"revelation/20.11-20.15/resurrection-of-the-dead","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sea, Death and Hades give up the dead; judgment is the point, not embodied hope."}
+{"record_id":"revelation/20.13-20.15/hell","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"revelation/20.13-20.15/hell","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Hades emptied, lake of fire named the second death; terrifies one fearing rejection.","safe":"no","unsafe_for":"spiritual-despair, illness-and-loss"}
+{"record_id":"revelation/20.13-20.15/hell","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"source: Clarke defines the second death as separation from God for ever, leaning to one side of nature-of-hell under a no-side label; rest on Torrey alone"}

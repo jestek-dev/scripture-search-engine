@@ -534,7 +534,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     if (passage && grade && status !== 'rejected') graded.push(entry);
     if (passage && grade && status === 'rejected') rejected.push(entry);
     if (!opts.previous) na('status: allowed transitions', 'no previous version of the file was given');
-    if (grade === 'not-about' && Array.isArray(r.origins) && r.origins.every((o) => o === 'reading'))
+    // (a record two readers disagreed on is rejected and kept: it is their trace, not a "no" written as an answer)
+    if (grade === 'not-about' && status !== 'rejected' && Array.isArray(r.origins) && r.origins.every((o) => o === 'reading'))
       err('origins', 'a not-about record is written only when a source, an August tag or a sweep entry proposed the connection; any other "no" is a line in the coverage log');
 
     // ---- why
@@ -754,7 +755,7 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       if (!labelled) {
         for (const f of ['disputed_question', 'side']) if (r[f] !== undefined) err(f, 'a not-about record carries no label');
         const own = hit.find((d) => cardSubjects.includes(d.subject));
-        if (grade === 'not-about' && own)
+        if (grade === 'not-about' && own && status !== 'rejected')
           err('grade', `"not about" under the disputed subject\u2019s own theme, on a passage a side appeals to, is itself one side\u2019s reading (${own.subject}): write no record, or a held one`);
       } else {
         if (subjects.size > 0) {

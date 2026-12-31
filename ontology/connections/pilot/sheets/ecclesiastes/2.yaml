@@ -76,7 +76,7 @@ records:
     sources:
       - {id: clarke, locator: "2:16", sentence: "There is no remembrance - The wise and the fool are equally subject to death; and, in most instances, they are equally forgotten."}
     consulted: {kd: "agrees: death comes to both and brings the same to both"}
-    search: why do people die
+    search: "mortality"
     safe: no
     unsafe_for:
       illness-and-loss: "tells the dying and the bereaved that there is no memory of the dead forever"

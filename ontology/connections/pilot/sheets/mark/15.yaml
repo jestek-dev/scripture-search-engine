@@ -28,10 +28,8 @@ records:
     speakers: [narrator]
     treated: affirmed
     mode: narrative
-    polarity: laments
-    sources:
-      - {id: torrey, locator: "Courts of Justice", point: "Immediately executed."}
-      - {id: mhc, locator: "15:14", sentence: "Though he was not so weak as to be governed by their opinion, to believe him guilty, yet he was so wicked as to be swayed by their outrage, to condemn him, though he believed him innocent; induced thereunto by reasons of state, and the wisdom of the world."}
+    polarity: warns
+    sources: [{"id": "mhc", "locator": "15:14", "sentence": "Though he was not so weak as to be governed by their opinion, to believe him guilty, yet he was so wicked as to be swayed by their outrage, to condemn him, though he believed him innocent; induced thereunto by reasons of state, and the wisdom of the world."}]
     search: corrupt leaders
     question: society.justice-and-oppression
     names: ["barabbas"]

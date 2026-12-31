@@ -1,0 +1,96 @@
+{"record_id":"ecclesiastes/1.2-1.11/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/1.2-1.11/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The Preacher's own thesis, stated and argued from the endless round of things.","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair"}
+{"record_id":"ecclesiastes/1.3-1.3/work-and-diligence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/1.3-1.3/work-and-diligence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Asks what labour finally gains; says nothing of diligence, and the answer is left out."}
+{"record_id":"ecclesiastes/1.4-1.4/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/1.4-1.4/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Generations pass while the earth stays; though context stresses the endless round.","safe":"yes"}
+{"record_id":"ecclesiastes/1.12-1.18/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/1.12-1.18/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"His search by wisdom ends in vanity and a chasing after wind.","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair"}
+{"record_id":"ecclesiastes/1.16-1.18/wisdom-from-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/1.16-1.18/wisdom-from-god","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Wisdom he got for himself, and its grief; not wisdom as God's gift."}
+{"record_id":"ecclesiastes/2.1-2.11/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.1-2.11/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Mirth and wine tried apart from God and found empty; not joy in the Lord."}
+{"record_id":"ecclesiastes/2.1-2.11/love-not-the-world","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.1-2.11/love-not-the-world","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Shows worldly pleasure empty, but gives no warning against loving the world."}
+{"record_id":"ecclesiastes/2.1-2.11/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/2.1-2.11/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Pleasure, works and wealth all tested; verdict: vanity, no profit under the sun.","safe":"yes"}
+{"record_id":"ecclesiastes/2.4-2.11/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.4-2.11/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Great wealth yields no profit; the point is vanity, not the danger of riches."}
+{"record_id":"ecclesiastes/2.12-2.17/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/2.12-2.17/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Wise and fool die alike, so all is vanity; \"I hated life\" stands unanswered.","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair"}
+{"record_id":"ecclesiastes/2.13-2.14/wisdom-from-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.13-2.14/wisdom-from-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Praises wisdom above folly, but not as God's gift or something to ask for."}
+{"record_id":"ecclesiastes/2.14-2.16/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/2.14-2.16/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The wise must die like the fool; death is the subject, serving the vanity argument.","safe":"yes"}
+{"record_id":"ecclesiastes/2.14-2.16/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: the range says that all die, not why; use 'mortality in the bible'"}
+{"record_id":"ecclesiastes/2.18-2.21/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.18-2.21/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Labour's fruit left to an heir; touches wealth, not the danger of riches."}
+{"record_id":"ecclesiastes/2.18-2.23/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/2.18-2.23/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Toil left to another, sorrow, no rest at night: vanity; ends in despair.","safe":"no","unsafe_for":"suicide-and-self-harm, spiritual-despair"}
+{"record_id":"ecclesiastes/2.18-2.24/work-and-diligence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/2.18-2.24/work-and-diligence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Labour is the subject throughout: its futility, then enjoying it from God's hand.","safe":"yes"}
+{"record_id":"ecclesiastes/2.22-2.23/rest-for-the-weary","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.22-2.23/rest-for-the-weary","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Names the sleepless, weary toiler, but offers no rest; it only laments."}
+{"record_id":"ecclesiastes/2.24-2.24/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.24-2.24/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Food and enjoyment come from God's hand; the point is enjoyment, not needs met."}
+{"record_id":"ecclesiastes/2.24-2.26/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.24-2.26/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Joy is God's gift here, but in food and labour, not in the Lord himself."}
+{"record_id":"ecclesiastes/2.26-2.26/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.26-2.26/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The sinner heaps up and loses it; a side point, not to become wealth transfer."}
+{"record_id":"ecclesiastes/2.26-2.26/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.26-2.26/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Closing refrain only; the verse is mainly about what God gives to whom."}
+{"record_id":"ecclesiastes/2.26-2.26/wisdom-from-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/2.26-2.26/wisdom-from-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God gives wisdom, plainly said, but as one of three gifts in a contrast."}
+{"record_id":"ecclesiastes/3.1-3.8/grief-and-loss","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/3.1-3.8/grief-and-loss","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Weeping, mourning and dying have their time; one pair among many."}
+{"record_id":"ecclesiastes/3.1-3.15/providence","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/3.1-3.15/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Times are set, and God's work stands for ever, beyond man's finding out.","safe":"yes"}
+{"record_id":"ecclesiastes/3.7-3.7/taming-the-tongue","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/3.7-3.7/taming-the-tongue","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Half a verse: a time for silence and for speech; one pair in a list."}
+{"record_id":"ecclesiastes/3.9-3.10/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/3.9-3.10/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Asks the vanity question but stops before verse 11 answers; misleading alone."}
+{"record_id":"ecclesiastes/3.9-3.13/work-and-diligence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/3.9-3.13/work-and-diligence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Labour is asked about, but the answer is enjoyment as God's gift, not diligence."}
+{"record_id":"ecclesiastes/3.12-3.12/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/3.12-3.12/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"To do good as long as they live\" is passing; may mean enjoyment."}
+{"record_id":"ecclesiastes/3.16-3.17/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/3.16-3.17/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Against corrupt courts, declares that God will judge the righteous and the wicked.","safe":"yes"}
+{"record_id":"ecclesiastes/3.16-3.17/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/3.16-3.17/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Wickedness in the very place of justice, answered by God's judgment.","safe":"yes"}
+{"record_id":"ecclesiastes/3.18-3.18/testing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/3.18-3.18/testing","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"God shows mankind it is mortal like animals; not the testing of his people's faith."}
+{"record_id":"ecclesiastes/3.19-3.21/the-breath-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/3.19-3.21/the-breath-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Breath and dust shared with animals; only asks where the spirit goes, limited viewpoint."}
+{"record_id":"ecclesiastes/9.1-9.6/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/9.1-9.6/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"One event comes to all; the living know that they will die.","safe":"no","unsafe_for":"illness-and-loss, spiritual-despair"}
+{"record_id":"ecclesiastes/9.1-9.1/providence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/9.1-9.1/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The righteous and their works are in God's hand; love or hatred stays unknown.","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"ecclesiastes/9.1-9.1/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"why: leaves out the hard clause; should say no one knows whether love or hatred lies ahead"}
+{"record_id":"ecclesiastes/9.1-9.3/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/9.1-9.3/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"One event to righteous and wicked alike: lot does not follow godliness.","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"ecclesiastes/9.3-9.3/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.3-9.3/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Says human hearts are full of evil, but the verse's point is death for all."}
+{"record_id":"ecclesiastes/9.4-9.4/hope-in-despair","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.4-9.4/hope-in-despair","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"The \"hope\" is wry: verse 5 says the living know only that they will die."}
+{"record_id":"ecclesiastes/9.7-9.7/joy-in-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.7-9.7/joy-in-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Joy at table because God accepts; not joy in the Lord as its object."}
+{"record_id":"ecclesiastes/9.9-9.9/godly-marriage","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"ecclesiastes/9.9-9.9/godly-marriage","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Live joyfully with the wife you love; a husband's portion, set within vanity.","safe":"yes"}
+{"record_id":"ecclesiastes/9.9-9.9/vanity-of-life","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.9-9.9/vanity-of-life","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Life is twice called vanity, but the counsel is to enjoy it with one's wife."}
+{"record_id":"ecclesiastes/9.10-9.10/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.10-9.10/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sheol ahead is the reason given; the command to work is the point."}
+{"record_id":"ecclesiastes/9.10-9.10/stewardship-of-days","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.10-9.10/stewardship-of-days","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Act with might now, because death ends all work; time's worth is its ground."}
+{"record_id":"ecclesiastes/9.10-9.10/work-and-diligence","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"ecclesiastes/9.10-9.10/work-and-diligence","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Commands wholehearted work: whatever your hand finds, do it with your might.","safe":"yes"}
+{"record_id":"ecclesiastes/9.11-9.12/providence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.11-9.12/providence","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Time and chance overtake all; the range never speaks of God's governing."}
+{"record_id":"ecclesiastes/9.12-9.12/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.12-9.12/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Man does not know his time; sudden death like a net.","safe":"no","unsafe_for":"acute-anxiety"}
+{"record_id":"ecclesiastes/9.13-9.18/wisdom-from-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.13-9.18/wisdom-from-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Wisdom's worth and neglect, but not as God's gift or something asked of him."}
+{"record_id":"ecclesiastes/9.16-9.17/counsel-and-advisers","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.16-9.17/counsel-and-advisers","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Quiet words of the wise are better than a ruler's shouting, yet go unheard."}
+{"record_id":"ecclesiastes/9.18-9.18/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"ecclesiastes/9.18-9.18/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One sinner destroys much good: a consequence of sin, in the second half only."}

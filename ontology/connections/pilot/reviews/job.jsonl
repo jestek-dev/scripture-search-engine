@@ -1,0 +1,204 @@
+{"record_id":"job/11.4-11.6/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/11.4-11.6/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"Zophar says the opposite: suffering is less than guilt deserves; his correction is not shown"}
+{"record_id":"job/11.7-11.9/knowing-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/11.7-11.9/knowing-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God cannot be fathomed: a limit on knowing, not relational knowledge; Zophar, corrected"}
+{"record_id":"job/11.11-11.11/god-looks-at-the-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/11.11-11.11/god-looks-at-the-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God knows false men and sees iniquity; heart not named; Zophar, corrected"}
+{"record_id":"job/11.13-11.14/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/11.13-11.14/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Stretching hands toward God is prayer, but Zophar presses it on an upright man"}
+{"record_id":"job/11.13-11.14/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/11.13-11.14/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Fits putting iniquity away, but corrected speaker, wrongly aimed at Job; capped"}
+{"record_id":"job/11.18-11.20/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/11.18-11.20/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"Zophar's false assurance; condition in 11:13-14 cut off, hope in God not stated"}
+{"record_id":"job/38.1-38.7/why-god-allows-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/38.1-38.7/why-god-allows-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God answers the sufferer with questions, not reasons: Scripture's refusal to explain","safe":"no","unsafe_for":"spiritual-despair, illness-and-loss"}
+{"record_id":"job/38.1-38.3/wrestling-with-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/38.1-38.3/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The hearing Job demanded: God answers and summons him to contend; a rebuke","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"job/38.4-38.7/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/38.4-38.7/angels","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sons of God shouting at creation, one clause; identity as angels is inferred"}
+{"record_id":"job/38.4-38.11/creation","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"job/38.4-38.11/creation","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"God himself proclaims laying earth's foundations and shutting in the sea","safe":"yes"}
+{"record_id":"job/38.4-38.11/design-in-creation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/38.4-38.11/design-in-creation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Measures, line, cornerstone and set bounds: ordered making, serving God's challenge to Job"}
+{"record_id":"job/38.4-38.7/praise","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/38.4-38.7/praise","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Morning stars sing and shout for joy, but the point is God's founding work"}
+{"record_id":"job/38.16-38.18/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/38.16-38.18/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Gates of death show the limit of Job's knowledge; nothing said of dying"}
+{"record_id":"job/38.22-38.23/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/38.22-38.23/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Hail reserved for the day of battle touches judgment; the point is Job's ignorance"}
+{"record_id":"job/38.22-38.30/providence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/38.22-38.30/providence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God governs weather, rain and frost; governance of events toward purposes only implied"}
+{"record_id":"job/38.31-38.33/design-in-creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/38.31-38.33/design-in-creation","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"God orders constellations and the laws of the heavens: the card's fixed ordinances"}
+{"record_id":"job/38.34-38.38/wisdom-from-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/38.34-38.38/wisdom-from-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Only 38:36 speaks of wisdom given to the mind; the rest is clouds and rain"}
+{"record_id":"job/38.39-38.41/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/38.39-38.41/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God feeds lions and ravens; provision is the subject, stated of animals","safe":"yes"}
+{"record_id":"job/39.1-39.30/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/39.1-39.30/creation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God speaks of wild creatures as his own work and ordering, beyond Job","safe":"yes"}
+{"record_id":"job/39.1-39.4/providence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/39.1-39.4/providence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God's knowledge of hidden births; governance toward purposes only implied"}
+{"record_id":"job/39.5-39.8/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/39.5-39.8/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God gave the wild donkey home and pasture; its freedom is the point"}
+{"record_id":"job/39.13-39.18/design-in-creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/39.13-39.18/design-in-creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God withheld wisdom from the ostrich: his arrangement, but the range describes her oddness"}
+{"record_id":"job/39.26-39.30/design-in-creation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/39.26-39.30/design-in-creation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Hawk and eagle fly by a wisdom and command not Job's, so God's"}
+{"record_id":"job/4.3-4.5/comforting-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/4.3-4.5/comforting-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job once strengthened the weak: a reported act, turned into a reproach by Eliphaz"}
+{"record_id":"job/4.3-4.6/integrity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/4.3-4.6/integrity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job's integrity named by Eliphaz as a reproach; corrected speaker, capped"}
+{"record_id":"job/4.7-4.11/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/4.7-4.11/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The wicked perish by God's breath; Eliphaz corrected and misapplying it to Job"}
+{"record_id":"job/4.7-4.9/sin","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/4.7-4.9/sin","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Sowing and reaping trouble fits, but Eliphaz's formula is corrected; capped"}
+{"record_id":"job/4.7-4.9/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/4.7-4.9/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"Eliphaz denies that the innocent perish: the theme's opposite, shown without God's correction"}
+{"record_id":"job/4.12-4.21/dreams-and-visions","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/4.12-4.21/dreams-and-visions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A night vision described at length, but by a corrected speaker, its source unverified"}
+{"record_id":"job/4.17-4.21/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/4.17-4.21/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Houses of clay, crushed and dying: fits, but Eliphaz is corrected; capped"}
+{"record_id":"job/40.1-40.5/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/40.1-40.5/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job owns he is of small account; no exalting, and silence is the point"}
+{"record_id":"job/40.1-40.5/wrestling-with-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/40.1-40.5/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God challenges the one who argues with him; Job stops. Rebuke, not encouragement","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"job/40.6-40.14/why-god-allows-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/40.6-40.14/why-god-allows-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God answers the charge of injustice: will you condemn me to be justified?","safe":"no","unsafe_for":"spiritual-despair, illness-and-loss"}
+{"record_id":"job/40.9-40.14/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/40.9-40.14/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Crushing the proud and wicked is God's work alone, put as a challenge to Job","safe":"yes"}
+{"record_id":"job/40.9-40.14/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/40.9-40.14/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The proud brought low, but no lifting of the humble; God's power is the point"}
+{"record_id":"job/40.15-40.24/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/40.15-40.24/creation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Behemoth, whom God made as he made Job: a creature shown as God's work","safe":"yes"}
+{"record_id":"job/40.15-40.24/leviathan-and-behemoth","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"job/40.15-40.24/leviathan-and-behemoth","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The behemoth description itself, whole"}
+{"record_id":"job/41.1-41.34/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/41.1-41.34/creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Describes the creature; making is barely stated, only ownership in 41:11"}
+{"record_id":"job/41.1-41.34/leviathan-and-behemoth","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"job/41.1-41.34/leviathan-and-behemoth","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The leviathan description itself, whole"}
+{"record_id":"job/41.10-41.11/fear-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/41.10-41.11/fear-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Who can stand before me? Grounds for reverence, but reverence itself is not taught"}
+{"record_id":"job/41.10-41.11/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/41.10-41.11/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God owes no one, for none gave first; saving grace is not spoken of here"}
+{"record_id":"job/41.10-41.11/providence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/41.10-41.11/providence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God owns everything under heaven: sovereignty claimed, governance of events not described"}
+{"record_id":"job/42.1-42.2/providence","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"job/42.1-42.2/providence","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Job confesses that no purpose of God can be restrained","safe":"yes"}
+{"record_id":"job/42.1-42.6/repentance","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/42.1-42.6/repentance","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Job repents in dust and ashes, of his words, not of sins behind his suffering","safe":"no","unsafe_for":"suicide-and-self-harm"}
+{"record_id":"job/42.1-42.6/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/42.1-42.6/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job lays down his case; yielding is implied, confession and repentance are stated"}
+{"record_id":"job/42.1-42.6/why-god-allows-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/42.1-42.6/why-god-allows-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Job's case ends without reasons: things too wonderful for him to know","safe":"no","unsafe_for":"suicide-and-self-harm"}
+{"record_id":"job/42.1-42.6/why-god-allows-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"why: 'rests' goes past the text; 42:6 says he abhors himself and repents. Write 'he owns that the matter is beyond him, and repents, having now met God himself'"}
+{"record_id":"job/42.5-42.6/knowing-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/42.5-42.6/knowing-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"From hearing of God to seeing him: knowing God firsthand, with its effect"}
+{"record_id":"job/42.5-42.6/presence-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.5-42.6/presence-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"My eye sees you implies encounter; God's presence is not the subject"}
+{"record_id":"job/42.6-42.9/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.6-42.9/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job humbled then honoured by God; the link is not drawn by the text"}
+{"record_id":"job/42.7-42.9/comforting-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.7-42.9/comforting-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God rebukes the comforters' words about him; how to comfort is not the subject"}
+{"record_id":"job/42.7-42.10/forgiving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.7-42.10/forgiving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job prays for friends who wronged him; forgiveness is implied, never stated"}
+{"record_id":"job/42.7-42.10/friendship","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.7-42.10/friendship","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job prays for his friends; God's verdict and acceptance are the point"}
+{"record_id":"job/42.7-42.9/mediator","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.7-42.9/mediator","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job stands between God and the friends; an instance, not the theme's longing or answer"}
+{"record_id":"job/42.7-42.9/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/42.7-42.9/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God appoints Job's intercession, but his verdict on the friends is the main matter"}
+{"record_id":"job/42.7-42.9/sacrifice-and-atonement","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.7-42.9/sacrifice-and-atonement","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Burnt offering commanded for the friends' folly; one part of God's verdict"}
+{"record_id":"job/42.7-42.9/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/42.7-42.9/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God vindicates the sufferer against friends who called his suffering punishment","safe":"yes"}
+{"record_id":"job/42.7-42.9/wrestling-with-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.7-42.9/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God approves Job's speech above the friends'; the wrestling itself is not shown"}
+{"record_id":"job/42.10-42.12/restoration","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/42.10-42.12/restoration","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God restores Job's fortunes; material, while the card speaks of the soul's renewal"}
+{"record_id":"job/42.11-42.11/comforting-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.11-42.11/comforting-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Family and friends eat with, comfort and give to Job; reported act, no lesson drawn"}
+{"record_id":"job/42.11-42.11/family-reconciliation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.11-42.11/family-reconciliation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Brothers and sisters return to Job; the estrangement is not told in this range"}
+{"record_id":"job/42.12-42.17/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/42.12-42.17/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The LORD blessed Job's latter end and how; narrative, never a formula for wealth"}
+{"record_id":"job/42.13-42.15/inheritance","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.13-42.15/inheritance","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Daughters inherit beside brothers; neither the land allotment nor inheritance in Christ"}
+{"record_id":"job/42.13-42.15/parenting","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.13-42.15/parenting","role":"second-reader","model":"claude-opus-5-6","grade":"not-about","reason":"Names, beauty and inheritance of daughters; nothing on raising or teaching children"}
+{"record_id":"job/42.16-42.17/aging-and-old-age","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/42.16-42.17/aging-and-old-age","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job dies old and full of days; no teaching on the aging believer"}
+{"record_id":"job/5.2-5.2/envy-and-jealousy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.2-5.2/envy-and-jealousy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jealousy kills the simple: true proverb, but Eliphaz corrected; capped"}
+{"record_id":"job/5.2-5.2/human-anger","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.2-5.2/human-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Resentment kills the foolish; one clause, Eliphaz corrected and aiming at Job"}
+{"record_id":"job/5.3-5.5/prosperity-of-the-wicked","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.3-5.5/prosperity-of-the-wicked","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The foolish take root, then are cursed; Eliphaz's answer, corrected"}
+{"record_id":"job/5.6-5.7/why-god-allows-suffering","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.6-5.7/why-god-allows-suffering","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Man is born to trouble bears on the question; Eliphaz implies guilt, corrected"}
+{"record_id":"job/5.8-5.9/seeking-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.8-5.9/seeking-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"I would seek God is good counsel from a corrected speaker; capped"}
+{"record_id":"job/5.9-5.10/gods-provision","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.9-5.10/gods-provision","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Rain on the fields is provision, among God's wonders; Eliphaz corrected"}
+{"record_id":"job/5.11-5.11/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.11-5.11/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God sets the low on high: fits, but Eliphaz is corrected here; capped"}
+{"record_id":"job/5.13-5.13/providence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/5.13-5.13/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God turns the cunning's counsel against them; Paul affirms it, 1 Corinthians 3:19","safe":"yes"}
+{"record_id":"job/5.15-5.16/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.15-5.16/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The poor has hope because God saves; Eliphaz corrected, capped"}
+{"record_id":"job/5.15-5.16/refuge-and-justice-for-the-oppressed","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.15-5.16/refuge-and-justice-for-the-oppressed","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God saves the needy from the mighty: fits, but Eliphaz is corrected; capped"}
+{"record_id":"job/5.17-5.18/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.17-5.18/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Happy is the man God corrects; chastening is the subject, Eliphaz corrected"}
+{"record_id":"job/5.17-5.18/the-lords-discipline","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/5.17-5.18/the-lords-discipline","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Squarely on chastening, but Eliphaz misapplies it to Job; corrected, capped"}
+{"record_id":"job/6.2-6.7/lament","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/6.2-6.7/lament","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Anguish poured out, but to the friends, not brought to God as the card asks"}
+{"record_id":"job/6.2-6.4/wrestling-with-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/6.2-6.4/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God's arrows are in him; he speaks about God here, not to him"}
+{"record_id":"job/6.14-6.14/comforting-others","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/6.14-6.14/comforting-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"What a friend owes one ready to faint: kindness; Job's saying to his comforters","safe":"yes"}
+{"record_id":"job/6.14-6.21/friendship","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/6.14-6.21/friendship","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"What a friend owes, and friends who fail like dry brooks","safe":"yes"}
+{"record_id":"job/6.14-6.14/kindness","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"job/6.14-6.14/kindness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Kindness is owed to the fainting, even to one who forsakes God's fear"}
+{"record_id":"job/6.15-6.21/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/6.15-6.21/betrayal","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Job's brothers deceive him like a brook that vanishes when needed","safe":"yes"}
+{"record_id":"job/6.24-6.25/receiving-correction","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/6.24-6.25/receiving-correction","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Teach me my error is teachable, but Job is challenging an empty reproof"}
+{"record_id":"job/6.24-6.30/slander-and-false-accusation","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/6.24-6.30/slander-and-false-accusation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job defends himself against groundless reproof; no lie about him is named"}
+{"record_id":"job/6.27-6.27/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/6.27-6.27/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Charge of selling fatherless and friend: hyperbole at friends, not civic teaching"}
+{"record_id":"job/6.28-6.30/honesty","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/6.28-6.30/honesty","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job says he will not lie; his plea for a fair hearing is the point"}
+{"record_id":"job/6.28-6.30/integrity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/6.28-6.30/integrity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job insists his cause and tongue are just; a plea, narrower than whole-life integrity"}
+{"record_id":"job/7.1-7.11/lament","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/7.1-7.11/lament","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"A lament over misery and brevity, turning to God at 7:7","safe":"no","unsafe_for":"suicide-and-self-harm"}
+{"record_id":"job/7.2-7.4/rest-for-the-weary","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/7.2-7.4/rest-for-the-weary","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Weariness and sleepless nights lamented; no rest is given"}
+{"record_id":"job/7.6-7.10/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/7.6-7.10/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Life a breath, no return from Sheol; Job's limited view, in despair","safe":"no","unsafe_for":"suicide-and-self-harm, illness-and-loss"}
+{"record_id":"job/7.11-7.21/wrestling-with-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"job/7.11-7.21/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Job complains to God's face: how long, why me, why not pardon","safe":"no","unsafe_for":"suicide-and-self-harm"}
+{"record_id":"job/7.11-7.21/wrestling-with-god","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"fix","reason":"source: mhc 7:11 says only that Job turns to God and speaks, not that he contends. Use mhc on 7:17-21, 'Job here reasons with God', in his whole sentence, or kd 7:20 on Job disputing with God"}
+{"record_id":"job/7.13-7.14/dreams-and-visions","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/7.13-7.14/dreams-and-visions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Terrifying dreams blamed on God within a complaint; no message or interpretation"}
+{"record_id":"job/7.17-7.18/testing","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/7.17-7.18/testing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God tests man every moment, a complaint at his scrutiny; not refining"}
+{"record_id":"job/7.21-7.21/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/7.21-7.21/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Job asks why God does not pardon; a cry without the answer"}
+{"record_id":"job/8.3-8.4/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/8.3-8.4/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"Bildad says Job's children died for their sin; false judgment, corrected by God"}
+{"record_id":"job/8.3-8.6/suffering-of-the-righteous","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/8.3-8.6/suffering-of-the-righteous","role":"second-reader","model":"claude-opus-5-6","grade":"doubt","reason":"Bildad argues suffering proves guilt: the theme's opposite, without its correction"}
+{"record_id":"job/8.8-8.9/mortality","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/8.8-8.9/mortality","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Our days are a shadow: true aside, but serves Bildad's appeal to tradition; capped"}
+{"record_id":"job/8.11-8.19/prosperity-of-the-wicked","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/8.11-8.19/prosperity-of-the-wicked","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The godless flourish then wither: Bildad's answer, not the grievance; corrected"}
+{"record_id":"job/8.11-8.13/remembrance-and-memorials","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/8.11-8.13/remembrance-and-memorials","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Those who forget God wither; touches do-not-forget, no memorial or command; Bildad corrected"}
+{"record_id":"job/8.13-8.15/hope-in-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/8.13-8.15/hope-in-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The godless man's hope perishes: a warning by contrast, Bildad corrected"}
+{"record_id":"job/8.13-8.15/trusting-in-man","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"job/8.13-8.15/trusting-in-man","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Misplaced confidence like a spider's web fits, but Bildad is corrected; capped"}

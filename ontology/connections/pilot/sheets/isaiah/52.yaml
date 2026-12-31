@@ -66,7 +66,7 @@ records:
     treated: affirmed
     mode: promise
     to: Jerusalem and the captives of Judah in Babylon
-    reach: said to the exiles; it shows every reader how God keeps his word to his people
+    reach: "Said to the exiles; Paul applies its messenger of good news to the preaching of Christ (Romans 10:15), and its call to come out to the church (2 Corinthians 6:17)."
     polarity: supports
     sources:
       - {id: kd, locator: "52:9", sentence: "Isa 52:9 Zion is restored, inasmuch as Jehovah turns away her misery, brings back her exiles, and causes the holy city to rise again from her ruins."}
@@ -131,12 +131,11 @@ records:
     to: the exiles leaving Babylon with the temple vessels
     reach: 2 Corinthians 6:17 takes up the call for the church, to be separate from idols
     polarity: supports
-    sources:
-      - {id: torrey, locator: Holiness, point: "Avoid everything inconsistent with."}
-      - {id: jfb, locator: "52:11", sentence: "Cyrus restored them ( Ezr 1:7-11 ). be ... clean-- by separating yourselves wholly from Babylonian idolaters, mystical and literal."}
+    sources: [{"id": "torrey", "locator": "Holiness", "point": "Avoid everything inconsistent with."}]
     search: set apart
     safe: yes
     not_for: ["sexual assault", "i feel dirty after being abused"]
+    consulted: {"jfb": "brings in a mystical Babylon beyond the plain sense"}
   - at: 52:8-10
     theme: joy-in-the-lord
     grade: direct
@@ -146,7 +145,7 @@ records:
     treated: affirmed
     mode: prophecy
     to: the ruined city of Jerusalem
-    reach: the reason for joy, that the LORD comforts and redeems his people, is Israel's first
+    reach: "The joy is Israel's first, because the LORD comforts and redeems his people; all whom the same Lord redeems may rejoice in him for it."
     polarity: supports
     sources:
       - {id: mhc, locator: "52:9", sentence: "It is here spoken of as a great blessing, which ought to be welcomed with abundance of joy and thankfulness."}

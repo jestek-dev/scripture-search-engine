@@ -52,8 +52,7 @@ records:
     treated: not-judged
     mode: lament
     polarity: laments
-    sources:
-      - {id: mhc, locator: "7:11", sentence: "Job, observing perhaps that his friends, though they would not interrupt him in his discourse, yet began to grow weary, and not to heed much what he said, here turns to God, and speaks to him."}
+    sources: [{"id": "mhc", "locator": "7:17", "sentence": "Job here reasons with God, I."}]
     consulted: {kd: "calls it dispute with God, wrong in its premise but answering to real anguish", jfb: "notes Job turns Psalm 8's wonder into a protest"}
     search: arguing with god
     safe: no

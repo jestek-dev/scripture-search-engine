@@ -12,7 +12,7 @@ records:
     grade: central
     quotes: ["Son, your sins are forgiven you.", "the Son of Man has authority on earth to forgive sins"]
     why: Jesus tells a paralysed man his sins are forgiven, and when scribes say only God can do that, he heals the man to show he has the authority.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -29,7 +29,7 @@ records:
     grade: direct
     quotes: ["the Son of Man has authority on earth to forgive sins"]
     why: The scribes think that only God can forgive sins; Jesus does not correct that, but claims the authority for himself and shows it.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -42,7 +42,7 @@ records:
     grade: direct
     quotes: ["But that you may know that the Son of Man has authority on earth to forgive sins"]
     why: Jesus says himself what this healing is for, that they may know he has authority to forgive; the crowd sees it and glorifies God.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -65,7 +65,7 @@ records:
     sources:
       - {id: mhc, locator: "2:5", sentence: "Note, True faith and strong faith may work variously, conquering sometimes the objections of reason, sometimes those of sense; but, however manifested, it shall be accepted and approved by Jesus Christ."}
       - {id: jfb, locator: "2:5", sentence: "But here we learn, not only that his bearers had the same faith with himself, but that Jesus marked it as a faith which was not to be defeated--a faith victorious over all difficulties."}
-    search: what is faith
+    search: "faith"
     safe: yes
     not_for: ["was my faith too weak for god to heal"]
   - at: 2:3-12
@@ -125,7 +125,7 @@ records:
     grade: direct
     quotes: ["I came not to call the righteous, but sinners to repentance."]
     why: Jesus says he came to call sinners to repentance, and he says it at table with them; the oldest manuscripts lack "to repentance" here, though Luke 5:32 has it.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -170,7 +170,7 @@ records:
     grade: central
     quotes: ["As long as they have the bridegroom with them, they can’t fast.", "then they will fast in that day"]
     why: Asked why his disciples do not fast, Jesus says it does not fit while the bridegroom is with them; when he is taken away, they will fast.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -185,7 +185,7 @@ records:
     grade: central
     quotes: ["The Sabbath was made for man, not man for the Sabbath."]
     why: When his disciples are blamed for picking grain, Jesus points to David's need, says the Sabbath was made for man, and calls himself its lord.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: teaching
     polarity: supports

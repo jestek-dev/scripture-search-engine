@@ -131,7 +131,7 @@ records:
     consulted: {clarke: "agrees: the father's readiness to forgive his disobedient son"}
     search: confess your sins
     safe: yes
-    not_for: ["my son died", "my dad hits me and i ran away"]
+    not_for: ["my son died", "my dad hits me and i ran away", "i feel ashamed after being abused"]
     question: god.repentance-and-forgiveness
   - at: 15:17-24
     theme: relapse-and-restoration

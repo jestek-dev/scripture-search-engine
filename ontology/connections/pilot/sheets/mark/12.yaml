@@ -336,7 +336,7 @@ records:
     grade: central
     quotes: ["she, out of her poverty, gave all that she had to live on"]
     why: Jesus says a poor widow's two small coins are more than the large gifts of the rich, because they gave what they could spare.
-    speakers: [christ, narrator]
+    speakers: ["christ"]
     treated: affirmed
     mode: narrative
     polarity: supports

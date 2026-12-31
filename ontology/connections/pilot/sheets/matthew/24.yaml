@@ -116,7 +116,7 @@ records:
     sources:
       - {id: torrey, locator: "Doctrines, False", point: "Deceive many."}
       - {id: mhc, locator: "24:4", sentence: "Christ here foretels the going forth of deceivers; he begins with a caution, Take heed that no man deceive you."}
-    search: how to recognize a false prophet
+    search: "false prophets"
     label: ["held:end-times", not-cited-for-a-side]
   - at: 24:11
     theme: false-prophets
@@ -178,7 +178,6 @@ records:
     search: falling away from the faith
     safe: no
     unsafe_for: {spiritual-despair: "one whose love has grown cold may hear that only others are saved", abuse: "it praises enduring, just after betrayal and hatred"}
-    question: god.assurance
     label: ["held:end-times", not-cited-for-a-side]
   - at: 24:14
     theme: nations-and-peoples

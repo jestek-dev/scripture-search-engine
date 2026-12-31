@@ -127,8 +127,9 @@ records:
     consulted: {jfb: "agrees, and denies that our forgiving earns God's"}
     search: forgiveness of sins
     question: god.repentance-and-forgiveness
-    safe: yes
+    safe: no
     not_for: ["i cannot forgive the man who abused me"]
+    unsafe_for: {"abuse": "shown alone, it ties God's pardon to forgiving the one who wronged them"}
   - at: 6:13
     theme: temptation
     grade: direct
@@ -303,7 +304,7 @@ records:
   - at: 6:25-34
     theme: trust-in-god
     grade: direct
-    quotes: ["won’t he much more clothe you, you of little faith?"]
+    quotes: ["your heavenly Father knows that you need all these things"]
     why: Christ answers worry by pointing to a Father who can be relied on for today and tomorrow, and calls the worry little faith.
     speakers: [christ]
     treated: affirmed

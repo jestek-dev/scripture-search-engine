@@ -1,0 +1,177 @@
+{"record_id":"romans/10.1-10.4/faith-and-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.1-10.4/faith-and-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Own righteousness against believing; not the question of faith without works."}
+{"record_id":"romans/10.1-10.4/gods-plan-for-israel","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/10.1-10.4/gods-plan-for-israel","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Paul longs for Israel's salvation and names its ignorance; God's plan is not stated."}
+{"record_id":"romans/10.1-10.4/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.1-10.4/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Righteousness cannot be self-established; grace is unnamed and Israel's error is the subject."}
+{"record_id":"romans/10.1-10.1/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.1-10.1/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Paul's own intercession for Israel; a reported act, no lesson on prayer drawn."}
+{"record_id":"romans/10.3-10.10/justification-by-faith","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/10.3-10.10/justification-by-faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Sets law-righteousness beside faith-righteousness: the heart believes resulting in righteousness.","safe":"yes"}
+{"record_id":"romans/10.6-10.10/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.6-10.10/faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"What righteousness of faith says and believes; its aim is being saved.","safe":"yes"}
+{"record_id":"romans/10.8-10.10/resurrection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.8-10.10/resurrection","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God raising Jesus is the content believed; salvation is the point."}
+{"record_id":"romans/10.8-10.13/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/10.8-10.13/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"States how one is saved: confess, believe, call; whoever calls.","safe":"yes"}
+{"record_id":"romans/10.8-10.10/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.8-10.10/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The word preached and confessed; confession unto salvation, not witnessing, is the point."}
+{"record_id":"romans/10.8-10.10/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.8-10.10/surrender-to-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Jesus is Lord\" confessed for salvation; surrender of life is not discussed."}
+{"record_id":"romans/10.9-10.13/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.9-10.13/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jesus as Lord receives Joel's \"name of the Lord\"; implied, not the point."}
+{"record_id":"romans/10.9-10.13/jesus-the-only-way","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.9-10.13/jesus-the-only-way","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Salvation by calling on the one Lord of all; exclusivity implied, not stated."}
+{"record_id":"romans/10.9-10.13/the-name-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.9-10.13/the-name-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Calling on the Lord's name saves; the name itself is not explained."}
+{"record_id":"romans/10.11-10.13/favoritism","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.11-10.13/favoritism","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"No distinction between Jew and Greek; about salvation's reach, not partial conduct."}
+{"record_id":"romans/10.11-10.13/gentile-inclusion","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/10.11-10.13/gentile-inclusion","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Same Lord, no distinction, whoever calls: Gentiles received on equal terms."}
+{"record_id":"romans/10.14-10.17/faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/10.14-10.17/faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Traces believing back to hearing and concludes faith comes by hearing.","safe":"yes"}
+{"record_id":"romans/10.14-10.17/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/10.14-10.17/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"None believe without hearing, none hear without a preacher; beautiful feet."}
+{"record_id":"romans/10.14-10.15/supporting-gospel-workers","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.14-10.15/supporting-gospel-workers","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Preachers must be sent; sending is the chain's last link, support not mentioned."}
+{"record_id":"romans/10.14-10.18/those-who-never-heard","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.14-10.18/those-who-never-heard","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Raises believing without hearing, but goes on to say they did hear."}
+{"record_id":"romans/10.16-10.17/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.16-10.17/obedience-to-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Not all heeded the good news; disbelief, not doing the word, is meant."}
+{"record_id":"romans/10.16-10.17/power-of-gods-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.16-10.17/power-of-gods-word","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ's word brings faith by hearing, though not all believed."}
+{"record_id":"romans/10.18-10.21/gods-plan-for-israel","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/10.18-10.21/gods-plan-for-israel","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Israel heard, was provoked by Gentiles, still resisted; stops before 11:1's answer."}
+{"record_id":"romans/10.18-10.21/gods-plan-for-israel","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"search: range stops before the answer in 11:1; use \"gods plan for israel\"; source: Barnes tells only of Israel's refusal, so with this search the row reads as yes, rejected"}
+{"record_id":"romans/10.20-10.21/seeking-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.20-10.21/seeking-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God found by those not seeking: his initiative, not how to seek."}
+{"record_id":"romans/10.20-10.21/slow-to-anger","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/10.20-10.21/slow-to-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Hands stretched out all day show patience; Israel's refusal is the stated point."}
+{"record_id":"romans/11.2-11.4/idolatry","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.2-11.4/idolatry","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Seven thousand had not bowed to Baal; the preserved remnant is the point."}
+{"record_id":"romans/11.2-11.4/loneliness","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.2-11.4/loneliness","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Elijah's \"I am left alone\" is answered; used to prove a remnant."}
+{"record_id":"romans/11.5-11.6/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/11.5-11.6/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Grace and works exclude each other; the remnant stands by grace.","safe":"yes"}
+{"record_id":"romans/11.5-11.6/justification-by-faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.5-11.6/justification-by-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Grace not works, akin to it, but being declared righteous is not mentioned."}
+{"record_id":"romans/11.7-11.10/election-and-predestination","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.7-11.10/election-and-predestination","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The chosen obtained it, but hardening fills the range, and 11:11's answer is cut."}
+{"record_id":"romans/11.7-11.12/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/11.7-11.12/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Israel hardened, yet not to fall for good; verses 8-10 can crush the despairing.","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"romans/11.11-11.24/gods-plan-for-israel","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/11.11-11.24/gods-plan-for-israel","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Israel's stumbling not final: salvation to Gentiles, jealousy, natural branches grafted back."}
+{"record_id":"romans/11.11-11.15/providence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.11-11.15/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Israel's fall turned to the world's riches: evil overruled for God's purpose.","safe":"yes"}
+{"record_id":"romans/11.11-11.14/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.11-11.14/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Salvation comes to Gentiles through Israel's fall; not how one is saved."}
+{"record_id":"romans/11.17-11.24/gentile-inclusion","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/11.17-11.24/gentile-inclusion","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gentiles grafted into the root by faith; its purpose is warning against boasting."}
+{"record_id":"romans/11.17-11.24/gentile-inclusion","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"label: mhc reads the tree as the church, the one-people reading; label it one-people or quote a sentence that takes no side"}
+{"record_id":"romans/11.17-11.22/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.17-11.22/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Warns Gentiles against boasting and conceit; exaltation of the humble is not said."}
+{"record_id":"romans/11.20-11.23/backsliding","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.20-11.23/backsliding","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Broken off by unbelief, continue or be cut off, yet able to be regrafted.","safe":"yes"}
+{"record_id":"romans/11.20-11.23/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.20-11.23/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God's severity on unbelief, held beside goodness; no day of judgment."}
+{"record_id":"romans/11.20-11.23/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.20-11.23/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"You stand by your faith\" grounds a warning; faith is not explained."}
+{"record_id":"romans/11.20-11.23/fear-of-the-lord","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.20-11.23/fear-of-the-lord","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Don't be conceited, but fear\": true reverence, one clause in a warning."}
+{"record_id":"romans/11.25-11.27/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.25-11.27/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Partial hardening until the Gentiles' fullness; Israel's salvation is the point."}
+{"record_id":"romans/11.25-11.27/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.25-11.27/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"All Israel saved: a national promise, not how can I be saved."}
+{"record_id":"romans/11.26-11.27/covenant","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.26-11.27/covenant","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"This is my covenant with them\" supports the promise; not itself expounded."}
+{"record_id":"romans/11.26-11.27/forgiveness-of-sins","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.26-11.27/forgiveness-of-sins","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God takes away Israel's sins; one clause proving Israel will be saved."}
+{"record_id":"romans/11.26-11.27/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.26-11.27/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Isaiah's Deliverer quoted as proof of Israel's salvation; Christ is not named."}
+{"record_id":"romans/11.28-11.29/gods-faithfulness","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/11.28-11.29/gods-faithfulness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Beloved for the fathers' sake; God does not revoke gifts and calling."}
+{"record_id":"romans/11.28-11.29/gods-unchanging-nature","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.28-11.29/gods-unchanging-nature","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Irrevocable calling reflects constancy; concerns Israel's election, not God's nature."}
+{"record_id":"romans/11.30-11.32/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/11.30-11.32/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Mercy obtained by Gentiles, then Israel, that God may have mercy on all.","safe":"yes"}
+{"record_id":"romans/11.33-11.36/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.33-11.36/creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Of him and through him\" all things: true of creation, inside a doxology."}
+{"record_id":"romans/11.33-11.36/glory-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/11.33-11.36/glory-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"All things are to him, to him be glory; God's wisdom leads the doxology."}
+{"record_id":"romans/11.33-11.36/praise","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/11.33-11.36/praise","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"A doxology: wonder at God's wisdom rising to glory for ever."}
+{"record_id":"romans/11.33-11.36/providence","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/11.33-11.36/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Unsearchable ways, no counsellor, all things through and to him.","safe":"yes"}
+{"record_id":"romans/9.1-9.2/conscience","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.1-9.2/conscience","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Conscience invoked as witness to his truthfulness; sorrow is the subject."}
+{"record_id":"romans/9.1-9.3/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.1-9.3/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Paul's costly love for his people; reported, with no lesson drawn."}
+{"record_id":"romans/9.3-9.5/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.3-9.5/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Whose is the adoption\": one item among Israel's privileges."}
+{"record_id":"romans/9.3-9.5/covenant","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.3-9.5/covenant","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"The covenants\" listed among Israel's gifts, not explained."}
+{"record_id":"romans/9.5-9.5/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/9.5-9.5/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Calls Christ \"over all, God, blessed forever\"; punctuation debated, closes list of privileges."}
+{"record_id":"romans/9.5-9.5/honor-the-son","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.5-9.5/honor-the-son","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ is blessed forever; does not say whether to worship or pray to him."}
+{"record_id":"romans/9.5-9.5/incarnation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.5-9.5/incarnation","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ from Israel according to the flesh, and God over all."}
+{"record_id":"romans/9.6-9.9/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/9.6-9.9/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Who counts as God's children: by promise, not flesh; adoption itself is not named."}
+{"record_id":"romans/9.6-9.24/election-and-predestination","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/9.6-9.24/election-and-predestination","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The whole argument on God's purpose according to election; vessels of wrath can crush.","safe":"no","unsafe_for":"spiritual-despair, suicide-and-self-harm"}
+{"record_id":"romans/9.6-9.9/gods-faithfulness","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/9.6-9.9/gods-faithfulness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God's word has not failed: the promise stands through Isaac."}
+{"record_id":"romans/9.6-9.9/gods-faithfulness","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"speakers: the words quoted are Paul's only; drop god"}
+{"record_id":"romans/9.6-9.9/gods-plan-for-israel","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/9.6-9.9/gods-plan-for-israel","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Not all Israel are Israel; opens Paul's answer about God's promise to them."}
+{"record_id":"romans/9.6-9.9/gods-plan-for-israel","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"source: mhc speaks of \"the rejection of the Jews\", against 11:1-2 and this theme's own claim; rest on Torrey alone"}
+{"record_id":"romans/9.6-9.9/power-of-gods-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.6-9.9/power-of-gods-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God's word has not come to nothing; the rest shows its promise effective."}
+{"record_id":"romans/9.10-9.13/gods-surprising-choice","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.10-9.13/gods-surprising-choice","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Younger chosen before doing anything; weakness or unlikely usefulness is not the point."}
+{"record_id":"romans/9.10-9.18/providence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.10-9.18/providence","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God's purpose stands, Pharaoh raised up; election and mercy are the subject."}
+{"record_id":"romans/9.14-9.16/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/9.14-9.16/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Not of willing or running but of God who has mercy.","safe":"yes"}
+{"record_id":"romans/9.14-9.18/hardness-of-heart","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.14-9.18/hardness-of-heart","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Pharaoh and \"he hardens whom he desires\", beside God's freedom in mercy.","safe":"no","unsafe_for":"spiritual-despair"}
+{"record_id":"romans/9.14-9.16/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/9.14-9.16/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"God's own word on mercy, and Paul's conclusion that all rests on it.","safe":"yes"}
+{"record_id":"romans/9.14-9.16/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"central","row_check":"unsafe","reason":"safe: should be no, spiritual-despair: whoever fears God has passed them over types \"gods mercy\" and is shown \"I will have mercy on whom I have mercy\", with \"To whom he will\"; must-not-answer covers two wordings only","safe":"no"}
+{"record_id":"romans/9.17-9.17/gods-holy-name","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.17-9.17/gods-holy-name","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Pharaoh raised so God's name be proclaimed in all the earth; proves sovereignty here."}
+{"record_id":"romans/9.19-9.24/divine-judgment","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.19-9.24/divine-judgment","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Wrath and vessels for destruction appear, answering an objection about God's right."}
+{"record_id":"romans/9.19-9.21/grumbling-and-complaining","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.19-9.21/grumbling-and-complaining","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Rebukes answering back to God; an objector's argument, not wilderness murmuring."}
+{"record_id":"romans/9.22-9.24/glory-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.22-9.24/glory-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Riches of his glory shown on vessels of mercy; one aim beside wrath and patience."}
+{"record_id":"romans/9.22-9.24/purpose-and-calling","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.22-9.24/purpose-and-calling","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Us, whom he also called\"; mostly who is chosen, which the card gives elsewhere."}
+{"record_id":"romans/9.22-9.24/slow-to-anger","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.22-9.24/slow-to-anger","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God \"endured with much patience\", one clause within wrath and mercy."}
+{"record_id":"romans/9.24-9.26/adoption-as-gods-children","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/9.24-9.26/adoption-as-gods-children","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Those not his people called children of the living God; adoption not named."}
+{"record_id":"romans/9.24-9.26/gentile-inclusion","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/9.24-9.26/gentile-inclusion","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Called from the Gentiles also; Hosea's not-my-people become God's people."}
+{"record_id":"romans/9.24-9.26/gods-love","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.24-9.26/gods-love","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The unloved called beloved; the point is Gentiles becoming God's people."}
+{"record_id":"romans/9.24-9.26/identity-in-christ","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.24-9.26/identity-in-christ","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"New name given by God, but to a people; self-worth not in view."}
+{"record_id":"romans/9.27-9.29/remnant","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/9.27-9.29/remnant","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Isaiah's remnant saved, a seed left by the Lord, or all were Sodom."}
+{"record_id":"romans/9.30-9.33/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.30-9.33/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Righteousness by faith against law-works; not faith in general."}
+{"record_id":"romans/9.30-9.33/faith-and-works","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.30-9.33/faith-and-works","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Sought not by faith but as by works of the law: the contrast itself.","safe":"yes"}
+{"record_id":"romans/9.30-9.32/gentile-inclusion","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.30-9.32/gentile-inclusion","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gentiles who never pursued righteousness attained it by faith, without the law."}
+{"record_id":"romans/9.30-9.33/justification-by-faith","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
+{"record_id":"romans/9.30-9.33/justification-by-faith","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"Righteousness attained by faith, missed by works of the law.","safe":"yes"}
+{"record_id":"romans/9.30-9.33/salvation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.30-9.33/salvation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"About righteousness and stumbling; salvation is implied, not explained."}
+{"record_id":"romans/9.31-9.33/christ-the-cornerstone","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"romans/9.31-9.33/christ-the-cornerstone","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ the stone laid in Zion, stumbled over or trusted; \"cornerstone\" not said."}
+{"record_id":"romans/9.31-9.33/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"romans/9.31-9.33/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Isaiah's stone read of Christ, quoted to explain Israel's stumbling."}

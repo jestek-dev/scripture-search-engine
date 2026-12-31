@@ -17,6 +17,7 @@ import { isScripture, mostlyScripture, ownSentences, printedVerses, sentencesOf,
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const TEXTS = existsSync(join(REPO, 'pipeline', '.cache', 'reading-expositions', 'sources.json'));
 const DIR = mkdtempSync(join(tmpdir(), 'reading-desk-'));
+let settle: typeof import('../scripts/readingDesk.js').settle;
 let desk: (paths: readonly string[], write: boolean) => number;
 
 type Obj = Record<string, unknown>;
@@ -66,7 +67,7 @@ beforeAll(async () => {
   mkdirSync(join(DIR, 'sheets'), { recursive: true });
   writeFileSync(join(DIR, 'reader-batches.json'), JSON.stringify({ batches: [{ id: 'rb-test', check_batch: 'pilot', spans: [{ book: 'Psalms', from_chapter: 134, to_chapter: 134 }], reader: 'r1', model: 'test' }] }));
   process.env.READING_DIR = DIR;
-  desk = (await import('../scripts/readingDesk.js')).runDesk;
+  ({ runDesk: desk, settle } = await import('../scripts/readingDesk.js'));
 }, 60_000);
 
 afterAll(() => rmSync(DIR, { recursive: true, force: true }));
@@ -150,6 +151,37 @@ describe('an expositor\u2019s sentences', () => {
     expect(mostlyScripture('Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it.', verses)).toBe(false); // why likeness alone is not enough
     expect(printedVerses(c, verses[1]!)).not.toBeNull();
     expect(ownSentences(c, verses)).toEqual(['Motives to Patience.', 'We are to wait as those who have a harvest coming, v. 8 .', '1.', 'It is sure.']);
+  });
+});
+
+describe('two readings become one record', () => {
+  const after = (grade: string, second: Obj[], more: Obj = {}): { r: Obj; aside: Obj[]; errors: unknown[] } => {
+    const r: Obj = { id: 'x', grade, status: 'proposed', disputed_question: 'election', side: 'not-cited-for-a-side', ...more };
+    const aside: Obj[] = [];
+    const errors = settle([r], [{ record_id: 'x', role: 'first-reader', grade }, ...second.map((s) => ({ record_id: 'x', role: 'second-reader', grade, ...s }))], aside);
+    return { r, aside, errors };
+  };
+  it('the lower grade stands, whichever reader gave it, and the lowest of a reader who answered twice', () => {
+    expect(after('central', [{ grade: 'direct' }]).r).toMatchObject({ grade: 'direct', status: 'proposed' });
+    expect(after('supporting', [{ grade: 'central' }]).r.grade).toBe('supporting');
+    expect(after('central', [{ grade: 'central' }, { grade: 'supporting' }]).r.grade).toBe('supporting');
+  });
+  it('a doubt or a "not about" drops the record; a dropped one is never held or proposed again', () => {
+    expect(after('direct', [{ grade: 'doubt' }]).r).toMatchObject({ grade: 'direct', status: 'rejected' });
+    const { r } = after('supporting', [{ grade: 'not-about' }]);
+    expect(r).toMatchObject({ grade: 'not-about', status: 'rejected' });
+    expect(r.side).toBeUndefined();
+    expect(after('not-about', [{ grade: 'supporting' }]).r).toMatchObject({ grade: 'not-about', status: 'proposed' });
+  });
+  it('a "not safe" from the second reader sets it aside, and a "safe" never undoes the first reader\u2019s "no"', () => {
+    const { r, aside } = after('direct', [{ safe: 'no', unsafe_for: 'abuse' }], { safe_in_distress: 'yes' });
+    expect(r).toMatchObject({ status: 'rejected', safe_in_distress: 'no' });
+    expect(aside).toMatchObject([{ record: 'x', family: 'abuse', by: 'second-reader' }]);
+    expect(after('direct', [{ safe: 'yes' }], { safe_in_distress: 'no', status: 'rejected' }).r).toMatchObject({ status: 'rejected', safe_in_distress: 'no' });
+  });
+  it('refuses a review of an older sheet, or of a record that is not there', () => {
+    expect(settle([{ id: 'x', grade: 'direct', status: 'proposed' }], [{ record_id: 'x', role: 'first-reader', grade: 'central' }])).toHaveLength(1);
+    expect(settle([], [{ record_id: 'gone', role: 'second-reader', grade: 'direct' }])).toHaveLength(1);
   });
 });
 

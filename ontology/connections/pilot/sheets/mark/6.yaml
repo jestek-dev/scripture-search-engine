@@ -212,7 +212,7 @@ records:
     grade: direct
     quotes: ["for they have nothing to eat", "They all ate and were filled"]
     why: When a hungry crowd has nothing and the disciples see no way to feed it, Jesus gives everyone enough from what little there is.
-    speakers: [narrator]
+    speakers: ["narrator", "faithful-person"]
     treated: affirmed
     mode: narrative
     polarity: supports
