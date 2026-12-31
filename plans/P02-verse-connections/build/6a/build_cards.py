@@ -10,6 +10,9 @@ reviewed). Writes ontology/reading-list/cards.jsonl, one card a line, and prints
 A card is refused when a sentence cites no line, cites a line that is blank or is not a comment, label or wording,
 or shares too few words with the lines it cites. Nothing here is read by the engine build."""
 import glob, hashlib, json, os, re, sys
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import open
 repo = sys.argv[1]; partial = '--partial' in sys.argv; check = '--check' in sys.argv
 RL = repo + '/ontology/reading-list/'
 problems = []

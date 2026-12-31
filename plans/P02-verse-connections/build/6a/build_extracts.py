@@ -17,7 +17,9 @@ It reads ontology/reading-list/tag-aliases.json (written by hand, reviewed) for 
 Nothing here is read by the engine build (it reads ontology/concepts and ontology/aliases only).
 """
 import sys, os, re, json, glob, sqlite3, collections, ast
-import yaml
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import load_yaml, open
 
 R = sys.argv[1]
 HANDWRITTEN = os.path.join(R, 'ontology', 'reading-list')        # tag-aliases.json, held-marks.json live here
@@ -42,7 +44,7 @@ def clip(s, n=220):
 # ---------------------------------------------------------------- part 1: themes
 themes = []
 for f in sorted(glob.glob(R + '/ontology/concepts/*.yaml')):
-    d = yaml.safe_load(open(f)); fn = os.path.basename(f)[:-5]
+    d = load_yaml(f); fn = os.path.basename(f)[:-5]
     themes.append({'id': d['id'], 'file': fn, 'label': d.get('label', ''), 'status': 'shipped', 'anchors': d.get('anchors') or []})
 ids = collections.Counter(t['id'] for t in themes)
 for i, n in ids.items():

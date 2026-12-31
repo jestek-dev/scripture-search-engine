@@ -4,18 +4,22 @@
     python3 check_speakers.py <repo> [--links]
 
   K1  every range parses, lies in one book, and every verse of it is in the text
-  K2  the speaker is one of the fixed speakers or a name in lower case with hyphens
+  K2  the speaker is one of the fixed speakers or a name in lower case with hyphens, and no other name for the
+      adversary or an unclean spirit ("serpent", "a-demon"): K3 goes by the name, so a second name would step round it
   K3  scripture_treats_words_as is affirmed, corrected, doubtful or not-judged; the adversary, an unclean spirit
       and an opponent are corrected or doubtful, never affirmed and never not-judged (that class is at most
       direct with no exception needed); god and christ are never anything but affirmed
   K4  `by` is given: for affirmed and corrected it names at least one verse, and every verse it names is in the
-      text; for doubtful and not-judged it is a sentence saying why the text passes no verdict
+      text; for doubtful and not-judged it is a sentence saying why the text passes no verdict. A corrected row is
+      not corrected only by its own verses, unless pins.py says that verse carries the correction itself
   K5  the quote stands in the range's own text (World English Bible)
   K6  no two rows overlap (a verse has one row)
-  K7  where a corrected row is answered in its own chapter (its `by` names a verse of that chapter), the answer
-      is itself a row marked affirmed, or the row says why not (`no_answer_row`). Without the answer row a sound
-      record that quotes only the answer has no honest route
+  K7  where a corrected row is answered in its own chapter (ANY verse its `by` names there), the answer is itself
+      in a row marked affirmed, or the row says why not (`no_answer_row`). Without the answer row a sound record
+      that quotes only the answer has no honest route
   K8  a row carries only the fields range, speaker, scripture_treats_words_as, by, quote, note, no_answer_row
+  K9  every verse of pins.NOT_AFFIRMED stands in a row with the treatment written there, whatever the speaker is
+      called; and every row that is not affirmed is written there (so a new one is pinned when it is added)
 
 Reports (for a person to read):
   the rows by class and by book;
@@ -23,7 +27,10 @@ Reports (for a person to read):
   affirmed (these go to Jesse as questions, not changes).
 """
 import collections, copy, json, os, re, sys
-import yaml
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import duplicate_key_problems, load_yaml, open, plant as common_plant
+import pins
 
 repo = sys.argv[1]
 L = os.path.join(repo, 'ontology', 'reading-list')
@@ -73,6 +80,7 @@ def check(doc):
         parsed.append(vs)
         sp, tr = r.get('speaker'), r.get('scripture_treats_words_as')
         if not isinstance(sp, str) or not (sp in FIXED or re.fullmatch(r'[a-z]+(-[a-z]+)*', sp)): P.append(f'K2 {tag}: the speaker {sp!r} is not a fixed speaker or a lower-case name')
+        elif sp != 'unclean-spirit' and re.search(pins.HIDDEN_ADVERSARY, sp): P.append(f'K2 {tag}: {sp!r} is another name for the adversary or an unclean spirit; use `adversary` or `unclean-spirit`')
         if sp == 'narrator': P.append(f'K2 {tag}: the narrator needs no row')
         if tr not in TREATS: P.append(f'K3 {tag}: does not say how the text treats these words ({", ".join(TREATS)})')
         if sp in ('adversary', 'unclean-spirit', 'opponent') and tr in ('affirmed', 'not-judged'): P.append(f'K3 {tag}: the words of {sp} are never {tr}')
@@ -84,6 +92,8 @@ def check(doc):
             if not refs: P.append(f'K4 {tag}: `by` names no verse')
             for m, got in zip(INLINE.finditer(by), refs):
                 if isinstance(got, str): P.append(f'K4 {tag}: `by` names {m.group(0)}: {got}')
+            if tr == 'corrected' and refs and all(not isinstance(g, str) and set(g) <= set(vs) for g in refs) and r.get('range') not in pins.CORRECTED_BY_ITS_OWN_VERSE:
+                P.append(f'K4 {tag}: `by` names only the row\'s own verses, and pins.py does not say they carry the correction')
         elif len(by.split()) < 6: P.append(f'K4 {tag}: a row that is doubtful or not judged says why in a sentence')
         q = r.get('quote')
         if not isinstance(q, str) or len(q.split()) < 2: P.append(f'K5 {tag}: no quote')
@@ -94,19 +104,29 @@ def check(doc):
     for n, r in enumerate(rows):
         vs = parsed[n]
         if not vs or r.get('scripture_treats_words_as') != 'corrected' or not isinstance(r.get('by'), str): continue
-        m = INLINE.search(r['by'])
-        got = parse(m.group(0)) if m else None
-        if not got or isinstance(got, str): continue
-        first = got[0]
-        same_chapter = first[0] == vs[0][0] and first[1] in {v[1] for v in vs}
-        if not same_chapter or first in vs: continue
-        answered = first in owner and rows[owner[first]].get('scripture_treats_words_as') == 'affirmed'
-        if not answered and not (isinstance(r.get('no_answer_row'), str) and len(r['no_answer_row'].split()) >= 4):
-            P.append(f'K7 row {n + 1} ({r["range"]}): the answer at {first[0]} {first[1]}:{first[2]} is not a row marked affirmed, and the row does not say why')
+        if isinstance(r.get('no_answer_row'), str) and len(r['no_answer_row'].split()) >= 4: continue
+        for m in INLINE.finditer(r['by']):
+            got = parse(m.group(0))
+            if isinstance(got, str): continue
+            first = got[0]
+            same_chapter = first[0] == vs[0][0] and first[1] in {v[1] for v in vs}
+            if not same_chapter or first in vs: continue
+            if not (first in owner and rows[owner[first]].get('scripture_treats_words_as') == 'affirmed'):
+                P.append(f'K7 row {n + 1} ({r["range"]}): the answer at {first[0]} {first[1]}:{first[2]} is not a row marked affirmed, and the row does not say why')
+    pinned = {}
+    for treat, refs in pins.NOT_AFFIRMED.items():
+        for ref in refs:
+            for v in parse(ref):
+                pinned[v] = treat
+                have = rows[owner[v]].get('scripture_treats_words_as') if v in owner else None
+                if have != treat: P.append(f'K9 {v[0]} {v[1]}:{v[2]} must be in a row marked {treat} (pins.py, {ref}); it is ' + (f'marked {have}' if have else 'in no row'))
+    for n, r in enumerate(rows):
+        if parsed[n] and r.get('scripture_treats_words_as') in TREATS[1:] and any(v not in pinned for v in parsed[n]):
+            P.append(f'K9 row {n + 1} ({r["range"]}): is {r["scripture_treats_words_as"]} and is not written in pins.py')
     return P, parsed
 
 if __name__ == '__main__':
-    doc = yaml.safe_load(open(os.path.join(L, 'speakers.yaml')))
+    doc = load_yaml(os.path.join(L, 'speakers.yaml'))
     problems, parsed = check(doc)
 
     def row(d, rng): return next(r for r in d['speakers'] if r['range'] == rng)
@@ -129,13 +149,23 @@ if __name__ == '__main__':
         'an answer in the chapter that is not a row': (lambda d: d['speakers'].remove(row(d, 'Matthew 4:7')), 'K7 row'),
         'an answer row that is not affirmed': (lambda d: row(d, 'Isaiah 49:15-16').update(speaker='zion', scripture_treats_words_as='not-judged', by='the text passes no verdict on these words at all'), 'K7 row'),
         'a field the checker does not know': (lambda d: row(d, 'Job 8:1-22').__setitem__('grade', 'supporting'), 'K8 row'),
+        'the serpent affirmed under his own name': (lambda d: row(d, 'Genesis 3:1').update(speaker='serpent', scripture_treats_words_as='affirmed'), "K2 row 1 (Genesis 3:1): 'serpent' is another name"),
+        'an unclean spirit affirmed under a name nobody listed': (lambda d: row(d, 'Matthew 8:29').update(speaker='the-two-men', scripture_treats_words_as='affirmed', by='Matthew 8:32'), 'K9 Matthew 8:29 must be in a row marked doubtful'),
+        'a false prophet affirmed': (lambda d: row(d, 'Jeremiah 28:2-4').__setitem__('scripture_treats_words_as', 'affirmed'), 'K9 Jeremiah 28:2 must be in a row marked corrected'),
+        'the row of the serpent left out': (lambda d: d['speakers'].remove(row(d, 'Genesis 3:1')), 'K9 Genesis 3:1 must be in a row marked corrected (pins.py, Genesis 3:1); it is in no row'),
+        'a friend of Job narrowed by one verse': (lambda d: row(d, 'Job 4:1-21').__setitem__('range', 'Job 4:2-21'), 'K9 Job 4:1 must be in a row'),
+        'a new row that is not affirmed and is not pinned': (lambda d: d['speakers'].append({'range': 'Ruth 1:20', 'speaker': 'naomi', 'scripture_treats_words_as': 'doubtful', 'by': 'the text records her grief and passes no verdict', 'quote': 'Call me Mara'}), 'is doubtful and is not written in pins.py'),
+        'a row corrected by its own verse': (lambda d: row(d, 'Job 8:1-22').__setitem__('by', 'Job 8:3'), "`by` names only the row's own verses"),
+        'an answer hidden behind another chapter\'s verse': (lambda d: (row(d, 'Genesis 4:9').__setitem__('by', 'Genesis 9:5; Genesis 4:10'), d['speakers'].remove(row(d, 'Genesis 4:10-12'))), 'K7 row'),
         'the narrator as a row': (lambda d: row(d, 'Job 8:1-22').__setitem__('speaker', 'narrator'), 'the narrator needs no row'),
     }
     refused = 0
     for what, (plant, want) in FAULTS.items():
-        d = copy.deepcopy(doc); plant(d)
+        d = copy.deepcopy(doc)
+        if not common_plant(problems, what, plant, d): continue
         if any(want in g for g in check(d)[0]): refused += 1
         else: problems.append(f'self-test: the planted fault "{what}" was not refused')
+    problems += duplicate_key_problems(load_yaml, os.path.join(L, 'speakers.yaml'))
 
     rows = doc['speakers']
     by_class = collections.Counter(r['scripture_treats_words_as'] for r in rows)

@@ -8,7 +8,10 @@ what each source said in its own words; the tags that name no listed theme; them
 on the list; and Torrey's references as heading plus verse. A reader rules on every theme line, every tag with no
 theme and every Torrey line of a chapter. The engine build reads none of this.
 """
-import sys, os, re, json, sqlite3, yaml
+import sys, os, re, json, sqlite3
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import load_yaml, open
 R = sys.argv[1]; L = os.path.join(R, 'ontology', 'reading-list'); D = sys.argv[2] if len(sys.argv) > 2 else L
 X = os.path.join(D, 'extracts'); OUT = os.path.join(D, 'shortlists')     # hand-written files are always read from the repository
 os.makedirs(OUT, exist_ok=True)
@@ -21,7 +24,7 @@ HELD_THEMES = dict(HELD['themes'])
 # Marks by passage: the ranges of disputed-passages.yaml, printed on the shortlist of every chapter they touch.
 _REF = re.compile(r'^(.+?) (\d+):(\d+)(?:-(?:(\d+):)?(\d+))?$')
 LISTED = {}
-for _s in yaml.safe_load(open(os.path.join(L, 'disputed-passages.yaml')))['subjects']:
+for _s in load_yaml(os.path.join(L, 'disputed-passages.yaml'))['subjects']:
     for _g in _s['ranges']:
         _m = _REF.match(_g['ref'])
         _c1 = int(_m.group(2)); _c2 = int(_m.group(4) or _c1)

@@ -5,7 +5,8 @@
   python3 check_disputed.py <repo> --links    also lists every hand link of a mapped theme that no range covers
 
 What is checked (each line of `Problems` names one of these):
-  D1  the subjects are exactly those of disputed-by-theme.json, with the same names and hold marks
+  D1  the subjects are exactly the plan's 20 disputed subjects and Jesse's five holds, written in pins.py, each with
+      that hold mark; disputed-by-theme.json agrees with the same list
   D2  a disputed subject has a question and two or more readings, each stated; a held subject names none
   D3  every range parses, lies in one book, and every verse of it is in the text
       (a verse this text leaves out may lie INSIDE a range, never at its ends)
@@ -21,13 +22,19 @@ What is checked (each line of `Problems` names one of these):
       this file spells as Jesse's documents do, so baptised/baptized and the like are read as one word)
   D11 `side_held_with` stands only on a disputed subject and names a subject of this file that is on hold
       (a record that takes a side on the first is held while the second is on hold)
+  D12 every verse of every held range written in pins.py is still inside a range of that held subject, and every held
+      range is written there: a hold is lifted only by Jesse, never by an edit to one file
 
 Reports (for a person to read; they find nothing by themselves):
   the count of ranges for each reading, and how many of them a theme hand-links today (Item 5's balance counts
   hand links, so a reading with none is named: Decision 14 reports one-sided hand links to Jesse);
   with --links, the hand links of the themes mapped to a subject that no range of the subject covers.
 """
-import sys, os, re, json, copy, collections, yaml
+import sys, os, re, json, copy, collections
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import duplicate_key_problems, load_yaml, open, plant as common_plant
+import pins
 
 REPO = sys.argv[1]
 L = os.path.join(REPO, 'ontology', 'reading-list')
@@ -111,6 +118,10 @@ def check(doc, by_theme):
     if not isinstance(subs, list): return ['D1 the file has no list of subjects']
     want = by_theme['subjects']
     ids = [s.get('id') for s in subs]
+    theirs = {i: bool(w.get('held')) for i, w in want.items()}
+    if theirs != {**{i: False for i in pins.DISPUTED}, **{i: True for i in pins.HELD}}:
+        P.append('D1 disputed-by-theme.json does not hold exactly the subjects and hold marks of pins.py')
+    want = {**{i: {'held': False} for i in pins.DISPUTED}, **{i: {'held': True} for i in pins.HELD}}
     for i in want:
         if i not in ids: P.append(f'D1 subject {i} is missing')
     for i in ids:
@@ -181,13 +192,22 @@ def check(doc, by_theme):
             for q, qref in ps:
                 if overlap(p, q): P.append(f'D8 {i}: {g.get("ref")} is in not_listed and overlaps the listed {qref}')
         parsed[i] = ps
+    for i, refs in pins.HELD_RANGES.items():
+        have = [q for q, _ in parsed.get(i, [])]
+        for r in refs:
+            b, a, z = parse(r)
+            lost = [f'{c}:{v}' for (bb, c, v) in TEXT if bb == b and a <= (c, v) <= z and not any(q[0] == b and q[1] <= (c, v) <= q[2] for q in have)]
+            if lost: P.append(f'D12 {i}: {b} {lost[0]}' + (f' and {len(lost) - 1} more verses' if len(lost) > 1 else '') + f' left the hold (pins.py, {r}); only Jesse lifts a hold')
+        for q, qref in parsed.get(i, []):
+            if not all(any((lambda s: s[0] == q[0] and s[1] <= (c, v) <= s[2])(parse(r)) for r in refs) for (bb, c, v) in TEXT if bb == q[0] and q[1] <= (c, v) <= q[2]):
+                P.append(f'D12 {i}: {qref} is on hold and is not written in pins.py')
     for i, pr in PLAN:
         if i in parsed and not any(inside(parse(pr), q) for q, _ in parsed[i]):
             P.append(f'D7 {i}: the plan names {pr}, and no range of the subject holds it')
     return P
 
 def load():
-    return yaml.safe_load(open(os.path.join(L, 'disputed-passages.yaml'))), json.load(open(os.path.join(L, 'disputed-by-theme.json')))
+    return load_yaml(os.path.join(L, 'disputed-passages.yaml')), json.load(open(os.path.join(L, 'disputed-by-theme.json')))
 
 doc, by_theme = load()
 problems = check(doc, by_theme)
@@ -223,16 +243,29 @@ FAULTS = {
     'side_held_with naming no subject': (lambda d: sub(d, 'election').__setitem__('side_held_with', 'held:freewill'), "D11 election: side_held_with names 'held:freewill'"),
     'side_held_with on a held subject': (lambda d: sub(d, 'held:abortion').__setitem__('side_held_with', 'held:free-will'), 'D11 held:abortion: side_held_with is for a disputed subject'),
     'a field the checker does not know': (lambda d: sub(d, 'alcohol').__setitem__('side_held_by', 'held:free-will'), "D1 alcohol: unknown field 'side_held_by'"),
+    'most of a hold deleted': (lambda d: sub(d, 'held:sexual-ethics').__setitem__('ranges', sub(d, 'held:sexual-ethics')['ranges'][:4]), 'D12 held:sexual-ethics:'),
+    'a held chapter narrowed to one verse': (lambda d: rng(d, 'held:end-times', 'Mark 13:1-37').__setitem__('ref', 'Mark 13:1'), 'D12 held:end-times: Mark 13:2 and 35 more verses left the hold'),
+    'a held range nobody pinned': (lambda d: sub(d, 'held:abortion')['ranges'].append({'ref': 'Ruth 1:1', 'side': 'hold-only', 'why': 'planted fault'}), 'D12 held:abortion: Ruth 1:1 is on hold and is not written in pins.py'),
     'a range with no reason': (lambda d: rng(d, 'alcohol', 'Proverbs 20:1').__setitem__('why', ''), 'D9 alcohol: Proverbs 20:1'),
 }
 refused = 0
 for name, (plant, expect) in FAULTS.items():
     d = copy.deepcopy(doc)
-    plant(d)
+    if not common_plant(problems, name, plant, d): print('PROBLEM', problems[-1]); continue
     got = check(d, by_theme)
     new = [g for g in got if g not in problems]
     if any(g.startswith(expect) for g in new): refused += 1
     else: print(f'PROBLEM self-test: planted "{name}" was not refused for its own reason; got {new[:2]}'); problems.append(name)
+
+# a hold lifted in BOTH hand files together, as the preparation critic did it (PC-2)
+d, t = copy.deepcopy(doc), copy.deepcopy(by_theme)
+sub(d, 'held:sexual-ethics').update(on_hold=False, question='May it?', readings={'one-reading': 'a first invented reading here', 'two-reading': 'a second invented reading here'})
+for g in sub(d, 'held:sexual-ethics')['ranges']: g['side'] = 'both'
+t['subjects']['held:sexual-ethics']['held'] = False
+got = check(d, t)
+if any(g.startswith('D1 held:sexual-ethics: on_hold must be true') for g in got) and any(g.startswith('D1 disputed-by-theme.json') for g in got): refused += 1
+else: print('PROBLEM self-test: a hold lifted in both hand files was not refused'); problems.append('both files')
+for p in duplicate_key_problems(load_yaml, os.path.join(L, 'disputed-passages.yaml')): print('PROBLEM', p); problems.append(p)
 
 # ---- reports
 hand = collections.defaultdict(list)
@@ -271,5 +304,5 @@ if '--links' in sys.argv:
     print('  (* = weighed in not_listed)')
 
 print(f'\n{len(doc["subjects"])} subjects ({sum(1 for s in doc["subjects"] if not s["on_hold"])} disputed, {sum(1 for s in doc["subjects"] if s["on_hold"])} held); '
-      f'{n_ranges} ranges; faults refused {refused} of {len(FAULTS)}; Problems: {len(problems)}')
+      f'{n_ranges} ranges; faults refused {refused} of {len(FAULTS) + 1}; Problems: {len(problems)}')
 sys.exit(1 if problems else 0)

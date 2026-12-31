@@ -22,6 +22,9 @@ A topic nothing claims is a problem: the build fails rather than guess.
 import copy, json, os, re, sys
 
 import yaml
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import duplicate_key_problems, load_yaml, open, plant as common_plant
 
 REL_OUT = 'ontology/reading-list/questions.yaml'
 REL_HAND = 'ontology/reading-list/questions-by-hand.yaml'
@@ -29,7 +32,7 @@ REL_REACH = 'plans/P02-verse-connections/evidence/rev2/results/theme-reach.json'
 REL_DISPUTED = 'ontology/reading-list/disputed-passages.yaml'
 REL_GUARDS = 'ontology/reading-list/guards.yaml'
 EXPECT_TOPICS = 5231          # DESIGN.md Item 6a, Done-when 7
-ID_RE = re.compile(r'^[a-z][a-z0-9-]*\.[a-z0-9][a-z0-9-]*$')
+ID_RE = re.compile(r'^[a-z][a-z-]*\.[a-z][a-z-]*$')   # the loader's own rule (load.ts, readQuestions)
 
 
 def words_of(t):
@@ -62,26 +65,15 @@ def holds(ws, comp):
     return False
 
 
-class UniqueKeys(yaml.SafeLoader):
-    """YAML keeps the last of two equal keys and says nothing; in a hand file that silently drops rulings."""
-    def construct_mapping(self, node, deep=False):
-        seen = set()
-        for k, _ in node.value:
-            key = self.construct_object(k, deep=True)
-            if key in seen:
-                raise SystemExit(f'Q14 the hand file names the key "{key}" twice in one mapping (line {k.start_mark.line + 1})')
-            seen.add(key)
-        return super().construct_mapping(node, deep)
-
-
 def load(repo):
     reach = json.load(open(os.path.join(repo, REL_REACH), encoding='utf-8'))
     topics = sorted({r['q'] for r in reach if r['set'] == 'openbible' and not r['themes']})
-    hand = yaml.load(open(os.path.join(repo, REL_HAND), encoding='utf-8'), Loader=UniqueKeys)
-    disputed = yaml.safe_load(open(os.path.join(repo, REL_DISPUTED), encoding='utf-8'))
+    hand = load_yaml(os.path.join(repo, REL_HAND))
+    disputed = load_yaml(os.path.join(repo, REL_DISPUTED))
     subjects = {s['id'] for s in disputed['subjects']}
-    guards = yaml.safe_load(open(os.path.join(repo, REL_GUARDS), encoding='utf-8'))
-    return {'topics': topics, 'hand': hand, 'subjects': subjects,
+    on_hold = {s['id'] for s in disputed['subjects'] if s['on_hold'] is True}
+    guards = load_yaml(os.path.join(repo, REL_GUARDS))
+    return {'topics': topics, 'hand': hand, 'subjects': subjects, 'on_hold': on_hold,
             'guard_families': {f['id'] for f in guards['families']}}
 
 
@@ -121,7 +113,7 @@ def build(S):
     for f in fams:
         fid = f.get('id')
         for key in ('held', 'waits_on'):
-            if f.get(key) and (f[key] not in S['subjects'] or not str(f[key]).startswith('held:')):
+            if f.get(key) and f[key] not in S['on_hold']:
                 problems.append(f'Q3 family {fid}: {key} names no held subject of disputed-passages.yaml: {f[key]}')
         if f.get('held') and f.get('waits_on'):
             problems.append(f'Q3 family {fid}: a family is held or waits, not both')
@@ -154,9 +146,9 @@ def build(S):
                     problems.append(f'Q13 {qid}: guards names no family of guards.yaml: {g}')
             if q.get('crisis') not in (None, True):
                 problems.append(f'Q13 {qid}: crisis is true or absent')
-            if q.get('held') and not str(q['held']).startswith('held:'):
+            if q.get('held') and q['held'] not in S['on_hold']:
                 problems.append(f'Q3 {qid}: held must name a held subject')
-            if any(str(v).startswith('held:') for v in dis):
+            if any(v in S['on_hold'] for v in dis):
                 problems.append(f'Q3 {qid}: a held subject goes under `held`, not `disputed`')
             for t in q.get('topics') or []:
                 claim(t, qid)
@@ -240,7 +232,10 @@ def build(S):
     if not first.get('who'):
         problems.append('Q10 the first reader is not recorded')
     confirmed = bool(second.get('who')) and second.get('confirmed') is True
-    if confirmed and int(second.get('rows_confirmed', -1)) != len(topics):
+    for role, r in (('first', first), ('second', second if confirmed else None)):
+        if r is not None and len(str(r.get('who') or '').split()) < 3:
+            problems.append(f'Q10 the {role} reader is not named so that a person could tell who it was')
+    if confirmed and (type(second.get('rows_confirmed')) is not int or second['rows_confirmed'] != len(topics)):
         problems.append(f'Q10 the second reader confirmed {second.get("rows_confirmed")} rows, not {len(topics)}')
 
     # the hand file lists families in the order they claim topics (narrow before broad);
@@ -323,9 +318,11 @@ def faults(S):
     """Each planted fault must raise a problem."""
     out = []
     def trial(name, mutate, code):
-        T = {'topics': list(S['topics']), 'hand': copy.deepcopy(S['hand']), 'subjects': set(S['subjects']),
+        T = {'topics': list(S['topics']), 'hand': copy.deepcopy(S['hand']), 'subjects': set(S['subjects']), 'on_hold': set(S['on_hold']),
              'guard_families': set(S['guard_families'])}
-        mutate(T)
+        failed = []
+        if not common_plant(failed, name, mutate, T):
+            out.append((failed[0], False)); return
         _, probs, _ = build(T)
         out.append((name, any(p.startswith(code) for p in probs)))
     q0 = lambda T: T['hand']['families'][0]['questions'][0]
@@ -381,7 +378,11 @@ def faults(S):
     trial('no first reader', lambda T: T['hand']['readers'].update(first={}), 'Q10')
     def short_confirm(T):
         T['hand']['readers']['second'] = {'who': 'x', 'confirmed': True, 'rows_confirmed': 12}
-    trial('a second reader who confirmed too few rows', short_confirm, 'Q10')
+    trial('a second reader who confirmed too few rows', short_confirm, 'Q10 the second reader confirmed')
+    trial('a count of rows written as words', lambda T: T['hand']['readers']['second'].update(rows_confirmed=str(EXPECT_TOPICS)), 'Q10 the second reader confirmed')
+    trial('a second reader with no name', lambda T: T['hand']['readers']['second'].update(who='x'), 'Q10 the second reader is not named')
+    trial('a question held under a subject that is no longer on hold', lambda T: T['on_hold'].discard('held:end-times'), 'Q3')
+    trial('a question id with a digit, which the loader refuses', lambda T: q0(T).update(id=q0(T)['id'] + '-2'), 'Q4')
     return out
 
 
@@ -422,6 +423,10 @@ def main():
         print(f'faults refused: {len(res) - len(bad)} of {len(res)}')
         for n in bad:
             problems.append('Q12 a planted fault was not refused: ' + n)
+        problems.extend('Q14 ' + p for p in duplicate_key_problems(load_yaml, os.path.join(repo, REL_HAND)))
+        # Done-when 7 was met on 2026-12-31; a check that finds it no longer met has failed, whatever else holds
+        if doc['build_notes']['done_when_7'] != 'met':
+            problems.append('Q16 Done-when 7 is ' + doc['build_notes']['done_when_7'])
         c = doc['counts']
         print(f"topics ruled {c['topics_ruled']} of {len(S['topics'])}; families {c['families']}; "
               f"questions {c['questions']}; Done-when 7 {doc['build_notes']['done_when_7']}")

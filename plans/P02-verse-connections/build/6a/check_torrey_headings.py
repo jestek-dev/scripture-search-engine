@@ -4,7 +4,8 @@
     python3 check_torrey_headings.py <repo> [--review]
 
   H1  the headings are exactly those of extracts/torrey-refs.jsonl (311), each given once
-  H2  every theme is a theme id of theme-ids.json, and is given once under a heading
+  H2  every theme is a theme id of theme-ids.json, and is given once under a heading (a theme not shipped yet, or one
+      that is itself on hold, may be listed: a record of it can be written and is not shown or is held)
   H3  no theme listed is closed to new passages (its card has accepts_connections: false): no record could use it
   H4  a heading that speaks to no theme says why; every `why` is a sentence, not a word
   H5  a heading carries only the fields heading, themes, why
@@ -16,13 +17,15 @@ Then it reports what a reviewer should weigh (none of it is a failure):
     right?), and each unlisted pair with four or more verses in common (was a theme missed?)
 """
 import collections, copy, json, os, sys
-import yaml
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import duplicate_key_problems, load_yaml, open, plant as common_plant
 
 repo = sys.argv[1]
 L = os.path.join(repo, 'ontology', 'reading-list')
 
 def load():
-    doc = yaml.safe_load(open(os.path.join(L, 'torrey-headings.yaml')))
+    doc = load_yaml(os.path.join(L, 'torrey-headings.yaml'))
     refs = collections.defaultdict(set); count = collections.Counter()
     for line in open(os.path.join(L, 'extracts', 'torrey-refs.jsonl')):
         r = json.loads(line); count[r['heading']] += 1
@@ -79,9 +82,12 @@ if __name__ == '__main__':
     }
     refused = 0
     for what, (plant, want) in FAULTS.items():
-        d = copy.deepcopy(doc); plant(d)
+        d = copy.deepcopy(doc)
+        if not common_plant(problems, what, plant, d): continue
         if any(want in g for g in check(d, count, ids, cards)): refused += 1
         else: problems.append(f'self-test: the planted fault "{what}" was not refused ({want})')
+
+    problems += duplicate_key_problems(load_yaml, os.path.join(L, 'torrey-headings.yaml'))
 
     rows = doc['headings']
     empty = [r['heading'] for r in rows if not r['themes']]

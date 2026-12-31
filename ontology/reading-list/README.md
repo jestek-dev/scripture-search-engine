@@ -4,12 +4,14 @@ Offline working files. **The engine build reads none of this**: it reads
 `ontology/concepts/` and `ontology/aliases/` only. Nothing here reaches a
 search result until a later, separate admission step that Jesse approves.
 The proof the plan asks for (Item 6a "Done when" 5) is
-`npm run check:reading-list-inert --workspace pipeline`: it builds the fixture
-database with this folder in place and again with it moved aside, and compares
-the bytes. Run 2026-12-31: identical (sha256 `02f1c56a…`). The script also
-takes away one alias file the build does read and sees the bytes change, so the
-comparison is shown able to fail; if it cannot run it says "not applicable"
-with the reason and exits 2, never a pass. It is a step of the `verify` job in
+`npm run check:reading-list-inert --workspace pipeline`: in a temporary copy of
+the tree it builds the fixture database with this folder and again without it,
+and compares the bytes (the working tree is only read). Run 2026-12-31:
+identical (sha256 `02f1c56a…`). The script also takes away one alias file the
+build does read, and requires that the build still succeeds and gives other
+bytes, so the comparison is shown able to fail; if it cannot run it says "not
+applicable" with the reason and exits 2, never a pass. It was also run against
+a build changed to need this folder and one changed to react to it: both failed. It is a step of the `verify` job in
 `.github/workflows/gauntlet.yml` (written on this branch; it has not run in CI
 yet, because nothing here is merged or in a pull request). Its limits: it
 compares the fixture build, which reads the same two folders by the same code
@@ -55,6 +57,24 @@ an edit the sources do not support fails (a held mark removed, a verdict
 flipped, rows deleted from extract and shortlist together). It was shown to
 fail on the falsifications a critic tried against it.
 
+**Every check in one run:** `python3 -I plans/P02-verse-connections/build/6a/check_all.py .` (about 100 seconds;
+needs `npm ci` and the pinned PyYAML of `requirements.txt` beside it). It runs the nine scripts and prints pass, FAIL
+or NOT RUN for each; a check that could not run exits 2 and is not a pass (`check_shortlists.py` does so when the
+wording matches were not rebuilt). First it compares 13 lists with their sha256 in `list-pins.json`. The rules catch
+a list that breaks one; the pin catches a list that breaks none and was still changed without anyone meaning to.
+After a reviewed change run it with `--pin` and commit both. It is a step of the `verify` job (Linux), written on
+this branch and not yet run in CI.
+
+**What two files must both say.** `build/6a/pins.py` holds, as code, the rulings no single edit to a list may undo:
+the 20 disputed subjects, Jesse's five holds and all 58 held ranges; every verse whose words are not affirmed (107
+corrected, 33 doubtful, 7 not-judged ranges); the eight bars that may appear and not lead; the names that touch a
+held range and are not held. It was written once from the lists the critics had passed. The checks compare both ways,
+so a new hold or a new corrected speaker is written in both places. It is a guard against mistakes: someone who edits
+the list, `pins.py` and the pins together, and is reviewed by nobody, is not stopped by it.
+
+**Every YAML file is read with its keys unique** (`common.py`). PyYAML keeps the last of two equal keys and says
+nothing, which once would have let a second `ranges:` line drop most of a hold. Each script plants that fault.
+
 Known limits, stated so nobody takes more from this than is there:
 
 - A shortlist line is a **candidate**, not a connection. Of the theme lines,
@@ -98,8 +118,8 @@ Known limits, stated so nobody takes more from this than is there:
   cannot catch a verdict or a verse that the reader script itself gets wrong
   outside the "`id` | verse" layout. That is what the critic's readings were
   for.
-- None of the Python checks is run by CI yet. The byte-identical build check is a CI step (see the top of this
-  file); it has not yet run there.
+- The two CI steps (the byte-identical build, and `check_all.py`) have not yet run in CI: nothing here is merged or
+  in a pull request. The Python checks have been run on Linux only.
 
 ## The record validator (Item 6a, "Done when" 4, 6 and 8)
 
@@ -427,7 +447,7 @@ passages the readings appeal to. **It takes no side, decides nothing, and adds n
 The file's own header states what it is, the four rules that keep it short, and the allowed values of `side`.
 
 ```
-python3 plans/P02-verse-connections/build/6a/check_disputed.py .            # Problems: 0, faults refused 27 of 27
+python3 plans/P02-verse-connections/build/6a/check_disputed.py .            # Problems: 0, faults refused 31 of 31
 python3 plans/P02-verse-connections/build/6a/check_disputed.py . --links    # + the hand links no range covers
 python3 plans/P02-verse-connections/build/6a/build_themes.py . --check      # themes.yaml is current
 ```
@@ -437,14 +457,14 @@ subject has a question and two to four named readings, each stated as those who 
 has the reading or readings that appeal to it and a one-line reason. Each held subject names no reading, and every
 range of it is `hold-only`.
 
-**What the check enforces** (`check_disputed.py`, D1 to D11): the subjects are exactly the plan's; a disputed subject
+**What the check enforces** (`check_disputed.py`, D1 to D12): the subjects and their hold marks are exactly the plan's as `pins.py` has them; no verse of a held range has left its hold; a disputed subject
 has a question and two or more stated readings, and a held subject none; every range is in the text (a verse this
 text leaves out may lie inside a range, never at its ends); every side is allowed where it stands; every reading has a
 range and every held subject has one; no two ranges of a subject overlap; every passage the plan names is held by a
 range of its subject, and a reason that says "the plan names" is true; a `not_listed` passage is not also listed;
 every range has a reason; **every phrase a reason puts in quotation marks stands in the passage's own text**; no
 subject carries a field the check does not know; and `side_held_with` stands only on a disputed subject and names a
-subject on hold. The self-test plants 27 faults in a copy held in memory and requires each to be refused for its own reason.
+subject on hold. The self-test plants 31 faults in a copy held in memory and requires each to be refused for its own reason.
 `load.ts` reads the file again in TypeScript (`readDisputed`) and stops on the same faults; twelve tests plant them.
 
 **What it does once loaded.** `load.ts` gives the validator the subjects and ranges, and the cards from
@@ -551,7 +571,7 @@ so the caution stands in the file's header as well.
 **`names.yaml`** (generated by `plans/P02-verse-connections/build/6a/build_names.py` from two sources: the names
 Jesse approved with the theme list, `evidence/rev2/theme-list/names-proposed.yaml`, and the hand file
 `names-by-hand.yaml`, which holds what the theological critic's reading changed and added, each entry naming its
-finding, so what he approved and what the reading changed stay apart; `--check` rebuilds and compares, 17 planted
+finding, so what he approved and what the reading changed stay apart; `--check` rebuilds and compares, 22 planted
 faults). 275 names people know a passage by, with the passage each one locates and its parallels; 16 are names of a
 subject on hold (the Olivet discourse, the mark of the beast, the 144,000 and their like) and are marked `held`. The
 record checker accepts a name only if it is listed, takes a new one only as `{name, proposed: true}`, and refuses a
@@ -636,7 +656,7 @@ hand links today and each unlisted pair with four or more in common. Neither is 
 ## The guard list (Item 5 "Guards" and "Done when" 2; Item 6a "Done when" 1)
 
 **`guards.yaml`** is generated by `plans/P02-verse-connections/build/6a/build_guards.py` (`--check` rebuilds it
-from the sources, compares, and plants 21 faults that must each be refused; `--report` prints what a reviewer
+from the sources, compares, and plants 25 faults that must each be refused; `--report` prints what a reviewer
 should read). A guard is a passage and the searches it must not answer. It takes nothing out of Scripture's own
 subjects: the passage stays under its themes and is found by its own words. The engine build does not read the
 file; the readers, the second readers and the guard fixtures are checked against it.
@@ -731,8 +751,8 @@ A page that shows Matthew 15:22-28, Mark 7:24-30 or Acts 2:36-39 whole for a gua
 
 ## The speakers list (Item 5 "Done when" 4 and 5; Item 6a "Done when" 1)
 
-**`speakers.yaml`** (written by hand; checked by `plans/P02-verse-connections/build/6a/check_speakers.py`, K1 to K8,
-19 planted faults, and by the loader's `readSpeakers`, which stops on a wrong row). It names the places where who
+**`speakers.yaml`** (written by hand; checked by `plans/P02-verse-connections/build/6a/check_speakers.py`, K1 to K9,
+27 planted faults, and by the loader's `readSpeakers`, which stops on a wrong row). It names the places where who
 speaks changes what the words can be used for: 239 rows. Every row gives the range, the speaker, how the text
 treats the words, the verse that corrects or affirms them (or a sentence saying why the text passes no verdict), and
 a few of the speaker's words, which the check finds in the range so that a wrong reference cannot pass. The file's
@@ -752,7 +772,9 @@ The first draft had three treatments and capped every not-judged row like a corr
 this was stricter than the plan (Elihu at Job 33:23-24 could never be shown, though the plan allows "direct, with a
 listed source"), so `doubtful` was added for the rows that must stay capped, and `not-judged` now does what the
 plan says. The adversary, an unclean spirit and an opponent can only be `corrected` or `doubtful`: the check and
-the loader both refuse anything else. `doubtful` judges the use, not the person: a grieving mother's fear
+the loader both refuse anything else, and refuse another name for the first two ("serpent", "a-demon"), since the
+rule goes by the name. A name nobody foresaw is caught by the verse instead (K9): each verse that is not affirmed is
+written in `pins.py` with its treatment, whoever is named as the speaker. `doubtful` judges the use, not the person: a grieving mother's fear
 (1 Kings 17:18) stands there because no theme may rest on it, not because she is blamed.
 
 Jephthah's vow is `doubtful`, not `not-judged` (the critic's second reading): Torrey lists Judges 11:30-31 under
@@ -830,7 +852,7 @@ words must stand in the range; a row that is too wide is not).
 **`questions.yaml`** is generated by `plans/P02-verse-connections/build/6a/build_questions.py` from the hand file
 `questions-by-hand.yaml` and the measured list of real topics (`evidence/rev2/results/theme-reach.json`: the 5,231
 topics of the topical site that fire no theme on engine 0.14.0). Modes: no flag writes the file; `--check` rebuilds
-it, compares, and plants 29 faults that must each be refused; `--report --all` prints every question with the
+it, compares, and plants 33 faults that must each be refused; `--report --all` prints every question with the
 topics sorted under it, then the names and the "none" list, which is what a second reader reads; `--left` lists
 topics nothing claims. The engine build does not read the file. A question is not a theme and adds nothing to any
 search.

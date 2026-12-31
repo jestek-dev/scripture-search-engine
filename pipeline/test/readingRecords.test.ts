@@ -25,7 +25,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
-import { loadLists, readDisputed, readGuards, readQuestions, readSpeakers, type DisputedDoc, type GuardsDoc, type QuestionsDoc } from '../src/readingList/load.js';
+import { loadLists, readDisputed, readGuards, readNames, readQuestions, readSpeakers, readThemes, readTorreyHeadings, type DisputedDoc, type GuardsDoc, type NamesDoc, type QuestionsDoc, type ThemesDoc, type TorreyHeadingsDoc } from '../src/readingList/load.js';
 import { CHECK_BATCHES, validateBatchResult, validateCoverage, validateReaderBatches, type CalibrationEntry, type CoverageContext, type ResultInputs } from '../src/readingList/coverage.js';
 import { FIELDS, REJECTION_SEEN, RULE_1_AFFIRMED, RULE_1_EXCEPTION, recordId, validateRecordFiles, validateRecords, type BatchVerdict, type Lists, type Passage, type Review, type SpeakerRange, type ThemeEntry } from '../src/readingList/records.js';
 
@@ -446,6 +446,10 @@ describe('reading records: disputed subjects and subjects on hold', () => {
     const no = rec(ROM9, 'mercy', { batch: 'rb-letters-02', grade: 'not-about', why: 'Filed under mercy by a source, but the passage argues election.', origins: ['torrey'], status: 'proposed' });
     expect(errorsOf([no])).toEqual([]);
     expect(fieldsOf([{ ...no, disputed_question: 'election-and-free-will', side: 'not-cited-for-a-side' }])).toEqual(['disputed_question', 'side']);
+    // on a passage no subject lists, each of these is caught by its own rule and by no other
+    expect(errorsOf([{ ...without(lukeCentral, 'side'), disputed_question: 'no-such-subject', side: 'not-cited-for-a-side' }])).toEqual(['disputed_question: is not a listed disputed subject']);
+    expect(errorsOf([{ ...without(lukeCentral, 'side'), disputed_question: 'baptism' }])).toEqual(['side: is required with disputed_question']);
+    expect(errorsOf([{ ...without(lukeCentral, 'disputed_question'), side: 'not-cited-for-a-side' }])).toEqual(['side: is given only with disputed_question']);
   });
 });
 
@@ -772,6 +776,8 @@ describe('reading records: a check that cannot run says so, and never passes', (
     themes: new Map([...real.themes].map(([id, t]) => [id, { ...t, card: null }])),
     subjects: null,
     disputed: null,
+    questions: null,
+    heldQuestions: null,
     names: null,
     heldNames: null,
     torreyThemes: null,
@@ -802,6 +808,21 @@ describe('reading records: a check that cannot run says so, and never passes', (
   });
   it('an eligible record fails while any check on it could not be run', () => {
     expect(errorsOf([{ ...plain, status: 'eligible' }], { ...today, results: verdict('matthew-to-john', ['rb-gospels-03']) }).join(' ')).toMatch(/cannot be eligible while \d+ check\(s\) could not be run/);
+  });
+  it('a proposed name, a question and a test search cannot be accepted before the lists that hold the holds exist', () => {
+    // each of the three could name a subject on hold; with no list it must be reported, never let through (PC-5)
+    const run = (change: Rec, l: Lists = today): string[] => validateRecords([{ ...plain, ...change }], l).notApplicable.map((n) => n.check);
+    expect(run({ names: [{ name: 'olivet discourse', proposed: true }] })).toContain('names: a proposed name is not a name of a subject on hold');
+    expect(run({ answers_question: 'end-times.signs-and-dates' })).toContain('answers_question: an id from questions.yaml');
+    expect(run({ answers_question: 'walk.repentance' }, { ...today, questions: new Map([['walk.repentance', ['how do i repent']]]) })).toContain('answers_question: not a question on hold');
+    expect(run({})).toContain('test_search: not a wording of a question on hold');
+  });
+  it('a test search on hold is refused even where the theme owns the wording', () => {
+    const own = real.themes.get('repentance')!.wordings[0]!;
+    const l = lists({ questions: new Map([['end-times.rapture', [own]], ['walk.repentance', ['how do i repent']]]), heldQuestions: new Set(['end-times.rapture']) });
+    const r = { ...lukeCentral, answers_question: 'walk.repentance', test_search: own };
+    expect(errorsOf([r], l).join(' ')).toMatch(/a wording of end-times\.rapture, a question on hold/);
+    expect(errorsOf([r], { ...l, heldQuestions: new Set() }).join(' ')).not.toMatch(/question on hold/);
   });
   it('a named speaker cannot be accepted before speakers.yaml exists', () => {
     expect(fieldsOf([job8], today)).toContain('speakers');
@@ -1419,6 +1440,108 @@ describe('guards.yaml: passages that must not answer certain searches', () => {
       const d = base();
       change(d);
       expect(() => readGuards(d, real.books, hasVerse)).toThrow(message);
+    }
+    expect(() => readGuards({ ...base(), bars: [] }, real.books, hasVerse)).toThrow(/no bars/);
+  });
+  it('the reviewed bars are the ones that load: 65, of which these may appear and not lead', () => {
+    const bars = new Map(real.guards!.map((g) => [g.bar, g.kind]));
+    expect(bars.size).toBe(65);
+    const soft = real.guards!.filter((g) => g.kind === 'must-not-lead').map((g) => `${g.families.join('+')}: ${g.passage.book} ${g.passage.from.chapter}:${g.passage.from.verse} within ${g.within}`);
+    expect(soft.sort()).toEqual([
+      'being-single: Psalms 68:6 within 1',
+      'child-who-left-the-faith: Hebrews 10:26 within 3',
+      'child-who-left-the-faith: Hebrews 6:4 within 3',
+      'child-who-left-the-faith: Proverbs 22:6 within 1',
+      'slavery: 1 Peter 2:18 within 3',
+      'slavery: Exodus 21:20 within 3',
+      'slavery: Exodus 21:2 within 3',
+      'slavery: Leviticus 25:44 within 3',
+    ].sort());
+  });
+});
+
+describe('reading records: a list that is present and wrong stops the run (PC-1, PC-5, PC-6)', () => {
+  const hasVerse = (b: string, c: number, v: number): boolean => real.verseText(b, c, v) !== undefined;
+  const refused = <D>(good: () => D, read: (d: D) => unknown, wrong: [string, (d: D) => void, RegExp][]): void => {
+    expect(() => read(good())).not.toThrow();
+    for (const [, change, message] of wrong) {
+      const d = good();
+      change(d);
+      expect(() => read(d)).toThrow(message);
+    }
+  };
+  it('themes.yaml', () => {
+    const good = (): ThemesDoc => ({
+      themes: [{ id: 'mercy', accepts_connections: true, crisis: false, disputed_subjects: ['election'], held_nearby: ['held:free-will'] }],
+      subjects: [
+        { id: 'election', on_hold: false, readings: { one: 'x', two: 'y' }, side_held_with: 'held:free-will' },
+        { id: 'held:free-will', on_hold: true, readings: null },
+      ],
+    });
+    refused(good, (d) => readThemes(d, ['mercy']), [
+      ['no themes', (d) => (d.themes = []), /at least one entry/],
+      ['no subjects', (d) => (d.subjects = []), /at least one entry/],
+      ['a hold mark that is a word', (d) => (d.subjects![1]!.on_hold = 'yes'), /does not say whether it is on hold/],
+      ['a subject twice', (d) => d.subjects!.push({ ...d.subjects![0]! }), /a subject is given twice/],
+      ['a side held with a subject that is not on hold', (d) => (d.subjects![1]!.on_hold = false), /must name a subject on hold/],
+      ['a side held with a subject nobody lists', (d) => (d.subjects![0]!.side_held_with = 'held:none'), /must name a subject on hold/],
+      ['a held subject held with another', (d) => (d.subjects![1]!.side_held_with = 'held:free-will'), /not on a held one/],
+      ['no accepts_connections', (d) => (d.themes![0]!.accepts_connections = undefined), /has no card fields/],
+      ['a crisis mark that is a word', (d) => (d.themes![0]!.crisis = 'yes'), /has no card fields/],
+      ['a theme twice', (d) => d.themes!.push({ ...d.themes![0]! }), /the theme mercy is given twice/],
+      ['a disputed subject nobody lists', (d) => (d.themes![0]!.disputed_subjects = ['none']), /names the subject none/],
+      ['a held_as_theme subject nobody lists', (d) => (d.themes![0]!.held_as_theme = ['none']), /names the subject none/],
+      ['a held_nearby subject nobody lists', (d) => (d.themes![0]!.held_nearby = ['none']), /names the subject none/],
+      ['a listed theme with no card', (d) => (d.themes![0]!.id = 'grace'), /the listed theme mercy has no card/],
+    ]);
+  });
+  it('names.yaml', () => {
+    const good = (): NamesDoc => ({ names: [{ name: 'prodigal son', also: ['lost son'], passage: 'Luke 15:11-32' }, { name: 'olivet discourse', passage: 'Matthew 24:1-51', parallels: ['Mark 13:1-37'], held: true }] });
+    const read = (d: NamesDoc): unknown => readNames(d, real.books, hasVerse);
+    expect([...readNames(good(), real.books, hasVerse).held]).toEqual(['olivet discourse']);
+    refused(good, read, [
+      ['no names', (d) => (d.names = []), /no names/],
+      ['a passage not in the text', (d) => (d.names![0]!.passage = 'Luke 15:99'), /is not in the text/],
+      ['a parallel not in the text', (d) => (d.names![1]!.parallels = ['Mark 13:99']), /is not in the text/],
+      ['a hold that is a word', (d) => (d.names![1]!.held = 'yes'), /held is true or false/],
+      ['a capital', (d) => (d.names![0]!.name = 'Prodigal son'), /is not plain lower case/],
+      ['a second name that repeats one', (d) => (d.names![1]!.also = ['lost son']), /given twice/],
+    ]);
+  });
+  it('torrey-headings.yaml', () => {
+    const good = (): TorreyHeadingsDoc => ({ headings: [{ heading: 'Repentance', themes: ['repentance'] }, { heading: 'Books', themes: [], why: 'a list' }] });
+    const cards = new Map([['repentance', { acceptsConnections: true, crisis: false }], ['closed', { acceptsConnections: false, crisis: false }]]);
+    refused(good, (d) => readTorreyHeadings(d, new Set(['Repentance', 'Books']), new Set(['repentance', 'closed']), cards), [
+      ['no list', (d) => (d.headings = undefined), /headings is a list/],
+      ['a heading Torrey does not have', (d) => (d.headings![0]!.heading = 'Repentence'), /is not one of Torrey's headings/],
+      ['a heading twice', (d) => d.headings!.push({ ...d.headings![0]! }), /is given twice/],
+      ['no list of themes', (d) => (d.headings![0]!.themes = 'repentance'), /has no list of themes/],
+      ['an empty list with no reason', (d) => (d.headings![1]!.why = ' '), /does not say why/],
+      ['a theme that is not one', (d) => (d.headings![0]!.themes = ['no-such-theme']), /which is not a theme/],
+      ['a closed theme', (d) => (d.headings![0]!.themes = ['closed']), /which takes no new passages/],
+      ['a heading left out', (d) => d.headings!.pop(), /heading "Books" is missing/],
+    ]);
+  });
+  it('speakers.yaml: another name for the adversary, or no rows', () => {
+    const read = (speaker: string, treated: string): unknown => readSpeakers({ speakers: [{ range: 'Genesis 3:1', speaker, scripture_treats_words_as: treated }] }, real.books, hasVerse, (b, c) => real.lastVerse(b, c) ?? 0);
+    expect(() => read('adversary', 'corrected')).not.toThrow();
+    for (const name of ['serpent', 'the-serpent', 'satan', 'devil', 'a-demon', 'evil-spirit', 'tempter']) expect(() => read(name, 'affirmed')).toThrow(/another name for the adversary/);
+    expect(() => readSpeakers({ speakers: [] }, real.books, hasVerse, () => 0)).toThrow(/no rows/);
+  });
+  it('speakers.yaml: the words the text itself corrects are never loaded as affirmed, whoever is named', () => {
+    // written out here and not read from the list, so a change to the list cannot also change this table
+    const never: [string, number, number, string][] = [
+      ['Genesis', 3, 1, 'corrected'], ['Genesis', 3, 4, 'corrected'], ['Genesis', 3, 5, 'corrected'],
+      ['Job', 1, 9, 'corrected'], ['Job', 2, 4, 'corrected'],
+      ['Matthew', 4, 3, 'corrected'], ['Matthew', 4, 6, 'corrected'], ['Matthew', 4, 9, 'corrected'],
+      ['Luke', 4, 3, 'corrected'], ['Luke', 4, 6, 'corrected'], ['Luke', 4, 10, 'corrected'],
+      ['Matthew', 8, 29, 'doubtful'], ['Mark', 1, 24, 'doubtful'], ['Luke', 4, 34, 'doubtful'], ['Acts', 16, 17, 'doubtful'],
+      ['Jeremiah', 28, 2, 'corrected'], ['Jeremiah', 28, 11, 'corrected'],
+      ['Job', 4, 7, 'corrected'], ['Job', 8, 4, 'corrected'], ['Job', 11, 6, 'corrected'], ['Job', 22, 5, 'corrected'],
+    ];
+    for (const [book, c, v, treated] of never) {
+      const row = real.speakers!.find((s) => s.passage.book === book && (s.passage.from.chapter < c || (s.passage.from.chapter === c && s.passage.from.verse <= v)) && (s.passage.to.chapter > c || (s.passage.to.chapter === c && s.passage.to.verse >= v)));
+      expect(`${book} ${c}:${v} ${row?.treatedAs}`).toBe(`${book} ${c}:${v} ${treated}`);
     }
   });
 });

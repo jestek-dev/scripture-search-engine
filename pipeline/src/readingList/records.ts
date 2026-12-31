@@ -123,15 +123,15 @@ export interface Lists {
   disputed: readonly DisputedRange[] | null;
   speakers: readonly SpeakerRange[] | null;
   /** guards.yaml: passages that must not answer certain searches. The validator only tells the readers; it bars nothing. */
-  guards?: readonly GuardRow[] | null;
+  guards: readonly GuardRow[] | null;
   /** question id to its wordings (questions.yaml), the questions on hold included */
   questions: ReadonlyMap<string, readonly string[]> | null;
   /** ids of questions a reader may neither answer nor test with: the subject is on hold, or the question's
    *  family waits on one (questions.yaml `held`, `waits_on`) */
-  heldQuestions?: ReadonlySet<string> | null;
+  heldQuestions: ReadonlySet<string> | null;
   names: ReadonlySet<string> | null;
   /** names of a subject on hold (names.yaml, `held: true`): a reader may neither use nor propose one */
-  heldNames?: ReadonlySet<string> | null;
+  heldNames: ReadonlySet<string> | null;
   torrey: readonly TorreyRef[] | null;
   /**
    * Which Torrey headings have, as their own point, which themes (the source
@@ -799,14 +799,13 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       else if (theme && !theme.notShipped) {
         const want = normText(r.test_search).toLowerCase();
         const own = theme.wordings.some((w) => normText(w).toLowerCase() === want);
+        const from = [...(lists.questions ?? [])].filter(([, ws]) => ws.some((w) => normText(w).toLowerCase() === want)).map(([id]) => id);
+        // the hold comes first: a wording of a question on hold is no test search even where a theme owns the wording
+        if (!lists.questions || !lists.heldQuestions) na('test_search: not a wording of a question on hold', 'questions.yaml is not built yet');
+        else if (from.length > 0 && from.every((id) => lists.heldQuestions!.has(id))) err('test_search', `is a wording of ${from.join(', ')}, a question on hold: it is not used as a test search until Jesse releases it`);
         if (!own) {
           if (!lists.questions) na('test_search: taken from the theme\u2019s wordings or questions.yaml', 'questions.yaml is not built yet, and the search is not one of the theme\u2019s own wordings');
-          else {
-            const from = [...lists.questions].filter(([, ws]) => ws.some((w) => normText(w).toLowerCase() === want)).map(([id]) => id);
-            if (from.length === 0) err('test_search', 'must be one of the theme\u2019s own wordings or a wording in questions.yaml');
-            else if (from.every((id) => lists.heldQuestions?.has(id) === true))
-              err('test_search', `is a wording of ${from.join(', ')}, a question on hold: it is not used as a test search until Jesse releases it`);
-          }
+          else if (from.length === 0) err('test_search', 'must be one of the theme\u2019s own wordings or a wording in questions.yaml');
         }
         if (!lists.qualifies) na('test_search: qualifies for the theme\u2019s section on the test database', 'Item 7\u2019s trigger is not built yet');
         else if (!lists.qualifies(theme.id, r.test_search)) err('test_search', 'does not qualify for this theme\u2019s section on the test database (firing the theme is not enough)');
@@ -821,7 +820,9 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         for (const n of r.names) {
           const heldName = (x: string): boolean => lists.heldNames?.has(normText(x).toLowerCase()) === true;
           if (isObj(n) && isStr(n.name) && n.proposed === true && Object.keys(n).length === 2) {
-            if (heldName(n.name)) err('names', `"${n.name}" is a name of a subject on hold: it is neither used nor proposed`);
+            // without the list a held name cannot be told from any other, so nothing is proposed unseen
+            if (!lists.heldNames) na('names: a proposed name is not a name of a subject on hold', 'names.yaml is not built yet');
+            else if (heldName(n.name)) err('names', `"${n.name}" is a name of a subject on hold: it is neither used nor proposed`);
             continue;
           }
           if (!isStr(n)) err('names', 'each name is a name from names.yaml, or {name, proposed: true}');
@@ -834,7 +835,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       if (!isStr(r.answers_question)) err('answers_question', 'must be a question id');
       else if (!lists.questions) na('answers_question: an id from questions.yaml', 'questions.yaml is not built yet');
       else if (!lists.questions.has(r.answers_question)) err('answers_question', 'is not a question id in questions.yaml');
-      else if (lists.heldQuestions?.has(r.answers_question) === true) err('answers_question', `"${r.answers_question}" is a question on hold: no record answers it until Jesse releases it`);
+      else if (!lists.heldQuestions) na('answers_question: not a question on hold', 'the questions on hold are not known');
+      else if (lists.heldQuestions.has(r.answers_question)) err('answers_question', `"${r.answers_question}" is a question on hold: no record answers it until Jesse releases it`);
     }
 
     // ---- the two readers

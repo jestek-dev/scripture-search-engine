@@ -3,7 +3,7 @@
 
   python3 -I plans/P02-verse-connections/build/6a/check_shortlists.py <repo>
 
-Exit 1 on any problem. What it checks, and by what means (a check that reads a source does so with code of its own,
+Exit 1 on any problem, 2 when a part could not run. What it checks, and by what means (a check that reads a source does so with code of its own,
 not with the extract builder's):
   A. sources -> extracts
      A1 hand links: every anchor of every theme file is in hand-links.jsonl (count per file).
@@ -17,11 +17,15 @@ not with the extract builder's):
      A7 every count in COUNTS.json that can be recounted from an extract file agrees with the file.
      A3b-d the same census for arrow and dash layouts, for routings to a numbered roster row, for "proposed id" lines.
      A8 everything is built again in a scratch directory and compared byte for byte with the committed files
-        (the wording file too, when tsx is here; otherwise that part reports NOT APPLICABLE with the reason).
+        (the wording file too, when tsx is here; otherwise that part reports NOT APPLICABLE with the reason, and the
+        run exits 2: a check that did not run is never a pass).
   B. extracts -> shortlists, both ways, with content (reason, verdict, verses, wording), and 1,189 chapters.
   C. every theme on a shortlist is a listed theme; every see_also is a listed theme.
 """
-import sys, os, re, json, glob, collections, yaml
+import sys, os, re, json, glob, collections
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import load_yaml, open
 R = sys.argv[1]; L = os.path.join(R, 'ontology', 'reading-list'); H = os.path.join(R, 'project-handoff', 'project-files', 'research')
 def rows(name): return [json.loads(l) for l in open(os.path.join(L, 'extracts', name)) if l.strip()]
 problems = []
@@ -38,11 +42,11 @@ CHAPTERS = {(w['book'], w['chapter']) for w in word} | {(t['book'], t['chapter']
 # ---- A1
 per = collections.Counter(h['file'] for h in hand)
 for f in sorted(glob.glob(R + '/ontology/concepts/*.yaml')):
-    d = yaml.safe_load(open(f)); n = len(d.get('anchors') or [])
+    d = load_yaml(f); n = len(d.get('anchors') or [])
     if per[os.path.basename(f)[:-5]] != n: bad('A1 %s has %d hand links, the extract %d' % (os.path.basename(f), n, per[os.path.basename(f)[:-5]]))
 # ---- A2
 per = collections.Counter(t['source'] for t in tags)
-docs = [(p, 'bible-rollout/' + os.path.basename(p)) for p in glob.glob(H + '/bible-rollout/*.md') if os.path.basename(p)[:-3] in BYSLUG]
+docs = [(p, 'bible-rollout/' + os.path.basename(p)) for p in sorted(glob.glob(H + '/bible-rollout/*.md')) if os.path.basename(p)[:-3] in BYSLUG]
 docs.append((H + '/2026-08-22-genesis-pilot-summaries.md', '2026-08-22-genesis-pilot-summaries.md'))
 for p, src in docs:
     n = sum(len(re.findall(r'(?:^\*\*Tags:\*\*\s*|;\s*)`[a-z0-9-]+`', l)) for l in open(p, errors='ignore') if l.startswith('**Tags:**'))
@@ -172,7 +176,7 @@ try:
     HAND = {'': {'README.md', 'tag-aliases.json', 'held-marks.json', 'passage-notes.json',
                  'cards.jsonl', 'crisis-by-hand.json', 'disputed-by-theme.json', 'draft-theme-additions.json',
                  'disputed-passages.yaml', 'themes.yaml', 'names.yaml', 'torrey-headings.yaml', 'speakers.yaml',
-                 'guards.yaml', 'guards-by-hand.yaml', 'questions.yaml', 'questions-by-hand.yaml', 'names-by-hand.yaml'},
+                 'guards.yaml', 'guards-by-hand.yaml', 'questions.yaml', 'questions-by-hand.yaml', 'names-by-hand.yaml', 'list-pins.json'},
             'extracts': {'crisis-themes.json'}}
     compared = 0
     for sub in ('', 'extracts', 'shortlists'):
@@ -188,7 +192,7 @@ finally:
 # ---- A11: the marks by passage. Read here from disputed-passages.yaml itself, not from what build_shortlists.py
 # made of it: every range is on the shortlist of every chapter it touches, with its subject, side and hold mark,
 # and no shortlist carries a range the file does not hold.
-_dp = yaml.safe_load(open(os.path.join(L, 'disputed-passages.yaml')))
+_dp = load_yaml(os.path.join(L, 'disputed-passages.yaml'))
 _want11 = collections.Counter()
 for _s in _dp['subjects']:
     for _g in _s['ranges']:
@@ -272,4 +276,6 @@ print('A4 ADDs, extract/sweep own total:', '; '.join(addline))
 print('B chapters', chapters, 'lines by source', dict(by))
 print('Problems:', len(problems))
 for x in problems[:25]: print('  ', x)
+if not problems and rebuilt_wording.startswith('NOT APPLICABLE'):
+    print('NOT A PASS: the wording matches were not rebuilt, so their content is unchecked (exit 2)'); sys.exit(2)
 sys.exit(1 if problems else 0)

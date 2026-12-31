@@ -11,6 +11,9 @@ What no script here can check: whether a sentence says what the cited lines mean
 that a sentence is made of the lines' own words; the meaning is for the critical reader.
 """
 import json, os, shutil, subprocess, sys, tempfile
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import open
 repo = os.path.abspath(sys.argv[1]); here = os.path.dirname(os.path.abspath(__file__))
 problems = []
 def run(script, root, *args):

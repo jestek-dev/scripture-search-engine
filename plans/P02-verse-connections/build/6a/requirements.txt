@@ -1,0 +1,2 @@
+# the YAML the reading-list scripts write is compared byte for byte, so the writer is pinned
+PyYAML==6.0.1

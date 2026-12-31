@@ -67,6 +67,18 @@ jobs:
         # failure here, never a pass (gate discipline).
         run: npm run check:reading-list-inert --workspace pipeline
 
+      - name: Reading lists pass their own checks
+        # P02 Item 6a: every list is rebuilt from its hand files and compared
+        # byte for byte, every rule is run with its planted faults, and each
+        # list is compared with its reviewed sha256 (list-pins.json). One OS
+        # is enough: the lists are data, and no build output depends on them
+        # (the step above). Exit 2 means a part could not run; it fails here.
+        if: runner.os == 'Linux'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/lists"
+          "$RUNNER_TEMP/lists/bin/pip" install --quiet -r plans/P02-verse-connections/build/6a/requirements.txt
+          "$RUNNER_TEMP/lists/bin/python" -I plans/P02-verse-connections/build/6a/check_all.py .
+
       - name: Workbench browser workflow
         run: npm run test:browser --workspace workbench
 

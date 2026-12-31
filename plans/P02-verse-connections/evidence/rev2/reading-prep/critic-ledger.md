@@ -821,3 +821,28 @@ Missing names: 25 proposed; 19 added, 6 not added (already a theme's wording).
 of `build_names.py` beyond its output (the preparation critic reads it), guard exceptions, manuscript statements
 against an outside source (the note on Mark 16 is mine).
 
+## The code behind the lists (preparation critic a3acc67e7fee7d892, Opus)
+
+What it read: the builders, checks and loader of Parts 6a and 6b, and the byte-identical build check, at 4c1f966. It
+changed copies of the lists and looked for a wrong list that every check would pass. The lists themselves were unharmed.
+
+### Reading 1: NOT PASS
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| PC-1 | blocker | "never affirmed" went by the speaker's name: call Genesis 3:1 `serpent` and it could be affirmed; Hananiah too | K9 pins every verse that is not affirmed (`pins.py`), K2 and `load.ts` refuse other names for the adversary; a unit test with its own table |
+| PC-2 | major | a hold lifted in both hand files together, or half its ranges deleted, passed | D1 and D12 against `pins.py`; the question builder asks whether the subject is on hold, not how its id begins |
+| PC-3 | major | a key given twice silently dropped rulings in every file but one | one loader for all (`common.py`), the fault planted in each script |
+| PC-4 | major | K7 looked at the first verse of `by` only; a row could be corrected by its own words | every verse is looked at; own words refused unless pinned (1 Kings 13:18) |
+| PC-5 | major | a proposed name with no names list passed in silence; empty lists loaded | reported as not applicable; empty lists refused; the three fields are required |
+| PC-6 | major | refusals of the themes, names and Torrey files, and three label rules, had no test | three readers taken out of `loadLists`, each refusal tested; the label rules tested by message |
+| PC-7 | major | a bar's kind and window were not checked by the builder, and a bar could be softened by one line | G9, against `pins.py`; a unit test pins 65 bars and the eight that may appear |
+| PC-8 | major | `--no-wording` ended "Problems: 0", exit 0 | exits 2 and says it is not a pass |
+| PC-9 | minor | `--check` passed with Done-when 7 unmet; the reader could be "x" and the count a string | Q16; Q10 asks for a number and a name |
+| PC-10 | minor | a planted fault that crashed counted as refused | a crash is a problem; so is a fault that cannot be planted |
+| PC-11 | minor | a name's guard caution could be dropped by a change; `held: "yes"`; any text as a finding; own wordings on hold | N6, N7, `readNames`; a test search on hold is refused even where a theme owns it |
+| PC-12 | minor | the build check moved folders of the working tree, and a broken build counted as "able to see a change" | works in a temporary copy; the probe must build and differ |
+| PC-13 | minor | encodings, `/tmp`, unsorted glob, two rules for a question id, unpinned PyYAML, not in CI | fixed; `check_all.py`, `requirements.txt`, one CI step |
+
+Found by me while repeating the critic's changes: `build_guards.py` and `build_names.py` wrote their list even when
+they had found a problem in it. They no longer do. Added beside the findings: `list-pins.json`.

@@ -13,6 +13,9 @@ The engine build reads only ontology/concepts/ and ontology/aliases/, so these f
   python3 -I build_draft_themes.py <repo> --check    write nothing; fail if a file differs from what would be written
 """
 import json, os, sys, textwrap
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import open
 repo = sys.argv[1]; check = '--check' in sys.argv
 SRC = 'plans/P02-verse-connections/evidence/rev2/theme-list/theme-pages.json'
 OUT = 'ontology/reading-list/draft-themes/'

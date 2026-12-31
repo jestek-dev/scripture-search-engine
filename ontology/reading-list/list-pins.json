@@ -1,0 +1,18 @@
+{
+  "about": "sha256 of each reviewed list; written by check_all.py --pin after a reviewed change",
+  "sha256": {
+    "crisis-by-hand.json": "f841d42f28c8152cc6a8236c391687293253900f172452180fc86a4fa9886857",
+    "disputed-by-theme.json": "ebde89edea89c4900245b2c53a122e197b452dce609f36c612dd50e393728a34",
+    "disputed-passages.yaml": "314821434056b4d9b2d30ad457373421c7fbb0283fbc2ccb5597f05f6782b6b1",
+    "guards-by-hand.yaml": "eb3ce535370b8715bf751f476532254ff531c32fae81303dd457047b3ef89c3d",
+    "guards.yaml": "bc8d804abbf90b79d1fc8cf6948858825d7cee10e05b98a4eb72296f4738517a",
+    "names-by-hand.yaml": "96981dd26bca28094b9cb5ce1884af8ee2920ef778db3f99732f9c67133076b2",
+    "names.yaml": "017dc6cd0eb625adf27a0bcc9b77a1e1097d462f68c97f76b5152c47884616d4",
+    "questions-by-hand.yaml": "34787aa2b39447724b8f1316b5bd817995d2265f8ceadf6661340e784ec6e21e",
+    "questions.yaml": "689442c27d1545ef9cd6bfe7c8c4cfd207d27c2906dbeaee3b7c50d0f8abd6df",
+    "speakers.yaml": "fa7e3dfae9ecb6b54b2a9a44931b036b2a0a7bd73e985792f74b5d40b9866cb3",
+    "theme-ids.json": "a94985429257f02f1328460ae2b7ca853bd2f0e792e4304df380e4d06f39cedf",
+    "themes.yaml": "479ed031aafb7d578e89576d6da690b18951cf4708020a1cdb208a6a109f4f87",
+    "torrey-headings.yaml": "8635f72cf47f6024f27743fadc24075ea1084f96cf7677592d8f83db6b3d401f"
+  }
+}

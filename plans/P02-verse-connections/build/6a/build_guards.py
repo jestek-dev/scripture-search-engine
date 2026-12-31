@@ -36,9 +36,15 @@ The checks:
   G7  a fixture the table names exists, and its searches are read from the fixture
   G8  no ACTIVE golden fixture expects, for a guarded search, a passage that is barred for it (a guard may not
       contradict a result Jesse's fixtures require); where a lead-only bar and a fixture meet, it is reported
+  G9  a bar is must-not-appear within 25, or must-not-lead within 1 or 3, as the loader requires; and every bar that
+      may appear is written in pins.py with its window: a bar cannot be softened, or invented soft, in one file
 """
-import copy, json, os, re, subprocess, sys, collections
+import copy, json, os, re, subprocess, sys, tempfile, collections
 import yaml
+sys.dont_write_bytecode = True   # python -I leaves this folder off the path; no __pycache__ in the repository
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import duplicate_key_problems, load_yaml, open, plant as common_plant
+import pins
 
 repo = sys.argv[1]
 L = os.path.join(repo, 'ontology', 'reading-list')
@@ -111,7 +117,7 @@ def design_table():
 
 def sources():
     S = {}
-    S['hand'] = yaml.safe_load(open(os.path.join(L, 'guards-by-hand.yaml')))
+    S['hand'] = load_yaml(os.path.join(L, 'guards-by-hand.yaml'))
     S['table'] = J('guard-families.json')['families']
     S['design'] = design_table()
     S['candidates'] = {b: J(b, 'candidates.json')['groups'] for b in ('crisis-rows', 'crisis-rows-2', 'crisis-rows-3')}
@@ -120,9 +126,10 @@ def sources():
     S['later'] = J('later-set', 'changes.json')
     S['theme'] = J('theme-list', 'theme-pages.json')
     S['words'] = J('later-set', 'word-pages.json')
-    tmp = os.path.join('/tmp', 'guards-import-%d.json' % os.getpid())
-    subprocess.run([sys.executable, '-I', os.path.join(R, 'existing-guards.py'), repo, tmp], check=True, stderr=subprocess.DEVNULL)
-    S['import'] = json.load(open(tmp)); os.remove(tmp)
+    with tempfile.TemporaryDirectory() as d:
+        tmp = os.path.join(d, 'guards-import.json')
+        subprocess.run([sys.executable, '-I', os.path.join(R, 'existing-guards.py'), repo, tmp], check=True, stderr=subprocess.DEVNULL)
+        with open(tmp) as f: S['import'] = json.load(f)
     S['golden'] = {n[:-5]: json.load(open(os.path.join(repo, 'eval', 'golden', n))) for n in sorted(os.listdir(os.path.join(repo, 'eval', 'golden'))) if n.endswith('.json')}
     S['fixtures'] = {}
     for fam, names in S['hand']['table']['fixtures'].items():
@@ -316,6 +323,18 @@ def build(S):
     for gid, g in groups.items():
         if not g['carries']: notes.append(f'the group {gid} carries no family: no bar reaches its {len(g["searches"])} searches')
 
+    # ---- G9 kinds, windows and the bars that may appear
+    soft_now = {}
+    for b in bars:
+        ok = b['within'] == 25 if b['kind'] == 'must-not-appear' else b['kind'] == 'must-not-lead' and b['within'] in (1, 3)
+        if not ok or isinstance(b['within'], bool): P.append(f'G9 the bar {b["id"]} is {b["kind"]!r} within {b["within"]!r}: must-not-appear within 25, or must-not-lead within 1 or 3')
+        if b['kind'] != 'must-not-appear':
+            for f in b['families']:
+                for p in b['passages']: soft_now[(f, p)] = b['within']
+    for k in sorted(set(soft_now) | set(pins.MAY_APPEAR_NOT_LEAD)):
+        if soft_now.get(k) != pins.MAY_APPEAR_NOT_LEAD.get(k):
+            P.append(f'G9 {k[1]} for {k[0]}: may appear but not lead within {soft_now.get(k)} here, {pins.MAY_APPEAR_NOT_LEAD.get(k)} in pins.py (None = no such softening)')
+
     # ---- G2 the import
     imp = S['import']
     imported = [{'fixture': r['fixture'], 'kind': r['field'], 'within': r['within'], 'passage': ref(r['passage'], 'import ' + r['fixture']),
@@ -447,6 +466,10 @@ def faults(S):
     def t_design(s): s['design'][2][1].append('Job 3:11')
     def t_offref(s): s['words']['pages'][1]['off']['Job 99:1'] = 'x'
     def t_soft(s): s['hand']['table']['softened'] = []
+    def t_invented(s): s['hand']['table']['softened'].append({'family': 'suicide', 'passages': ['Philippians 1:21-23'], 'kind': 'must-not-lead', 'within': 3, 'by': 'x'})
+    def t_kind(s): s['hand']['table']['softened'][0]['kind'] = 'must-not-led'
+    def t_250(s): s['hand']['additions'][0]['within'] = 250
+    def t_weaker(s): s['hand']['table']['softened'][0]['within'] = 1
     def t_later(s): s['later']['guardAdditions'][0]['family'] = 'abuse-at-house'
     def t_golden(s): s['golden']['pastoral-abuse-hitting'].setdefault('expectedTop', []).append({'reference': 'Ephesians 5:22-24'})
     tests = [('a table passage dropped from the transcription', t_drop, 'G3'), ('an imported window changed', t_window, 'G2'),
@@ -459,12 +482,16 @@ def faults(S):
              ('a fixed page showing what its own note keeps off', t_themepage, 'G5'), ('a written exception removed', t_exception, 'G5'),
              ('DESIGN.md printing a passage the transcription lacks', t_design, 'G3'), ('a kept-off verse that is not in the text', t_offref, 'G1'),
              ('the softening for Decision 2C removed', t_soft, 'G5'), ('a later addition for a family that does not exist', t_later, 'G4'),
+             ('a softening nobody ruled', t_invented, 'G9 Philippians 1:21-23 for suicide'), ('a kind that is not one', t_kind, 'G9 the bar'),
+             ('a window that is not one', t_250, 'G9 the bar part-6b.1'), ('an approved softening made weaker', t_weaker, 'G9 Hebrews 6:4-6'),
              ('an active fixture expecting a barred passage for a guarded search', t_golden, 'G8')]
     missed = []
     for name, f, tag in tests:
-        s = copy.deepcopy(S); f(s)
+        s, P = copy.deepcopy(S), []
+        if not common_plant(P, name, f, s): missed.append(P[0]); continue
+        # a fault that crashes the build is not a fault that was refused: say so
         try: _, P, _ = build(s)
-        except Exception as e: P = [f'{tag} stopped: {e}']
+        except Exception as e: P = [f'crashed: {type(e).__name__}: {e}']
         if not any(p.startswith(tag) for p in P): missed.append(name)
     return len(tests) - len(missed), len(tests), missed
 
@@ -478,6 +505,7 @@ if __name__ == '__main__':
         if not os.path.exists(OUT): P.append('guards.yaml does not exist')
         elif open(OUT).read() != text: P.append('guards.yaml is not what the sources give: rebuild it')
         ok, n, missed = faults(S)
+        P += duplicate_key_problems(load_yaml, os.path.join(L, 'guards-by-hand.yaml'))
         for m in missed: P.append(f'a planted fault was not refused: {m}')
         print(f'faults refused {ok} of {n}')
     elif mode == '--report':
@@ -506,7 +534,7 @@ if __name__ == '__main__':
                 hit = sorted({l.get('theme') or l.get('concept') for l in links if link_cover(l) & cover(p)})
                 if hit: print(f'  {p} ({", ".join(b["families"])}): hand-linked in {", ".join(hit)}')
         print('== notes'); [print('  ' + n) for n in notes]
-    else:
+    elif not P:   # a list with a problem is never written over the reviewed one
         open(OUT, 'w').write(text)
     for p in P: print('PROBLEM', p)
     c = doc['counts']
