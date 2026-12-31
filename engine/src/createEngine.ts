@@ -157,6 +157,17 @@ export async function createEngine(
   database: ContentQueryPort,
   options: EngineOptions = {},
 ): Promise<ScriptureEngine> {
+  // Before any query: a limit that is not a whole number of zero or more would cut a list in a
+  // way nobody asked for (-1 drops the closing row of a page). Left out, or null from a plain
+  // JavaScript app, means the default.
+  const asked: unknown = options.rankOptions?.limit;
+  if (asked !== undefined && asked !== null && !(typeof asked === 'number' && Number.isInteger(asked) && asked >= 0)) {
+    throw new RangeError(
+      `createEngine: rankOptions.limit must be a whole number of zero or more, or left out; got ${
+        typeof asked === 'string' ? JSON.stringify(asked) : String(asked)
+      }`,
+    );
+  }
   const repository = new CorpusRepository(database);
   const meta = await repository.readMeta();
 

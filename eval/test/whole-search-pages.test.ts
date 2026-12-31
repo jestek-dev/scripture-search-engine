@@ -220,6 +220,27 @@ describe('a page of chosen passages', () => {
     await loose.close();
   });
 
+  it('refuses a limit that is not a whole number of zero or more, before it reads anything', async () => {
+    const unread = { query: () => { throw new Error('the artifact was read'); }, close: async () => {} } as unknown as Parameters<typeof createEngine>[0];
+    for (const bad of [-1, 2.5, Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY, '5', true, {}]) {
+      await expect(createEngine(unread, { rankOptions: { limit: bad as number } }), String(bad)).rejects.toThrow(RangeError);
+    }
+    await expect(createEngine(unread, { rankOptions: { limit: '5' as unknown as number } })).rejects.toThrow('rankOptions.limit must be a whole number of zero or more, or left out; got "5"');
+    await expect(createEngine(unread, { rankOptions: { limit: -1 } })).rejects.toThrow('got -1');
+  });
+
+  it('takes a limit left out, undefined or 25 as before, and returns nothing for zero', async () => {
+    const whole = (await search(LONG)).results;
+    for (const [limit, rows] of [[undefined, 30], [25, 25], [0, 0]] as const) {
+      const engine = await createEngine(openCorpus(pagesPath), { rankOptions: { limit } });
+      expect(order((await search(LONG, engine)).results), String(limit)).toEqual(order(whole).slice(0, rows));
+      await engine.close();
+    }
+    const none = await createEngine(openCorpus(pagesPath), { rankOptions: { limit: 0 } });
+    expect((await none.research('forgiveness')).results).toEqual([]);
+    await none.close();
+  });
+
   it('is cut to the limit from the end', async () => {
     const two = await createEngine(openCorpus(pagesPath), { rankOptions: { limit: 2 } });
     expect(order((await search(ONLY, two)).results)).toEqual([['Matthew 5:43-48', 3], ['2 Corinthians 1:3-4', 2]]);

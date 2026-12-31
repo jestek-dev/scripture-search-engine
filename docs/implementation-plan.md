@@ -351,7 +351,10 @@ Three design commitments a consumer can rely on:
   outcome. An answer-only page holds only the passages chosen for that search;
   a word's page holds those passages first and then the verses that hold the
   word or a very similar one. It returns every row it has, unless the app sets
-  `rankOptions.limit`. The app keeps the order. `score` on a page states that order and
+  `rankOptions.limit`. That limit is a whole number of zero or more: left out
+  (or `null`) it means the default, zero returns no results, and anything else
+  (a negative number, a fraction, `NaN`, `Infinity`, a string) makes
+  `createEngine` throw a `RangeError` before it reads the artifact. The app keeps the order. `score` on a page states that order and
   nothing else (it is not a sum of points; each verse of a merged row carries its
   row's number). `themes()` and `forSong()` do not use pages, and over an artifact
   without page rows nothing changes.
