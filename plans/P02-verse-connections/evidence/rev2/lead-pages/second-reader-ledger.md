@@ -338,3 +338,17 @@ Critic: the word-page critic (Opus), the same one as in the rounds before. Jesse
 - Two texts corrected: the reason that keeps 1 Peter 2:24, and the title of `take my life`.
 - **Labels, rule (critic agrees):** "Opposite word" is used only where the printed form itself is the opposite of the word searched; where the verse denies the word in other words around it, the label names the word that stands there. For the next freeze the critic lists every such row; the build's reviewer named sixteen, and the critic at least five more on `being hurt` (Romans 13:10, 1 Samuel 25:7, Jeremiah 39:12, Acts 18:10, 16:28).
 - Critic: PASS.
+
+## Notes for the next freeze (from the safety-fixes build, 2026-12-31)
+
+- Freeze 3 is in P01's branch (db44e06), passed by two of its reviewers.
+- R4-1, open on wording only: page D's condition becomes "answers the danger,
+  not the divorce question; Proverbs 27:12 says that taking refuge from danger
+  is wise; no passage says whether to end or keep the marriage, and none for
+  or against divorce is added here".
+- B4-C3, open: the label rule for denied words does not explain
+  1 Corinthians 15:10 ("not futile"), which has the same shape as Acts 28:5
+  ("wasn't harmed") and the other label. Write the exception down, or bring
+  the two into line, when the critic lists those rows.
+- Titus 2:11-14 on the addiction and alcoholism pages waits on Jesse's answer
+  in the safety-fixes thread; on a "no" both go back to 2:11-12.
