@@ -400,3 +400,27 @@ Each line was checked against the built cards by script before it was written.
 
 **Checks at this commit.** `build_draft_themes.py` Problems: 0; `build_cards.py` 295 of 295, Problems: 0;
 `check_cards.py` 24 of 24 faults refused, Problems: 0; `check_shortlists.py` Problems: 0.
+
+## Part 5, round 4 (confirming read of the changed cards): PASS by both card critics
+
+Read at commit 824d906. The T critic's four parts passed at round 3 with minors it said could be applied without another
+round; they are applied (above) and were not sent back.
+
+- **F1 (cards 0 to 147): PASS.** 0 blockers, 0 majors, 1 optional minor. F1r3-1 to F1r3-9 closed on the built cards; the
+  two note-only lines I asked about (baptism 21, do-not-lose-heart 91) are rightly notes. **F1r4-1** (minor, optional,
+  `christ-the-cornerstone`): the clause "the lexicon keeps 'foundation' and 'rock' out" is a search-wording note and
+  could be read as excluding foundation texts, though the theme anchors Ephesians 2:19-22. **Done:** clause deleted.
+- **F2 (cards 148 to 288): PASS.** 0 findings. F2r3-1 to F2r3-7 closed on the built cards; every line I listed as a
+  note is rightly a note. Two optional remarks, not applied: an accepting note for the four companion verses recorded
+  beside an anchor (Psalm 37:1; 1 Corinthians 15:17; John 2:21; Job 42:2), which no card excludes; and naming
+  second-coming beside caught-up-together on 1 Thessalonians 4:16-17 (the file names only caught-up-together, and the
+  card is held to the file's words).
+- A count corrected: `card_registers.py` printed 32 sentences when I read it and 30 after the `covenant` and
+  `christ-the-cornerstone` fixes; 29 after F1r4-1.
+
+**What no critic read in this part:** whole theme files at rounds 3 and 4 (cited lines and their surroundings only);
+the code of the checks (they ran them); cards 289 to 294 outside the T critic's reading of the six new themes.
+
+**Part 5 state:** all four of the T critic's parts PASS; both card halves PASS. Open for Jesse, not for a critic: the
+T1-0 rule (a change to the plan, needed before the pilot's confirmation set); the 16 lines added to his six approved
+cards (reported to him); the shipped `loneliness` theme showing Psalm 68:6 whole.
