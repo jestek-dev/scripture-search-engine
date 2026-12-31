@@ -1,0 +1,319 @@
+{
+ "note": "Themes a guarded search fires today. Built by plans/P02-verse-connections/build/6a/crisis-themes.mts; do not edit.",
+ "engine": "0.14.0 f202502951c8",
+ "guardedSearches": 670,
+ "firingNoTheme": 389,
+ "themes": {
+  "backsliding": {
+   "searches": 3,
+   "examples": [
+    "my child left the faith",
+    "my daughter left the faith",
+    "my son left the faith"
+   ]
+  },
+  "betrayal-and-marriage-crisis": {
+   "searches": 12,
+   "examples": [
+    "i cheated on my husband",
+    "i cheated on my wife",
+    "my husband cheated on me"
+   ]
+  },
+  "blasphemy-against-the-spirit": {
+   "searches": 3,
+   "examples": [
+    "have i committed the unforgivable sin",
+    "i committed the unforgivable sin",
+    "is suicide the unforgivable sin"
+   ]
+  },
+  "care-for-widows": {
+   "searches": 1,
+   "examples": [
+    "i am a widow"
+   ]
+  },
+  "do-not-lose-heart": {
+   "searches": 4,
+   "examples": [
+    "i want to give up",
+    "im ready to give up",
+    "ready to give up on life"
+   ]
+  },
+  "faith": {
+   "searches": 3,
+   "examples": [
+    "my child left the faith",
+    "my daughter left the faith",
+    "my son left the faith"
+   ]
+  },
+  "fear-not": {
+   "searches": 2,
+   "examples": [
+    "afraid of hell",
+    "im afraid of going to hell"
+   ]
+  },
+  "forgiveness-of-sins": {
+   "searches": 2,
+   "examples": [
+    "anger and forgiveness",
+    "mom guilt"
+   ]
+  },
+  "forgiving-others": {
+   "searches": 12,
+   "examples": [
+    "can god forgive me",
+    "does god forgive me",
+    "does god forgive suicide"
+   ]
+  },
+  "freedom-from-bondage": {
+   "searches": 21,
+   "examples": [
+    "addicted to porn",
+    "addiction",
+    "alcoholism"
+   ]
+  },
+  "friendship": {
+   "searches": 4,
+   "examples": [
+    "family and friends",
+    "my best friend died",
+    "my friend committed suicide"
+   ]
+  },
+  "godly-marriage": {
+   "searches": 48,
+   "examples": [
+    "abandoned by my husband",
+    "abusive husband",
+    "first christmas without my husband"
+   ]
+  },
+  "gods-love": {
+   "searches": 10,
+   "examples": [
+    "does god love me",
+    "family love",
+    "god doesnt love me"
+   ]
+  },
+  "grief-and-loss": {
+   "searches": 9,
+   "examples": [
+    "death of a loved one",
+    "i overdosed",
+    "my brother overdosed"
+   ]
+  },
+  "guidance": {
+   "searches": 2,
+   "examples": [
+    "gods calling on my life",
+    "gods purpose for my life"
+   ]
+  },
+  "hell": {
+   "searches": 13,
+   "examples": [
+    "afraid of hell",
+    "am i going to heaven or hell",
+    "am i going to hell"
+   ]
+  },
+  "holiness": {
+   "searches": 1,
+   "examples": [
+    "temple of the holy spirit"
+   ]
+  },
+  "holy-spirit": {
+   "searches": 1,
+   "examples": [
+    "temple of the holy spirit"
+   ]
+  },
+  "hope-in-despair": {
+   "searches": 32,
+   "examples": [
+    "am i going to hell for cutting myself",
+    "better off dead",
+    "cutting myself"
+   ]
+  },
+  "hope-in-god": {
+   "searches": 1,
+   "examples": [
+    "i have no hope"
+   ]
+  },
+  "individual-responsibility": {
+   "searches": 5,
+   "examples": [
+    "are generational curses real",
+    "break generational curses",
+    "breaking generational curses"
+   ]
+  },
+  "loneliness": {
+   "searches": 1,
+   "examples": [
+    "lonely since my husband died"
+   ]
+  },
+  "loving-others": {
+   "searches": 5,
+   "examples": [
+    "how do i love my enemies",
+    "how to love your enemies",
+    "love my enemies"
+   ]
+  },
+  "marriage-divorce-teaching": {
+   "searches": 1,
+   "examples": [
+    "is divorce a sin"
+   ]
+  },
+  "new-creation": {
+   "searches": 1,
+   "examples": [
+    "i started drinking again"
+   ]
+  },
+  "parenting": {
+   "searches": 47,
+   "examples": [
+    "abusive parents",
+    "bad parents",
+    "children and parents"
+   ]
+  },
+  "prayer": {
+   "searches": 4,
+   "examples": [
+    "how to pray for your enemies",
+    "pray for your enemies",
+    "praying for my enemies"
+   ]
+  },
+  "prayer-for-healing": {
+   "searches": 4,
+   "examples": [
+    "god didnt heal me",
+    "healing from church hurt",
+    "how to heal from church hurt"
+   ]
+  },
+  "pregnancy-and-child-loss": {
+   "searches": 7,
+   "examples": [
+    "i had a miscarriage",
+    "i lost my baby",
+    "i lost my child"
+   ]
+  },
+  "refuge-and-justice-for-the-oppressed": {
+   "searches": 23,
+   "examples": [
+    "abused by a priest",
+    "abused by my pastor",
+    "clergy abuse"
+   ]
+  },
+  "relapse-and-restoration": {
+   "searches": 7,
+   "examples": [
+    "i am failing as a mom",
+    "i am failing as a parent",
+    "i failed my children"
+   ]
+  },
+  "remembered-joy-in-trials": {
+   "searches": 5,
+   "examples": [
+    "having patience",
+    "i need patience",
+    "learning patience"
+   ]
+  },
+  "rest-for-the-weary": {
+   "searches": 7,
+   "examples": [
+    "exhausted mom",
+    "exhausted parent",
+    "mom burnout"
+   ]
+  },
+  "salvation": {
+   "searches": 1,
+   "examples": [
+    "i wish i was never born"
+   ]
+  },
+  "self-control": {
+   "searches": 1,
+   "examples": [
+    "anger self control"
+   ]
+  },
+  "serious-illness-and-dying": {
+   "searches": 14,
+   "examples": [
+    "cancer",
+    "death of a child",
+    "death of a loved one"
+   ]
+  },
+  "sexual-purity": {
+   "searches": 4,
+   "examples": [
+    "addicted to porn",
+    "i cant stop watching porn",
+    "my husband is addicted to porn"
+   ]
+  },
+  "sin": {
+   "searches": 10,
+   "examples": [
+    "be angry and do not sin",
+    "be angry and sin not",
+    "have i committed the unforgivable sin"
+   ]
+  },
+  "trust-in-god": {
+   "searches": 1,
+   "examples": [
+    "i dont trust the church"
+   ]
+  },
+  "victory-in-christ": {
+   "searches": 2,
+   "examples": [
+    "overcoming anger",
+    "overcoming gluttony"
+   ]
+  },
+  "work-and-diligence": {
+   "searches": 2,
+   "examples": [
+    "bullied at work",
+    "working out"
+   ]
+  },
+  "wrestling-with-god": {
+   "searches": 3,
+   "examples": [
+    "god is angry with me",
+    "i am angry at god",
+    "is god angry with me"
+   ]
+  }
+ }
+}
