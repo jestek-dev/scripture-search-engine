@@ -1,6 +1,8 @@
 # Rules for the readers of the Bible reading
 
-Version 2, 2026-12-31. For the trial reading (P02 Item 8, sets A and H1).
+Version 3, 2026-12-31. For the trial reading (P02 Item 8, sets A and H1) and its
+retest. Section 2, step 3, and section 2a are new; section 10 says how two
+readings are settled.
 Written from P02 `DESIGN.md` Items 5 and 6a, and from what critics found
 while the lists were built. Where this page and `DESIGN.md` differ,
 `DESIGN.md` wins, and the difference is a fault to report; the exceptions
@@ -68,9 +70,13 @@ chapter around it.
    word or a scene (the jailer who "called for lights", Acts 16:29, says nothing of
    Christ the light of the world). If the range does say something true of
    the theme but its point is another, that is not this step; go on.
-3. Is the theme the **main subject** of the range, so that without it these
-   verses lose their point? If not: **supporting**
-   (`because: not-the-main-subject`).
+3. Is the theme **a main subject** of the range: one of the things these
+   verses are there to say? Test it so: leave the theme out, and the range
+   loses one of its own statements, commands, promises or questions, or, in
+   an account, what the account is told for; not only a detail or a step. A
+   range may have **more than one** main subject; that another theme fits better is no reason to say no. If the
+   answer is no: **supporting** (`because: not-the-main-subject`). Section
+   2a gives worked cases; read it before you answer no.
 4. Does the range **teach, proclaim or enact the theme as its own purpose**,
    and does a listed source tie it to the theme? **central**. This includes
    a parable of Christ, an account of what Christ did, and an Old Testament
@@ -84,6 +90,45 @@ chapter around it.
 7. Then the caps of the ten rules. A cap lowers and never raises. A record
    lowered to supporting by one says `because: capped`.
 
+### 2a. Step 3, with worked cases (Version 3)
+
+Four questions settle it.
+
+1. **Is it the whole point of one verse inside your range?** Cut to that
+   verse only if it makes its own complete statement, command, promise or
+   question about the theme, and still means the same with its context.
+   Never cut a step out of an account, and never cut to reach a yes.
+2. **Does the verse say something about the theme, or only name it?** A
+   clause that commands, promises, explains or shows the theme says
+   something, and so does a complete command in a chain of commands. A word
+   in a list that is counted and left behind only names it. The verse must
+   say what the **card** covers, not its opposite or a neighbour: pride
+   condemned is not yet God lifting the humble.
+3. **Is the theme what is said, or a means of saying something else?** The
+   setting, a picture, a motive given in passing, how a thing was done: these
+   serve another statement. Supporting. "With thanksgiving" or "having a good
+   conscience" (how a thing is done) serves the main statement.
+4. **In an account, does the theme lie in what happens, or in a detail?**
+   Leave the detail out and the account is the same: supporting.
+
+| Range | Theme | Step 3 | Why |
+|---|---|---|---|
+| Deuteronomy 24:17-18 | justice | yes | the command itself, and the reason God gives for it |
+| Philippians 4:6-7 | prayer, peace of God | yes, both | the command and the promise that answers it |
+| Romans 12:12 | prayer | yes | a short command, but a whole one: "continuing steadfastly in prayer" |
+| 2 Corinthians 6:4-7 | kindness | no | one word in a list of some twenty; nothing is said of it |
+| Proverbs 15:1 | taming the tongue | yes | the proverb is about what words do |
+| Proverbs 14:29 | human anger | yes | the proverb is about being slow to one's own anger |
+| Acts 16:27-34 | salvation | yes | the question and its answer |
+| Acts 20:36-38 | prayer | no | they knelt and prayed, a step in the farewell; the account is told for the parting |
+| 2 Kings 5:9-14 | human anger | no | Naaman's rage is a step in the story; the point is that he washed and was clean |
+
+**A yes at step 3 is not yet a strong grade.** Steps 4 to 7 still follow:
+the source, the ten rules and their caps. A short command in a chain, or one
+of several subjects, is `central` only if the range is there for it;
+otherwise `direct`. And a no stays a no: do not look
+for a yes because this section was added.
+
 **A listed source ties the passage** when Torrey files a verse of the range
 under a heading whose own point is the theme's (the desk prints which themes
 each heading speaks to, and accepts no other), or when a listed expositor
@@ -93,8 +138,8 @@ these writers comment on a long section at once; quote a sentence that is
 about your verses.
 
 **Expect no number.** Grade each record by the path alone. If several themes
-come out central on the same verses, go back to step 3 for each and ask
-which one the verses are about; more than one may be true.
+come out central on the same verses, go back to step 4 for each and ask
+whether the range is there for it; more than one may be true.
 
 **The range** is the smallest run of verses that states the point with the
 context it needs. A corrected saying travels with its correction (Matthew
@@ -378,6 +423,9 @@ if the trial bears it out.
    was also proposed elsewhere in the chapter (section 5).
 8. The speaker `angel` (section 9, point 7), and the lines on healing,
    endurance and parallels (section 9, points 1 to 3).
+9. Step 3 asks for **a** main subject, with worked cases (section 2a).
+10. A third reader may raise a record to direct; two miss rates and an
+   over-grading rate (section 10).
 
 ## 9. Settled after the first five readers (2026-12-31, Version 2)
 
@@ -422,3 +470,38 @@ They judged these points differently, or found the page silent.
    brings God's word and is not God. At Mark 16:5-7 say in `why` that Mark
    calls him a young man in white, and Matthew 28:5 an angel.
 8. **An expositor's locator** is one verse inside your range.
+
+## 10. How two readings are settled, and what counts as a miss (Version 3)
+
+Jesse chose this on 2026-12-31 ("Fix the grading, then test again"). Readers
+do not settle anything; this is written so that everyone knows it.
+
+1. **The lower grade stands**, as before, with one exception.
+2. **The exception.** Where one reader wrote supporting for "not the main
+   subject" and another wrote direct or central, a third reader grades the
+   pair blind, in a paper that mixes such pairs with weak and strong ones.
+   All grades are of the same range. If the third grade is direct or central
+   too, the record becomes **direct**, never central, and only when a listed
+   source ties it (the test of steps 4 to 6), no cap of the ten rules stands
+   against it, its safety has been asked and the answer is yes, and its row
+   has passed the detail check. If any of these fails, supporting stands.
+3. **The trial's own records** marked supporting for "not the main subject"
+   are graded again by a fresh reader. One is raised only when two readers
+   who did not write it both say direct or central, at least one of them
+   under Version 3; the other conditions of point 2 hold.
+4. A doubt, a not-about or an exclusion from any reader still wins, whatever
+   the others say. A held subject stays held.
+5. **Settling is finished and locked before the chapters of the miss check
+   are read by anyone else,** and no reader used in settling serves in the
+   miss check. **Two miss rates are measured, each with the plan's limit of one in
+   five.** Of the strong connections that a blind reader finds and a third
+   reader upholds: (a) those the reading did not write down at all; (b)
+   those it did not settle as direct or central. Not counted in (b): a pair
+   that fails the source test, meets a cap, is held, or is set aside for
+   safety. The first reader's own figure is reported beside the settled one,
+   and the two are not mixed up.
+6. **Over-grading is measured too:** (c) of the records settled as direct or
+   central in the same chapters, drawn at random and mixed with weak ones,
+   the share a blind third reader puts at supporting or lower. The limit is
+   the same, one in five. The reading passes only if (a), (b) and (c) are all
+   within it. All three are fixed before the retest is read.
