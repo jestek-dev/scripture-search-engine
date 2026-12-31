@@ -547,3 +547,14 @@ One blocker, 18 majors, the rest minor. The critic read all 311 rows and Torrey'
 Withdrawn by the critic itself: Ministers to watchman-and-warning stays (Ezekiel 3:17-18, 33:6-8 are there). Its ruling on my nine late additions: eight right, one (servant-of-the-lord) loosened the rule. Nothing kept against a finding.
 
 After round 1: 311 headings, 438 pairs (479 less 41), 206 themes spoken to, 39 empty rows (2,312 of 21,002 references), 63 open themes no heading reaches. `check_torrey_headings.py` Problems: 0; 210 tests.
+
+### Torrey heading table, round 2 (same critic; commit 194462b): PASS on condition of TH-30 and TH-31, all five applicable without another reading
+
+| ID | Severity | Finding | Outcome |
+|---|---|---|---|
+| TH-30 | major | the record must carry ALL the points Torrey files the range under, demanded and not filled silently | BUILT: `other_points`; refused when short (the error names what is missing), when it holds a point he does not file there, when it repeats, when empty; only Torrey carries it. Tested on Job 8:5-6 ('By prayer' cannot be written without 'Early in.' and 'Prosperity.'). Five mutation trials each fail a test |
+| TH-31 | major | Persecution and Martyrdom to persecuted-for-gods-word (the card is the Old Testament register only; I checked the card) | both pairs removed |
+| TH-32 | minor | Disobedience to God to obedience-to-the-word | removed; row empty |
+| TH-33, TH-34 | minor | two reasons claimed more than the cards say | reworded as given |
+
+**Torrey heading table state: PASS** (conditions applied). 311 headings, 435 pairs (479 less 44), 206 themes spoken to, 40 empty rows (2,352 of 21,002 references), 63 open themes no heading reaches. `check_torrey_headings.py` Problems: 0; 210 tests. Not read by the preparation critic as code yet (the loader block and the source check); it goes with the other Part 6b loaders. `names.yaml` has had no critic yet.

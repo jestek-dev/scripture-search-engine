@@ -149,9 +149,9 @@ thread's reading, open to correction):
   `messianic-promise`, `commentator-typology` (rule 8's own cases). The last
   is supporting at most, names the expositor, and needs no `nt_link`.
 - A source that is an expositor gives the verse commented on as its locator
-  and the sentence relied on; Torrey gives the heading and his point under
-  it, and he must file a verse of the record's range under that heading at
-  that point.
+  and the sentence relied on; Torrey gives the heading, his point under it
+  and every other point of that heading that touches the range, and he must
+  file a verse of the record's range under that heading at each.
 - A review gives one of the four grades or `doubt`; the record is then
   rejected (rule 9). Any other word is an error, not a skipped check. A
   reader who reviewed twice is taken at the lower grade.
@@ -560,9 +560,13 @@ Choices made here, for a reviewer to weigh:
    expositor's sentence; a wrong witness is seldom possible, not never, because a heading can hold a point no theme
    should rest on ("Sickness": 'Often sent as a punishment of sin'; Job 8:5-6, Bildad's words, under "Seeking God"
    at 'Prosperity.'). So a record that cites Torrey gives his **point** as well as the heading
-   (`{id: torrey, locator: <heading>, point: <his line>}`), the validator refuses a point he does not file a verse
-   of the range under and lists the points he does, and the second reader sees the point (critic's finding TH-26).
-2. *Lists and offices speak to no theme, or to a theme about themselves.* 39 headings speak to none, holding 2,312
+   (`{id: torrey, locator: <heading>, point: <his line>, other_points: [...]}`): `point` is the one the reader
+   relies on, and `other_points` is every other point of that heading under which he files a verse of the range.
+   The validator refuses a point he does not file there, refuses a list that is short and names what is missing,
+   and never fills it in silently, so the second reader sees every point (critic's findings TH-26 and TH-30; 1,680
+   of his verse references stand under two or more points of one heading). Whether the reader relied on the
+   honest point no script can settle; with every point on the record the second reader can judge it.
+2. *Lists and offices speak to no theme, or to a theme about themselves.* 40 headings speak to none, holding 2,352
    of the 21,002 references ("Character of Saints", "Conduct, Christian", "Parables of Christ", "Types of
    Christ", "Apostles, The"). Each says why. "Types of Christ" is left empty on purpose: a type Torrey proposes is a
    commentator's typology, which rule 8 holds to supporting at most and asks an expositor for.
@@ -572,7 +576,7 @@ Choices made here, for a reviewer to weigh:
    treats unbelief as sin and names its punishment; the `doubt` theme is for the doubter who is answered. Torrey is
    no witness for `doubt`, nor for `hardness-of-heart` (he files Thomas and Zacharias there). The same holds where
    a heading files God's punishment, or a promise with conditions, beside a comfort theme: the critic's first
-   reading removed 41 pairs on this ground and its neighbours ("Despair", which files Ahithophel and Judas, from
+   two readings removed 44 pairs on this ground and its neighbours ("Despair", which files Ahithophel and Judas, from
    the hope themes; "Sickness" from the healing and illness themes; "Afflictions" from the suffering themes;
    "Death of Saints" and "Affliction, Consolation Under" from `grief-and-loss`; "Prayer, Answers To" from
    `unanswered-prayer`; "Children" from `waiting-for-a-child`). Each row says why. "Miracles of Christ" locates each miracle, so it speaks to `signs-and-wonders` and

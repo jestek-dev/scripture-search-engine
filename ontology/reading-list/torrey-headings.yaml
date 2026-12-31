@@ -30,8 +30,9 @@
 # The table is by heading, not by Torrey's sub-points: the sub-points in the extract are leaf lines without
 # their parents (11,549 of them), and cannot be mapped honestly. That loses some true witnesses under broad
 # headings; a reader then cites an expositor. Because a heading can hold a point no theme should rest on, a
-# record that cites Torrey gives the POINT as well as the heading, the validator checks that Torrey files a
-# verse of the range under that heading and point, and the second reader sees the point.
+# record that cites Torrey gives the POINT it relies on as well as the heading, and every other point of that
+# heading under which he files a verse of the range; the validator checks both against the extract, so the
+# second reader sees every point.
 
 headings:
   - {heading: "Access to God", themes: [presence-of-god, mediator, jesus-the-only-way, priesthood, prayer]}
@@ -103,7 +104,7 @@ headings:
   - {heading: "Covenant, The", themes: [covenant]}
   - {heading: "Covetousness", themes: [covetousness, money-and-possessions]}
   - {heading: "Death of Christ, The", themes: [the-cross]}
-  - {heading: "Death of Saints, The", themes: [serious-illness-and-dying], why: "TH-6: it files Psalm 116:15 and 'Removes from coming evil', which the grief card rejects for the bereaved, so grief-and-loss is left out (T4)"}
+  - {heading: "Death of Saints, The", themes: [serious-illness-and-dying], why: "TH-6: it files Psalm 116:15, which the grief card rejects, and 'Removes from coming evil', which can wound the bereaved; so grief-and-loss is left out (T4)"}
   - {heading: "Death of the Wicked, The", themes: [divine-judgment]}
   - {heading: "Death, Eternal", themes: [hell]}
   - {heading: "Death, Natural", themes: [mortality]}
@@ -117,7 +118,7 @@ headings:
   - {heading: "Devotedness to God", themes: [surrender-to-god, putting-god-first, loving-god]}
   - {heading: "Diligence", themes: [work-and-diligence, spiritual-growth, zeal-for-god]}
   - {heading: "Discipline of the Church", themes: [church-discipline]}
-  - {heading: "Disobedience to God", themes: [obedience-to-the-word]}
+  - {heading: "Disobedience to God", themes: [], why: "TH-32: the heading is disobedience and its punishment; hearing and doing is Torrey's 'Obedience to God' (T1)"}
   - {heading: "Divisions", themes: [unity-of-the-church]}
   - {heading: "Divorce", themes: [marriage-divorce-teaching]}
   - {heading: "Doctrines of the Gospel, The", themes: [no-other-gospel]}
@@ -217,7 +218,7 @@ headings:
   - {heading: "Magistrates", themes: [governing-authorities, praying-for-leaders, justice-and-oppression]}
   - {heading: "Malice", themes: [], why: "TH-24: malice shares passages with vengeance and gloating and is not either subject (T1)"}
   - {heading: "Marriage", themes: [godly-marriage, marriage-divorce-teaching, unequally-yoked]}
-  - {heading: "Martyrdom", themes: [suffering-for-christ, persecuted-for-gods-word]}
+  - {heading: "Martyrdom", themes: [suffering-for-christ], why: "TH-31: persecuted-for-gods-word is the Old Testament register only; its card leaves persecution in general to suffering-for-christ (T1)"}
   - {heading: "Masters", themes: [bondservants-and-masters]}
   - {heading: "Meekness", themes: [humble-exaltation]}
   - {heading: "Mercy", themes: [mercy, kindness]}
@@ -245,7 +246,7 @@ headings:
   - {heading: "Peace", themes: [harmony-with-others, peace-among-nations]}
   - {heading: "Peace, Spiritual", themes: [peace-of-god]}
   - {heading: "Perfection", themes: [spiritual-growth, holiness]}
-  - {heading: "Persecution", themes: [suffering-for-christ, persecuted-for-gods-word]}
+  - {heading: "Persecution", themes: [suffering-for-christ], why: "TH-31: persecuted-for-gods-word is the Old Testament register only; its card leaves persecution in general to suffering-for-christ (T1)"}
   - {heading: "Perseverance", themes: [do-not-lose-heart], why: "TH-12: it files Hebrews 6:4-6 and John 15:6 as warnings; a frightened believer must not meet those as assurance, and Torrey's 'Assurance' already serves that theme (T4)"}
   - {heading: "Pilgrims and Strangers", themes: [sojourners-and-strangers]}
   - {heading: "Poor, The", themes: [justice-and-oppression, generosity, good-news-for-the-poor, favoritism]}
@@ -277,7 +278,7 @@ headings:
   - {heading: "Redemption", themes: [redeemer, the-cross]}
   - {heading: "Repentance", themes: [repentance]}
   - {heading: "Reproof", themes: [receiving-correction, church-discipline]}
-  - {heading: "Resignation", themes: [surrender-to-god], why: "TH-25: it files Job's loss of his children as submission; trust-in-god is for one who needs to be held, not told to submit (T4)"}
+  - {heading: "Resignation", themes: [surrender-to-god], why: "TH-25: it files Job's loss of his children as submission; the trust-in-god card is about confidence in the LORD, which is not the same subject (T1)"}
   - {heading: "Resurrection of Christ, The", themes: [resurrection]}
   - {heading: "Resurrection, The", themes: [resurrection-of-the-dead]}
   - {heading: "Revenge", themes: [vengeance]}

@@ -594,7 +594,7 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
       else {
         if (shown && r.sources.length === 0) err('sources', 'a central or direct record needs a source from the closed list (rule 5); with none it is supporting');
         for (const s of r.sources) {
-          if (!isObj(s) || !isStr(s.id) || !isStr(s.locator) || Object.keys(s).some((k) => !['id', 'locator', 'sentence', 'point'].includes(k))) {
+          if (!isObj(s) || !isStr(s.id) || !isStr(s.locator) || Object.keys(s).some((k) => !['id', 'locator', 'sentence', 'point', 'other_points'].includes(k))) {
             err('sources', 'each source is {id, locator} with, for an expositor, the sentence quoted and, for Torrey, his point under the heading');
             continue;
           }
@@ -618,13 +618,28 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
               // The record states the point Torrey files the verse under, so that the second reader sees it.
               else if (!isStr(s.point)) err('sources', `a Torrey source gives his point under the heading as well, one of: ${[...new Set(under.map((t) => t.point))].join(' | ')}`);
               else if (!under.some((t) => t.point === s.point)) err('sources', `Torrey files no verse of this range under "${s.locator}" at the point "${s.point}"; his points here are: ${[...new Set(under.map((t) => t.point))].join(' | ')}`);
+              else {
+                // Every other point of the heading that touches the range is stated too, never filled in silently:
+                // a reader who writes 'By prayer' for Job 8:5-6 also writes 'Prosperity.', and the second reader sees both.
+                const rest = [...new Set(under.map((t) => t.point))].filter((x) => x !== s.point).sort();
+                const given: unknown = s.other_points;
+                if (given !== undefined && (!Array.isArray(given) || given.length === 0 || given.some((x) => !isStr(x)))) err('sources', 'other_points is a list of Torrey\u2019s points, left out when there are none');
+                else {
+                  const stated = (given ?? []) as string[];
+                  if (stated.includes(s.point) || new Set(stated).size !== stated.length) err('sources', 'other_points repeats a point');
+                  const missing = rest.filter((x) => !stated.includes(x));
+                  const extra = stated.filter((x) => x !== s.point && !rest.includes(x));
+                  if (missing.length > 0) err('sources', `Torrey files this range under "${s.locator}" at other points too, and the record must state them in other_points: ${missing.join(' | ')}`);
+                  if (extra.length > 0) err('sources', `Torrey files no verse of this range under "${s.locator}" at: ${extra.join(' | ')}`);
+                }
+              }
             }
             if (shown && theme) {
               if (!lists.torreyThemes) na('sources: the Torrey heading\u2019s own point is the theme\u2019s', 'the table of Torrey headings and the themes they speak to is not written yet');
               else if (!lists.torreyThemes.get(s.locator)?.has(theme.id)) err('sources', `the point of Torrey\u2019s heading "${s.locator}" is not this theme\u2019s: it is no witness for it (the source test)`);
             }
           } else {
-            if (s.point !== undefined) err('sources', 'only a Torrey source carries a point');
+            if (s.point !== undefined || s.other_points !== undefined) err('sources', 'only a Torrey source carries a point');
             const at = /^(\d+):(\d+)$/.exec(s.locator);
             const ref = at ? { chapter: Number(at[1]), verse: Number(at[2]) } : null;
             if (!ref || !within({ book: passage.book, from: ref, to: ref }, passage)) err('sources', `the locator of "${s.id}" is the verse commented on, as chapter:verse, and it must be a verse of the range`);

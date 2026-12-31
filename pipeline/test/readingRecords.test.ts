@@ -114,7 +114,7 @@ const lukeCentral = rec(LUKE15, 'repentance', {
   addressed_to: 'Pharisees and scribes who murmured that he receives sinners',
   reach: 'the lesson is drawn by Christ himself in 15:7 and 15:10',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Repentance', point: 'The Prodigal Son.' }],
+  sources: [{ id: 'torrey', locator: 'Repentance', point: 'The Prodigal Son.', other_points: ['Illustrated'] }],
   sources_consulted: [{ id: 'mhc', not_used_because: 'agrees; Torrey already places the passage under the theme' }],
   web_witness: { url: 'https://example.org/luke-15', date: '2027-01-04', sentence: 'The parable is of repentance and the Father\u2019s welcome.' },
   claims_fulfilment: 'none',
@@ -139,7 +139,7 @@ const job8 = rec(p('Job', 8, 5, 6), 'seeking-god', {
   addressed_to: 'Job, by a friend who presumes his guilt',
   reach: 'a counsel the LORD says was not spoken rightly (Job 42:7)',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Seeking God', point: 'By prayer' }],
+  sources: [{ id: 'torrey', locator: 'Seeking God', point: 'By prayer', other_points: ['Early in.', 'Prosperity.'] }],
   must_not_answer: ['my child died'],
   origins: ['torrey'],
   status: 'proposed',
@@ -174,7 +174,7 @@ const rom9 = rec(ROM9, 'election-and-predestination', {
   scripture_treats_words_as: 'affirmed',
   mode: 'teaching',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Election', point: 'Sovereign.' }],
+  sources: [{ id: 'torrey', locator: 'Election', point: 'Sovereign.', other_points: ['According to the purpose of God.', 'Irrespective of merit.', 'Jacob.', 'To eternal glory.'] }],
   sources_consulted: [],
   test_search: 'election',
   disputed_question: 'election-and-free-will',
@@ -242,7 +242,7 @@ const john14 = rec(p('John', 14, 1, 3), 'god-of-all-comfort', {
   scripture_treats_words_as: 'affirmed',
   mode: 'teaching',
   polarity: 'supports',
-  sources: [{ id: 'torrey', locator: 'Affliction, Consolation Under', point: 'To the troubled in mind' }],
+  sources: [{ id: 'torrey', locator: 'Affliction, Consolation Under', point: 'To the troubled in mind', other_points: ['In prospect of death'] }],
   sources_consulted: [],
   safe_in_distress: 'yes',
   test_search: 'comfort',
@@ -395,7 +395,7 @@ describe('reading records: disputed subjects and subjects on hold', () => {
       addressed_to: 'the eleven disciples',
       reach: 'the command runs to the end of the age (28:20)',
       polarity: 'supports',
-      sources: [{ id: 'torrey', locator: 'Baptism', point: 'Appointed an ordinance of the Christian church' }],
+      sources: [{ id: 'torrey', locator: 'Baptism', point: 'Appointed an ordinance of the Christian church', other_points: ['To be administered in the name of the Father, Son, and Holy Spirit'] }],
       sources_consulted: [],
       test_search: theme === 'baptism' ? 'baptism' : 'evangelism',
       origins: ['torrey'],
@@ -932,8 +932,19 @@ describe('the real lists: themes.yaml and disputed-passages.yaml', () => {
     expect(src({ ...lukeCentral, sources: [{ id: 'torrey', locator: 'Repentance', point: 'Commanded to all by God' }] })).toMatch(/files no verse of this range under "Repentance" at the point/);
     // Job 8:5-6 stands under "Seeking God" at "Prosperity.": the record must say so, and the second reader sees it
     expect((real.torrey ?? []).some((t) => t.heading === 'Seeking God' && t.point === 'Prosperity.' && t.book === 'Job' && t.chapter === 8)).toBe(true);
+    // TH-30: every other point of the heading that touches the range is stated, so 'Prosperity.' cannot be left unsaid
+    const job = (source: Rec): string => errorsOf([{ ...job8, sources: [{ id: 'torrey', locator: 'Seeking God', ...source }] }]).filter((e) => e.startsWith('sources')).join(' | ');
+    expect(job({ point: 'By prayer', other_points: ['Early in.', 'Prosperity.'] })).toBe('');
+    expect(job({ point: 'By prayer' })).toMatch(/must state them in other_points: Early in\. \| Prosperity\./);
+    expect(job({ point: 'By prayer', other_points: ['Early in.'] })).toMatch(/must state them in other_points: Prosperity\./);
+    expect(job({ point: 'By prayer', other_points: ['Early in.', 'Prosperity.', 'Commanded'] })).toMatch(/files no verse of this range under "Seeking God" at: Commanded/);
+    expect(job({ point: 'By prayer', other_points: ['By prayer', 'Early in.', 'Prosperity.'] })).toMatch(/repeats a point/);
+    expect(job({ point: 'By prayer', other_points: ['Early in.', 'Prosperity.', 'Prosperity.'] })).toMatch(/repeats a point/);
+    // where there are none the field is left out, and an empty list is refused
+    expect(src({ ...jer31, sources: [{ id: 'torrey', locator: 'Pardon', point: 'Promised', other_points: [] }, { id: 'kd', locator: '31:34', sentence: 'The forgiveness of sins is the foundation of the new covenant.' }] })).toMatch(/left out when there are none/);
     // only Torrey carries a point
     expect(src({ ...jer31, sources: [{ id: 'kd', locator: '31:34', sentence: 'The forgiveness of sins is the foundation of the new covenant.', point: 'Promised' }] })).toMatch(/only a Torrey source carries a point/);
+    expect(src({ ...jer31, sources: [{ id: 'torrey', locator: 'Pardon', point: 'Promised' }, { id: 'kd', locator: '31:34', sentence: 'The forgiveness of sins is the foundation of the new covenant.', other_points: ['Promised'] }] })).toMatch(/only a Torrey source carries a point/);
   });
   describe('a list that is present and wrong stops the run', () => {
     const subjects = new Map([
