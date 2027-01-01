@@ -588,7 +588,7 @@ describe('isolated candidate builder', () => {
     const preBasePath = join(sandbox, 'pre-v8-base.db');
     copyFileSync(baseDatabasePath, preBasePath);
     const database = new DatabaseSync(preBasePath);
-    database.exec('DROP TABLE pericopes; DROP TABLE cross_reference_phrases;');
+    database.exec('DROP TABLE pericopes; DROP TABLE cross_reference_phrases; DROP TABLE verse_popularity;');
     const count = (sql: string): number =>
       Number((database.prepare(sql).get() as { count: number }).count);
     const counts = {
@@ -644,7 +644,7 @@ describe('isolated candidate builder', () => {
     const droppedOnlyPath = join(sandbox, 'pre-v8-dropped-only.db');
     copyFileSync(baseDatabasePath, droppedOnlyPath);
     const droppedOnly = new DatabaseSync(droppedOnlyPath);
-    droppedOnly.exec('DROP TABLE pericopes; DROP TABLE cross_reference_phrases;');
+    droppedOnly.exec('DROP TABLE pericopes; DROP TABLE cross_reference_phrases; DROP TABLE verse_popularity;');
     droppedOnly.close();
     const droppedOnlyDescriptorPath = join(sandbox, 'pre-v8-dropped-only.json');
     writeFileSync(droppedOnlyDescriptorPath, `${JSON.stringify({
@@ -668,7 +668,7 @@ describe('isolated candidate builder', () => {
     const preBasePath = join(sandbox, 'pre-v9-base.db');
     copyFileSync(baseDatabasePath, preBasePath);
     const database = new DatabaseSync(preBasePath);
-    database.exec('DROP TABLE cross_reference_phrases');
+    database.exec('DROP TABLE cross_reference_phrases; DROP TABLE verse_popularity;');
     const count = (sql: string): number =>
       Number((database.prepare(sql).get() as { count: number }).count);
     const counts = {
@@ -728,7 +728,7 @@ describe('isolated candidate builder', () => {
     const droppedOnlyPath = join(sandbox, 'pre-v9-dropped-only.db');
     copyFileSync(baseDatabasePath, droppedOnlyPath);
     const droppedOnly = new DatabaseSync(droppedOnlyPath);
-    droppedOnly.exec('DROP TABLE cross_reference_phrases');
+    droppedOnly.exec('DROP TABLE cross_reference_phrases; DROP TABLE verse_popularity;');
     droppedOnly.close();
     const droppedOnlyDescriptorPath = join(sandbox, 'pre-v9-dropped-only.json');
     writeFileSync(droppedOnlyDescriptorPath, `${JSON.stringify({
@@ -756,6 +756,9 @@ describe('isolated candidate builder', () => {
     const collationBasePath = join(sandbox, 'v9-collation-base.db');
     copyFileSync(baseDatabasePath, collationBasePath);
     const database = new DatabaseSync(collationBasePath);
+    // A v9 base carries no popularity table (schema v11), so the mirror's
+    // null branch must reproduce the v9 feed byte for byte.
+    database.exec('DROP TABLE verse_popularity');
     const insertPhrase = database.prepare(
       `INSERT INTO cross_reference_phrases(from_verse_id, normalized_phrase, to_start_verse_id,
                                            to_end_verse_id, source_id)
@@ -822,6 +825,9 @@ describe('isolated candidate builder', () => {
     const pagesBasePath = join(sandbox, 'v10-pages-base.db');
     copyFileSync(baseDatabasePath, pagesBasePath);
     const database = new DatabaseSync(pagesBasePath);
+    // A schema-10 base carries no popularity table (added at v11), so the
+    // mirror's null branch must reproduce the v10 feed byte for byte.
+    database.exec('DROP TABLE verse_popularity');
     const readWrite = database as unknown as SqliteReadWriteDatabase;
     const count = (table: string, where = ''): number =>
       Number((database.prepare(`SELECT COUNT(*) AS count FROM ${table} ${where}`).get() as { count: number }).count);

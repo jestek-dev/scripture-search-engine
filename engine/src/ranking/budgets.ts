@@ -57,6 +57,21 @@ export interface SignalBudgets {
   readonly soleEvidenceMaxPoints?: Readonly<Partial<Record<SignalFamily, number>>>;
 }
 
+/**
+ * The whole budget of a single-word match found only in another translation.
+ *
+ * Structural, not tuned. A verse that holds the typed word in the SHIPPED
+ * text earns token_overlap, whose smallest possible value for a one-word
+ * query is fixed by arithmetic: coverage is 1, so the score is
+ * 10 x (1 + PRECISION_SMOOTHING) / (longest verse's distinct tokens +
+ * PRECISION_SMOOTHING) = 10 x 3 / 32 = 0.9375 on this corpus. This value sits
+ * below that floor, so a verse whose shipped text does not say the word can
+ * never outrank one whose text does — the ordering Jesse asked for, made
+ * impossible to violate rather than merely unlikely. G6 re-derives the floor
+ * from the artifact's own longest verse and fails if this value meets it.
+ */
+export const WORD_OTHER_TRANSLATION_MAX_POINTS = 0.5;
+
 export const DEFAULT_BUDGETS: SignalBudgets = {
   families: {
     // Authoritative — these dominate by design.
@@ -71,6 +86,10 @@ export const DEFAULT_BUDGETS: SignalBudgets = {
     // cap, because the match is to a bag of stems rather than to the shipped
     // wording — it says "this could be the verse you mean", not "this is it".
     translation_variant: { maxPoints: 14, maxReasons: 1 },
+    // One typed word, found only in another translation's wording of this
+    // verse (0.16.0). Deliberately the smallest budget in the system: see
+    // WORD_OTHER_TRANSLATION_MAX_POINTS.
+    word_other_translation: { maxPoints: WORD_OTHER_TRANSLATION_MAX_POINTS, maxReasons: 1 },
     proximity: { maxPoints: 6, maxReasons: 1 },
     passage_terms: { maxPoints: 8, maxReasons: 2 },
     cross_reference: { maxPoints: 6, maxReasons: 2 },
@@ -85,7 +104,12 @@ export const DEFAULT_BUDGETS: SignalBudgets = {
   // honest lexical signal with zero corroboration (the 2026-08-20 battery's
   // sense-inverted harmful #1s). The value is reviewed data (J20) and is
   // mirrored into eval/budgets.json signalBudgets for the G6 equality check.
-  soleEvidenceMaxPoints: { translation_variant: 6 },
+  soleEvidenceMaxPoints: {
+    translation_variant: 6,
+    // It is only ever admitted as sole evidence; the entry keeps the
+    // invariant true if that ever changes.
+    word_other_translation: WORD_OTHER_TRANSLATION_MAX_POINTS,
+  },
 };
 
 export interface BudgetedScore {

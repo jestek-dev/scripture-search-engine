@@ -1,0 +1,3 @@
+battery (84 real queries): n=84 median 9.1 ms, p90 20.5 ms, max 33.7 ms
+single words (207): n=207 median 5.3 ms, p90 13.7 ms, max 75.7 ms
+the commonest words: n=6 median 34.1 ms, p90 81.6 ms, max 81.6 ms

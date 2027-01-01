@@ -32,6 +32,7 @@ import {
   PASSAGE_TERM_CHIP_DISPLAY_FLOOR,
   normalizeToken as engineNormalizeToken,
   PASSAGE_TERM_PMI_HALF_SATURATION,
+  PRECISION_SMOOTHING,
   rank as engineRank,
   significantWords as engineSignificantWords,
   tokenStream as engineTokenStream,
@@ -367,6 +368,61 @@ function hierarchyInvariantFinding(budgets: SignalBudgets): GateFinding | null {
  * The gauntlet passes the parsed `signalBudgets` block; the gate module does
  * no I/O of its own.
  */
+/**
+ * G6, 0.16.0: the word-match floor is still a floor.
+ *
+ * word_other_translation exists so a one-word search can reach a verse that
+ * words it only in another translation, WITHOUT that verse ever outranking
+ * one whose shipped text says it. That is not a policy the ranker enforces at
+ * query time; it is arithmetic. The smallest score a shipped-text match can
+ * earn on a one-word query is
+ *
+ *   token_overlap.maxPoints x (1 + PRECISION_SMOOTHING)
+ *     / (longest verse's distinct tokens + PRECISION_SMOOTHING)
+ *
+ * because coverage is 1 and precision is smallest for the longest verse. If a
+ * corpus ever carried verses long enough to push that floor down to the
+ * word_other_translation budget, the order would silently invert. So the
+ * floor is re-derived from the artifact, every run, and the gate fails rather
+ * than letting a corpus change turn a structural promise into a coincidence.
+ */
+export function wordMatchFloorCheck(longestVerseDistinctTokens: number | null): GateResult {
+  if (longestVerseDistinctTokens === null || !Number.isFinite(longestVerseDistinctTokens)) {
+    return notApplicable(
+      'G6-signal-budgets',
+      'Word-match floor',
+      'the artifact reported no longest-verse token count, so the one-word token_overlap floor cannot be re-derived',
+    );
+  }
+  const tokenOverlapMax = DEFAULT_BUDGETS.families.token_overlap.maxPoints;
+  const floor =
+    (tokenOverlapMax * (1 + PRECISION_SMOOTHING)) /
+    (longestVerseDistinctTokens + PRECISION_SMOOTHING);
+  const budget = DEFAULT_BUDGETS.families.word_other_translation.maxPoints;
+  if (!(budget < floor)) {
+    return fail(
+      'G6-signal-budgets',
+      'Word-match floor',
+      `word_other_translation may score ${budget}, but a verse that actually holds the word can score as little as ${floor.toFixed(4)} — the order can invert`,
+      [
+        {
+          message:
+            `longest verse carries ${longestVerseDistinctTokens} distinct tokens, so the one-word ` +
+            `token_overlap floor is ${floor.toFixed(4)}; word_other_translation.maxPoints is ${budget}`,
+          subjects: ['word_other_translation'],
+          categoryCode: 'word-match-floor',
+          params: { floor, budget, longestVerseDistinctTokens },
+        },
+      ],
+    );
+  }
+  return pass(
+    'G6-signal-budgets',
+    'Word-match floor',
+    `word_other_translation ${budget} stays under the one-word token_overlap floor ${floor.toFixed(4)} (longest verse ${longestVerseDistinctTokens} distinct tokens)`,
+  );
+}
+
 export function reviewedConstantsCheck(signalBudgets?: unknown): GateResult {
   if (signalBudgets === undefined || signalBudgets === null) {
     return notApplicable(

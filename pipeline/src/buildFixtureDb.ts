@@ -55,6 +55,7 @@ const SECTIONS_SUBSET = join(PIPELINE_ROOT, 'fixtures', 'openbible-sections-subs
 const TSK_TEXT_SUBSET = join(PIPELINE_ROOT, 'fixtures', 'tsk-text-subset.json');
 const PASSAGE_TERMS_SUBSET = join(PIPELINE_ROOT, 'fixtures', 'passage-terms-subset.json');
 const TRANSLATION_TOKENS = join(PIPELINE_ROOT, 'fixtures', 'translation-tokens.json');
+const VERSE_POPULARITY = join(PIPELINE_ROOT, 'fixtures', 'verse-popularity.json');
 
 function loadManifests(): ManifestSet {
   const sources = readdirSync(MANIFEST_DIR)
@@ -201,6 +202,18 @@ export function buildFixtureDatabase(targetPath: string = FIXTURE_DB_PATH): {
       }
     }
 
+    // Verse popularity (schema v11): the committed derivative of the two
+    // OpenBible vote files, read here rather than re-derived, because the
+    // derivation needs the WHOLE topic file and the fixture build must stay
+    // hermetic. buildConceptLayer ranks these rows over the verses present.
+    const versePopularity = existsSync(VERSE_POPULARITY)
+      ? (
+          JSON.parse(readFileSync(VERSE_POPULARITY, 'utf8')) as {
+            rows: readonly (readonly [number, number, number])[];
+          }
+        ).rows.map(([verseId, topicPoints, xrefPoints]) => ({ verseId, topicPoints, xrefPoints }))
+      : [];
+
     const presentVerseIds = new Set(translation.verses.map((verse) => verse.verseId));
 
     // Versification guard (P6.4/B5 S1), fixture mode: a locus is evaluated
@@ -250,6 +263,7 @@ export function buildFixtureDatabase(targetPath: string = FIXTURE_DB_PATH): {
             presentVerseIds,
             verseTerms,
             translationTokens,
+            versePopularity,
           })
         : null;
 
@@ -315,6 +329,7 @@ if (process.argv[1] && process.argv[1].endsWith('buildFixtureDb.ts')) {
           `  tsk phrase triples: ${result.conceptLayer.crossReferencePhrases}\n` +
           `  verse terms: ${result.conceptLayer.verseTerms}\n` +
           `  translation tokens: ${result.conceptLayer.translationTokens}\n` +
+          `  verse popularity: ${result.conceptLayer.versePopularity}\n` +
           `  dropped (outside fixture corpus): ${result.conceptLayer.droppedOutOfCorpus}\n`
         : '  concept layer: none\n') +
       `  spelling terms: ${result.spelling.termCount}\n` +

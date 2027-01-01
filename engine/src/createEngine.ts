@@ -14,6 +14,7 @@
 import {
   ConceptRepository,
   CorpusRepository,
+  NO_CANDIDATE_LIMIT,
   searchLongestFragment,
   type ConceptAnchorRow,
   type CuratedAliasRow,
@@ -48,6 +49,7 @@ import {
   relatedConceptEvidence,
   sourceLabel,
   translationVariantEvidence,
+  wordOtherTranslationEvidence,
 } from './intents/concept.js';
 import {
   deleteVariants,
@@ -56,7 +58,12 @@ import {
 } from './intents/spelling.js';
 import { normalizedPhrase, significantWordsWithSurface } from './tokenizer/index.js';
 import { applyBudgets } from './ranking/budgets.js';
-import { DEFAULT_LIMIT, rank, type RankOptions } from './ranking/rank.js';
+import {
+  DEFAULT_LIMIT,
+  ORDERABLE_BY_POPULARITY,
+  rank,
+  type RankOptions,
+} from './ranking/rank.js';
 import { pinCorrectionCitations, polishChipsForDisplay } from './reasons/display.js';
 
 /**
@@ -144,7 +151,10 @@ export interface ScriptureEngine {
 // ENGINE_VERSION bump behind J26/J55. Rebuilding without phrase rows (or
 // dropping the table) IS the rollback, same presence-and-rows probe story.
 // '10' (P01 Release A): whole-search pages in curated_aliases.
-const SUPPORTED_SCHEMA_VERSIONS = new Set(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']);
+// '11' (0.16.0): verse_popularity.
+const SUPPORTED_SCHEMA_VERSIONS = new Set([
+  '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11',
+]);
 
 /**
  * Lyric tokens admitted to forSong(). A full lyric sheet is hundreds of
@@ -207,6 +217,9 @@ export async function createEngine(
 
   const hasPassageTerms = await conceptRepository.hasPassageTerms();
   const hasTranslationTokens = await conceptRepository.hasTranslationTokens();
+  // Schema v11. Absent on every earlier artifact, and absence is a complete
+  // answer: word-only results then order exactly as 0.15.0 ordered them.
+  const hasVersePopularity = await conceptRepository.hasVersePopularity();
   // Presence-probed like the other optional layers: a v6 artifact has no
   // spelling tables and the engine gracefully does not correct (0.12.0/QR-5).
   const hasSpellingIndex = await repository.hasSpellingIndex();
@@ -495,7 +508,13 @@ export async function createEngine(
     if (tokens.length > 0) {
       tokenFrequencies = precomputedFrequencies ?? (await repository.tokenDocumentCounts(tokens));
       tokenIdfTotal = queryIdfTotal(tokens, tokenFrequencies, documentCount);
-      for (const match of await repository.searchTokens(tokens, documentCount)) {
+      // One typed word: every verse that holds it, not the first 200 in
+      // Bible order (0.16.0). Two or more words keep the ceiling.
+      for (const match of await repository.searchTokens(
+        tokens,
+        documentCount,
+        tokens.length === 1 ? NO_CANDIDATE_LIMIT : undefined,
+      )) {
         verses.set(targetIdFor(match), match);
         contributions.push({
           verse: match,
@@ -508,6 +527,10 @@ export async function createEngine(
     // has had its chance: if the query matches what this artifact actually
     // says, that is the better evidence and this only adds to it. What this
     // catches is the reader who learned the verse elsewhere.
+    //
+    // A query of ONE word takes the other road below: two stems are
+    // impossible, so the ≥2-stem rule that keeps this step honest on a
+    // sentence would silently mean "never" on a word.
     if (hasTranslationTokens && tokens.length > 1) {
       const variantFrequencies = await conceptRepository.translationTokenDocumentCounts(tokens);
       const variantIdfTotal = queryIdfTotal(tokens, variantFrequencies, documentCount);
@@ -522,6 +545,20 @@ export async function createEngine(
         verses.set(targetIdFor(match), match);
         contributions.push({ verse: match, evidence: [evidence] });
       }
+    }
+
+    // Step 4c — ONE typed word, found only in another translation's wording
+    // (0.16.0). Held back rather than pushed: a verse already carried by any
+    // other step is found on better evidence, and this must neither add to
+    // its score nor move it. Admitted after every other step, for the verses
+    // nothing else reached. The rows are capped at the smallest budget in the
+    // system, below the arithmetic floor of a shipped-text word match, so
+    // they land under every verse that really holds the word.
+    const wordOtherTranslation: (ScriptureVerse & { matchedTokens: readonly string[] })[] = [];
+    if (hasTranslationTokens && tokens.length === 1) {
+      wordOtherTranslation.push(
+        ...(await conceptRepository.searchTranslationTokens(tokens, NO_CANDIDATE_LIMIT)),
+      );
     }
 
     // Step 5a — homiletical vocabulary. Weak by design and weak by budget.
@@ -727,21 +764,75 @@ export async function createEngine(
       }
     }
 
+    // Step 4c, admitted (0.16.0): only for verses no other step reached.
+    if (wordOtherTranslation.length > 0) {
+      const alreadyFound = new Set(contributions.map((entry) => targetIdFor(entry.verse)));
+      for (const match of wordOtherTranslation) {
+        const targetId = targetIdFor(match);
+        if (alreadyFound.has(targetId)) continue;
+        const evidence = wordOtherTranslationEvidence(match);
+        if (!evidence) continue;
+        verses.set(targetId, match);
+        contributions.push({ verse: match, evidence: [evidence] });
+      }
+    }
+
     // Rank with headroom, collapse, THEN cut to the limit. Collapsing after the
     // cut would hand back fewer results than asked for: a four-verse anchor run
     // inside the top 25 becomes one row, and the three freed slots stay empty
     // while genuinely different passages sit just outside the window.
     const limit = askedLimit ?? DEFAULT_LIMIT;
-    const ranked = rank(
+    const candidates = subsumeCompletePhraseRestatements(
       // Complete-match subsumption (0.10.0 stage 3): a complete whole-query
       // exact_phrase match drops its same-token token_overlap/proximity
       // restatement before ranking. See subsumeCompletePhraseRestatements.
-      subsumeCompletePhraseRestatements(mergeCandidates(contributions), completePhraseTargets),
-      {
-        ...options.rankOptions,
-        limit: limit + COLLAPSE_HEADROOM,
-      },
+      mergeCandidates(contributions),
+      completePhraseTargets,
     );
+    // Popularity for the word-only rows (0.16.0). Asked for the candidates of
+    // this search and no one else's, and asked at all only when some
+    // candidate could actually use it — a search answered entirely by curated
+    // evidence never touches the table. One batched read (G11), before
+    // ranking rather than after, because the rows it reorders can sit far
+    // below the window: John 3:16 was 121st for `world`.
+    //
+    // ONE typed word only. On a longer query the lexical rows are not
+    // unordered at all: their scores say WHICH of the typed words each verse
+    // accounts for, and how much of the verse is what you asked about.
+    // Ordering those by attention throws away a real answer and replaces it
+    // with a popular one — measured: it took "the dog returns to its vomit"
+    // off Proverbs 26:11 and on to Genesis 3:19.
+    //
+    // ONE WORD AS TYPED, which is not the same as one word after stopwords
+    // are dropped. "you are gods" collapses to the single token `god`, but
+    // the person typed a remembered line, and the verse that says it — the
+    // whole phrase, Psalms 82:6 — must not be re-seated under whatever the
+    // crowd looks up most (measured: it fell from 3rd to 97th). Jesse's own
+    // rule draws the line in the same place: a single word is one thing, a
+    // phrase or a question is another.
+    const typedOneWord = !/\s/.test(query.trim());
+    let popularity: ReadonlyMap<string, number> | undefined;
+    if (hasVersePopularity && typedOneWord && tokens.length === 1) {
+      const orderable = candidates.filter((candidate) =>
+        candidate.evidence.every((evidence) => ORDERABLE_BY_POPULARITY.has(evidence.family)),
+      );
+      if (orderable.length > 0) {
+        const ranks = await conceptRepository.versePopularity(
+          orderable.map((candidate) => verses.get(candidate.targetId)!.verseId),
+        );
+        const byTarget = new Map<string, number>();
+        for (const candidate of orderable) {
+          const rank = ranks.get(verses.get(candidate.targetId)!.verseId);
+          if (rank !== undefined) byTarget.set(candidate.targetId, rank);
+        }
+        popularity = byTarget;
+      }
+    }
+    const ranked = rank(candidates, {
+      ...options.rankOptions,
+      limit: limit + COLLAPSE_HEADROOM,
+      popularity,
+    });
     // Pericope lookup for the ranked window (0.14.0/CO-3 PR 2): ONE batched
     // query (G11), asked only for verses NO curated anchor span governs —
     // authority order is fixed, an anchor-claimed verse never consults the

@@ -1,0 +1,32 @@
+{
+  "id": "word-match-reaches-every-verse",
+  "query": "world",
+  "status": "active",
+  "note": [
+    "0.16.0 change 2, written fixture-first: a one-word search considers EVERY",
+    "verse that holds the word, not the first 200 in Bible order.",
+    "",
+    "Measured before the change: 219 WEB verses hold 'world', the candidate",
+    "ceiling took the first 200 by verse id, and the 19 it dropped were simply",
+    "late in the canon — 1 John 3:1, 3:13, 3:17, 4:1, 4:3, 4:4, 4:5, 4:9, 4:14,",
+    "4:17, 5:4, 5:5, 5:19, 2 John 1:7, Revelation 3:10, 11:15, 12:9, 13:8 and",
+    "17:8. Not one of them could be returned for the word they contain, whatever",
+    "limit the app asked for. The two pinned here are among those 19, so this",
+    "fixture fails the moment the ceiling comes back.",
+    "",
+    "The cut was invisible: nothing in the result said the list had been",
+    "truncated, so a search for a common word quietly ended at Hebrews."
+  ],
+  "expectedTop": [
+    {
+      "ref": "1 John 4:1",
+      "withinTop": 10,
+      "requiredReasonLabel": "Shared word: world"
+    },
+    {
+      "ref": "Revelation 12:9",
+      "presenceOnly": true,
+      "requiredReasonLabel": "Shared word: world"
+    }
+  ]
+}

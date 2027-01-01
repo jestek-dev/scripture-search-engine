@@ -48,6 +48,7 @@ const WEAK_FAMILIES = new Set([
   'passage_terms',
   'cross_reference',
   'co_citation',
+  'word_other_translation',
 ]);
 
 const REFERENCE_PATTERN = /^(.+?) (\d+)(?::(\d+)(?:-(\d+))?)?$/;

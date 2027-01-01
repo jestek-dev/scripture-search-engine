@@ -166,7 +166,12 @@ const PROXIMITY_WINDOW = 20;
  * Additive smoothing for the precision term. Keeps a very short verse from
  * scoring high precision on one incidental shared word.
  */
-const PRECISION_SMOOTHING = 2;
+/**
+ * Smoothing in the precision factor. Exported since 0.16.0 because G6
+ * re-derives the floor of a one-word token_overlap score from it, and a
+ * constant a gate depends on cannot be private to the module that uses it.
+ */
+export const PRECISION_SMOOTHING = 2;
 
 /**
  * Token-overlap and proximity evidence.

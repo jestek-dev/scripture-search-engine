@@ -447,6 +447,38 @@ export function translationVariantEvidence(
 }
 
 /**
+ * ONE typed word, found only in another translation's wording of this verse.
+ *
+ * Separate from translation_variant, which needs two stems before it will
+ * speak at all: for a one-word search two stems are impossible, and the
+ * evidence is not weaker for it — the reader typed one word and some
+ * translation of this verse uses it. What differs is how much it may say.
+ * It carries the smallest budget in the system and it is admitted ONLY as a
+ * verse's sole evidence, so it adds verses to the tail of a word search and
+ * moves nothing that was already there.
+ *
+ * The label names the stored stem and says plainly that the shipped text does
+ * not read this way. A row that looked like an ordinary word match while the
+ * verse on screen never says the word would be a result carrying the wrong
+ * reason, which this repository treats as a gate failure, not a cosmetic one.
+ */
+export function wordOtherTranslationEvidence(match: {
+  matchedTokens: readonly string[];
+}): Evidence | null {
+  const token = match.matchedTokens[0];
+  if (token === undefined) return null;
+  return {
+    family: 'word_other_translation',
+    label: `Another translation of this verse uses the word: ${token}`,
+    strength: 1,
+    provenance: {
+      sourceId: 'translation-variants',
+      label: 'Cross-translation vocabulary',
+    },
+  };
+}
+
+/**
  * Half-saturation constant for the passage_terms PMI factor (0.10.0 stage 5).
  *
  * A match whose mean per-term PMI equals this value scores factor 0.5. The

@@ -63,7 +63,28 @@
 // a search with no page is answered exactly as 0.14.0 answered it. `score` on a
 // page restates the order and is not the sum of the reasons' points. Rollback:
 // rebuild the artifact without page rows; a schema-9 artifact has none.
-export const ENGINE_VERSION = '0.15.0';
+// 0.16.0: what a SINGLE typed word reaches, and the order of the rows nobody
+// has ordered. Three changes, all confined to results whose claim is that the
+// word occurs:
+//   (a) No verse holding the word is dropped. A one-word search used to take
+//       the first 200 matches in Bible order, so the tail of the New Testament
+//       fell off common words; it now considers every verse that holds it.
+//       Queries of two or more words keep the 200-candidate ceiling.
+//   (b) A one-word search also reaches verses that word only in ANOTHER
+//       translation (word_other_translation, 0.5 points). Structurally below
+//       every verse that holds the word in the shipped text, whose smallest
+//       possible token_overlap score is 0.9375, and admitted ONLY where the
+//       verse has no other evidence — a verse already found on better grounds
+//       neither gains points nor moves.
+//   (c) Results whose ONLY evidence is lexical (the word occurs, nothing
+//       else) are ordered by verse popularity — OpenBible community votes,
+//       schema v11 — instead of by Bible order. They keep the exact positions
+//       they already held in the ranking, so no curated, concept, phrase or
+//       page row moves: the reordering reassigns seats within the
+//       word-only rows and can never take a seat from anything else.
+// Rollback: an artifact without verse_popularity orders as 0.15.0 did;
+// (a) and (b) are engine behaviour and an engine revert is a new version.
+export const ENGINE_VERSION = '0.16.0';
 
 /**
  * Bumped independently of ENGINE_VERSION when the tokenizer changes, because

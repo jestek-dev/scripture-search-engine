@@ -10,7 +10,7 @@
  * tie-break and no step depends on input order or Map iteration order.
  */
 
-import type { Evidence, Reason } from '../reasons/types.js';
+import type { Evidence, Reason, SignalFamily } from '../reasons/types.js';
 import { isAuthoritative } from '../reasons/types.js';
 import { applyBudgets, DEFAULT_BUDGETS, type SignalBudgets } from './budgets.js';
 
@@ -47,7 +47,28 @@ export interface RankOptions {
    * never be thinned for the sake of variety.
    */
   readonly maxPerGroup?: number;
+  /**
+   * Verse popularity by targetId, lowest = most looked up (0.16.0). Supplied
+   * by the orchestrator from the artifact; left out on an artifact that
+   * carries none, and then ordering is exactly what it was without it.
+   */
+  readonly popularity?: ReadonlyMap<string, number>;
 }
+
+/**
+ * The families that leave a result UNORDERED (0.16.0).
+ *
+ * A result every one of whose reasons is in this set is saying one thing:
+ * the word you typed occurs here. Nothing has judged it — no curated source
+ * named it, no concept claimed it, no phrase matched — so the order among
+ * these rows was decided by where the verse sits in the Bible. Those are the
+ * rows, and the only rows, that verse popularity may reorder.
+ */
+export const ORDERABLE_BY_POPULARITY: ReadonlySet<SignalFamily> = new Set<SignalFamily>([
+  'token_overlap',
+  'proximity',
+  'word_other_translation',
+]);
 
 export const DEFAULT_LIMIT = 25;
 export const DEFAULT_MAX_PER_GROUP = 3;
@@ -82,6 +103,56 @@ function compareResults(a: RankedResult, b: RankedResult): number {
   return a.targetId < b.targetId ? -1 : a.targetId > b.targetId ? 1 : 0;
 }
 
+/**
+ * Reorders the word-only rows by popularity, IN PLACE and IN THEIR OWN SEATS.
+ *
+ * The rule the whole design rests on: this takes no seat from anything else.
+ * It reads the positions the word-only results already hold in the sorted
+ * list, re-sorts that set among themselves, and writes them back into exactly
+ * those positions. Every other result — curated, concept, phrase, page,
+ * cross-reference — keeps the index it had, so "order the unordered" is a
+ * property of the code rather than a claim about it.
+ *
+ * Ordering within the set: most looked up first, then the ordinary
+ * comparator, which ends in targetId and is a total order. A verse the
+ * artifact has no rank for sorts after every verse that has one, in the order
+ * it already had.
+ */
+function orderUnorderedByPopularity(
+  results: RankedResult[],
+  popularity: ReadonlyMap<string, number> | undefined,
+): void {
+  if (popularity === undefined || popularity.size === 0) return;
+  // Two pools, never one. A verse that holds the word in the shipped text and
+  // a verse that only holds it in another translation are both "unordered",
+  // but the second must stay under the first — that is the whole promise of
+  // word_other_translation's budget, and a single pool would let popularity
+  // lift a 0.5-point row over an honest match. Each pool is re-seated within
+  // its own seats, so the boundary between them cannot move.
+  for (const pool of [false, true]) {
+    const seats: number[] = [];
+    const movable: RankedResult[] = [];
+    for (const [index, result] of results.entries()) {
+      if (!result.reasons.every((reason) => ORDERABLE_BY_POPULARITY.has(reason.family))) continue;
+      const shippedTextSaysIt = !result.reasons.some(
+        (reason) => reason.family === 'word_other_translation',
+      );
+      if (shippedTextSaysIt === pool) continue;
+      seats.push(index);
+      movable.push(result);
+    }
+    if (seats.length < 2) continue;
+    const UNRANKED = Number.MAX_SAFE_INTEGER;
+    movable.sort((a, b) => {
+      const left = popularity.get(a.targetId) ?? UNRANKED;
+      const right = popularity.get(b.targetId) ?? UNRANKED;
+      if (left !== right) return left - right;
+      return compareResults(a, b);
+    });
+    for (const [offset, seat] of seats.entries()) results[seat] = movable[offset]!;
+  }
+}
+
 export function rank(
   candidates: readonly Candidate[],
   options: RankOptions = {},
@@ -104,6 +175,7 @@ export function rank(
   // Drop zero-evidence candidates rather than ranking them arbitrarily.
   const surviving = scored.filter((result) => result.reasons.length > 0);
   surviving.sort(compareResults);
+  orderUnorderedByPopularity(surviving, options.popularity);
 
   const groupCounts = new Map<string, number>();
   const output: RankedResult[] = [];

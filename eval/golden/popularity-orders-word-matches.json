@@ -1,0 +1,31 @@
+{
+  "id": "popularity-orders-word-matches",
+  "query": "world",
+  "status": "active",
+  "note": [
+    "0.16.0 change 3, written fixture-first: among results whose ONLY evidence is",
+    "that the typed word occurs, order follows how often a verse is looked up",
+    "(OpenBible community votes, schema v11) instead of Bible position.",
+    "",
+    "Why those rows needed an answer at all: for a one-word query the lexical",
+    "score is coverage x precision, coverage is always 1, so the score reduces to",
+    "a function of the verse's LENGTH. The old order was therefore 'shortest",
+    "verses first, then whichever book comes earlier' — and John 3:16 sat 129th of",
+    "237 for 'world' on this bed, behind scores of verses nobody was looking for.",
+    "",
+    "The limit this fixture also guards: popularity reorders the word-only rows",
+    "IN THEIR OWN SEATS and may take a seat from nothing else. Philippians 4:6-7",
+    "is pinned here for a query that is NOT one word, 'anxious for nothing', so a",
+    "change that let attention outrank curated evidence would fail here too. And",
+    "it is a prior about attention, never about fit: Leviticus 19:28 is the 6th",
+    "most looked-up verse in the corpus and must still never lead a word search",
+    "for 'dead', where curated and lexical evidence belong first."
+  ],
+  "expectedTop": [
+    {
+      "ref": "John 3:16",
+      "withinTop": 3,
+      "requiredReasonLabel": "Shared word: world"
+    }
+  ]
+}

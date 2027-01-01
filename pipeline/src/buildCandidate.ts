@@ -966,6 +966,38 @@ function readPericopeRows(database: DatabaseSync): readonly CandidatePericopeRow
   ).all() as unknown as CandidatePericopeRow[];
 }
 
+interface CandidatePopularityRow {
+  readonly verseId: number;
+  readonly rank: number;
+  readonly topicPoints: number;
+  readonly xrefPoints: number;
+}
+
+/** Presence probe for the verse-popularity table (schema v11; absent pre-v11). */
+function hasVersePopularityTable(database: DatabaseSync): boolean {
+  const row = database.prepare(
+    "SELECT COUNT(*) AS present FROM sqlite_master WHERE type = 'table' AND name = 'verse_popularity'",
+  ).get() as { present: number };
+  return Number(row.present) === 1;
+}
+
+/**
+ * Popularity rows for the independent fingerprint recomputation (schema
+ * v11). Non-owned bytes a candidate never touches — like pericopes and the
+ * phrase triples — but they feed the concept-layer fingerprint per-record,
+ * because they decide the ORDER of word-only results. Read in rank order,
+ * which is the order buildConceptLayer feeds them in. `null` for a pre-v11
+ * base whose fingerprint never carried them.
+ */
+function readVersePopularityRows(database: DatabaseSync): readonly CandidatePopularityRow[] | null {
+  if (!hasVersePopularityTable(database)) return null;
+  return database.prepare(
+    `SELECT verse_id AS verseId, rank AS rank,
+            topic_points AS topicPoints, xref_points AS xrefPoints
+     FROM verse_popularity ORDER BY rank`,
+  ).all() as unknown as CandidatePopularityRow[];
+}
+
 /** Presence probe for the P6.3 phrase table (schema v9; absent pre-v9). */
 function hasCrossReferencePhraseTable(database: DatabaseSync): boolean {
   const row = database.prepare(
@@ -1461,6 +1493,7 @@ function layerFingerprint(
   counts: Readonly<Record<string, number>>,
   pericopes: readonly CandidatePericopeRow[] | null,
   phrases: readonly CandidatePhraseRow[] | null,
+  popularity: readonly CandidatePopularityRow[] | null,
 ): string {
   const hash = createHash('sha256');
   const feed = (parts: readonly (string | number)[]): void => {
@@ -1501,6 +1534,15 @@ function layerFingerprint(
   if (phrases !== null) {
     for (const row of phrases) {
       feed(['x', row.fromVerseId, row.normalizedPhrase, row.toStartVerseId, row.toEndVerseId]);
+    }
+  }
+  // Schema v11: popularity rows feed per-record after the phrase triples,
+  // in rank order, and the counts record is NOT widened — the same shape
+  // buildConceptLayer writes. A pre-v11 base (popularity === null) keeps its
+  // own earlier feed, byte for byte.
+  if (popularity !== null) {
+    for (const row of popularity) {
+      feed(['pop', row.verseId, row.rank, row.topicPoints, row.xrefPoints]);
     }
   }
   const base = [counts.topicAnchors ?? 0, counts.crossReferences ?? 0, counts.verseTerms ?? 0, counts.translationTokens ?? 0];
@@ -1550,6 +1592,7 @@ function installOwnedLayer(database: DatabaseSync, ontology: CompiledOntology): 
       counts,
       readPericopeRows(database),
       readCrossReferencePhraseRows(database),
+      readVersePopularityRows(database),
     );
     database.prepare('INSERT OR REPLACE INTO meta(key, value) VALUES (?, ?)').run('layer_fingerprint', fingerprint);
     database.exec('COMMIT');
@@ -1895,7 +1938,8 @@ function inspectLayerExpectation(
     // concept-layer feed — read once and applied to BOTH sides of the check.
     const pericopeRows = readPericopeRows(database);
     const phraseRows = readCrossReferencePhraseRows(database);
-    const baseConceptFingerprint = layerFingerprint(baseOntology, layerCounts, pericopeRows, phraseRows);
+    const popularityRows = readVersePopularityRows(database);
+    const baseConceptFingerprint = layerFingerprint(baseOntology, layerCounts, pericopeRows, phraseRows, popularityRows);
     // QR-6: the chain's LAST link. Alias rows are non-owned bytes a
     // candidate never touches (byte-verified by the copied-table check), but
     // they end the layer-fingerprint chain, so both the base check and the
@@ -1921,7 +1965,7 @@ function inspectLayerExpectation(
       fail('NO_MEASURABLE_EFFECT', 'proposal does not change any result-affecting candidate table.');
     }
     const baseTableDigests = logicalTableDigests(database);
-    const candidateConceptFingerprint = layerFingerprint(candidateOntology, layerCounts, pericopeRows, phraseRows);
+    const candidateConceptFingerprint = layerFingerprint(candidateOntology, layerCounts, pericopeRows, phraseRows, popularityRows);
     let candidateLayerFingerprint = candidateConceptFingerprint;
     let spellingTableDigests: Readonly<Record<string, string>> | null = null;
     if (spellingSources) {

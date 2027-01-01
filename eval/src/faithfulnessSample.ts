@@ -278,6 +278,7 @@ export async function fetchChipEvidence(
         [verseId],
       );
     case 'translation_variant':
+    case 'word_other_translation':
       return capped(
         'verse_translation_tokens (stems for this verse)',
         `SELECT token FROM verse_translation_tokens WHERE verse_id = ? ORDER BY token`,

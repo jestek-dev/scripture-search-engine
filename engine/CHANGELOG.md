@@ -26,6 +26,45 @@ The release workflow refuses to publish a version that has no entry under
 this format (`.github/scripts/changelog-guard.mjs`) — an unchangelogged
 version cannot ship.
 
+## 0.16.0 — 2027-01-01 — unreleased
+
+- **Ordering: a typed single word is ordered by verse popularity where nothing
+  else ordered it.** For a search the person typed as one word (no whitespace),
+  results whose every reason is `token_overlap`, `proximity` or
+  `word_other_translation` are reordered among **their own seats only** by the
+  artifact's `verse_popularity` rank (OpenBible community vote totals, derived
+  offline; ties and unranked verses keep the existing comparator). Results
+  carrying any other family — curated passages, themes, phrases, references —
+  never move, and the seats they occupy are untouched. Multi-word searches,
+  phrases and questions are unaffected, and a whole-search page still
+  short-circuits discovery before any of this runs. No chip is added: popularity
+  scores nothing, it only breaks the order among rows the ladder left level.
+  **Consequence for consumers:** on such a search the rows are no longer in
+  descending `score` order — `score` stays the honest evidence weight, and the
+  array order is the answer. (0.15.0's whole-search pages restate `score` as the
+  order instead; the two shapes differ deliberately, and which one discovery
+  should use is Jesse's call.)
+- **New signal family `word_other_translation`** (weak; `maxPoints` 0.5,
+  `maxReasons` 1, sole-evidence cap 0.5). For a single-token search, a verse
+  whose *other translations'* vocabulary holds the word, but whose shipped text
+  does not, is admitted with the reason
+  `Another translation of this verse uses the word: <token>`. It is admitted
+  **only** when no other step reached that verse, and 0.5 sits below the
+  arithmetic floor of a one-word `token_overlap` score on this corpus
+  (`10 × (1 + 2) / (30 + 2) = 0.9375`), so such a row can never outrank a verse
+  whose own text holds the word. Gate G6 re-derives that floor from the artifact
+  and fails if the budget ever crosses it.
+- **The candidate cutoff is lifted for one-token searches.** A search of a
+  single token now scores every verse that holds it instead of the first 200 in
+  Bible order, which had been silently dropping later books (`world` held 219
+  verses; 19 of them, from 1 John 3 to Revelation 17, could never surface).
+  Multi-token searches keep the existing cap.
+- **Schema acceptance: v11 added** (v10 still accepted). v11 adds the
+  `verse_popularity` table (`verse_id`, `rank`, `topic_points`, `xref_points`)
+  and feeds those rows into the layer fingerprint per record, so a consumer can
+  tell the shipped ordering data changed. An artifact without the table works
+  unchanged: popularity reordering is skipped.
+
 ## 0.15.0 — 2026-12-29 — unreleased
 
 - **Ordering: whole-search pages.** When the whole of a `research()` search
