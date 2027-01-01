@@ -1,0 +1,171 @@
+{"id": "2-003", "ok": false, "wrong": ["quotes: who says 'not lawful' is not shown"], "verdict": "fix", "fix": {"quotes": ["For Herod had arrested John, bound him, and put him in prison for the sake of Herodias, his brother Philip’s wife.", "For John said to him, “It is not lawful for you to have her.”", "and he sent and beheaded John in the prison."]}}
+{"id": "2-004", "ok": false, "wrong": ["speakers: the daughter's words are shown, but only the narrator is named"], "verdict": "fix", "fix": {"speakers": ["narrator", "bystander"]}}
+{"id": "2-006", "ok": true}
+{"id": "2-007", "ok": true}
+{"id": "2-008", "ok": false, "wrong": ["speakers: Christ's words are shown, he is not named"], "verdict": "fix", "fix": {"speakers": ["christ", "faithful-person", "narrator"]}}
+{"id": "2-009", "ok": false, "wrong": ["speakers: Christ's words are shown, he is not named"], "verdict": "fix", "fix": {"speakers": ["christ", "narrator"]}}
+{"id": "2-011", "ok": true}
+{"id": "2-012", "ok": true}
+{"id": "2-013", "ok": true}
+{"id": "2-014", "ok": true}
+{"id": "2-015", "ok": true}
+{"id": "2-016", "ok": true}
+{"id": "2-017", "ok": true}
+{"id": "2-023", "ok": true}
+{"id": "2-024", "ok": true}
+{"id": "2-025", "ok": true}
+{"id": "2-028", "ok": true}
+{"id": "2-029", "ok": true}
+{"id": "2-031", "ok": true}
+{"id": "2-034", "ok": false, "wrong": ["why: 'he is not with the girl' is inferred, not in the text"], "verdict": "fix", "fix": {"why": "A mother says her daughter is severely possessed by a demon; Jesus answers her, and the daughter is healed from that hour."}}
+{"id": "2-035", "ok": false, "wrong": ["quotes: her answer about the crumbs is shown without what she asked or what it answers"], "verdict": "fix", "fix": {"quotes": ["Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”", "But he answered, “It is not appropriate to take the children’s bread and throw it to the dogs.” But she said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.” Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."]}}
+{"id": "2-039", "ok": true}
+{"id": "2-043", "ok": true}
+{"id": "2-044", "ok": true}
+{"id": "2-045", "ok": true}
+{"id": "2-046", "ok": true}
+{"id": "2-047", "ok": false, "wrong": ["speakers: Christ's question and the disciples' answer are shown, only narrator named"], "verdict": "fix", "fix": {"speakers": ["christ", "faithful-person", "narrator"]}}
+{"id": "2-049", "ok": true}
+{"id": "2-051", "ok": true}
+{"id": "2-055", "ok": true}
+{"id": "2-060", "ok": true}
+{"id": "2-063", "ok": true}
+{"id": "2-065", "ok": true}
+{"id": "2-067", "ok": true}
+{"id": "2-068", "ok": true}
+{"id": "2-071", "ok": true}
+{"id": "2-073", "ok": true}
+{"id": "2-074", "ok": true}
+{"id": "2-078", "ok": true}
+{"id": "2-083", "ok": true}
+{"id": "2-088", "ok": true}
+{"id": "2-091", "ok": false, "wrong": ["quotes and why: hide that Jesus cured him, and by rebuking a demon"], "verdict": "fix", "fix": {"quotes": ["Lord, have mercy on my son, for he is epileptic and suffers grievously", "Jesus rebuked the demon, and it went out of him, and the boy was cured from that hour."], "why": "A father kneels to Jesus and asks mercy for his son, who suffers grievously; Jesus rebukes the demon, and the boy is cured from that hour."}}
+{"id": "2-095", "ok": true}
+{"id": "2-096", "ok": false, "wrong": ["why: 'a second time' is a count the text does not give"], "verdict": "fix", "fix": {"why": "Jesus tells his disciples that he will be delivered up and killed, and on the third day raised; he does not say here what his death is for."}}
+{"id": "2-101", "ok": true}
+{"id": "2-102", "ok": true}
+{"id": "2-103", "ok": true}
+{"id": "2-105", "ok": false, "wrong": ["question: family.harm-to-children is gathered; the text speaks of making believers stumble"], "verdict": "fix", "fix": {"question": "drop"}}
+{"id": "2-106", "ok": true}
+{"id": "2-110", "ok": false, "wrong": ["quotes: the rejoicing, which the search and why name, is not shown"], "verdict": "fix", "fix": {"quotes": ["If a man has one hundred sheep, and one of them goes astray, doesn’t he leave the ninety-nine, go to the mountains, and seek that which has gone astray?", "If he finds it, most certainly I tell you, he rejoices over it more than over the ninety-nine which have not gone astray.", "Even so it is not the will of your Father who is in heaven that one of these little ones should perish."]}}
+{"id": "2-111", "ok": true}
+{"id": "2-113", "ok": true}
+{"id": "2-115", "ok": true}
+{"id": "2-116", "ok": true}
+{"id": "2-117", "ok": false, "wrong": ["quotes: 'So my heavenly Father will also do' is shown without what the lord did"], "verdict": "fix", "fix": {"quotes": ["Lord, how often shall my brother sin against me, and I forgive him? Until seven times?", "I don’t tell you until seven times, but, until seventy times seven.", "You wicked servant! I forgave you all that debt because you begged me. Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?’ His lord was angry, and delivered him to the tormentors until he should pay all that was due to him. So my heavenly Father will also do to you, if you don’t each forgive your brother from your hearts for his misdeeds."]}}
+{"id": "2-118", "ok": true}
+{"id": "2-120", "ok": true}
+{"id": "2-121", "ok": false, "wrong": ["quotes: the parable's action is shown without what it pictures"], "verdict": "fix", "fix": {"quotes": ["Therefore the Kingdom of Heaven is like a certain king who wanted to settle accounts with his servants.", "The lord of that servant, being moved with compassion, released him and forgave him the debt.", "You wicked servant! I forgave you all that debt because you begged me. Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?"]}}
+{"id": "2-125", "ok": true}
+{"id": "2-127", "ok": true}
+{"id": "2-128", "ok": true}
+{"id": "2-132", "ok": true}
+{"id": "2-133", "ok": false, "wrong": ["quotes: 'he went away sad' does not say who"], "verdict": "fix", "fix": {"quotes": ["If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven; and come, follow me.", "But when the young man heard this, he went away sad, for he was one who had great possessions.", "it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.", "With men this is impossible, but with God all things are possible."]}}
+{"id": "2-137", "ok": true}
+{"id": "2-138", "ok": true}
+{"id": "2-142", "ok": true}
+{"id": "2-143", "ok": true}
+{"id": "2-144", "ok": true}
+{"id": "2-145", "ok": true}
+{"id": "2-151", "ok": true}
+{"id": "2-152", "ok": false, "wrong": ["quotes: 'he', 'them' and 'you' lack their nouns"], "verdict": "fix", "fix": {"quotes": ["Now when Jesus was born in Bethlehem of Judea in the days of King Herod", "Gathering together all the chief priests and scribes of the people, he asked them where the Christ would be born. They said to him, “In Bethlehem of Judea, for this is written through the prophet,", "You Bethlehem, land of Judah, are in no way least among the princes of Judah; for out of you shall come a governor who shall shepherd my people, Israel."]}}
+{"id": "2-157", "ok": true}
+{"id": "2-158", "ok": true}
+{"id": "2-159", "ok": true}
+{"id": "2-160", "ok": true}
+{"id": "2-164", "ok": false, "wrong": ["quotes: 'sent out and killed' does not say who"], "verdict": "fix", "fix": {"quotes": ["Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside", "“A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”"]}}
+{"id": "2-169", "ok": false, "wrong": ["quotes: 'killed all the male children' does not say who"], "verdict": "fix", "fix": {"quotes": ["Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside", "“A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”"]}}
+{"id": "2-170", "ok": true}
+{"id": "2-173", "ok": true}
+{"id": "2-001", "ok": true}
+{"id": "2-002", "ok": true}
+{"id": "2-005", "ok": true}
+{"id": "2-010", "ok": true}
+{"id": "2-018", "ok": true}
+{"id": "2-019", "ok": true}
+{"id": "2-020", "ok": true}
+{"id": "2-021", "ok": true}
+{"id": "2-022", "ok": true}
+{"id": "2-026", "ok": true}
+{"id": "2-027", "ok": true}
+{"id": "2-030", "ok": true}
+{"id": "2-032", "ok": true}
+{"id": "2-033", "ok": true}
+{"id": "2-036", "ok": true}
+{"id": "2-037", "ok": true}
+{"id": "2-038", "ok": true}
+{"id": "2-040", "ok": true}
+{"id": "2-041", "ok": true}
+{"id": "2-042", "ok": true}
+{"id": "2-048", "ok": true}
+{"id": "2-050", "ok": true}
+{"id": "2-052", "ok": true}
+{"id": "2-053", "ok": true}
+{"id": "2-054", "ok": true}
+{"id": "2-056", "ok": true}
+{"id": "2-057", "ok": true}
+{"id": "2-058", "ok": true}
+{"id": "2-059", "ok": true}
+{"id": "2-061", "ok": true}
+{"id": "2-062", "ok": true}
+{"id": "2-064", "ok": true}
+{"id": "2-066", "ok": true}
+{"id": "2-069", "ok": true}
+{"id": "2-070", "ok": true}
+{"id": "2-072", "ok": true}
+{"id": "2-075", "ok": true}
+{"id": "2-076", "ok": true}
+{"id": "2-079", "ok": true}
+{"id": "2-080", "ok": true}
+{"id": "2-081", "ok": true}
+{"id": "2-082", "ok": true}
+{"id": "2-084", "ok": true}
+{"id": "2-085", "ok": true}
+{"id": "2-086", "ok": true}
+{"id": "2-087", "ok": true}
+{"id": "2-089", "ok": true}
+{"id": "2-090", "ok": true}
+{"id": "2-092", "ok": true}
+{"id": "2-093", "ok": true}
+{"id": "2-094", "ok": true}
+{"id": "2-097", "ok": true}
+{"id": "2-098", "ok": true}
+{"id": "2-099", "ok": true}
+{"id": "2-100", "ok": true}
+{"id": "2-104", "ok": true}
+{"id": "2-107", "ok": true}
+{"id": "2-108", "ok": true}
+{"id": "2-109", "ok": true}
+{"id": "2-112", "ok": true}
+{"id": "2-114", "ok": true}
+{"id": "2-119", "ok": true}
+{"id": "2-122", "ok": true}
+{"id": "2-124", "ok": true}
+{"id": "2-126", "ok": true}
+{"id": "2-129", "ok": true}
+{"id": "2-130", "ok": true}
+{"id": "2-131", "ok": true}
+{"id": "2-134", "ok": true}
+{"id": "2-135", "ok": true}
+{"id": "2-136", "ok": true}
+{"id": "2-139", "ok": true}
+{"id": "2-140", "ok": true}
+{"id": "2-141", "ok": true}
+{"id": "2-146", "ok": true}
+{"id": "2-147", "ok": true}
+{"id": "2-148", "ok": true}
+{"id": "2-149", "ok": true}
+{"id": "2-150", "ok": true}
+{"id": "2-153", "ok": true}
+{"id": "2-154", "ok": true}
+{"id": "2-155", "ok": true}
+{"id": "2-156", "ok": true}
+{"id": "2-161", "ok": true}
+{"id": "2-162", "ok": true}
+{"id": "2-163", "ok": true}
+{"id": "2-165", "ok": true}
+{"id": "2-166", "ok": true}
+{"id": "2-167", "ok": true}
+{"id": "2-168", "ok": true}
+{"id": "2-171", "ok": true}
+{"id": "2-172", "ok": true}

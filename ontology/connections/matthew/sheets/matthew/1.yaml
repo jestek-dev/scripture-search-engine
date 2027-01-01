@@ -176,15 +176,20 @@ records:
     because: not-the-main-subject
   - at: 1:18-20
     theme: holy-spirit
-    grade: supporting
-    quotes: ["that which is conceived in her is of the Holy Spirit"]
-    why: The child in Mary is of the Holy Spirit; the verses are about where the child comes from, not about who the Spirit is.
-    speakers: [angel]
+    grade: direct
+    quotes: ["After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.", that which is conceived in her is of the Holy Spirit]
+    why: Matthew says that Mary was found pregnant by the Holy Spirit before she and Joseph came together, and the angel tells Joseph that the child conceived in her is of the Holy Spirit.
+    speakers: [narrator, angel]
     treated: affirmed
     mode: narrative
     polarity: supports
     label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
-    because: not-the-main-subject
+    to: Joseph, told by an angel of the Lord in a dream not to be afraid to take Mary as his wife
+    reach: The word to take Mary was for Joseph alone; what Matthew and the angel say the Holy Spirit did is told to every reader.
+    sources: [{id: mhc, locator: 1:20, sentence: "The Holy Spirit, who produced the world, now produced the Saviour of the world, and prepared him a body, as was promised him, when he said, Lo, I come, Heb. x. 5 ."}]
+    search: power of the holy spirit
+    safe: yes
+    was: not-the-main-subject
   - at: 1:24-25
     theme: obedience-to-the-word
     grade: supporting

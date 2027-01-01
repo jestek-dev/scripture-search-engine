@@ -1,0 +1,79 @@
+{"id": "1-131", "ok": false, "code": "B5", "verdict": "fix", "wrong": "Shown alone, 'To you ... not given to them' names neither 'you' nor what was asked; the disciples' question about parables, which makes it answer 'parables of the kingdom', is cut off.", "fix": {"quotes": ["The disciples came, and said to him, “Why do you speak to them in parables?” He answered them, “To you it is given to know the mysteries of the Kingdom of Heaven, but it is not given to them."], "speakers": ["narrator", "faithful-person", "christ"]}}
+{"id": "1-133", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The first quote opens on 'them' and 'they' with no noun in the range; the Isaiah words carry the theme alone and name 'this people'. The second quote also stops before 'would turn again, and I would heal them'.", "fix": {"quotes": ["for this people’s heart has grown callous, their ears are dull of hearing, and they have closed their eyes; or else perhaps they might perceive with their eyes, hear with their ears, understand with their heart, and would turn again, and I would heal them."]}}
+{"id": "1-135", "ok": true}
+{"id": "1-136", "ok": true}
+{"id": "1-138", "ok": true}
+{"id": "1-139", "ok": true}
+{"id": "1-141", "ok": true}
+{"id": "1-143", "ok": true}
+{"id": "1-145", "ok": false, "code": "B6", "verdict": "fix", "wrong": "All the shown words are Matthew's; the prophet's words are quoted on the narrator's lips, so the speaker is the narrator alone.", "fix": {"speakers": ["narrator"]}}
+{"id": "1-146", "ok": false, "code": "B5", "verdict": "fix", "wrong": "'they will gather out of his Kingdom' names neither 'they' nor 'his'; the same verse does: 'The Son of Man will send out his angels'.", "fix": {"quotes": ["the field is the world, the good seeds are the children of the Kingdom, and the darnel weeds are the children of the evil one", "The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity", "Then the righteous will shine like the sun in the Kingdom of their Father."]}}
+{"id": "1-148", "ok": true}
+{"id": "1-149", "ok": true}
+{"id": "1-150", "ok": true}
+{"id": "1-151", "ok": true}
+{"id": "1-154", "ok": true}
+{"id": "1-158", "ok": true}
+{"id": "1-159", "ok": true}
+{"id": "1-160", "ok": true}
+{"id": "1-161", "ok": true}
+{"id": "1-165", "ok": true}
+{"id": "2-003", "ok": false, "code": "B3", "verdict": "fix", "wrong": "Matthew's text has 'It is not lawful for you to have her'; it does not say here that Herod had married her.", "fix": {"why": "Herod arrests John, who had told him it was not lawful for him to have his brother Philip's wife, and at last has him beheaded in prison; the crowd counted John a prophet."}}
+{"id": "2-004", "ok": false, "code": "B3", "verdict": "fix", "wrong": "The daughter's demand for John's head is marked 'affirmed'; the text does not affirm it. And only 14:9 ties the killing to the oath ('for the sake of his oaths'); 14:7 only reports the oath, so 'twice' is wrong.", "fix": {"quotes": ["the daughter of Herodias danced among them and pleased Herod. Therefore he promised with an oath to give her whatever she should ask.", "The king was grieved, but for the sake of his oaths and of those who sat at the table with him, he commanded it to be given, and he sent and beheaded John in the prison."], "speakers": ["narrator"], "why": "Herod promises with an oath to give whatever is asked; when John's head is asked for he is grieved, but for the sake of his oaths and his guests he has John beheaded."}}
+{"id": "2-006", "ok": true}
+{"id": "2-007", "ok": true}
+{"id": "2-008", "ok": true}
+{"id": "2-009", "ok": true}
+{"id": "2-011", "ok": true}
+{"id": "2-012", "ok": true}
+{"id": "2-013", "ok": false, "code": "B5", "verdict": "fix", "wrong": "'Jesus spoke to them' does not say who 'them' is, and their fear, which the command answers, is not shown; 14:25-26 gives both.", "fix": {"quotes": ["But the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary. In the fourth watch of the night, Jesus came to them, walking on the sea. When the disciples saw him walking on the sea, they were troubled", "But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”"]}}
+{"id": "2-014", "ok": true}
+{"id": "2-015", "ok": true}
+{"id": "2-016", "ok": true}
+{"id": "2-017", "ok": true}
+{"id": "2-023", "ok": true}
+{"id": "2-024", "ok": false, "code": "B1", "verdict": "lower", "wrong": "The text rebukes disobedience: 'Why do you also disobey the commandment of God because of your tradition?' and 'You have made the commandment of God void'. It does not say what the card covers, hearing the word and doing it; the reader must turn the charge round."}
+{"id": "2-025", "ok": true}
+{"id": "2-028", "ok": true}
+{"id": "2-029", "ok": true}
+{"id": "2-031", "ok": true}
+{"id": "2-034", "ok": false, "code": "B5", "verdict": "fix", "wrong": "'My daughter' has no named speaker, and 'Be it done to you' does not say who says it or to whom; Jesus is not named in the shown words.", "fix": {"quotes": ["Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”", "Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."]}}
+{"id": "2-035", "ok": true}
+{"id": "2-039", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The shown words name neither the mother who asks nor Jesus who answers: 'Be it done to you even as you desire' stands without its speaker.", "fix": {"quotes": ["Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”", "Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."]}}
+{"id": "2-043", "ok": true}
+{"id": "2-044", "ok": true}
+{"id": "2-045", "ok": true}
+{"id": "2-046", "ok": true}
+{"id": "2-047", "ok": true}
+{"id": "2-049", "ok": true}
+{"id": "2-051", "ok": false, "code": "B5", "verdict": "fix", "wrong": "'they understood that he didn’t tell them' names neither the disciples nor Jesus; 16:5-6 names both.", "fix": {"quotes": ["The disciples came to the other side and had forgotten to take bread. Jesus said to them, “Take heed and beware of the yeast of the Pharisees and Sadducees.”", "Then they understood that he didn’t tell them to beware of the yeast of bread, but of the teaching of the Pharisees and Sadducees."], "speakers": ["narrator", "christ"]}}
+{"id": "2-055", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The theme is about Jesus, yet the shown words never name him: 'who do you say that I am?' and 'You are the Christ' leave 'I' and 'you' open. 16:17 has 'Jesus answered him'.", "fix": {"quotes": ["He said to them, “But who do you say that I am?” Simon Peter answered, “You are the Christ, the Son of the living God.” Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven."], "speakers": ["narrator", "christ", "faithful-person"]}}
+{"id": "2-060", "ok": false, "code": "B5", "verdict": "fix", "wrong": "Under 'victory in jesus' the shown 'I will build my assembly' does not say who speaks; 'Jesus answered him' stands one verse before the range.", "fix": {"at": "16:17-18", "quotes": ["Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven. I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it."], "speakers": ["narrator", "christ"]}}
+{"id": "2-063", "ok": true}
+{"id": "2-065", "ok": false, "code": "B1", "verdict": "lower", "wrong": "The text says Jesus must 'suffer many things ... and be killed, and the third day be raised up'. It names no cross and no atonement, which is what the card covers; the reason concedes it ('what his death is for is not said here'; rules section 11, point 4)."}
+{"id": "2-067", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The quote opens with narration, 'Then Jesus said to his disciples', but the narrator is not among the speakers.", "fix": {"speakers": ["narrator", "christ"]}}
+{"id": "2-068", "ok": false, "code": "B3", "verdict": "fix", "wrong": "The text asks what a man will give 'in exchange for his life'; 'to have it back' is added.", "fix": {"why": "Jesus asks what it will profit a man to gain the whole world and forfeit his life, and what a man will give in exchange for his life."}}
+{"id": "2-071", "ok": true}
+{"id": "2-073", "ok": false, "code": "B1", "verdict": "lower", "wrong": "The text says 'he will give to everyone according to his deeds'. It does not say what is given, nor speak of a reward for believers, which is what the card covers; the reason concedes it ('of everyone, and not only of believers')."}
+{"id": "2-074", "ok": true}
+{"id": "2-078", "ok": true}
+{"id": "2-083", "ok": false, "code": "B5", "verdict": "fix", "wrong": "'When the disciples heard it' leaves out what they heard; the voice is in 17:5, inside the range.", "fix": {"quotes": ["Behold, a voice came out of the cloud, saying, “This is my beloved Son, in whom I am well pleased. Listen to him.” When the disciples heard it, they fell on their faces, and were very afraid. Jesus came and touched them and said, “Get up, and don’t be afraid.”"], "speakers": ["narrator", "god", "christ"]}}
+{"id": "2-088", "ok": true}
+{"id": "2-091", "ok": true}
+{"id": "2-095", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The theme is about Jesus, and the shown words say only 'The Son of Man'; 'Jesus said to them' opens the same sentence inside the range.", "fix": {"quotes": ["Jesus said to them, “The Son of Man is about to be delivered up into the hands of men, and they will kill him, and the third day he will be raised up.”"], "speakers": ["narrator", "christ"]}}
+{"id": "2-096", "ok": false, "code": "B1", "verdict": "lower", "wrong": "The text says 'they will kill him, and the third day he will be raised up'. It names no cross and no atonement, which is what the card covers; the reason concedes it ('he does not say here what his death is for'; rules section 11, point 4)."}
+{"id": "2-101", "ok": true}
+{"id": "2-102", "ok": true}
+{"id": "2-103", "ok": true}
+{"id": "2-105", "ok": true}
+{"id": "2-106", "ok": true}
+{"id": "2-109", "ok": true}
+{"id": "2-110", "ok": true}
+{"id": "2-111", "ok": true}
+{"id": "2-113", "ok": true}
+{"id": "2-115", "ok": false, "code": "B2", "verdict": "fix", "wrong": "Shown alone, 'anything that they will ask, it will be done for them' is a promise without its ground; 18:20, 'For where two or three are gathered together in my name', is cut off, though the reach note rests on it.", "fix": {"quotes": ["Again, assuredly I tell you, that if two of you will agree on earth concerning anything that they will ask, it will be done for them by my Father who is in heaven. For where two or three are gathered together in my name, there I am in the middle of them."]}}
+{"id": "2-116", "ok": true}
+{"id": "2-117", "ok": true}
+{"id": "2-118", "ok": true}
+{"id": "2-120", "ok": true}
+{"id": "2-121", "ok": true}

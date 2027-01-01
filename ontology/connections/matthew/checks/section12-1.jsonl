@@ -1,0 +1,75 @@
+{"id": "1-003", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The first shown sentence, \"she was found pregnant by the Holy Spirit\" (1:18), is Matthew's narration; speakers names only the angel, who says the second.", "fix": {"speakers": ["narrator", "angel"]}}
+{"id": "1-004", "ok": true}
+{"id": "1-005", "ok": true}
+{"id": "1-006", "ok": true}
+{"id": "1-009", "ok": true}
+{"id": "1-011", "ok": true}
+{"id": "1-012", "ok": true}
+{"id": "1-013", "ok": true}
+{"id": "2-151", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The theme is worship of Jesus, but the shown words never name him (\"he who is born King of the Jews\", \"the young child\") nor say who asks. 2:1, inside the range, names both Jesus and the wise men.", "fix": {"quotes": ["Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying, “Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”", "They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him."]}}
+{"id": "2-152", "ok": true}
+{"id": "2-154", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The first quote, \"we saw his star in the east, and have come to worship him\", is spoken by the wise men; speakers names only the narrator. The shown words also name neither Jesus nor the wise men, though 2:1 does.", "fix": {"speakers": ["narrator", "crowd"], "quotes": ["Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying, “Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”", "They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him. Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh."]}}
+{"id": "2-157", "ok": true}
+{"id": "2-158", "ok": true}
+{"id": "2-159", "ok": true}
+{"id": "2-160", "ok": false, "code": "B5", "verdict": "fix", "wrong": "A purpose without its deed: \"that it might be fulfilled\" is shown after the angel's command only. What fulfils the word is that Joseph \"departed into Egypt, and was there until the death of Herod\" (2:14-15), which is cut.", "fix": {"quotes": ["an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt", "He arose and took the young child and his mother by night and departed into Egypt, and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”"]}}
+{"id": "2-164", "ok": true}
+{"id": "2-169", "ok": true}
+{"id": "2-170", "ok": true}
+{"id": "2-171", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The shown words include the angel's own, \"Arise and take the young child and his mother, and go into the land of Israel\"; speakers names only the narrator.", "fix": {"speakers": ["narrator", "angel"]}}
+{"id": "2-173", "ok": true}
+{"id": "4-130", "ok": true}
+{"id": "4-132", "ok": true}
+{"id": "4-133", "ok": false, "code": "B1", "verdict": "lower", "wrong": "The card covers passages the New Testament cites of Christ. The text says of John, \"this is he who was spoken of by Isaiah the prophet\"; it does not say here that Isaiah spoke of Jesus, or that \"the Lord\" whose way is made ready is Jesus. The row's own reason concedes it: \"cited of the forerunner rather than of Christ himself\". The reader must supply the step."}
+{"id": "4-134", "ok": true}
+{"id": "4-135", "ok": true}
+{"id": "4-137", "ok": true}
+{"id": "4-139", "ok": true}
+{"id": "4-140", "ok": true}
+{"id": "4-142", "ok": true}
+{"id": "4-143", "ok": true}
+{"id": "4-145", "ok": true}
+{"id": "4-146", "ok": true}
+{"id": "4-149", "ok": true}
+{"id": "4-153", "ok": true}
+{"id": "4-154", "ok": true}
+{"id": "5-004", "ok": true}
+{"id": "5-005", "ok": true}
+{"id": "5-006", "ok": true}
+{"id": "5-009", "ok": true}
+{"id": "5-012", "ok": true}
+{"id": "5-014", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The shown words put \"he withdrew into Galilee\" beside \"a great light\" with nothing joining them; the joining words, \"that it might be fulfilled which was spoken through Isaiah the prophet\" (4:14), are left out. The reason says Jesus \"comes to live in Galilee\", but he was leaving Nazareth, itself in Galilee (2:22-23): the text says he \"withdrew into Galilee\" and \"lived in Capernaum\".", "fix": {"quotes": ["Now when Jesus heard that John was delivered up, he withdrew into Galilee.", "that it might be fulfilled which was spoken through Isaiah the prophet, saying,", "the people who sat in darkness saw a great light; to those who sat in the region and shadow of death, to them light has dawned."], "why": "When Jesus withdraws into Galilee and lives in Capernaum, Matthew says it is so that Isaiah's word might be fulfilled, that light has dawned on people who sat in darkness."}}
+{"id": "5-015", "ok": true}
+{"id": "5-016", "ok": true}
+{"id": "5-017", "ok": true}
+{"id": "5-018", "ok": true}
+{"id": "5-024", "ok": true}
+{"id": "5-025", "ok": true}
+{"id": "5-029", "ok": true}
+{"id": "5-031", "ok": true}
+{"id": "5-033", "ok": true}
+{"id": "5-034", "ok": true}
+{"id": "5-035", "ok": true}
+{"id": "5-036", "ok": true}
+{"id": "5-037", "ok": true}
+{"id": "5-039", "ok": true}
+{"id": "5-043", "ok": true}
+{"id": "5-045", "ok": true}
+{"id": "5-046", "ok": true}
+{"id": "5-047", "ok": true}
+{"id": "5-050", "ok": true}
+{"id": "5-051", "ok": true}
+{"id": "5-055", "ok": true}
+{"id": "5-056", "ok": true}
+{"id": "5-060", "ok": true}
+{"id": "5-062", "ok": true}
+{"id": "5-065", "ok": true}
+{"id": "5-067", "ok": true}
+{"id": "5-068", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The addressee is cut off: \"deliver us from the evil one\" does not show who is asked to deliver. \"Our Father in heaven\" stands at 6:9, just outside the range.", "fix": {"at": "6:9-13", "quotes": ["Pray like this: “‘Our Father in heaven", "Bring us not into temptation, but deliver us from the evil one."]}}
+{"id": "5-071", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The addressee is cut off: \"Bring us not into temptation\" shows neither whom we ask nor that this is a prayer Christ teaches. \"Pray like this: Our Father in heaven\" stands at 6:9, just outside the range.", "fix": {"at": "6:9-13", "quotes": ["Pray like this: “‘Our Father in heaven", "Bring us not into temptation, but deliver us from the evil one."]}}
+{"id": "5-072", "ok": true}
+{"id": "5-074", "ok": true}
+{"id": "5-076", "ok": true}
+{"id": "5-077", "ok": true}
+{"id": "5-078", "ok": false, "code": "B5", "verdict": "fix", "wrong": "\"you need all these things\" is shown without what the things are; food, drink and clothing are named in 6:31, inside the range. The command not to be anxious, which the trust answers, is missing too.", "fix": {"quotes": ["But if God so clothes the grass of the field, which today exists and tomorrow is thrown into the oven, won’t he much more clothe you, you of little faith?", "Therefore don’t be anxious, saying, ‘What will we eat?’, ‘What will we drink?’ or, ‘With what will we be clothed?’", "for your heavenly Father knows that you need all these things"]}}
+{"id": "5-080", "ok": true}

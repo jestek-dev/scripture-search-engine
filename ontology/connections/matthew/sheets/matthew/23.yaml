@@ -32,7 +32,7 @@ records:
     theme: leadership
     grade: direct
     quotes: ["“The scribes and the Pharisees sit on Moses’ seat.", "don’t do their works; for they say, and don’t do", "But he who is greatest among you will be your servant."]
-    why: Jesus sets teachers who lay heavy burdens on others and love the best seats against his own followers, among whom the greatest will be a servant.
+    why: Jesus sets teachers who lay heavy burdens on others and love the best seats against his hearers, among whom the greatest will be a servant.
     speakers: [christ]
     treated: affirmed
     mode: command
@@ -190,7 +190,7 @@ records:
   - at: 23:16-22
     theme: oaths-and-vows
     grade: central
-    quotes: ["‘Whoever swears by the temple, it is nothing; but whoever swears by the gold of the temple, he is obligated.’", "He who swears by the temple, swears by it and by him who has been living in it.", "He who swears by heaven, swears by the throne of God and by him who sits on it."]
+    quotes: ["“Woe to you, you blind guides, who say, ‘Whoever swears by the temple, it is nothing; but whoever swears by the gold of the temple, he is obligated.’", "He who swears by the temple, swears by it and by him who has been living in it.", "He who swears by heaven, swears by the throne of God and by him who sits on it."]
     why: Jesus rebukes guides who call some oaths nothing and others binding, and says that to swear by the temple or by heaven is to swear by God.
     speakers: [christ]
     treated: affirmed
@@ -217,7 +217,7 @@ records:
     theme: empty-worship
     grade: central
     quotes: ["“Woe to you, scribes and Pharisees, hypocrites! For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith."]
-    why: Jesus condemns scribes and Pharisees who tithe their herbs exactly and leave undone the weightier matters of the law, justice, mercy and faith.
+    why: Jesus condemns scribes and Pharisees who tithe mint, dill and cumin and leave undone the weightier matters of the law, justice, mercy and faith.
     speakers: [christ]
     treated: affirmed
     mode: teaching
@@ -232,7 +232,7 @@ records:
   - at: 23:23-24
     theme: mercy
     grade: direct
-    quotes: ["For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone."]
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites! For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone."]
     why: Jesus names mercy, with justice and faith, among the weightier matters of the law that the scribes and Pharisees ought to have done.
     speakers: [christ]
     treated: affirmed
@@ -247,7 +247,7 @@ records:
   - at: 23:23-24
     theme: justice-and-oppression
     grade: direct
-    quotes: ["For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone."]
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites! For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone."]
     why: Jesus names justice, with mercy and faith, among the weightier matters of the law that the scribes and Pharisees ought to have done.
     speakers: [christ]
     treated: affirmed
@@ -287,7 +287,7 @@ records:
   - at: 23:25-28
     theme: god-looks-at-the-heart
     grade: direct
-    quotes: ["first clean the inside of the cup and of the platter, that its outside may become clean also", "Even so you also outwardly appear righteous to men, but inwardly you are full of hypocrisy and iniquity."]
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites!", "first clean the inside of the cup and of the platter, that its outside may become clean also", "Even so you also outwardly appear righteous to men, but inwardly you are full of hypocrisy and iniquity."]
     why: Jesus tells the Pharisee to clean the inside first, and sets what the scribes and Pharisees outwardly appear to men against what they are inwardly.
     speakers: [christ]
     treated: affirmed
@@ -338,7 +338,7 @@ records:
   - at: 23:29-36
     theme: divine-judgment
     grade: central
-    quotes: ["“Woe to you, scribes and Pharisees, hypocrites!", "how will you escape the judgment of Gehenna?", "that on you may come all the righteous blood shed on the earth, from the blood of righteous Abel to the blood of Zachariah", "Most certainly I tell you, all these things will come upon this generation."]
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites!", how will you escape the judgment of Gehenna?, "I send to you prophets, wise men, and scribes. Some of them you will kill and crucify; and some of them you will scourge in your synagogues and persecute from city to city, that on you may come all the righteous blood shed on the earth, from the blood of righteous Abel to the blood of Zachariah", "Most certainly I tell you, all these things will come upon this generation."]
     why: Jesus asks scribes and Pharisees how they will escape the judgment of Gehenna, and says that on them, this generation, may come all the righteous blood shed on the earth.
     speakers: [christ]
     treated: affirmed
@@ -355,8 +355,8 @@ records:
   - at: 23:29-36
     theme: persecuted-for-gods-word
     grade: direct
-    quotes: ["you are children of those who killed the prophets", "I send to you prophets, wise men, and scribes. Some of them you will kill and crucify; and some of them you will scourge in your synagogues and persecute from city to city"]
-    why: Jesus speaks of fathers who killed the prophets, and says that those he sends will likewise be killed, scourged and persecuted from city to city.
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites!", you are children of those who killed the prophets, "I send to you prophets, wise men, and scribes. Some of them you will kill and crucify; and some of them you will scourge in your synagogues and persecute from city to city"]
+    why: Jesus speaks of fathers who killed the prophets, and says that of the prophets, wise men and scribes he sends, some will be killed and crucified, and some scourged and persecuted from city to city.
     speakers: [christ]
     treated: affirmed
     mode: prophecy

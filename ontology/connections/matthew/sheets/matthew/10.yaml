@@ -9,16 +9,20 @@ units:
   - [34, 39, "Not peace but a sword: Christ before family and before life itself"]
   - [40, 42, "Whoever receives the ones Christ sends receives him and keeps his reward"]
 records:
-  - at: "10:1"
+  - at: 10:1-5
     theme: deliverance-from-demons
-    grade: supporting
-    quotes: ["He called to himself his twelve disciples, and gave them authority over unclean spirits, to cast them out, and to heal every disease and every sickness."]
-    why: Jesus gives his twelve disciples authority over unclean spirits, to cast them out; no one is set free in this verse.
+    grade: direct
+    quotes: ["He called to himself his twelve disciples, and gave them authority over unclean spirits, to cast them out", Jesus sent these twelve out]
+    why: Jesus gives his twelve disciples authority over unclean spirits, to cast them out.
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    sources: [{id: clarke, locator: 10:1, sentence: To call persons to the ministry belongs only to Him who can give them power to cast out unclean spirits.}]
+    search: casting out demons
+    safe: yes
+    not_for: [why has god not healed me]
+    was: not-the-main-subject
   - at: "10:1"
     theme: signs-and-wonders
     grade: supporting
@@ -59,16 +63,19 @@ records:
     safe: yes
   - at: 10:5-8
     theme: sharing-your-faith
-    grade: supporting
-    quotes: ["Jesus sent these twelve out and commanded them", "As you go, preach, saying, ‘The Kingdom of Heaven is at hand!’"]
-    why: Jesus sends the twelve to preach to Israel alone; it is their own commission for that journey, not yet a charge to every believer.
+    grade: direct
+    quotes: [Jesus sent these twelve out and commanded them, "Rather, go to the lost sheep of the house of Israel. As you go, preach, saying, ‘The Kingdom of Heaven is at hand!’"]
+    why: Jesus sends out the twelve, for this journey to the lost sheep of the house of Israel only, and commands them to preach as they go that the Kingdom of Heaven is at hand.
     speakers: [narrator, christ]
     treated: affirmed
     mode: command
-    to: the twelve, sent at that time to the lost sheep of the house of Israel
-    reach: The charge to all nations comes in Matthew 28:19
+    to: the twelve apostles, sent at that time to Israel and not to the Gentiles or Samaritans
+    reach: This charge, with its limits, was for the twelve; the wider sending to all the nations comes at 28:19, and a reader learns here what the first messengers were told to say.
     polarity: supports
-    because: capped
+    sources: [{id: mhc, locator: 10:7, sentence: "They were to be itinerant preachers: wherever they come they must proclaim the beginning of the gospel, saying, The kingdom of heaven is at hand."}]
+    search: evangelism
+    safe: yes
+    was: not-the-main-subject
   - at: 10:5-6
     theme: gods-plan-for-israel
     grade: supporting
@@ -84,17 +91,21 @@ records:
     because: not-the-main-subject
   - at: "10:8"
     theme: generosity
-    grade: supporting
-    quotes: ["Freely you received, so freely give."]
-    why: The twelve are to give freely what they freely received; he speaks of healing and casting out demons, not of giving money.
+    grade: direct
+    quotes: ["Heal the sick, cleanse the lepers, and cast out demons. Freely you received, so freely give."]
+    why: Jesus tells the twelve, as he sends them to heal, cleanse and cast out demons, to give freely because they received freely.
     speakers: [christ]
     treated: affirmed
     mode: command
-    to: the twelve, sent out to heal and to preach
-    reach: What is received from God freely is not to be sold
+    to: the twelve apostles, about the healing work they were sent to do
+    reach: The works named were the twelve's own charge; the reason given, that those who received freely should give freely, speaks to any giver, and no return is promised.
     polarity: supports
     label: [tithing, not-cited-for-a-side]
-    because: not-the-main-subject
+    sources: [{id: jfb, locator: 10:8, sentence: 'It reminds us of that other golden saying of our Lord, rescued from oblivion by Paul, "It is more blessed to give than to receive" ( Ac 20:35 ).'}]
+    search: generosity
+    safe: yes
+    not_for: [why has god not healed me]
+    was: not-the-main-subject
   - at: "10:8"
     theme: prayer-for-healing
     grade: supporting
@@ -151,7 +162,7 @@ records:
     search: the day of judgment
     question: death.judgment-and-hell
     safe: no
-    unsafe_for: {spiritual-despair: "one who once turned the gospel away can hear that it is too late", suicide-and-self-harm: "Sodom is named, which has been used to condemn gay people, and one of them in crisis may hear it so"}
+    unsafe_for: {spiritual-despair: one who once turned the gospel away hears that Sodom will fare better than he (10:15)}
   - at: 10:16-23
     theme: suffering-for-christ
     grade: central
@@ -294,14 +305,13 @@ records:
     treated: affirmed
     mode: teaching
     polarity: supports
-    sources:
-      - {id: clarke, locator: "10:24", sentence: "The disciple is not above his master - Or in plainer terms, A scholar is not above his teacher."}
+    sources: [{id: clarke, locator: 10:25, sentence: "It is enough for the disciple that he be as his master - Can any man who pretends to be a scholar or disciple of Jesus Christ, expect to be treated well by the world?"}]
     search: discipleship
     safe: yes
   - at: 10:24-25
     theme: slander-and-false-accusation
     grade: direct
-    quotes: ["If they have called the master of the house Beelzebul, how much more those of his household!"]
+    quotes: ["A disciple is not above his teacher, nor a servant above his lord.", "If they have called the master of the house Beelzebul, how much more those of his household!"]
     why: Jesus was called Beelzebul, and he tells his disciples that those of his household will be called such things even more.
     speakers: [christ]
     treated: affirmed
@@ -524,7 +534,7 @@ records:
     theme: supporting-gospel-workers
     grade: direct
     quotes: ["He who receives you receives me, and he who receives me receives him who sent me. He who receives a prophet in the name of a prophet will receive a prophet’s reward."]
-    why: Jesus tells the twelve he is sending out that whoever receives them receives him, and whoever receives a prophet shares a prophet's reward.
+    why: Jesus tells the twelve he is sending out that whoever receives them receives him, and that whoever receives a prophet in the name of a prophet will receive a prophet's reward.
     speakers: [christ]
     treated: affirmed
     mode: promise

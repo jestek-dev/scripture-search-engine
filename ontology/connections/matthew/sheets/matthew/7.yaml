@@ -66,16 +66,20 @@ records:
     polarity: supports
   - at: 7:9-11
     theme: gods-provision
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["how much more will your Father who is in heaven give good things to those who ask him!"]
-    why: The Father gives good things to those who ask; the saying encourages prayer and does not say that every need is supplied.
+    grade: direct
+    quotes: ["Or who is there among you who, if his son asks him for bread, will give him a stone?", "If you then, being evil, know how to give good gifts to your children, how much more will your Father who is in heaven give good things to those who ask him!"]
+    why: As a father does not give a stone to a son who asks for bread, so, Jesus says, the Father in heaven will much more give good things to those who ask him.
     speakers: [christ]
     treated: affirmed
     mode: promise
-    to: his disciples on the mountain
-    reach: 1 John 5:14 applies confidence in asking to believers
+    to: those who heard the Sermon on the Mount, Jesus' disciples and the crowds (5:1, 7:28)
+    reach: Jesus says it of "those who ask him"; he promises good things from the Father, not riches, nor every thing asked for.
     polarity: supports
+    sources: [{id: clarke, locator: 7:9, sentence: "Or what man is there - whom if his son - Men are exhorted to come unto God, with the persuasion that he is a most gracious and compassionate Parent, who possesses all heavenly and earthly good, knows what is necessary for each of his creatures, and is infinitely ready to communicate that which they need most."}]
+    search: god will provide
+    safe: yes
+    not_for: [unanswered prayer]
+    was: not-the-main-subject
   - at: 7:13-14
     theme: salvation
     grade: supporting

@@ -26,7 +26,7 @@ records:
   - at: 22:1-14
     theme: divine-judgment
     grade: direct
-    quotes: ["the rest grabbed his servants, treated them shamefully, and killed them", "When the king heard that, he was angry, and sent his armies, destroyed those murderers, and burned their city.", "throw him into the outer darkness"]
+    quotes: ["“The Kingdom of Heaven is like a certain king, who made a wedding feast for his son, and sent out his servants to call those who were invited to the wedding feast, but they would not come.", "the rest grabbed his servants, treated them shamefully, and killed them", "When the king heard that, he was angry, and sent his armies, destroyed those murderers, and burned their city.", he saw there a man who didn’t have on wedding clothing, "Then the king said to the servants, ‘Bind him hand and foot, take him away, and throw him into the outer darkness."]
     why: In the parable the king destroys those who killed his servants, and has the guest without wedding clothing thrown into the outer darkness.
     speakers: [christ]
     treated: affirmed
@@ -42,7 +42,7 @@ records:
   - at: 22:1-14
     theme: election-and-predestination
     grade: direct
-    quotes: ["‘The wedding is ready, but those who were invited weren’t worthy.", "For many are called, but few chosen.”"]
+    quotes: ["“The Kingdom of Heaven is like a certain king, who made a wedding feast for his son, and sent out his servants to call those who were invited to the wedding feast, but they would not come.", "‘The wedding is ready, but those who were invited weren’t worthy.", "For many are called, but few chosen.”"]
     why: Jesus closes the parable of the guests who refused, and the one cast out, with the saying that many are called but few chosen.
     speakers: [christ]
     treated: affirmed
@@ -89,7 +89,7 @@ records:
   - at: 22:23-33
     theme: resurrection-of-the-dead
     grade: central
-    quotes: ["Sadducees (those who say that there is no resurrection) came to him", "But Jesus answered them, “You are mistaken, not knowing the Scriptures, nor the power of God.", "But concerning the resurrection of the dead, haven’t you read that which was spoken to you by God", "God is not the God of the dead, but of the living.”"]
+    quotes: [Sadducees (those who say that there is no resurrection) came to him, "But Jesus answered them, “You are mistaken, not knowing the Scriptures, nor the power of God.", "But concerning the resurrection of the dead, haven’t you read that which was spoken to you by God, saying,", "‘I am the God of Abraham, and the God of Isaac, and the God of Jacob’? God is not the God of the dead, but of the living.”"]
     why: Jesus tells Sadducees who deny the resurrection that they are mistaken, and answers from God's words about Abraham, Isaac and Jacob that God is God of the living.
     speakers: [narrator, christ]
     treated: affirmed
@@ -162,9 +162,9 @@ records:
   - at: 22:34-40
     theme: loving-others
     grade: central
-    quotes: ["“Teacher, which is the greatest commandment in the law?”", "A second likewise is this, ‘You shall love your neighbor as yourself.’", "The whole law and the prophets depend on these two commandments.”"]
+    quotes: ["“Teacher, which is the greatest commandment in the law?”", "‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’", "A second likewise is this, ‘You shall love your neighbor as yourself.’", The whole law and the prophets depend on these two commandments.”]
     why: Asked for the greatest commandment, Jesus puts beside love for God a second like it, to love your neighbor as yourself, and says the law and prophets depend on both.
-    speakers: [bystander, christ]
+    speakers: [opponent, christ]
     treated: affirmed
     mode: command
     to: a lawyer of the Pharisees who tested him with a question
@@ -202,9 +202,9 @@ records:
   - at: 22:41-46
     theme: messianic-prophecy
     grade: central
-    quotes: ["“What do you think of the Christ? Whose son is he?”", "“How then does David in the Spirit call him Lord, saying,", "‘The Lord said to my Lord, sit on my right hand, until I make your enemies a footstool for your feet’?"]
+    quotes: ["“What do you think of the Christ? Whose son is he?” They said to him, “Of David.”", "“How then does David in the Spirit call him Lord, saying, ‘The Lord said to my Lord, sit on my right hand, until I make your enemies a footstool for your feet’?"]
     why: Jesus asks whose son the Christ is, and cites the psalm in which David, in the Spirit, calls him Lord.
-    speakers: [christ]
+    speakers: [christ, narrator, opponent]
     treated: affirmed
     mode: teaching
     polarity: supports

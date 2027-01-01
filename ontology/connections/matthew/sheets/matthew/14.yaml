@@ -14,8 +14,8 @@ records:
   - at: 14:3-12
     theme: persecuted-for-gods-word
     grade: direct
-    quotes: ["For Herod had arrested John, bound him, and put him in prison for the sake of Herodias, his brother Philip’s wife.", "It is not lawful for you to have her.", "he sent and beheaded John in the prison"]
-    why: Herod arrests John because he told him his marriage to his brother's wife was not lawful, and at last has him beheaded in prison; the crowd counted John a prophet.
+    quotes: ["For Herod had arrested John, bound him, and put him in prison for the sake of Herodias, his brother Philip’s wife.", "For John said to him, “It is not lawful for you to have her.”", and he sent and beheaded John in the prison.]
+    why: Herod arrests John, who had told him it was not lawful for him to have his brother Philip's wife, and at last has him beheaded in prison; the crowd counted John a prophet.
     speakers: [narrator, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
@@ -49,8 +49,8 @@ records:
   - at: 14:6-10
     theme: oaths-and-vows
     grade: direct
-    quotes: ["the daughter of Herodias danced among them and pleased Herod. Therefore he promised with an oath to give her whatever she should ask.", "Give me here on a platter the head of John the Baptizer.", "The king was grieved, but for the sake of his oaths and of those who sat at the table with him, he commanded it to be given"]
-    why: Herod swears to give whatever is asked, and for the sake of his oaths and his guests orders John's death; twice the narrator ties the killing to the oath.
+    quotes: [the daughter of Herodias danced among them and pleased Herod. Therefore he promised with an oath to give her whatever she should ask., "The king was grieved, but for the sake of his oaths and of those who sat at the table with him, he commanded it to be given, and he sent and beheaded John in the prison."]
+    why: Herod promises with an oath to give whatever is asked; when John's head is asked for he is grieved, but for the sake of his oaths and his guests he has John beheaded.
     speakers: [narrator]
     treated: affirmed
     mode: narrative
@@ -106,7 +106,7 @@ records:
     grade: central
     quotes: ["But Jesus said to them, “They don’t need to go away. You give them something to eat.”", "We only have here five loaves and two fish.", "he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples; and the disciples gave to the multitudes.", "They all ate and were filled."]
     why: With evening come and only five loaves and two fish at hand, Jesus feeds the whole crowd in a deserted place until all are filled and twelve baskets are left.
-    speakers: [faithful-person, narrator]
+    speakers: [christ, faithful-person, narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -120,7 +120,7 @@ records:
     grade: direct
     quotes: ["But Jesus said to them, “They don’t need to go away. You give them something to eat.”", "he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples; and the disciples gave to the multitudes. They all ate and were filled.", "Those who ate were about five thousand men, in addition to women and children."]
     why: Jesus feeds about five thousand men, besides women and children, from five loaves and two fish; Matthew does not say here what the crowd made of it.
-    speakers: [narrator]
+    speakers: [christ, narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -170,11 +170,11 @@ records:
       - {id: barnes, locator: "14:32", sentence: "John adds, Jn 6:21 that the ship was immediately at the land whither they went;--another proof, amidst this collection of wonders, that the Son of God was with them."}
     search: miracles of jesus
     safe: no
-    unsafe_for: {spiritual-despair: "a doubter reads \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+    unsafe_for: {spiritual-despair: one who doubts hears his doubt reproved as he sinks (14:30-31), acute-anxiety: one who is afraid hears his fear answered as little faith (14:30-31)}
   - at: 14:24-27
     theme: fear-not
     grade: central
-    quotes: ["But the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary.", "But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”"]
+    quotes: ["But the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary. In the fourth watch of the night, Jesus came to them, walking on the sea. When the disciples saw him walking on the sea, they were troubled", "But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”"]
     why: To disciples distressed by the waves and crying out in fear at the sight of him on the sea, Jesus at once tells them to cheer up and not be afraid, because it is he.
     speakers: [narrator, christ]
     treated: affirmed
@@ -248,7 +248,7 @@ records:
     consulted: {barnes: "They honoured him as the Son of God; he does not argue the deity here", clarke: "thinks sailors or passengers spoke, and that the phrase means a Divine person"}
     search: is jesus god
     safe: no
-    unsafe_for: {spiritual-despair: "a doubter reads \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+    unsafe_for: {spiritual-despair: one who doubts hears his doubt reproved as he sinks (14:30-31), acute-anxiety: one who is afraid hears his fear answered as little faith (14:30-31)}
     question: god.jesus
   - at: 14:25-33
     theme: worship
@@ -263,7 +263,7 @@ records:
       - {id: barnes, locator: "14:32", sentence: "They came, therefore, and worshipped him, acknowledging him to be the Son of God."}
     search: worship
     safe: no
-    unsafe_for: {spiritual-despair: "a doubter reads \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+    unsafe_for: {spiritual-despair: one who doubts hears his doubt reproved as he sinks (14:30-31), acute-anxiety: one who is afraid hears his fear answered as little faith (14:30-31)}
   - at: 14:34-36
     theme: prayer-for-healing
     grade: supporting

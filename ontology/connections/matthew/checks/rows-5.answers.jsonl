@@ -1,0 +1,156 @@
+{"id": "5-004", "ok": true}
+{"id": "5-005", "ok": true}
+{"id": "5-006", "ok": true}
+{"id": "5-009", "ok": true}
+{"id": "5-012", "ok": true}
+{"id": "5-014", "ok": true}
+{"id": "5-015", "ok": true}
+{"id": "5-016", "ok": false, "wrong": ["quotes: 'They left the boat and their father' seems to be Simon and Andrew; James and John missing"], "verdict": "fix", "fix": {"quotes": ["From that time, Jesus began to preach", "he saw two brothers: Simon, who is called Peter, and Andrew, his brother", "He said to them, “Come after me, and I will make you fishers for men.” They immediately left their nets and followed him.", "he saw two other brothers, James the son of Zebedee, and John his brother, in the boat with Zebedee their father, mending their nets. He called them. They immediately left the boat and their father, and followed him."]}}
+{"id": "5-017", "ok": true}
+{"id": "5-018", "ok": true}
+{"id": "5-024", "ok": true}
+{"id": "5-025", "ok": true}
+{"id": "5-029", "ok": true}
+{"id": "5-031", "ok": true}
+{"id": "5-033", "ok": true}
+{"id": "5-034", "ok": true}
+{"id": "5-035", "ok": true}
+{"id": "5-036", "ok": true}
+{"id": "5-037", "ok": true}
+{"id": "5-039", "ok": false, "wrong": ["why: 'not them' is not in the text"], "verdict": "fix", "fix": {"why": "Christ tells his disciples to let their light shine before men, so that people may see their good works and glorify their Father in heaven."}}
+{"id": "5-043", "ok": true}
+{"id": "5-045", "ok": true}
+{"id": "5-046", "ok": true}
+{"id": "5-047", "ok": true}
+{"id": "5-050", "ok": true}
+{"id": "5-051", "ok": true}
+{"id": "5-055", "ok": false, "wrong": ["why: text says 'that you may be children of your Father', not 'like the Father'", "reach: Romans 12 says bless and feed, not the same command"], "verdict": "fix", "fix": {"why": "Christ answers \"hate your enemy\" with \"love your enemies\", that his disciples may be children of their Father, who sends sun and rain on the evil and the good.", "reach": "Romans 12:14 and 12:20 tell believers to bless those who persecute them and to feed a hungry enemy"}}
+{"id": "5-056", "ok": true}
+{"id": "5-060", "ok": true}
+{"id": "5-062", "ok": true}
+{"id": "5-065", "ok": true}
+{"id": "5-067", "ok": true}
+{"id": "5-071", "ok": true}
+{"id": "5-072", "ok": true}
+{"id": "5-074", "ok": true}
+{"id": "5-076", "ok": true}
+{"id": "5-077", "ok": true}
+{"id": "5-078", "ok": true}
+{"id": "5-080", "ok": true}
+{"id": "5-084", "ok": true}
+{"id": "5-089", "ok": true}
+{"id": "5-091", "ok": true}
+{"id": "5-094", "ok": true}
+{"id": "5-101", "ok": false, "wrong": ["speakers: the text does not state the leper's faith; one person, so bystander"], "verdict": "fix", "fix": {"speakers": ["narrator", "bystander", "christ"]}}
+{"id": "5-102", "ok": true}
+{"id": "5-104", "ok": true}
+{"id": "5-106", "ok": false, "wrong": ["why: 'told first for the centurion's faith' is a judgement about the account, not its words"], "verdict": "fix", "fix": {"why": "A centurion asks Jesus to help his paralyzed servant, Jesus says he will come and heal him, and the servant is healed in that hour."}}
+{"id": "5-108", "ok": true}
+{"id": "5-110", "ok": true}
+{"id": "5-111", "ok": true}
+{"id": "5-112", "ok": true}
+{"id": "5-113", "ok": true}
+{"id": "5-114", "ok": false, "wrong": ["why: Isaiah's words did not say he would heal all; Matthew says this was to fulfil them"], "verdict": "fix", "fix": {"why": "Jesus heals Peter's mother-in-law of a fever by a touch, and that evening heals all who were sick, which Matthew says was to fulfil Isaiah's words."}}
+{"id": "5-115", "ok": false, "wrong": ["speakers: Isaiah's words are quoted too, as in 5-113"], "verdict": "fix", "fix": {"speakers": ["narrator", "prophet-or-apostle-teaching"]}}
+{"id": "5-117", "ok": false, "wrong": ["quotes: 'leave the dead to bury their own dead' is an answer without the disciple's request"], "verdict": "fix", "fix": {"quotes": ["A scribe came and said to him, “Teacher, I will follow you wherever you go.”", "Jesus said to him, “The foxes have holes and the birds of the sky have nests, but the Son of Man has nowhere to lay his head.”", "Another of his disciples said to him, “Lord, allow me first to go and bury my father.” But Jesus said to him, “Follow me, and leave the dead to bury their own dead.”"], "speakers": ["narrator", "bystander", "faithful-person", "christ"]}}
+{"id": "5-118", "ok": false, "wrong": ["why: 'leave that to others' replaces the text's 'the dead'"], "verdict": "fix", "fix": {"why": "A disciple asks to go first and bury his father, and Jesus tells him to follow him and leave the dead to bury their own dead."}}
+{"id": "5-120", "ok": true}
+{"id": "5-122", "ok": true}
+{"id": "5-123", "ok": true}
+{"id": "5-125", "ok": false, "wrong": ["quotes: 'He said to them, Go! They came out' reads as if the two people went into the pigs; the demons are not named"], "verdict": "fix", "fix": {"quotes": ["two people possessed by demons met him there, coming out of the tombs, exceedingly fierce, so that nobody could pass that way", "The demons begged him", "He said to them, “Go!” They came out and went into the herd of pigs", "Those who fed them fled and went away into the city and told everything, including what happened to those who were possessed with demons. Behold, all the city came out to meet Jesus."]}}
+{"id": "5-129", "ok": true}
+{"id": "5-131", "ok": true}
+{"id": "5-133", "ok": true}
+{"id": "5-135", "ok": false, "wrong": ["why: the Pharisees asked his disciples, not Jesus; the text has 'what this means', not 'what God means'"], "verdict": "fix", "fix": {"why": "When the Pharisees ask his disciples why he eats with tax collectors and sinners, Jesus tells them to learn what \"I desire mercy, and not sacrifice\" (Hosea 6:6) means."}}
+{"id": "5-136", "ok": true}
+{"id": "5-138", "ok": false, "wrong": ["speakers: John's disciples are several people, so crowd, not bystander"], "verdict": "fix", "fix": {"speakers": ["narrator", "crowd", "christ"]}}
+{"id": "5-142", "ok": false, "wrong": ["speakers: the text does not state the ruler's faith; one person, so bystander"], "verdict": "fix", "fix": {"speakers": ["narrator", "bystander"]}}
+{"id": "5-144", "ok": true}
+{"id": "5-145", "ok": true}
+{"id": "5-146", "ok": false, "wrong": ["quotes: 'them' has no noun; the blind men are not named"], "verdict": "fix", "fix": {"quotes": ["the blind men came to him. Jesus said to them, “Do you believe that I am able to do this?” They told him, “Yes, Lord.” Then he touched their eyes, saying, “According to your faith be it done to you.” Then their eyes were opened."]}}
+{"id": "5-148", "ok": true}
+{"id": "5-149", "ok": true}
+{"id": "5-150", "ok": true}
+{"id": "5-151", "ok": true}
+{"id": "5-153", "ok": true}
+{"id": "5-156", "ok": false, "wrong": ["reach: it is Paul who asks in 2 Thessalonians 3:1, not 'the church still'"], "verdict": "fix", "fix": {"reach": "In 2 Thessalonians 3:1 Paul asks believers to pray for those who carry the word"}}
+{"id": "5-158", "ok": false, "wrong": ["reach: it is Paul who asks in 2 Thessalonians 3:1, not 'the church still'"], "verdict": "fix", "fix": {"reach": "In 2 Thessalonians 3:1 Paul asks believers to pray for those who carry the word"}}
+{"id": "5-001", "ok": true}
+{"id": "5-002", "ok": true}
+{"id": "5-003", "ok": true}
+{"id": "5-007", "ok": true}
+{"id": "5-008", "ok": true}
+{"id": "5-010", "ok": true}
+{"id": "5-011", "ok": true}
+{"id": "5-013", "ok": true}
+{"id": "5-019", "ok": true}
+{"id": "5-020", "ok": true}
+{"id": "5-021", "ok": true}
+{"id": "5-022", "ok": true}
+{"id": "5-023", "ok": true}
+{"id": "5-027", "ok": true}
+{"id": "5-028", "ok": true}
+{"id": "5-030", "ok": true}
+{"id": "5-032", "ok": true}
+{"id": "5-038", "ok": true}
+{"id": "5-040", "ok": true}
+{"id": "5-041", "ok": true}
+{"id": "5-042", "ok": true}
+{"id": "5-044", "ok": true}
+{"id": "5-048", "ok": true}
+{"id": "5-049", "ok": true}
+{"id": "5-052", "ok": true}
+{"id": "5-053", "ok": true}
+{"id": "5-054", "ok": true}
+{"id": "5-057", "ok": true}
+{"id": "5-058", "ok": true}
+{"id": "5-059", "ok": true}
+{"id": "5-061", "ok": true}
+{"id": "5-063", "ok": true}
+{"id": "5-064", "ok": true}
+{"id": "5-066", "ok": true}
+{"id": "5-068", "ok": true}
+{"id": "5-069", "ok": true}
+{"id": "5-070", "ok": true}
+{"id": "5-073", "ok": true}
+{"id": "5-075", "ok": true}
+{"id": "5-079", "ok": true}
+{"id": "5-081", "ok": true}
+{"id": "5-082", "ok": true}
+{"id": "5-083", "ok": true}
+{"id": "5-085", "ok": true}
+{"id": "5-086", "ok": true}
+{"id": "5-087", "ok": true}
+{"id": "5-088", "ok": true}
+{"id": "5-090", "ok": true}
+{"id": "5-092", "ok": true}
+{"id": "5-093", "ok": true}
+{"id": "5-095", "ok": true}
+{"id": "5-096", "ok": true}
+{"id": "5-097", "ok": true}
+{"id": "5-099", "ok": true}
+{"id": "5-100", "ok": true}
+{"id": "5-103", "ok": true}
+{"id": "5-105", "ok": true}
+{"id": "5-107", "ok": true}
+{"id": "5-109", "ok": true}
+{"id": "5-116", "ok": true}
+{"id": "5-119", "ok": true}
+{"id": "5-121", "ok": true}
+{"id": "5-124", "ok": true}
+{"id": "5-126", "ok": true}
+{"id": "5-127", "ok": true}
+{"id": "5-128", "ok": true}
+{"id": "5-130", "ok": true}
+{"id": "5-132", "ok": true}
+{"id": "5-134", "ok": true}
+{"id": "5-137", "ok": true}
+{"id": "5-139", "ok": true}
+{"id": "5-140", "ok": true}
+{"id": "5-141", "ok": true}
+{"id": "5-143", "ok": true}
+{"id": "5-147", "ok": true}
+{"id": "5-152", "ok": true}
+{"id": "5-154", "ok": true}
+{"id": "5-155", "ok": true}
+{"id": "5-157", "ok": true}

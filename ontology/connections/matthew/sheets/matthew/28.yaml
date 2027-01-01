@@ -9,9 +9,9 @@ records:
   - at: 28:1-10
     theme: resurrection
     grade: central
-    quotes: ["for I know that you seek Jesus, who has been crucified. He is not here, for he has risen, just like he said.", "behold, Jesus met them, saying, “Rejoice!” They came and took hold of his feet, and worshiped him."]
+    quotes: ["The angel answered the women, “Don’t be afraid, for I know that you seek Jesus, who has been crucified. He is not here, for he has risen, just like he said.", "behold, Jesus met them, saying, “Rejoice!” They came and took hold of his feet, and worshiped him."]
     why: The angel shows the women the empty place and says that Jesus has risen, and then Jesus himself meets them and they take hold of his feet.
-    speakers: [angel, narrator]
+    speakers: [angel, narrator, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -42,7 +42,7 @@ records:
     grade: direct
     quotes: ["The angel answered the women, “Don’t be afraid, for I know that you seek Jesus, who has been crucified. He is not here, for he has risen, just like he said.", "Then Jesus said to them, “Don’t be afraid."]
     why: First the angel and then the risen Jesus tell the women not to be afraid; the angel gives the reason, that Jesus has risen.
-    speakers: [angel, christ]
+    speakers: [narrator, angel, christ]
     treated: affirmed
     mode: command
     to: Mary Magdalene and the other Mary at the tomb
@@ -62,12 +62,12 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
-  - at: 28:9
+  - at: 28:5-9
     theme: worship
     grade: direct
-    quotes: ["behold, Jesus met them, saying, “Rejoice!” They came and took hold of his feet, and worshiped him."]
+    quotes: [The angel answered the women, "behold, Jesus met them, saying, “Rejoice!” They came and took hold of his feet, and worshiped him."]
     why: When the risen Jesus meets the women they take hold of his feet and worship him.
-    speakers: [narrator]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -139,14 +139,17 @@ records:
     because: not-the-main-subject
   - at: 28:16-17
     theme: worship
-    grade: supporting
-    quotes: ["When they saw him, they bowed down to him; but some doubted."]
-    why: The eleven bow down when they see Jesus; it is a step towards the words he speaks to them.
+    grade: direct
+    quotes: ["But the eleven disciples went into Galilee, to the mountain where Jesus had sent them. When they saw him, they bowed down to him; but some doubted."]
+    why: The eleven disciples go to the mountain in Galilee where Jesus had sent them, and when they see him they bow down to him, though some doubted.
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    sources: [{id: mhc, locator: 28:17, sentence: "Note, All that see the Lord Jesus with an eye of faith are obliged to worship him."}]
+    search: bow down before him
+    safe: yes
+    was: not-the-main-subject
   - at: 28:16-20
     theme: doubt
     grade: supporting
@@ -173,11 +176,11 @@ records:
     search: is christ supreme over all
     question: god.jesus
     safe: yes
-  - at: 28:18-20
+  - at: 28:16-20
     theme: sharing-your-faith
     grade: central
     label: [baptism-mode-or-subjects, not-cited-for-a-side]
-    quotes: ["Jesus came to them and spoke to them, saying, “All authority has been given to me in heaven and on earth. Go and make disciples of all nations"]
+    quotes: ["But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.", "Jesus came to them and spoke to them, saying, “All authority has been given to me in heaven and on earth. Go and make disciples of all nations"]
     why: With all authority given to him, Jesus sends his disciples to make disciples of all nations, baptizing and teaching them.
     speakers: [narrator, christ]
     treated: affirmed
@@ -192,11 +195,11 @@ records:
     question: church.evangelism-and-missions
     safe: yes
     names: ["great commission"]
-  - at: 28:18-20
+  - at: 28:16-20
     theme: presence-of-god
     grade: direct
     label: [baptism-mode-or-subjects, not-cited-for-a-side]
-    quotes: ["Jesus came to them and spoke to them", "Behold, I am with you always, even to the end of the age."]
+    quotes: ["But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.", Jesus came to them and spoke to them, Go and make disciples of all nations, "Behold, I am with you always, even to the end of the age."]
     why: Jesus promises the disciples he sends out that he is with them always, to the end of the age.
     speakers: [narrator, christ]
     treated: affirmed
@@ -209,13 +212,13 @@ records:
       - {id: mhc, locator: "28:20", sentence: "Always, pasas tas hemeras — all days, every day."}
     search: the presence of god
     safe: yes
-  - at: 28:18-20
+  - at: 28:16-20
     theme: obedience-to-the-word
     grade: direct
     label: [baptism-mode-or-subjects, not-cited-for-a-side]
-    quotes: ["Go and make disciples of all nations", "teaching them to observe all things that I commanded you"]
+    quotes: ["But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.", Jesus came to them and spoke to them, "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you."]
     why: Part of making disciples is teaching them to observe everything that Jesus commanded.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: command
     to: the eleven disciples on the mountain in Galilee
@@ -223,7 +226,7 @@ records:
     polarity: supports
     sources:
       - {id: mhc, locator: "28:20", sentence: "To observe all things, that he has commanded, without exception; all the moral duties, and all the instituted ordinances."}
-    search: keep my commandments
+    search: obedience
     safe: yes
   - at: 28:18-20
     theme: deity-of-christ

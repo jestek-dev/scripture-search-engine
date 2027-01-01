@@ -92,7 +92,7 @@ records:
   - at: 15:10-20
     theme: clean-and-unclean
     grade: central
-    quotes: ["That which enters into the mouth doesn’t defile the man; but that which proceeds out of the mouth, this defiles the man.", "These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man."]
+    quotes: ["That which enters into the mouth doesn’t defile the man; but that which proceeds out of the mouth, this defiles the man.", "But the things which proceed out of the mouth come out of the heart, and they defile the man.", These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.]
     why: Jesus teaches the crowd and then his disciples that food entering the mouth and unwashed hands do not defile a person, but what comes out of the heart does.
     speakers: [christ]
     treated: affirmed
@@ -172,7 +172,7 @@ records:
   - at: 15:21-28
     theme: faith
     grade: central
-    quotes: ["But she said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.” Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."]
+    quotes: ["Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”", "But he answered, “It is not appropriate to take the children’s bread and throw it to the dogs.” But she said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.” Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."]
     why: A Canaanite mother keeps asking Jesus for her daughter through his silence and his hard answers, and he calls her faith great and grants what she asked.
     speakers: [faithful-person, christ, narrator]
     treated: affirmed
@@ -202,7 +202,7 @@ records:
   - at: 15:21-28
     theme: prayer-for-healing
     grade: direct
-    quotes: ["Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!", "Be it done to you even as you desire.” And her daughter was healed from that hour."]
+    quotes: ["Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”", "Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."]
     why: A mother begs Jesus to have mercy because her daughter is severely possessed by a demon, and the daughter is healed from that hour.
     speakers: [faithful-person, christ, narrator]
     treated: affirmed
@@ -217,8 +217,8 @@ records:
   - at: 15:21-28
     theme: deliverance-from-demons
     grade: direct
-    quotes: ["My daughter is severely possessed by a demon!", "Be it done to you even as you desire.” And her daughter was healed from that hour."]
-    why: A daughter severely possessed by a demon is healed from the hour Jesus answers her mother, though he is not with the girl.
+    quotes: ["Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”", "Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."]
+    why: A mother says her daughter is severely possessed by a demon; Jesus answers her, and the daughter is healed from that hour.
     speakers: [faithful-person, christ, narrator]
     treated: affirmed
     mode: narrative
@@ -350,7 +350,7 @@ records:
     grade: direct
     quotes: ["Jesus said to them, “How many loaves do you have?” They said, “Seven, and a few small fish.”", "he took the seven loaves and the fish. He gave thanks and broke them, and gave to the disciples, and the disciples to the multitudes. They all ate and were filled.", "Those who ate were four thousand men, in addition to women and children."]
     why: Jesus feeds four thousand men, besides women and children, from seven loaves and a few small fish; the text gives no word of how the crowd took it.
-    speakers: [narrator]
+    speakers: [christ, faithful-person, narrator]
     treated: affirmed
     mode: narrative
     polarity: supports

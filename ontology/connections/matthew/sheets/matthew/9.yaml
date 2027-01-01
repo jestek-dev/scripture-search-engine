@@ -29,7 +29,7 @@ records:
   - at: 9:2-8
     theme: signs-and-wonders
     grade: direct
-    quotes: ["But that you may know that the Son of Man has authority on earth to forgive sins—” (then he said to the paralytic), “Get up, and take up your mat, and go to your house.” He arose and departed to his house."]
+    quotes: ["Behold, they brought to him a man who was paralyzed, lying on a bed. Jesus, seeing their faith, said to the paralytic, “Son, cheer up! Your sins are forgiven you.”", "But that you may know that the Son of Man has authority on earth to forgive sins—” (then he said to the paralytic), “Get up, and take up your mat, and go to your house.” He arose and departed to his house."]
     why: Jesus says what this healing is for, that they may know the Son of Man has authority on earth to forgive sins, and the paralytic gets up.
     speakers: [narrator, christ]
     treated: affirmed
@@ -99,9 +99,9 @@ records:
   - at: 9:10-13
     theme: mercy
     grade: central
-    quotes: ["many tax collectors and sinners came and sat down with Jesus and his disciples", "When Jesus heard it, he said to them, “Those who are healthy have no need for a physician, but those who are sick do. But you go and learn what this means: ‘I desire mercy, and not sacrifice,’ for I came not to call the righteous, but sinners"]
-    why: Asked why he eats with tax collectors and sinners, Jesus sends the Pharisees to learn what God means by "I desire mercy, and not sacrifice" (Hosea 6:6).
-    speakers: [narrator, christ]
+    quotes: [many tax collectors and sinners came and sat down with Jesus and his disciples, "When the Pharisees saw it, they said to his disciples, “Why does your teacher eat with tax collectors and sinners?” When Jesus heard it, he said to them, “Those who are healthy have no need for a physician, but those who are sick do. But you go and learn what this means: ‘I desire mercy, and not sacrifice,’ for I came not to call the righteous, but sinners"]
+    why: When the Pharisees ask his disciples why he eats with tax collectors and sinners, Jesus tells them to learn what "I desire mercy, and not sacrifice" (Hosea 6:6) means.
+    speakers: [narrator, opponent, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -150,7 +150,7 @@ records:
     grade: central
     quotes: ["Then John’s disciples came to him, saying, “Why do we and the Pharisees fast often, but your disciples don’t fast?”", "Jesus said to them, “Can the friends of the bridegroom mourn as long as the bridegroom is with them? But the days will come when the bridegroom will be taken away from them, and then they will fast."]
     why: Jesus says his disciples cannot mourn while the bridegroom is with them, and will fast when he is taken away.
-    speakers: [narrator, bystander, christ]
+    speakers: [narrator, crowd, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -165,7 +165,7 @@ records:
     grade: direct
     quotes: ["a ruler came and worshiped him, saying, “My daughter has just died, but come and lay your hand on her, and she will live.”", "When Jesus came into the ruler’s house", "But when the crowd was sent out, he entered in, took her by the hand, and the girl arose. The report of this went out into all that land."]
     why: Jesus takes a ruler's dead daughter by the hand and she gets up, and on the way a woman ill for twelve years is made well.
-    speakers: [narrator, faithful-person]
+    speakers: [narrator, bystander]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -252,7 +252,7 @@ records:
   - at: 9:27-31
     theme: faith
     grade: direct
-    quotes: ["Jesus said to them, “Do you believe that I am able to do this?” They told him, “Yes, Lord.” Then he touched their eyes, saying, “According to your faith be it done to you.” Then their eyes were opened."]
+    quotes: ["the blind men came to him. Jesus said to them, “Do you believe that I am able to do this?” They told him, “Yes, Lord.” Then he touched their eyes, saying, “According to your faith be it done to you.” Then their eyes were opened."]
     why: Jesus asks two blind men whether they believe he is able to do this, and opens their eyes according to their faith.
     speakers: [narrator, christ, faithful-person]
     treated: affirmed
@@ -393,7 +393,7 @@ records:
     treated: affirmed
     mode: command
     to: his disciples, as he looked on the multitudes of Galilee
-    reach: The church still asks prayer for those who carry the word (2 Thessalonians 3:1)
+    reach: In 2 Thessalonians 3:1 Paul asks believers to pray for those who carry the word
     polarity: supports
     sources:
       - {id: torrey, locator: Ministers, point: "Pray for the increase of", other_points: ["Necessity for"]}
@@ -426,7 +426,7 @@ records:
     treated: affirmed
     mode: command
     to: his disciples, as he looked on the multitudes of Galilee
-    reach: The church still asks prayer for those who carry the word (2 Thessalonians 3:1)
+    reach: In 2 Thessalonians 3:1 Paul asks believers to pray for those who carry the word
     polarity: supports
     sources:
       - {id: barnes, locator: "9:37", sentence: "He directed them, therefore, to pray to the Lord of the harvest to send forth reapers."}

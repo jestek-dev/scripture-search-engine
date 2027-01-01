@@ -245,7 +245,7 @@ records:
     theme: signs-and-wonders
     label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
     grade: direct
-    quotes: ["Jesus cried again with a loud voice, and yielded up his spirit.", "The earth quaked and the rocks were split.", "when they saw the earthquake and the things that were done, were terrified, saying, “Truly this was the Son of God!”"]
+    quotes: ["Jesus cried again with a loud voice, and yielded up his spirit. Behold, the veil of the temple was torn in two from the top to the bottom. The earth quaked and the rocks were split.", "Now the centurion and those who were with him watching Jesus, when they saw the earthquake and the things that were done, were terrified, saying, “Truly this was the Son of God!”"]
     why: When Jesus dies the veil is torn, the earth quakes and tombs open, and the centurion and his men, seeing it, call him the Son of God.
     speakers: [narrator, crowd]
     treated: affirmed
@@ -284,14 +284,17 @@ records:
     because: not-the-main-subject
   - at: 27:54
     theme: witness-testimony
-    grade: supporting
-    quotes: ["Truly this was the Son of God!"]
-    why: Soldiers who watched Jesus die say who he was; the text does not present them as called witnesses.
-    speakers: [crowd]
+    grade: direct
+    quotes: ["Now the centurion and those who were with him watching Jesus, when they saw the earthquake and the things that were done, were terrified, saying, “Truly this was the Son of God!”"]
+    why: The centurion and those watching Jesus with him, terrified at the earthquake and the things that were done, say of him, "Truly this was the Son of God!"
+    speakers: [narrator, crowd]
     treated: affirmed
     mode: narrative
     polarity: supports
-    because: not-the-main-subject
+    sources: [{id: mhc, locator: 27:54, sentence: "The testimony that was extorted from them; they said, Truly this was the Son of God; a noble confession;"}]
+    search: witnesses to jesus
+    safe: yes
+    was: not-the-main-subject
   - at: 27:55-58
     theme: discipleship
     grade: supporting

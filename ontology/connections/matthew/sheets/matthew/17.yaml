@@ -80,9 +80,9 @@ records:
   - at: 17:5-8
     theme: fear-not
     grade: direct
-    quotes: ["When the disciples heard it, they fell on their faces, and were very afraid. Jesus came and touched them and said, “Get up, and don’t be afraid.”"]
+    quotes: ["Behold, a voice came out of the cloud, saying, “This is my beloved Son, in whom I am well pleased. Listen to him.” When the disciples heard it, they fell on their faces, and were very afraid. Jesus came and touched them and said, “Get up, and don’t be afraid.”"]
     why: When the disciples hear the voice from the cloud and fall on their faces, very afraid, Jesus comes, touches them, and tells them to get up and not be afraid.
-    speakers: [narrator, christ]
+    speakers: [narrator, god, christ]
     treated: affirmed
     mode: command
     to: Peter, James and John, terrified by the voice from the cloud
@@ -143,8 +143,8 @@ records:
   - at: 17:14-18
     theme: prayer-for-healing
     grade: direct
-    quotes: ["Lord, have mercy on my son, for he is epileptic and suffers grievously", "the boy was cured from that hour."]
-    why: A father kneels to Jesus and asks mercy for his son, who suffers grievously, and the boy is cured from that hour.
+    quotes: ["Lord, have mercy on my son, for he is epileptic and suffers grievously", "Jesus rebuked the demon, and it went out of him, and the boy was cured from that hour."]
+    why: A father kneels to Jesus and asks mercy for his son, who suffers grievously; Jesus rebukes the demon, and the boy is cured from that hour.
     speakers: [bystander, narrator]
     treated: affirmed
     mode: narrative
@@ -210,7 +210,7 @@ records:
     theme: the-cross
     grade: direct
     quotes: ["The Son of Man is about to be delivered up into the hands of men, and they will kill him, and the third day he will be raised up."]
-    why: Jesus tells his disciples a second time that he will be delivered up and killed, and on the third day raised; he does not say here what his death is for.
+    why: Jesus tells his disciples that he will be delivered up and killed, and on the third day raised; he does not say here what his death is for.
     speakers: [christ]
     treated: affirmed
     mode: prophecy
@@ -223,9 +223,9 @@ records:
   - at: 17:22-23
     theme: resurrection
     grade: direct
-    quotes: ["The Son of Man is about to be delivered up into the hands of men, and they will kill him, and the third day he will be raised up."]
+    quotes: ["Jesus said to them, “The Son of Man is about to be delivered up into the hands of men, and they will kill him, and the third day he will be raised up.”"]
     why: Jesus tells his disciples beforehand that men will kill him and that on the third day he will be raised up.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: prophecy
     polarity: supports

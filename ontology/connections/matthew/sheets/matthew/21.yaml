@@ -13,9 +13,9 @@ records:
   - at: 21:1-7
     theme: messianic-prophecy
     grade: central
-    quotes: ["then Jesus sent two disciples", "that it might be fulfilled which was spoken through the prophet", "“Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.”"]
+    quotes: ["then Jesus sent two disciples, saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them and bring them to me.", "All this was done that it might be fulfilled which was spoken through the prophet, saying, “Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.”"]
     why: Matthew says Jesus sent for the donkey and its colt so that the prophet's word about Zion's King coming humbly on a donkey might be fulfilled.
-    speakers: [narrator]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -50,7 +50,7 @@ records:
     grade: direct
     quotes: ["The multitudes who went in front of him, and those who followed, kept shouting, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!”", "“This is the prophet, Jesus, from Nazareth of Galilee.”"]
     why: The multitudes going before and behind Jesus keep shouting Hosanna to the son of David and bless the one who comes in the Lord's name.
-    speakers: [crowd]
+    speakers: [narrator, crowd]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
@@ -162,7 +162,7 @@ records:
   - at: 21:18-22
     theme: signs-and-wonders
     grade: direct
-    quotes: ["Seeing a fig tree by the road, he came to it and found nothing on it but leaves.", "“Let there be no fruit from you forever!” Immediately the fig tree withered away.", "Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt"]
+    quotes: ["Seeing a fig tree by the road, he came to it and found nothing on it but leaves.", “Let there be no fruit from you forever!” Immediately the fig tree withered away., "When the disciples saw it, they marveled", Jesus answered them]
     why: At Jesus' word a fig tree with nothing but leaves withers at once; the disciples marvel and ask how, and he answers about faith.
     speakers: [narrator, christ]
     treated: affirmed
@@ -181,7 +181,7 @@ records:
     grade: direct
     quotes: ["Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done."]
     why: Jesus tells the marvelling disciples that with faith, and without doubting, they would do what was done to the fig tree and even move a mountain.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: promise
     to: the disciples, who asked how the fig tree withered
@@ -190,7 +190,7 @@ records:
     sources:
       - {id: torrey, locator: Faith, point: "All difficulties overcome by", other_points: ["Necessary in prayer."]}
       - {id: barnes, locator: "21:21", sentence: "He told them that any difficulty could be removed by faith."}
-    search: how to have more faith
+    search: faith
     not_for: ["is my faith too weak"]
     names: [cursing of the fig tree]
     safe: no
@@ -238,8 +238,8 @@ records:
   - at: 21:28-32
     theme: repentance
     grade: central
-    quotes: ["He answered, ‘I will not,’ but afterward he changed his mind, and went.", "the tax collectors and the prostitutes are entering into God’s Kingdom before you", "but the tax collectors and the prostitutes believed him. When you saw it, you didn’t even repent afterward, that you might believe him."]
-    why: A son who refused his father changed his mind and went; Jesus likens him to tax collectors and prostitutes who believed John, and reproves leaders who did not repent.
+    quotes: ["A man had two sons, and he came to the first, and said, ‘Son, go work today in my vineyard.’", "He answered, ‘I will not,’ but afterward he changed his mind, and went.", "For John came to you in the way of righteousness, and you didn’t believe him; but the tax collectors and the prostitutes believed him. When you saw it, you didn’t even repent afterward, that you might believe him."]
+    why: A son who refused his father changed his mind and went; Jesus says tax collectors and prostitutes believed John, and reproves his hearers, who did not even repent afterward.
     speakers: [christ]
     treated: affirmed
     mode: parable
@@ -255,8 +255,8 @@ records:
   - at: 21:28-32
     theme: obedience-to-the-word
     grade: direct
-    quotes: ["‘I will not,’ but afterward he changed his mind, and went", "He answered, ‘I’m going, sir,’ but he didn’t go.", "Which of the two did the will of his father?”"]
-    why: One son says no and then goes, the other says yes and does not go; Jesus asks which of them did his father's will, and they answer, the first.
+    quotes: ["A man had two sons, and he came to the first, and said, ‘Son, go work today in my vineyard.’", "He answered, ‘I will not,’ but afterward he changed his mind, and went.", "He came to the second, and said the same thing. He answered, ‘I’m going, sir,’ but he didn’t go.", Which of the two did the will of his father?, "For John came to you in the way of righteousness, and you didn’t believe him; but the tax collectors and the prostitutes believed him."]
+    why: One son refuses and then goes, the other agrees and does not go; Jesus asks which did his father's will, and says tax collectors and prostitutes believed John when his hearers did not.
     speakers: [christ]
     treated: affirmed
     mode: parable
@@ -269,8 +269,8 @@ records:
   - at: 21:28-32
     theme: kingdom-of-heaven
     grade: direct
-    quotes: ["“Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you."]
-    why: Jesus tells the chief priests and elders that tax collectors and prostitutes, who believed John, are entering God's Kingdom before them.
+    quotes: ["“Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you. For John came to you in the way of righteousness, and you didn’t believe him; but the tax collectors and the prostitutes believed him."]
+    why: Jesus tells the chief priests and elders (21:23) that tax collectors and prostitutes, who believed John, are entering God's Kingdom before them.
     speakers: [christ]
     treated: affirmed
     mode: parable
@@ -295,7 +295,7 @@ records:
   - at: 21:33-42
     theme: christ-the-cornerstone
     grade: central
-    quotes: ["There was a man who was a master of a household who planted a vineyard", "But afterward he sent to them his son", "So they took him and threw him out of the vineyard, then killed him.", "‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes’?"]
+    quotes: ["There was a man who was a master of a household who planted a vineyard, set a hedge about it, dug a wine press in it, built a tower, leased it out to farmers, and went into another country.", But afterward he sent to them his son, "So they took him and threw him out of the vineyard, then killed him.", "Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes’?"]
     why: After telling of tenants who killed the owner's son, Jesus quotes the psalm of the rejected stone made head of the corner; Acts 4:11 says the stone is Jesus.
     speakers: [christ]
     treated: affirmed
@@ -310,7 +310,7 @@ records:
   - at: 21:33-42
     theme: messianic-prophecy
     grade: direct
-    quotes: ["But afterward he sent to them his son", "Jesus said to them, “Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner."]
+    quotes: ["There was a man who was a master of a household who planted a vineyard, set a hedge about it, dug a wine press in it, built a tower, leased it out to farmers, and went into another country.", But afterward he sent to them his son, "So they took him and threw him out of the vineyard, then killed him.", "Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner."]
     why: Jesus sets a psalm about a stone the builders rejected beside his parable of the son the tenants killed; Acts 4:11 reads that stone of him.
     speakers: [christ]
     treated: affirmed
@@ -356,11 +356,11 @@ records:
   - at: 21:33-46
     theme: divine-judgment
     grade: direct
-    quotes: ["But afterward he sent to them his son", "So they took him and threw him out of the vineyard, then killed him.", "When therefore the lord of the vineyard comes, what will he do to those farmers?”", "They told him, “He will miserably destroy those miserable men", "Therefore I tell you, God’s Kingdom will be taken away from you"]
-    why: The leaders say the owner will destroy the tenants who killed his son; Jesus tells them God's Kingdom will be taken from them, and they perceive he means them.
-    speakers: [christ]
+    quotes: ["There was a man who was a master of a household who planted a vineyard, set a hedge about it, dug a wine press in it, built a tower, leased it out to farmers, and went into another country.", But afterward he sent to them his son, "So they took him and threw him out of the vineyard, then killed him.", "When therefore the lord of the vineyard comes, what will he do to those farmers?", "Therefore I tell you, God’s Kingdom will be taken away from you and will be given to a nation producing its fruit.", "When the chief priests and the Pharisees heard his parables, they perceived that he spoke about them."]
+    why: Jesus asks what the owner will do to the tenants who killed his son, and tells the leaders that God's Kingdom will be taken from them; they perceive that he means them.
+    speakers: [narrator, christ]
     treated: affirmed
-    mode: parable
+    mode: teaching
     polarity: warns
     sources:
       - {id: barnes, locator: "21:40", sentence: "The design of asking them this question was that they might condemn themselves, and admit the justice of the punishment that was soon coming upon them."}
@@ -372,11 +372,11 @@ records:
   - at: 21:33-46
     theme: kingdom-of-heaven
     grade: direct
-    quotes: ["God’s Kingdom will be taken away from you and will be given to a nation producing its fruit", "When the chief priests and the Pharisees heard his parables, they perceived that he spoke about them."]
+    quotes: ["There was a man who was a master of a household who planted a vineyard, set a hedge about it, dug a wine press in it, built a tower, leased it out to farmers, and went into another country.", "When the season for the fruit came near, he sent his servants to the farmers to receive his fruit. The farmers took his servants, beat one, killed another, and stoned another.", But afterward he sent to them his son, "So they took him and threw him out of the vineyard, then killed him.", "Therefore I tell you, God’s Kingdom will be taken away from you and will be given to a nation producing its fruit.", "When the chief priests and the Pharisees heard his parables, they perceived that he spoke about them."]
     why: Jesus ends the parable of the tenants by telling the leaders that God's Kingdom will be taken from them and given to a nation producing its fruit.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
-    mode: parable
+    mode: teaching
     polarity: warns
     sources:
       - {id: mhc, locator: "21:33", sentence: "The kingdom of God upon earth is here compared to a vineyard, furnished with all things requisite to an advantageous management and improvement of it."}

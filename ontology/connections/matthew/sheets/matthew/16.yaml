@@ -37,9 +37,9 @@ records:
   - at: 16:5-12
     theme: false-prophets
     grade: central
-    quotes: ["But beware of the yeast of the Pharisees and Sadducees.", "Then they understood that he didn’t tell them to beware of the yeast of bread, but of the teaching of the Pharisees and Sadducees."]
+    quotes: ["The disciples came to the other side and had forgotten to take bread. Jesus said to them, “Take heed and beware of the yeast of the Pharisees and Sadducees.”", "Then they understood that he didn’t tell them to beware of the yeast of bread, but of the teaching of the Pharisees and Sadducees."]
     why: Jesus warns his disciples to beware of the yeast of the Pharisees and Sadducees, and they come to see that he means their teaching, not bread.
-    speakers: [christ, narrator]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: command
     to: the disciples, who thought he was speaking of the bread they had forgotten
@@ -84,9 +84,9 @@ records:
   - at: 16:13-17
     theme: deity-of-christ
     grade: direct
-    quotes: ["But who do you say that I am?", "Simon Peter answered, “You are the Christ, the Son of the living God.”", "Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven."]
+    quotes: ["He said to them, “But who do you say that I am?” Simon Peter answered, “You are the Christ, the Son of the living God.” Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven."]
     why: Asked who Jesus is, Peter answers that he is the Christ, the Son of the living God, and Jesus says that his Father in heaven revealed it to him.
-    speakers: [christ, faithful-person]
+    speakers: [narrator, christ, faithful-person]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -130,12 +130,12 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
-  - at: 16:18
+  - at: 16:17-18
     theme: victory-in-christ
     grade: direct
-    quotes: ["I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it."]
+    quotes: ["Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven. I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it."]
     why: Christ promises that he himself will build his assembly and that the gates of Hades will not prevail against it.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: promise
     to: Peter, after his confession, about the assembly Christ will build
@@ -147,6 +147,7 @@ records:
     search: victory in jesus
     safe: yes
     question: church.what-the-church-is
+    label: [church-polity, not-cited-for-a-side]
   - at: 16:18
     theme: hell
     grade: supporting
@@ -235,7 +236,7 @@ records:
     grade: direct
     quotes: ["Then Jesus said to his disciples, “If anyone desires to come after me, let him deny himself, take up his cross, and follow me. For whoever desires to save his life will lose it, and whoever will lose his life for my sake will find it."]
     why: Jesus tells his disciples that whoever comes after him must take up his own cross, and that whoever loses his life for Jesus' sake will find it.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: teaching
     to: his disciples, just after he told them that he must suffer and be killed
@@ -251,7 +252,7 @@ records:
     theme: love-not-the-world
     grade: direct
     quotes: ["For what will it profit a man if he gains the whole world and forfeits his life? Or what will a man give in exchange for his life?"]
-    why: Jesus asks what it profits a man to gain the whole world and forfeit his life, and what he could give to have it back.
+    why: Jesus asks what it will profit a man to gain the whole world and forfeit his life, and what a man will give in exchange for his life.
     speakers: [christ]
     treated: affirmed
     mode: teaching

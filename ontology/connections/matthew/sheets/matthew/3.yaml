@@ -228,7 +228,7 @@ records:
       - {id: jfb, locator: "3:14", sentence: "But it were a pity if, in the glory of this testimony to Christ, we should miss the beautiful spirit in which it was borne--\"Lord, must I baptize Thee?"}
     search: testimony of john the baptist
     safe: no
-    unsafe_for: {spiritual-despair: "verse 12, the chaff and unquenchable fire, stands in the middle of the row"}
+    unsafe_for: {spiritual-despair: tells someone who already fears being cast off that the chaff will be burned with unquenchable fire (3:12)}
     label: [nature-of-hell, not-cited-for-a-side]
   - at: 3:11-14
     theme: humble-exaltation

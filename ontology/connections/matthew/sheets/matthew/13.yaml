@@ -1,771 +1,703 @@
 book: Matthew
 chapter: 13
 units:
-- - 1
-  - 9
-  - A farmer sows; the seed falls on four kinds of ground
-- - 10
-  - 17
-  - 'Why parables: callous hearts do not understand, but the disciples'' eyes are blessed'
-- - 18
-  - 23
-  - 'The sower explained: four ways of hearing the word'
-- - 24
-  - 30
-  - 'Weeds among the wheat: both grow until the harvest'
-- - 31
-  - 33
-  - 'Mustard seed and yeast: small and hidden, then grown through'
-- - 34
-  - 35
-  - Jesus speaks in parables, as was spoken through the prophet
-- - 36
-  - 43
-  - 'The weeds explained: the devil''s sowing, the end, the righteous shining'
-- - 44
-  - 46
-  - 'Treasure and pearl: everything sold for the one find'
-- - 47
-  - 50
-  - 'The net: good and bad separated at the end'
-- - 51
-  - 53
-  - The scribe made a disciple brings out new and old
-- - 54
-  - 58
-  - His own country is offended by him; few mighty works there
+  - - 1
+    - 9
+    - A farmer sows; the seed falls on four kinds of ground
+  - - 10
+    - 17
+    - 'Why parables: callous hearts do not understand, but the disciples'' eyes are blessed'
+  - - 18
+    - 23
+    - 'The sower explained: four ways of hearing the word'
+  - - 24
+    - 30
+    - 'Weeds among the wheat: both grow until the harvest'
+  - - 31
+    - 33
+    - 'Mustard seed and yeast: small and hidden, then grown through'
+  - - 34
+    - 35
+    - Jesus speaks in parables, as was spoken through the prophet
+  - - 36
+    - 43
+    - 'The weeds explained: the devil''s sowing, the end, the righteous shining'
+  - - 44
+    - 46
+    - 'Treasure and pearl: everything sold for the one find'
+  - - 47
+    - 50
+    - 'The net: good and bad separated at the end'
+  - - 51
+    - 53
+    - The scribe made a disciple brings out new and old
+  - - 54
+    - 58
+    - His own country is offended by him; few mighty works there
 records:
-- at: 13:10-12
-  theme: kingdom-of-heaven
-  grade: direct
-  quotes:
-  - To you it is given to know the mysteries of the Kingdom of Heaven, but it is not given to them.
-  why: Asked why he speaks to the crowds in parables, Jesus says it is given to his disciples to know the mysteries
-    of the Kingdom, and not to the others.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: teaching
-  polarity: supports
-  sources:
-  - id: barnes
-    locator: '13:11'
-    sentence: Thus the mysteries of the kingdom do not mean any doctrines incomprehensible in themselves considered,
-      but simply doctrines about the preaching of the gospel , and the establishment of the new kingdom of the Messiah
-      which had not been understood, and which were as yet concealed from the great body of the Jews.
-  search: parables of the kingdom
-  safe: 'no'
-  unsafe_for:
-    spiritual-despair: Someone who cannot make sense of faith may hear that understanding was never meant for them.
-  label:
-  - millennial-views
-  - not-cited-for-a-side
-- at: '13:11'
-  theme: election-and-predestination
-  grade: supporting
-  quotes:
-  - To you it is given to know the mysteries of the Kingdom of Heaven, but it is not given to them.
-  why: Jesus says to whom the knowledge of the Kingdom is given and to whom it is not; the verse explains the parables
-    and does not speak of being chosen.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: teaching
-  polarity: supports
-  because: not-the-main-subject
-  label:
-  - election
-  - not-cited-for-a-side
-- at: 13:13-15
-  theme: hardness-of-heart
-  grade: central
-  quotes:
-  - Therefore I speak to them in parables, because seeing they don’t see, and hearing, they don’t hear, neither
-    do they understand.
-  - for this people’s heart has grown callous, their ears are dull of hearing, and they have closed their eyes
-  why: 'Jesus says the crowds see and hear without understanding, and that Isaiah''s words are fulfilled in them:
-    this people''s heart has grown callous and they have closed their eyes.'
-  speakers:
-  - christ
-  treated: affirmed
-  mode: teaching
-  polarity: warns
-  sources:
-  - id: torrey
-    locator: Blindness, Spiritual
-    point: Judicially inflicted
-  - id: clarke
-    locator: '13:15'
-    sentence: Heart is waxed gross - Επαχυνθη, is become fat - inattentive stupid, insensible.
-  search: is my heart hardened
-  safe: 'no'
-  unsafe_for:
-    spiritual-despair: Someone who fears their heart is too hard for God may hear that they are shut out from understanding.
-  label:
-  - election
-  - not-cited-for-a-side
-- at: 13:13-15
-  theme: repentance
-  grade: supporting
-  quotes:
-  - understand with their heart, and would turn again, and I would heal them
-  why: 'Isaiah''s words end with what would follow if the people understood: they would turn again and God would
-    heal them.'
-  speakers:
-  - prophet-or-apostle-teaching
-  treated: affirmed
-  mode: prophecy
-  polarity: warns
-  because: not-the-main-subject
-  label:
-  - baptism-and-salvation
-  - not-cited-for-a-side
-- at: 13:16-17
-  theme: blessing
-  grade: direct
-  quotes:
-  - But blessed are your eyes, for they see; and your ears, for they hear.
-  - many prophets and righteous men desired to see the things which you see, and didn’t see them
-  why: Jesus calls his disciples' eyes and ears blessed, for they see and hear what many prophets and righteous
-    men desired to see and hear and did not.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: promise
-  to: his disciples, who were seeing and hearing him
-  reach: Said of what those disciples saw and heard; the verse gives no wider promise
-  polarity: supports
-  sources:
-  - id: torrey
-    locator: Blessed, The
-    point: Who hear and keep the word of God
-  consulted:
-    barnes: says they were permitted to understand the parables in their spiritual meaning
-  search: what does it mean to be blessed
-  safe: 'yes'
-  not_for:
-  - what does the bible say about blindness
-- at: 13:18-23
-  theme: obedience-to-the-word
-  grade: direct
-  quotes:
-  - When anyone hears the word of the Kingdom and doesn’t understand it, the evil one comes and snatches away that
-    which has been sown in his heart.
-  - What was sown on the good ground, this is he who hears the word and understands it, who most certainly bears
-    fruit
-  why: Jesus explains the sown seed as four ways of hearing the word; the one who hears and understands it bears
-    fruit.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  sources:
-  - id: clarke
-    locator: '13:23'
-    sentence: Let it be observed, that to hear, to understand, and to bring forth fruit, are the three grand evidences
-      of a genuine believer.
-  consulted:
-    barnes: takes the good ground as a heart that submits to the truth
-  names:
-  - parable of the sower
-  search: hearing and doing
-  safe: 'no'
-  unsafe_for:
-    spiritual-despair: Someone who once received the word with joy and has since fallen may hear that they never
-      had a root.
-- at: '13:19'
-  theme: satan
-  grade: direct
-  quotes:
-  - When anyone hears the word of the Kingdom and doesn’t understand it, the evil one comes and snatches away that
-    which has been sown in his heart.
-  why: Jesus says the evil one comes and snatches away what was sown in the heart of one who hears the word and
-    does not understand it.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  sources:
-  - id: torrey
-    locator: Devil, The
-    point: Hinders the gospel
-  - id: barnes
-    locator: '13:19'
-    sentence: That is, Satan, Mk 4:15 or the devil Lk 8:12 the one eminently wicked , the accuser, the tempter.
-  search: the devil in the bible
-  safe: 'yes'
-  question: god.satan-and-demons
-- at: '13:19'
-  theme: resisting-the-devil
-  grade: supporting
-  quotes:
-  - the evil one comes and snatches away that which has been sown in his heart
-  why: Jesus names the adversary and what he does to the word in a heart; he does not tell anyone here to resist.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  because: not-the-main-subject
-- at: 13:20-21
-  theme: backsliding
-  grade: direct
-  quotes:
-  - this is he who hears the word and immediately with joy receives it; yet he has no root in himself, but endures
-    for a while. When oppression or persecution arises because of the word, immediately he stumbles.
-  why: Jesus describes a hearer who receives the word with joy but has no root, endures for a while, and stumbles
-    when oppression or persecution comes because of the word.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  sources:
-  - id: clarke
-    locator: '13:21'
-    sentence: When persecution, etc., ariseth, which he did not expect, he is soon stumbled - seeks some pretext
-      to abandon both the doctrine and followers of Christ.
-  search: falling away from the faith
-  safe: 'no'
-  unsafe_for:
-    spiritual-despair: Someone who has drifted may hear that their first joy was never real.
-  label:
-  - perseverance
-  - not-cited-for-a-side
-- at: 13:20-21
-  theme: suffering-for-christ
-  grade: supporting
-  quotes:
-  - When oppression or persecution arises because of the word, immediately he stumbles.
-  why: Persecution because of the word comes, and the rootless hearer stumbles; it is what tests him, and no word
-    is given to those who suffer it.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  because: not-the-main-subject
-- at: '13:22'
-  theme: money-and-possessions
-  grade: direct
-  quotes:
-  - this is he who hears the word, but the cares of this age and the deceitfulness of riches choke the word, and
-    he becomes unfruitful
-  why: Jesus says the cares of this age and the deceitfulness of riches choke the word in the one who hears it,
-    and he becomes unfruitful.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  sources:
-  - id: torrey
-    locator: Riches
-    point: Deceitfulness of, chokes the word
-    other_points:
-    - Deceitful.
-  consulted:
-    clarke: says riches promise peace and pleasure and can never give them
-  search: deceitfulness of riches
-  safe: 'yes'
-  not_for:
-  - worry about money
-  - anxiety
-- at: '13:22'
-  theme: peace-of-god
-  grade: supporting
-  quotes:
-  - the cares of this age and the deceitfulness of riches choke the word
-  why: The cares of this age choke the word; it says what worry does to the hearing of the word, and offers no peace.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  because: not-the-main-subject
-- at: 13:24-30
-  theme: kingdom-of-heaven
-  grade: direct
-  quotes:
-  - The Kingdom of Heaven is like a man who sowed good seed in his field, but while people slept, his enemy came
-    and sowed darnel weeds also among the wheat, and went away.
-  - Let both grow together until the harvest
-  why: Jesus likens the Kingdom of Heaven to a man who sowed good seed, whose enemy sowed weeds, and who lets both
-    grow together until the harvest.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  sources:
-  - id: mhc
-    locator: '13:24'
-    sentence: 'Now the drift of the parable is, to represent to us the present and future state of the kingdom of
-      heaven, the gospel church: Christ''s care of it, the devil''s enmity against it, the mixture that there is
-      in it of good and bad in the other world.'
-  names:
-  - wheat and the tares
-  search: parables of the kingdom
-  safe: 'yes'
-  label:
-  - millennial-views
-  - not-cited-for-a-side
-- at: 13:24-30
-  theme: prosperity-of-the-wicked
-  grade: supporting
-  quotes:
-  - Let both grow together until the harvest
-  why: The owner lets weeds and wheat grow together until the harvest; the parable tells why they are not pulled
-    up yet, and raises no grievance that the wicked prosper.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  because: not-the-main-subject
-- at: 13:34-35
-  theme: messianic-prophecy
-  grade: central
-  quotes:
-  - Jesus spoke all these things in parables to the multitudes
-  - that it might be fulfilled which was spoken through the prophet, saying, “I will open my mouth in parables;
-    I will utter things hidden from the foundation of the world.”
-  why: 'Matthew says Jesus spoke to the multitudes in parables so that what was spoken through the prophet might
-    be fulfilled: ''I will open my mouth in parables.'''
-  speakers:
-  - narrator
-  - prophet-or-apostle-teaching
-  treated: affirmed
-  mode: narrative
-  polarity: supports
-  sources:
-  - id: torrey
-    locator: Prophecies Respecting Christ
-    point: Fulfilled.
-  consulted:
-    mhc: adds nothing on the prophecy that the verse does not say
-  search: prophecies about jesus
-  safe: 'yes'
-  question: god.jesus
-- at: 13:36-43
-  theme: kingdom-of-heaven
-  grade: central
-  quotes:
-  - the field is the world, the good seeds are the children of the Kingdom, and the darnel weeds are the children
-    of the evil one
-  - they will gather out of his Kingdom all things that cause stumbling and those who do iniquity
-  - Then the righteous will shine like the sun in the Kingdom of their Father.
-  why: 'Jesus explains the weeds: the good seeds are the children of the Kingdom, evil will be gathered out of his
-    Kingdom, and the righteous will shine in their Father''s Kingdom.'
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  sources:
-  - id: barnes
-    locator: '13:36'
-    sentence: The good seed was the children of the kingdom; that is, of the kingdom of God, or Christians.
-  search: parables of the kingdom
-  safe: 'no'
-  unsafe_for: &id001
-    illness-and-loss: Someone grieving a person who died without faith could be crushed by this, shown alone.
-    spiritual-despair: Someone who already believes God has rejected them may read themselves into the fire.
-  label:
-  - millennial-views
-  - not-cited-for-a-side
-- at: 13:37-39
-  theme: satan
-  grade: direct
-  quotes:
-  - the darnel weeds are the children of the evil one. The enemy who sowed them is the devil.
-  why: Jesus says the enemy who sowed the weeds is the devil, and the weeds are the children of the evil one.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  sources:
-  - id: torrey
-    locator: Titles and Names of the Devil
-    point: Enemy
-    other_points:
-    - Wicked-one
-  consulted:
-    barnes: says hypocrites and unbelievers in the church are the work of Satan
-  search: who is satan in the bible
-  safe: 'no'
-  unsafe_for:
-    abuse: Someone told by an abuser that they are evil or the devil's child may hear it confirmed.
-  question: god.satan-and-demons
-- at: 13:37-39
-  theme: resisting-the-devil
-  grade: supporting
-  quotes:
-  - The enemy who sowed them is the devil.
-  why: Jesus names the devil as the enemy who sowed the weeds; he tells what the enemy did, not how to resist him.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  because: not-the-main-subject
-- at: 13:39-43
-  theme: angels
-  grade: direct
-  quotes:
-  - The harvest is the end of the age, and the reapers are angels.
-  - The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling
-    and those who do iniquity
-  why: 'Jesus says the reapers are angels: at the end of the age the Son of Man will send them to gather all that
-    causes stumbling out of his Kingdom.'
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  sources:
-  - id: torrey
-    locator: Angels
-    point: Execute the purposes of God
-    other_points:
-    - Shall execute the purposes of Christ
-  consulted:
-    jfb: says those gathered out never really belonged to the Kingdom
-  label:
-  - nature-of-hell
-  - not-cited-for-a-side
-  search: angels in the bible
-  safe: 'no'
-  unsafe_for: *id001
-  question: god.angels
-- at: 13:40-43
-  theme: divine-judgment
-  grade: central
-  quotes:
-  - so will it be at the end of this age. The Son of Man will send out his angels, and they will gather out of his
-    Kingdom all things that cause stumbling and those who do iniquity, and will cast them into the furnace of fire.
-  - Then the righteous will shine like the sun in the Kingdom of their Father.
-  why: Jesus says that at the end of the age the Son of Man's angels will gather out those who do iniquity and cast
-    them into the furnace of fire, and the righteous will shine.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  sources:
-  - id: torrey
-    locator: Judgment, The
-    point: Final punishment of the wicked will succeed
-  consulted:
-    barnes: says they remain together till the end and are then separated
-  search: gods judgment
-  safe: 'no'
-  unsafe_for: *id001
-  question: death.judgment-and-hell
-  label:
-  - nature-of-hell
-  - not-cited-for-a-side
-- at: 13:40-43
-  theme: hell
-  grade: central
-  quotes:
-  - those who do iniquity, and will cast them into the furnace of fire. There will be weeping and gnashing of teeth.
-  why: Jesus says those who do iniquity will be cast into the furnace of fire, where there will be weeping and gnashing
-    of teeth.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  sources:
-  - id: torrey
-    locator: Hell
-    point: A furnace of fire.
-  consulted:
-    jfb: adds nothing on the furnace itself
-  search: weeping and gnashing of teeth
-  safe: 'no'
-  unsafe_for: *id001
-  question: death.judgment-and-hell
-  label:
-  - nature-of-hell
-  - not-cited-for-a-side
-- at: 13:40-43
-  theme: second-coming
-  grade: supporting
-  quotes:
-  - The Son of Man will send out his angels
-  why: At the end of the age the Son of Man sends out his angels; the verse tells of the separation, and does not
-    say that he comes.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  because: not-the-main-subject
-  label:
-  - nature-of-hell
-  - not-cited-for-a-side
-- at: '13:43'
-  theme: heavenly-reward
-  grade: supporting
-  quotes:
-  - Then the righteous will shine like the sun in the Kingdom of their Father.
-  why: Jesus promises that the righteous will shine like the sun in their Father's Kingdom; the word reward is not
-    used.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: promise
-  to: his disciples, of the righteous at the end of the age
-  reach: Said of all 'the righteous'
-  polarity: supports
-  because: no-source-direct
-- at: '13:43'
-  theme: adoption-as-gods-children
-  grade: supporting
-  quotes:
-  - the righteous will shine like the sun in the Kingdom of their Father
-  why: The righteous shine in the Kingdom of 'their Father'; the word Father is said in passing, and how they became
-    his is not told.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: promise
-  to: his disciples, of the righteous at the end of the age
-  reach: Said of all 'the righteous'
-  polarity: supports
-  because: not-the-main-subject
-- at: '13:44'
-  theme: joy-in-the-lord
-  grade: supporting
-  quotes:
-  - In his joy, he goes and sells all that he has and buys that field.
-  why: The man who found the treasure sells everything in his joy; the joy tells why he does it, and the point is
-    the treasure's worth.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  because: not-the-main-subject
-- at: 13:44-46
-  theme: surrender-to-god
-  grade: supporting
-  quotes:
-  - he goes and sells all that he has and buys that field
-  why: Each man sells all he has for what he found; the parables picture the worth of the Kingdom, and giving oneself
-    up is drawn from the picture.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  because: not-the-main-subject
-- at: 13:44-46
-  theme: putting-god-first
-  grade: supporting
-  quotes:
-  - having found one pearl of great price, he went and sold all that he had and bought it
-  why: Each man lets everything go for the one thing found; that God is to come first is drawn from the picture
-    and not stated.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  because: not-the-main-subject
-- at: 13:47-50
-  theme: kingdom-of-heaven
-  grade: central
-  quotes:
-  - the Kingdom of Heaven is like a dragnet that was cast into the sea and gathered some fish of every kind
-  - The angels will come and separate the wicked from among the righteous
-  why: 'Jesus likens the Kingdom of Heaven to a net that gathers fish of every kind, and explains it: the angels
-    will separate the wicked from the righteous.'
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  sources:
-  - id: clarke
-    locator: '13:47'
-    sentence: By the net may be understood the preaching of the Gospel of the kingdom, which keeps drawing men into
-      the profession of Christianity, and into the fellowship of the visible Church of Christ.
-  names:
-  - parable of the net
-  label:
-  - nature-of-hell
-  - not-cited-for-a-side
-  search: parables of the kingdom
-  safe: 'no'
-  unsafe_for: *id001
-- at: 13:47-50
-  theme: divine-judgment
-  grade: central
-  quotes:
-  - So it will be in the end of the world. The angels will come and separate the wicked from among the righteous,
-    and will cast them into the furnace of fire.
-  why: Jesus says that as good and bad fish are sorted, so the angels will separate the wicked from the righteous
-    and cast them into the furnace of fire.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  sources:
-  - id: barnes
-    locator: '13:47'
-    sentence: Our Saviour never fails to keep before our minds the great truth that there is to be a day of judgment,
-      and that there will be a separation of the good and evil.
-  search: gods judgment
-  safe: 'no'
-  unsafe_for: *id001
-  question: death.judgment-and-hell
-  label:
-  - nature-of-hell
-  - not-cited-for-a-side
-- at: 13:49-50
-  theme: hell
-  grade: central
-  quotes:
-  - separate the wicked from among the righteous, and will cast them into the furnace of fire. There will be weeping
-    and gnashing of teeth.
-  why: Jesus says the wicked will be cast into the furnace of fire, where there will be weeping and gnashing of
-    teeth.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: warns
-  sources:
-  - id: torrey
-    locator: Hell
-    point: A furnace of fire.
-  consulted:
-    barnes: says the most striking accounts of hell come from the Saviour himself
-  search: weeping and gnashing of teeth
-  safe: 'no'
-  unsafe_for: *id001
-  question: death.judgment-and-hell
-  label:
-  - nature-of-hell
-  - not-cited-for-a-side
-- at: 13:49-50
-  theme: angels
-  grade: direct
-  quotes:
-  - The angels will come and separate the wicked from among the righteous
-  why: Jesus says that in the end the angels will come and separate the wicked from among the righteous.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  sources:
-  - id: mhc
-    locator: '13:49'
-    sentence: The angels of heaven shall come forth to do that which the angels of the churches could never do;
-      they shall sever the wicked from among the just; and we need not ask how they will distinguish them when they
-      have both their commission and their instructions from him that knows all men, and particularly knows them
-      that are his, and them that are not, and we may be sure there shall be no mistake or blunder either way.
-  label:
-  - nature-of-hell
-  - not-cited-for-a-side
-  search: angels in the bible
-  safe: 'no'
-  unsafe_for: *id001
-  question: god.angels
-- at: 13:51-52
-  theme: discipleship
-  grade: supporting
-  quotes:
-  - every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings
-    out of his treasure new and old things
-  why: Jesus says what a scribe made a disciple in the Kingdom brings out, new things and old; how one becomes a
-    disciple is not told.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  because: not-the-main-subject
-- at: 13:51-52
-  theme: kingdom-of-heaven
-  grade: supporting
-  quotes:
-  - every scribe who has been made a disciple in the Kingdom of Heaven
-  why: The Kingdom is named as where the scribe was made a disciple; the saying is about what he brings out of his
-    treasure.
-  speakers:
-  - christ
-  treated: affirmed
-  mode: parable
-  polarity: supports
-  because: not-the-main-subject
-  label:
-  - millennial-views
-  - not-cited-for-a-side
-- at: 13:54-56
-  theme: incarnation
-  grade: supporting
-  quotes:
-  - Isn’t this the carpenter’s son? Isn’t his mother called Mary
-  why: The people of his own country know Jesus' family and trade; the questions show an ordinary human home, and
-    do not speak of God made man.
-  speakers:
-  - crowd
-  treated: corrected
-  mode: narrative
-  polarity: supports
-  because: not-the-main-subject
-- at: 13:54-58
-  theme: signs-and-wonders
-  grade: direct
-  quotes:
-  - But Jesus said to them, “A prophet is not without honor, except in his own country and in his own house.” He
-    didn’t do many mighty works there because of their unbelief.
-  why: In his own country people ask where Jesus got his wisdom and mighty works and are offended by him, and he
-    does not do many there because of their unbelief.
-  speakers:
-  - narrator
-  - christ
-  treated: affirmed
-  mode: narrative
-  polarity: warns
-  sources:
-  - id: torrey
-    locator: Miracles
-    point: Those for whom they were performed.
-  - id: barnes
-    locator: '13:58'
-    sentence: It would have been of no use, therefore, in proving to them that he was from God, to have worked miracles.
-  names:
-  - jesus rejected at nazareth
-  search: miracles of jesus
-  safe: 'no'
-  unsafe_for:
-    illness-and-loss: Someone still sick may hear that they are not healed because they do not believe enough.
-  label:
-  - healing-promised-now
-  - not-cited-for-a-side
-- at: 13:57-58
-  theme: faith
-  grade: supporting
-  quotes:
-  - He didn’t do many mighty works there because of their unbelief.
-  why: Matthew gives unbelief as the reason Jesus did few mighty works there; it shows faith refused, and does not
-    say what faith is.
-  speakers:
-  - narrator
-  treated: affirmed
-  mode: narrative
-  polarity: warns
-  because: not-the-main-subject
+  - at: 13:10-12
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["The disciples came, and said to him, “Why do you speak to them in parables?” He answered them, “To you it is given to know the mysteries of the Kingdom of Heaven, but it is not given to them."]
+    why: Asked why he speaks to the crowds in parables, Jesus says it is given to his disciples to know the mysteries of the Kingdom, and not to the others.
+    speakers: [narrator, faithful-person, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - id: barnes
+        locator: '13:11'
+        sentence: Thus the mysteries of the kingdom do not mean any doctrines incomprehensible in themselves considered, but simply doctrines about the preaching of the gospel , and the establishment of the new kingdom of the Messiah which had not been understood, and which were as yet concealed from the great body of the Jews.
+    search: parables of the kingdom
+    safe: 'no'
+    unsafe_for:
+      spiritual-despair: Someone who cannot make sense of faith may hear that understanding was never meant for them.
+    label:
+      - millennial-views
+      - not-cited-for-a-side
+  - at: '13:11'
+    theme: election-and-predestination
+    grade: supporting
+    quotes:
+      - To you it is given to know the mysteries of the Kingdom of Heaven, but it is not given to them.
+    why: Jesus says to whom the knowledge of the Kingdom is given and to whom it is not; the verse explains the parables and does not speak of being chosen.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+    label:
+      - election
+      - not-cited-for-a-side
+  - at: 13:13-15
+    theme: hardness-of-heart
+    grade: central
+    quotes: ["for this people’s heart has grown callous, their ears are dull of hearing, and they have closed their eyes; or else perhaps they might perceive with their eyes, hear with their ears, understand with their heart, and would turn again, and I would heal them."]
+    why: 'Jesus says the crowds see and hear without understanding, and that Isaiah''s words are fulfilled in them: this people''s heart has grown callous and they have closed their eyes.'
+    speakers:
+      - christ
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - id: torrey
+        locator: Blindness, Spiritual
+        point: Judicially inflicted
+      - id: clarke
+        locator: '13:15'
+        sentence: Heart is waxed gross - Επαχυνθη, is become fat - inattentive stupid, insensible.
+    search: is my heart hardened
+    safe: 'no'
+    unsafe_for:
+      spiritual-despair: Someone who fears their heart is too hard for God may hear that they are shut out from understanding.
+    label:
+      - election
+      - not-cited-for-a-side
+  - at: 13:13-15
+    theme: repentance
+    grade: supporting
+    quotes:
+      - understand with their heart, and would turn again, and I would heal them
+    why: 'Isaiah''s words end with what would follow if the people understood: they would turn again and God would heal them.'
+    speakers:
+      - prophet-or-apostle-teaching
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    because: not-the-main-subject
+    label:
+      - baptism-and-salvation
+      - not-cited-for-a-side
+  - at: 13:16-17
+    theme: blessing
+    grade: direct
+    quotes:
+      - But blessed are your eyes, for they see; and your ears, for they hear.
+      - many prophets and righteous men desired to see the things which you see, and didn’t see them
+    why: Jesus calls his disciples' eyes and ears blessed, for they see and hear what many prophets and righteous men desired to see and hear and did not.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: promise
+    to: his disciples, who were seeing and hearing him
+    reach: Said of what those disciples saw and heard; the verse gives no wider promise
+    polarity: supports
+    sources:
+      - id: torrey
+        locator: Blessed, The
+        point: Who hear and keep the word of God
+    consulted:
+      barnes: says they were permitted to understand the parables in their spiritual meaning
+    search: what does it mean to be blessed
+    safe: 'yes'
+    not_for:
+      - what does the bible say about blindness
+  - at: 13:18-23
+    theme: obedience-to-the-word
+    grade: direct
+    quotes:
+      - When anyone hears the word of the Kingdom and doesn’t understand it, the evil one comes and snatches away that which has been sown in his heart.
+      - What was sown on the good ground, this is he who hears the word and understands it, who most certainly bears fruit
+    why: Jesus explains the sown seed as four ways of hearing the word; the one who hears and understands it bears fruit.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - id: clarke
+        locator: '13:23'
+        sentence: Let it be observed, that to hear, to understand, and to bring forth fruit, are the three grand evidences of a genuine believer.
+    consulted:
+      barnes: takes the good ground as a heart that submits to the truth
+    names:
+      - parable of the sower
+    search: hearing and doing
+    safe: no
+    unsafe_for: {spiritual-despair: one who fears his faith was never real hears that he has no root (13:21)}
+  - at: '13:19'
+    theme: satan
+    grade: direct
+    quotes:
+      - When anyone hears the word of the Kingdom and doesn’t understand it, the evil one comes and snatches away that which has been sown in his heart.
+    why: Jesus says the evil one comes and snatches away what was sown in the heart of one who hears the word and does not understand it.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - id: torrey
+        locator: Devil, The
+        point: Hinders the gospel
+      - id: barnes
+        locator: '13:19'
+        sentence: That is, Satan, Mk 4:15 or the devil Lk 8:12 the one eminently wicked , the accuser, the tempter.
+    search: the devil in the bible
+    safe: 'yes'
+    question: god.satan-and-demons
+  - at: '13:19'
+    theme: resisting-the-devil
+    grade: supporting
+    quotes:
+      - the evil one comes and snatches away that which has been sown in his heart
+    why: Jesus names the adversary and what he does to the word in a heart; he does not tell anyone here to resist.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: 13:20-21
+    theme: backsliding
+    grade: direct
+    quotes:
+      - this is he who hears the word and immediately with joy receives it; yet he has no root in himself, but endures for a while. When oppression or persecution arises because of the word, immediately he stumbles.
+    why: Jesus describes a hearer who receives the word with joy but has no root, endures for a while, and stumbles when oppression or persecution comes because of the word.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - id: clarke
+        locator: '13:21'
+        sentence: When persecution, etc., ariseth, which he did not expect, he is soon stumbled - seeks some pretext to abandon both the doctrine and followers of Christ.
+    search: falling away from the faith
+    safe: 'no'
+    unsafe_for:
+      spiritual-despair: Someone who has drifted may hear that their first joy was never real.
+    label:
+      - perseverance
+      - not-cited-for-a-side
+  - at: 13:20-21
+    theme: suffering-for-christ
+    grade: supporting
+    quotes:
+      - When oppression or persecution arises because of the word, immediately he stumbles.
+    why: Persecution because of the word comes, and the rootless hearer stumbles; it is what tests him, and no word is given to those who suffer it.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: '13:22'
+    theme: money-and-possessions
+    grade: direct
+    quotes:
+      - this is he who hears the word, but the cares of this age and the deceitfulness of riches choke the word, and he becomes unfruitful
+    why: Jesus says the cares of this age and the deceitfulness of riches choke the word in the one who hears it, and he becomes unfruitful.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - id: torrey
+        locator: Riches
+        point: Deceitfulness of, chokes the word
+        other_points:
+          - Deceitful.
+    consulted:
+      clarke: says riches promise peace and pleasure and can never give them
+    search: deceitfulness of riches
+    safe: 'yes'
+    not_for:
+      - worry about money
+      - anxiety
+  - at: '13:22'
+    theme: peace-of-god
+    grade: supporting
+    quotes:
+      - the cares of this age and the deceitfulness of riches choke the word
+    why: The cares of this age choke the word; it says what worry does to the hearing of the word, and offers no peace.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: 13:24-30
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes:
+      - The Kingdom of Heaven is like a man who sowed good seed in his field, but while people slept, his enemy came and sowed darnel weeds also among the wheat, and went away.
+      - Let both grow together until the harvest
+    why: Jesus likens the Kingdom of Heaven to a man who sowed good seed, whose enemy sowed weeds, and who lets both grow together until the harvest.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - id: mhc
+        locator: '13:24'
+        sentence: 'Now the drift of the parable is, to represent to us the present and future state of the kingdom of heaven, the gospel church: Christ''s care of it, the devil''s enmity against it, the mixture that there is in it of good and bad in the other world.'
+    names:
+      - wheat and the tares
+    search: parables of the kingdom
+    safe: 'yes'
+    label:
+      - millennial-views
+      - not-cited-for-a-side
+  - at: 13:24-30
+    theme: prosperity-of-the-wicked
+    grade: supporting
+    quotes:
+      - Let both grow together until the harvest
+    why: The owner lets weeds and wheat grow together until the harvest; the parable tells why they are not pulled up yet, and raises no grievance that the wicked prosper.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:34-35
+    theme: messianic-prophecy
+    grade: central
+    quotes:
+      - Jesus spoke all these things in parables to the multitudes
+      - that it might be fulfilled which was spoken through the prophet, saying, “I will open my mouth in parables; I will utter things hidden from the foundation of the world.”
+    why: 'Matthew says Jesus spoke to the multitudes in parables so that what was spoken through the prophet might be fulfilled: ''I will open my mouth in parables.'''
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - id: torrey
+        locator: Prophecies Respecting Christ
+        point: Fulfilled.
+    consulted:
+      mhc: adds nothing on the prophecy that the verse does not say
+    search: prophecies about jesus
+    safe: 'yes'
+    question: god.jesus
+  - at: 13:36-43
+    theme: kingdom-of-heaven
+    grade: central
+    quotes: ["the field is the world, the good seeds are the children of the Kingdom, and the darnel weeds are the children of the evil one", "The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity", Then the righteous will shine like the sun in the Kingdom of their Father.]
+    why: 'Jesus explains the weeds: the good seeds are the children of the Kingdom, evil will be gathered out of his Kingdom, and the righteous will shine in their Father''s Kingdom.'
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - id: barnes
+        locator: '13:36'
+        sentence: The good seed was the children of the kingdom; that is, of the kingdom of God, or Christians.
+    search: parables of the kingdom
+    safe: 'no'
+    unsafe_for: &id001
+      illness-and-loss: Someone grieving a person who died without faith could be crushed by this, shown alone.
+      spiritual-despair: Someone who already believes God has rejected them may read themselves into the fire.
+    label:
+      - millennial-views
+      - not-cited-for-a-side
+  - at: 13:37-39
+    theme: satan
+    grade: direct
+    quotes:
+      - the darnel weeds are the children of the evil one. The enemy who sowed them is the devil.
+    why: Jesus says the enemy who sowed the weeds is the devil, and the weeds are the children of the evil one.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - id: torrey
+        locator: Titles and Names of the Devil
+        point: Enemy
+        other_points:
+          - Wicked-one
+    consulted:
+      barnes: says hypocrites and unbelievers in the church are the work of Satan
+    search: who is satan in the bible
+    safe: 'no'
+    unsafe_for:
+      abuse: Someone told by an abuser that they are evil or the devil's child may hear it confirmed.
+    question: god.satan-and-demons
+  - at: 13:37-39
+    theme: resisting-the-devil
+    grade: supporting
+    quotes:
+      - The enemy who sowed them is the devil.
+    why: Jesus names the devil as the enemy who sowed the weeds; he tells what the enemy did, not how to resist him.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:39-43
+    theme: angels
+    grade: direct
+    quotes:
+      - The harvest is the end of the age, and the reapers are angels.
+      - The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity
+    why: 'Jesus says the reapers are angels: at the end of the age the Son of Man will send them to gather all that causes stumbling out of his Kingdom.'
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - id: torrey
+        locator: Angels
+        point: Execute the purposes of God
+        other_points:
+          - Shall execute the purposes of Christ
+    consulted:
+      jfb: says those gathered out never really belonged to the Kingdom
+    label:
+      - nature-of-hell
+      - not-cited-for-a-side
+    search: angels in the bible
+    safe: 'no'
+    unsafe_for: *id001
+    question: god.angels
+  - at: 13:40-43
+    theme: divine-judgment
+    grade: central
+    quotes:
+      - so will it be at the end of this age. The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity, and will cast them into the furnace of fire.
+      - Then the righteous will shine like the sun in the Kingdom of their Father.
+    why: Jesus says that at the end of the age the Son of Man's angels will gather out those who do iniquity and cast them into the furnace of fire, and the righteous will shine.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - id: torrey
+        locator: Judgment, The
+        point: Final punishment of the wicked will succeed
+    consulted:
+      barnes: says they remain together till the end and are then separated
+    search: gods judgment
+    safe: 'no'
+    unsafe_for: *id001
+    question: death.judgment-and-hell
+    label:
+      - nature-of-hell
+      - not-cited-for-a-side
+  - at: 13:40-43
+    theme: hell
+    grade: central
+    quotes: ["The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity, and will cast them into the furnace of fire. There will be weeping and gnashing of teeth."]
+    why: Jesus says those who do iniquity will be cast into the furnace of fire, where there will be weeping and gnashing of teeth.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - id: torrey
+        locator: Hell
+        point: A furnace of fire.
+    consulted:
+      jfb: adds nothing on the furnace itself
+    search: weeping and gnashing of teeth
+    safe: 'no'
+    unsafe_for: *id001
+    question: death.judgment-and-hell
+    label:
+      - nature-of-hell
+      - not-cited-for-a-side
+  - at: 13:40-43
+    theme: second-coming
+    grade: supporting
+    quotes:
+      - The Son of Man will send out his angels
+    why: At the end of the age the Son of Man sends out his angels; the verse tells of the separation, and does not say that he comes.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+    label:
+      - nature-of-hell
+      - not-cited-for-a-side
+  - at: '13:43'
+    theme: heavenly-reward
+    grade: direct
+    quotes: [Then the righteous will shine like the sun in the Kingdom of their Father.]
+    why: Jesus promises that at the end of this age (13:40) the righteous will shine like the sun in the Kingdom of their Father.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: promise
+    to: the disciples, who had asked Jesus to explain the parable of the weeds (13:36)
+    reach: The promise is made to "the righteous", whom the parable calls the children of the Kingdom (13:38), and it is for the end of the age, not for this life.
+    polarity: supports
+    sources: [{id: mhc, locator: 13:43, sentence: "Secondly, The honour in reserve for them is, that they shall shine forth as the sun in that kingdom."}, {id: mhc, locator: 13:43, sentence: "God will own them for his children, and will produce the record of all their services and sufferings for his name: they shall shine as the sun, the most glorious of all visible beings."}]
+    search: heavenly reward
+    safe: yes
+    was: not-the-main-subject
+  - at: '13:43'
+    theme: adoption-as-gods-children
+    grade: supporting
+    quotes:
+      - the righteous will shine like the sun in the Kingdom of their Father
+    why: The righteous shine in the Kingdom of 'their Father'; the word Father is said in passing, and how they became his is not told.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: promise
+    to: his disciples, of the righteous at the end of the age
+    reach: Said of all 'the righteous'
+    polarity: supports
+    because: not-the-main-subject
+  - at: '13:44'
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes:
+      - In his joy, he goes and sells all that he has and buys that field.
+    why: The man who found the treasure sells everything in his joy; the joy tells why he does it, and the point is the treasure's worth.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:44-46
+    theme: surrender-to-god
+    grade: supporting
+    quotes:
+      - he goes and sells all that he has and buys that field
+    why: Each man sells all he has for what he found; the parables picture the worth of the Kingdom, and giving oneself up is drawn from the picture.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:44-46
+    theme: putting-god-first
+    grade: supporting
+    quotes:
+      - having found one pearl of great price, he went and sold all that he had and bought it
+    why: Each man lets everything go for the one thing found; that God is to come first is drawn from the picture and not stated.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:47-50
+    theme: kingdom-of-heaven
+    grade: central
+    quotes:
+      - the Kingdom of Heaven is like a dragnet that was cast into the sea and gathered some fish of every kind
+      - The angels will come and separate the wicked from among the righteous
+    why: 'Jesus likens the Kingdom of Heaven to a net that gathers fish of every kind, and explains it: the angels will separate the wicked from the righteous.'
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - id: clarke
+        locator: '13:47'
+        sentence: By the net may be understood the preaching of the Gospel of the kingdom, which keeps drawing men into the profession of Christianity, and into the fellowship of the visible Church of Christ.
+    names:
+      - parable of the net
+    label:
+      - nature-of-hell
+      - not-cited-for-a-side
+    search: parables of the kingdom
+    safe: 'no'
+    unsafe_for: *id001
+  - at: 13:47-50
+    theme: divine-judgment
+    grade: central
+    quotes:
+      - So it will be in the end of the world. The angels will come and separate the wicked from among the righteous, and will cast them into the furnace of fire.
+    why: Jesus says that as good and bad fish are sorted, so the angels will separate the wicked from the righteous and cast them into the furnace of fire.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - id: barnes
+        locator: '13:47'
+        sentence: Our Saviour never fails to keep before our minds the great truth that there is to be a day of judgment, and that there will be a separation of the good and evil.
+    search: gods judgment
+    safe: 'no'
+    unsafe_for: *id001
+    question: death.judgment-and-hell
+    label:
+      - nature-of-hell
+      - not-cited-for-a-side
+  - at: 13:49-50
+    theme: hell
+    grade: central
+    quotes: ["The angels will come and separate the wicked from among the righteous, and will cast them into the furnace of fire. There will be weeping and gnashing of teeth."]
+    why: Jesus says the wicked will be cast into the furnace of fire, where there will be weeping and gnashing of teeth.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - id: torrey
+        locator: Hell
+        point: A furnace of fire.
+    consulted:
+      barnes: says the most striking accounts of hell come from the Saviour himself
+    search: weeping and gnashing of teeth
+    safe: 'no'
+    unsafe_for: *id001
+    question: death.judgment-and-hell
+    label:
+      - nature-of-hell
+      - not-cited-for-a-side
+  - at: 13:49-50
+    theme: angels
+    grade: direct
+    quotes:
+      - The angels will come and separate the wicked from among the righteous
+    why: Jesus says that in the end the angels will come and separate the wicked from among the righteous.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - id: mhc
+        locator: '13:49'
+        sentence: The angels of heaven shall come forth to do that which the angels of the churches could never do; they shall sever the wicked from among the just; and we need not ask how they will distinguish them when they have both their commission and their instructions from him that knows all men, and particularly knows them that are his, and them that are not, and we may be sure there shall be no mistake or blunder either way.
+    label:
+      - nature-of-hell
+      - not-cited-for-a-side
+    search: angels in the bible
+    safe: 'no'
+    unsafe_for: *id001
+    question: god.angels
+  - at: 13:51-52
+    theme: discipleship
+    grade: supporting
+    quotes:
+      - every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things
+    why: Jesus says what a scribe made a disciple in the Kingdom brings out, new things and old; how one becomes a disciple is not told.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:51-52
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes:
+      - every scribe who has been made a disciple in the Kingdom of Heaven
+    why: The Kingdom is named as where the scribe was made a disciple; the saying is about what he brings out of his treasure.
+    speakers:
+      - christ
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+    label:
+      - millennial-views
+      - not-cited-for-a-side
+  - at: 13:54-56
+    theme: incarnation
+    grade: supporting
+    quotes:
+      - Isn’t this the carpenter’s son? Isn’t his mother called Mary
+    why: The people of his own country know Jesus' family and trade; the questions show an ordinary human home, and do not speak of God made man.
+    speakers:
+      - crowd
+    treated: corrected
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 13:54-58
+    theme: signs-and-wonders
+    grade: direct
+    quotes:
+      - But Jesus said to them, “A prophet is not without honor, except in his own country and in his own house.” He didn’t do many mighty works there because of their unbelief.
+    why: In his own country people ask where Jesus got his wisdom and mighty works and are offended by him, and he does not do many there because of their unbelief.
+    speakers:
+      - narrator
+      - christ
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - id: torrey
+        locator: Miracles
+        point: Those for whom they were performed.
+      - id: barnes
+        locator: '13:58'
+        sentence: It would have been of no use, therefore, in proving to them that he was from God, to have worked miracles.
+    names:
+      - jesus rejected at nazareth
+    search: miracles of jesus
+    safe: 'no'
+    unsafe_for:
+      illness-and-loss: Someone still sick may hear that they are not healed because they do not believe enough.
+    label:
+      - healing-promised-now
+      - not-cited-for-a-side
+  - at: 13:57-58
+    theme: faith
+    grade: supporting
+    quotes:
+      - He didn’t do many mighty works there because of their unbelief.
+    why: Matthew gives unbelief as the reason Jesus did few mighty works there; it shows faith refused, and does not say what faith is.
+    speakers:
+      - narrator
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
 not_about:
   creation: Only 'the foundation of the world' is named; nothing is said of God creating
   guidance: '''Yes, Lord'' answers a question; no direction for a life is given'
@@ -777,27 +709,27 @@ not_about:
   work-and-diligence: The mighty works are miracles, not labor
 link_enough: {}
 words_only:
-- aging-and-old-age
-- ascension
-- assurance-of-salvation
-- benediction
-- day-of-the-lord
-- design-in-creation
-- do-not-lose-heart
-- false-prophets
-- family-reconciliation
-- good-works
-- harmony-with-others
-- honor-the-son
-- hope-in-despair
-- jesus-the-only-way
-- knowing-god
-- new-creation
-- new-heaven-and-earth
-- seeking-god
-- servant-of-the-lord
-- sharing-your-faith
-- the-house-of-god
+  - aging-and-old-age
+  - ascension
+  - assurance-of-salvation
+  - benediction
+  - day-of-the-lord
+  - design-in-creation
+  - do-not-lose-heart
+  - false-prophets
+  - family-reconciliation
+  - good-works
+  - harmony-with-others
+  - honor-the-son
+  - hope-in-despair
+  - jesus-the-only-way
+  - knowing-god
+  - new-creation
+  - new-heaven-and-earth
+  - seeking-god
+  - servant-of-the-lord
+  - sharing-your-faith
+  - the-house-of-god
 torrey_no:
   Devil, The @4: The birds are only the picture; verse 19 explains them and is recorded
   Sabbath, The @16: The verse blesses eyes and ears; the Sabbath is not named
@@ -815,10 +747,7 @@ torrey_no:
   Excellency and Glory of Christ, The @54: Astonished neighbours ask where his works come from; they confess nothing
   Offence @54: They are offended by Christ himself, not over a doubtful matter
 proposals:
-- 'A name to add: ''a prophet without honor'' at 13:57, a well-known saying that no theme holds.'
-- 'Caution: 13:55 (''Isn''t this the carpenter''s son?'') is the crowd''s word and must not be shown against the
-  virgin birth; 1:18-25 gives Matthew''s own account.'
-- 'Caution: 13:28-30 (''let both grow together'') is explained of the world (13:38); it must not be shown to tell
-  someone to stay with a person who harms them.'
-- The list's name 'parable of the sower' stands on 13:1-23; I graded its explanation, 13:18-23, where Jesus says
-  what the seed and ground picture.
+  - 'A name to add: ''a prophet without honor'' at 13:57, a well-known saying that no theme holds.'
+  - 'Caution: 13:55 (''Isn''t this the carpenter''s son?'') is the crowd''s word and must not be shown against the virgin birth; 1:18-25 gives Matthew''s own account.'
+  - 'Caution: 13:28-30 (''let both grow together'') is explained of the world (13:38); it must not be shown to tell someone to stay with a person who harms them.'
+  - The list's name 'parable of the sower' stands on 13:1-23; I graded its explanation, 13:18-23, where Jesus says what the seed and ground picture.

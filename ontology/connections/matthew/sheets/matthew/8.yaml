@@ -13,7 +13,7 @@ records:
     grade: central
     quotes: ["a leper came to him and worshiped him, saying, “Lord, if you want to, you can make me clean.”", "Jesus stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately his leprosy was cleansed."]
     why: A leper asks Jesus to make him clean, leaving it to what Jesus wants, and Jesus touches him, says he wants to, and cleanses him.
-    speakers: [narrator, faithful-person, christ]
+    speakers: [narrator, bystander, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -44,15 +44,21 @@ records:
     not_for: ["why has god not healed me"]
   - at: 8:2-4
     theme: clean-and-unclean
-    grade: supporting
-    quotes: ["go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them"]
-    why: The man asks to be made clean, and Jesus sends him to the priest with the gift Moses commanded; the account is told for the healing.
-    speakers: [christ]
+    grade: direct
+    quotes: ["Behold, a leper came to him and worshiped him, saying, “Lord, if you want to, you can make me clean.”", "Immediately his leprosy was cleansed. Jesus said to him, “See that you tell nobody; but go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them.”"]
+    why: A leper asks Jesus to make him clean, and once he is cleansed Jesus sends him to show himself to the priest and offer the gift that Moses commanded.
+    speakers: [narrator, bystander, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
     label: [covenant-continuity, not-cited-for-a-side]
-    because: not-the-main-subject
+    to: the man Jesus had just cleansed of leprosy
+    reach: The command was for that man under the law of Moses; a reader sees in it how the law dealt with someone made clean, not a duty laid on them.
+    sources: [{id: clarke, locator: 8:4, sentence: "Show thyself to the priest - This was to conform to the law instituted in this case, Lev 14:1 , etc."}, {id: barnes, locator: 8:2, sentence: "In compliance with the laws of the land, Jesus directed the man that he had healed to make the customary offering, and to obtain the testimony of the priest that he was healed."}]
+    search: purity laws
+    safe: yes
+    not_for: [why has god not healed me]
+    was: not-the-main-subject
   - at: "8:2"
     theme: worship
     grade: supporting
@@ -95,7 +101,7 @@ records:
     theme: prayer-for-healing
     grade: direct
     quotes: ["a centurion came to him, asking him for help, saying, “Lord, my servant lies in the house paralyzed, grievously tormented.”", "Jesus said to him, “I will come and heal him.”", "His servant was healed in that hour."]
-    why: A centurion asks Jesus to help his paralyzed servant, and the servant is healed in that hour; the account is told first for the centurion's faith.
+    why: A centurion asks Jesus to help his paralyzed servant, Jesus says he will come and heal him, and the servant is healed in that hour.
     speakers: [narrator, faithful-person, christ]
     treated: affirmed
     mode: narrative
@@ -128,12 +134,12 @@ records:
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
     because: not-the-main-subject
-  - at: 8:10-12
+  - at: 8:5-13
     theme: gentile-inclusion
     grade: direct
-    quotes: ["I haven’t found so great a faith, not even in Israel.", "I tell you that many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven"]
+    quotes: ["a centurion came to him, asking him for help", "When Jesus heard it, he marveled and said to those who followed, “Most certainly I tell you, I haven’t found so great a faith, not even in Israel. I tell you that many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven"]
     why: Of a centurion whose faith he has not found matched in Israel, Jesus says many will come from east and west and sit with Abraham, Isaac and Jacob.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -206,7 +212,7 @@ records:
     theme: prayer-for-healing
     grade: direct
     quotes: ["When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever. He touched her hand, and the fever left her.", "He cast out the spirits with a word, and healed all who were sick"]
-    why: Jesus heals Peter's mother-in-law of a fever by a touch, and that evening heals all who were sick, as Isaiah's words had said.
+    why: Jesus heals Peter's mother-in-law of a fever by a touch, and that evening heals all who were sick, which Matthew says was to fulfil Isaiah's words.
     speakers: [narrator]
     treated: affirmed
     mode: narrative
@@ -239,7 +245,7 @@ records:
     grade: direct
     quotes: ["When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever. He touched her hand, and the fever left her.", "He cast out the spirits with a word, and healed all who were sick, that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”"]
     why: Matthew says that Jesus' healings happened so that Isaiah's words, "He took our infirmities and bore our diseases", might be fulfilled.
-    speakers: [narrator, prophet-or-apostle-teaching]
+    speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -264,9 +270,9 @@ records:
   - at: 8:18-22
     theme: discipleship
     grade: central
-    quotes: ["A scribe came and said to him, “Teacher, I will follow you wherever you go.”", "Jesus said to him, “The foxes have holes and the birds of the sky have nests, but the Son of Man has nowhere to lay his head.”", "But Jesus said to him, “Follow me, and leave the dead to bury their own dead.”"]
-    why: Jesus tells one who offers to follow that the Son of Man has no place to lay his head, and tells another to follow him before burying his father.
-    speakers: [narrator, bystander, christ]
+    quotes: ["A scribe came and said to him, “Teacher, I will follow you wherever you go.”", "Jesus said to him, “The foxes have holes and the birds of the sky have nests, but the Son of Man has nowhere to lay his head.”", "Another of his disciples said to him, “Lord, allow me first to go and bury my father.” But Jesus said to him, “Follow me, and leave the dead to bury their own dead.”"]
+    why: Jesus tells one who offers to follow that the Son of Man has nowhere to lay his head, and tells a disciple who asks first to bury his father to follow and leave the dead to bury their own dead.
+    speakers: [narrator, bystander, faithful-person, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -281,8 +287,8 @@ records:
     theme: putting-god-first
     grade: direct
     quotes: ["Another of his disciples said to him, “Lord, allow me first to go and bury my father.” But Jesus said to him, “Follow me, and leave the dead to bury their own dead.”"]
-    why: A disciple asks to bury his father first, and Jesus tells him to follow him and leave that to others.
-    speakers: [faithful-person, christ]
+    why: A disciple asks to go first and bury his father, and Jesus tells him to follow him and leave the dead to bury their own dead.
+    speakers: [narrator, faithful-person, christ]
     treated: affirmed
     mode: command
     to: a disciple who asked to go first and bury his father
@@ -309,7 +315,7 @@ records:
     question: emotions.fear-and-worry
     names: ["jesus calms the storm"]
     safe: no
-    unsafe_for: {acute-anxiety: "'Why are you fearful, O you of little faith?' can tell someone in panic that the panic proves weak faith"}
+    unsafe_for: {acute-anxiety: a person in panic hears his fear called little faith (8:26)}
   - at: 8:23-27
     theme: signs-and-wonders
     grade: central
@@ -325,7 +331,7 @@ records:
       - {id: barnes, locator: "8:27", sentence: "No scene could have been more grand than this display of the power of Jesus."}
     search: miracles of jesus
     safe: no
-    unsafe_for: {acute-anxiety: "'Why are you fearful, O you of little faith?' stands in the row and can tell someone in panic that the panic proves weak faith"}
+    unsafe_for: {acute-anxiety: a person in panic hears his fear called little faith (8:26)}
   - at: 8:23-27
     theme: deliverance
     grade: direct
@@ -340,7 +346,7 @@ records:
     consulted: {mhc: "speaks of Christ's power and grace put forth for their succour"}
     search: deliverance in the bible
     safe: no
-    unsafe_for: {acute-anxiety: "'Why are you fearful, O you of little faith?' stands in the row and can tell someone in panic that the panic proves weak faith", illness-and-loss: "someone whose loved one drowned or was not rescued may ask why these were"}
+    unsafe_for: {acute-anxiety: a person in panic hears his fear called little faith (8:26)}
   - at: 8:23-27
     theme: faith
     grade: supporting
@@ -375,7 +381,7 @@ records:
     theme: deliverance-from-demons
     grade: central
     quotes: ["two people possessed by demons met him there, coming out of the tombs, exceedingly fierce, so that nobody could pass that way", "He said to them, “Go!” They came out and went into the herd of pigs", "Those who fed them fled and went away into the city and told everything, including what happened to those who were possessed with demons. Behold, all the city came out to meet Jesus."]
-    why: Two fierce men possessed by demons meet Jesus; the demons beg him, and at his one word "Go!" they come out of the men.
+    why: Two fierce people possessed by demons meet Jesus, and at his one word "Go!" the demons come out and go into the herd of pigs.
     speakers: [narrator, christ]
     treated: affirmed
     mode: narrative

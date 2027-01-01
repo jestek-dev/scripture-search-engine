@@ -121,10 +121,10 @@ records:
     search: forgiveness of sins
     safe: no
     unsafe_for: {abuse: "tells a harmed person who cannot yet forgive that God will not forgive her", spiritual-despair: "a guilty person looking for pardon meets the threat of none"}
-  - at: 6:13
+  - at: 6:9-13
     theme: temptation
     grade: direct
-    quotes: ["Bring us not into temptation, but deliver us from the evil one."]
+    quotes: ["Pray like this: “‘Our Father in heaven", "Bring us not into temptation, but deliver us from the evil one."]
     why: Christ teaches his disciples to ask the Father not to bring them into temptation but to deliver them from the evil one.
     speakers: [christ]
     treated: affirmed
@@ -137,16 +137,21 @@ records:
     safe: yes
     not_for: ["where does temptation come from"]
     names: [lords prayer]
-  - at: 6:13
+  - at: 6:9-13
     theme: deliverance
-    grade: supporting
-    because: not-the-main-subject
-    quotes: ["but deliver us from the evil one"]
-    why: The disciples ask to be delivered from the evil one; it is a request, and no rescue is told or promised.
+    grade: direct
+    quotes: ["Pray like this: “‘Our Father in heaven", "Bring us not into temptation, but deliver us from the evil one."]
+    why: Jesus teaches his disciples to ask their Father to deliver them from the evil one.
     speakers: [christ]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
+    to: the disciples, whom Jesus tells to pray like this (6:9)
+    reach: Anyone who prays to the Father as Jesus taught may make this request; it is a prayer, and the verse does not say when or how the rescue will come.
+    sources: [{id: jfb, locator: 6:13, sentence: "The final petition, then, is only rightly grasped when regarded as a prayer for deliverance from all evil of whatever kind--not only from sin, but from all its consequences--fully and finally."}]
+    search: deliverance in the bible
+    safe: yes
+    was: not-the-main-subject
   - at: 6:13
     theme: resisting-the-devil
     grade: supporting
@@ -256,7 +261,7 @@ records:
   - at: 6:25-34
     theme: trust-in-god
     grade: direct
-    quotes: ["But if God so clothes the grass of the field, which today exists and tomorrow is thrown into the oven, won’t he much more clothe you, you of little faith?", "for your heavenly Father knows that you need all these things"]
+    quotes: ["But if God so clothes the grass of the field, which today exists and tomorrow is thrown into the oven, won’t he much more clothe you, you of little faith?", "Therefore don’t be anxious, saying, ‘What will we eat?’, ‘What will we drink?’ or, ‘With what will we be clothed?’", for your heavenly Father knows that you need all these things]
     why: Christ sets his disciples' anxiety and little faith against what the Father does for birds and grass and knows of their needs.
     speakers: [christ]
     treated: affirmed

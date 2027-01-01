@@ -1,0 +1,101 @@
+{"id": "5-084", "ok": true}
+{"id": "5-086", "ok": true}
+{"id": "5-089", "ok": true}
+{"id": "5-091", "ok": true}
+{"id": "5-094", "ok": true}
+{"id": "5-099", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The shown words include the narrator (\"Behold, a leper came to him\", \"Immediately his leprosy was cleansed\") and the leper (\"Lord, if you want to, you can make me clean\"), but speakers names christ alone; and \"him\" is never named as Jesus.", "fix": {"quotes": ["Behold, a leper came to him and worshiped him, saying, “Lord, if you want to, you can make me clean.”", "Immediately his leprosy was cleansed. Jesus said to him, “See that you tell nobody; but go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them.”"], "speakers": ["narrator", "bystander", "christ"]}}
+{"id": "5-101", "ok": true}
+{"id": "5-102", "ok": true}
+{"id": "5-104", "ok": true}
+{"id": "5-106", "ok": true}
+{"id": "5-108", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The shown words never say whose faith is meant, nor that he is a centurion and not of Israel, so \"gentiles in the bible\" has nothing to rest on. The centurion stands at 8:5, just outside the range.", "fix": {"at": "8:5-13", "quotes": ["a centurion came to him, asking him for help", "When Jesus heard it, he marveled and said to those who followed, “Most certainly I tell you, I haven’t found so great a faith, not even in Israel. I tell you that many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven"], "speakers": ["narrator", "christ"]}}
+{"id": "5-110", "ok": true}
+{"id": "5-111", "ok": true}
+{"id": "5-112", "ok": true}
+{"id": "5-113", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The words of Isaiah are quoted by Matthew, so the speaker of the shown words is the narrator alone; \"prophet-or-apostle-teaching\" should go.", "fix": {"speakers": ["narrator"]}}
+{"id": "5-114", "ok": true}
+{"id": "5-115", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The words of Isaiah are quoted by Matthew, so the speaker of the shown words is the narrator alone; \"prophet-or-apostle-teaching\" should go.", "fix": {"speakers": ["narrator"]}}
+{"id": "5-117", "ok": false, "code": "B3", "verdict": "fix", "wrong": "The reason says Jesus tells the man to follow him \"before burying his father\", as if he may bury him later. The text says \"Follow me, and leave the dead to bury their own dead.\"", "fix": {"why": "Jesus tells one who offers to follow that the Son of Man has nowhere to lay his head, and tells a disciple who asks first to bury his father to follow and leave the dead to bury their own dead."}}
+{"id": "5-118", "ok": false, "code": "B6", "verdict": "fix", "wrong": "\"Another of his disciples said to him\" and \"But Jesus said to him\" are the narrator's words and are shown, but speakers leaves the narrator out.", "fix": {"speakers": ["narrator", "faithful-person", "christ"]}}
+{"id": "5-120", "ok": true}
+{"id": "5-122", "ok": true}
+{"id": "5-123", "ok": true}
+{"id": "5-125", "ok": false, "code": "B5", "verdict": "fix", "wrong": "In the shown words \"He said to them, 'Go!' They came out and went into the herd of pigs\" follows \"two people\", so \"them\" and \"they\" read as the two people; the demons are not named there. The reason also says \"men\" where the text says \"two people\".", "fix": {"quotes": ["two people possessed by demons met him there, coming out of the tombs, exceedingly fierce, so that nobody could pass that way", "The demons begged him", "He said to them, “Go!” They came out and went into the herd of pigs", "Those who fed them fled and went away into the city and told everything, including what happened to those who were possessed with demons. Behold, all the city came out to meet Jesus."], "why": "Two fierce people possessed by demons meet Jesus; the demons beg him, and at his one word \"Go!\" they come out and go into the herd of pigs."}}
+{"id": "5-129", "ok": true}
+{"id": "5-131", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The search is \"miracles of jesus\", but the shown words name only \"the Son of Man\" and \"he\"; Jesus is not named, nor is it shown that the man was paralyzed and brought to him. Both stand in 9:2.", "fix": {"quotes": ["Behold, they brought to him a man who was paralyzed, lying on a bed. Jesus, seeing their faith, said to the paralytic, “Son, cheer up! Your sins are forgiven you.”", "But that you may know that the Son of Man has authority on earth to forgive sins—” (then he said to the paralytic), “Get up, and take up your mat, and go to your house.” He arose and departed to his house."]}}
+{"id": "5-133", "ok": true}
+{"id": "5-135", "ok": false, "code": "B5", "verdict": "fix", "wrong": "\"When Jesus heard it, he said to them\": \"it\" and \"them\" have no noun in the shown words. The Pharisees' question (9:11), which Jesus answers, is left out.", "fix": {"quotes": ["many tax collectors and sinners came and sat down with Jesus and his disciples", "When the Pharisees saw it, they said to his disciples, “Why does your teacher eat with tax collectors and sinners?” When Jesus heard it, he said to them, “Those who are healthy have no need for a physician, but those who are sick do. But you go and learn what this means: ‘I desire mercy, and not sacrifice,’ for I came not to call the righteous, but sinners"], "speakers": ["narrator", "opponent", "christ"]}}
+{"id": "5-136", "ok": true}
+{"id": "5-138", "ok": true}
+{"id": "5-142", "ok": true}
+{"id": "5-144", "ok": true}
+{"id": "5-145", "ok": true}
+{"id": "5-146", "ok": true}
+{"id": "5-148", "ok": true}
+{"id": "5-149", "ok": true}
+{"id": "5-150", "ok": true}
+{"id": "5-151", "ok": true}
+{"id": "5-153", "ok": true}
+{"id": "5-156", "ok": true}
+{"id": "5-158", "ok": true}
+{"id": "1-018", "ok": false, "code": "B5", "verdict": "fix", "wrong": "\"He called to himself his twelve disciples\": \"He\" is never named in the shown words, so they do not say who gives authority over unclean spirits. Jesus is named at 10:5.", "fix": {"at": "10:1-5", "quotes": ["He called to himself his twelve disciples, and gave them authority over unclean spirits, to cast them out", "Jesus sent these twelve out"]}}
+{"id": "1-022", "ok": true}
+{"id": "1-023", "ok": true}
+{"id": "1-024", "ok": true}
+{"id": "1-027", "ok": true}
+{"id": "1-028", "ok": true}
+{"id": "1-029", "ok": true}
+{"id": "1-032", "ok": true}
+{"id": "1-038", "ok": true}
+{"id": "1-039", "ok": true}
+{"id": "1-040", "ok": true}
+{"id": "1-041", "ok": true}
+{"id": "1-042", "ok": true}
+{"id": "1-043", "ok": true}
+{"id": "1-044", "ok": true}
+{"id": "1-045", "ok": true}
+{"id": "1-047", "ok": true}
+{"id": "1-048", "ok": true}
+{"id": "1-049", "ok": true}
+{"id": "1-050", "ok": true}
+{"id": "1-051", "ok": true}
+{"id": "1-052", "ok": true}
+{"id": "1-054", "ok": true}
+{"id": "1-055", "ok": false, "code": "B3", "verdict": "fix", "wrong": "The reason says he \"shares a prophet's reward\"; the text says he \"will receive a prophet's reward\", and only of one who receives him \"in the name of a prophet\".", "fix": {"why": "Jesus tells the twelve he is sending out that whoever receives them receives him, and that whoever receives a prophet in the name of a prophet will receive a prophet's reward."}}
+{"id": "1-058", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The shown words do not say who asks or who is asked: neither John, in prison, nor Jesus is named, so a doubter cannot see whose question this is or who answers it.", "fix": {"quotes": ["Now when John heard in the prison the works of Christ, he sent two of his disciples and said to him, “Are you he who comes, or should we look for another?”", "Jesus answered them, “Go and tell John the things which you hear and see", "Blessed is he who finds no occasion for stumbling in me"], "speakers": ["narrator", "faithful-person", "christ"]}}
+{"id": "1-061", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The search is \"miracles of jesus\", but the shown words name neither Jesus nor the one who asks \"Are you he who comes\".", "fix": {"quotes": ["Now when John heard in the prison the works of Christ, he sent two of his disciples and said to him, “Are you he who comes, or should we look for another?”", "Jesus answered them, “Go and tell John the things which you hear and see: the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up"], "speakers": ["narrator", "faithful-person", "christ"]}}
+{"id": "1-062", "ok": true}
+{"id": "1-063", "ok": true}
+{"id": "1-066", "ok": true}
+{"id": "1-067", "ok": true}
+{"id": "1-068", "ok": true}
+{"id": "1-069", "ok": true}
+{"id": "1-076", "ok": true}
+{"id": "1-079", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The search \"the only way to heaven\" does not fit: the text says no one knows \"the Father, except the Son and he to whom the Son desires to reveal him\", and says nothing of heaven as a destination. The theme's own wording \"is jesus the only way\" fits.", "fix": {"search": "is jesus the only way"}}
+{"id": "1-080", "ok": true}
+{"id": "1-081", "ok": true}
+{"id": "1-082", "ok": true}
+{"id": "1-083", "ok": true}
+{"id": "1-088", "ok": true}
+{"id": "1-089", "ok": true}
+{"id": "1-093", "ok": true}
+{"id": "1-094", "ok": true}
+{"id": "1-099", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The words of Isaiah are quoted by Matthew, so the speaker of the shown words is the narrator alone; \"god\" should go.", "fix": {"speakers": ["narrator"]}}
+{"id": "1-100", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The words of Isaiah are quoted by Matthew, so the speaker of the shown words is the narrator alone; \"god\" should go.", "fix": {"speakers": ["narrator"]}}
+{"id": "1-101", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The words of Isaiah are quoted by Matthew, so the speaker of the shown words is the narrator alone; speakers has \"god\".", "fix": {"speakers": ["narrator"]}}
+{"id": "1-103", "ok": false, "code": "B6", "verdict": "fix", "wrong": "The words of Isaiah are quoted by Matthew, so the speaker of the shown words is the narrator alone; speakers has \"god\".", "fix": {"speakers": ["narrator"]}}
+{"id": "1-104", "ok": false, "code": "B1", "verdict": "lower", "wrong": "The text says \"He won’t break a bruised reed. He won’t quench a smoking flax\". It does not say what the reed or the flax pictures, and names no broken heart, crushed spirit or wound; the reader, or the commentator, must supply that step. (If it is kept, speakers must be narrator, who quotes Isaiah.)"}
+{"id": "1-106", "ok": false, "code": "B5", "verdict": "fix", "wrong": "\"Knowing their thoughts, Jesus said to them\": \"their\" and \"them\" have no noun in the shown words, and the charge Jesus answers (12:24) is left out. The reason also turns his \"if I by the Spirit of God cast out demons\" into a flat statement.", "fix": {"quotes": ["Then one possessed by a demon, blind and mute, was brought to him; and he healed him, so that the blind and mute man both spoke and saw.", "But when the Pharisees heard it, they said, “This man does not cast out demons except by Beelzebul, the prince of the demons.” Knowing their thoughts, Jesus said to them,", "But if I by the Spirit of God cast out demons, then God’s Kingdom has come upon you."], "speakers": ["narrator", "opponent", "christ"], "why": "Jesus heals a man possessed by a demon, and answers the charge that he does it by Beelzebul: if he casts out demons by the Spirit of God, then God's Kingdom has come upon them."}}
+{"id": "1-107", "ok": false, "code": "B5", "verdict": "fix", "wrong": "\"Knowing their thoughts, Jesus said to them\": \"their\" and \"them\" have no noun in the shown words, and the charge Jesus answers (12:24) is left out.", "fix": {"quotes": ["Then one possessed by a demon, blind and mute, was brought to him; and he healed him, so that the blind and mute man both spoke and saw.", "But when the Pharisees heard it, they said, “This man does not cast out demons except by Beelzebul, the prince of the demons.” Knowing their thoughts, Jesus said to them,", "But if I by the Spirit of God cast out demons, then God’s Kingdom has come upon you."], "speakers": ["narrator", "opponent", "christ"]}}
+{"id": "1-108", "ok": false, "code": "B3", "verdict": "fix", "wrong": "The reason makes a flat statement of a condition. The text says \"if I by the Spirit of God cast out demons, then God’s Kingdom has come upon you.\"", "fix": {"why": "Against the charge that he works by Beelzebul, Jesus says that if he casts out demons by the Spirit of God, then God's Kingdom has come upon them."}}
+{"id": "1-109", "ok": true}
+{"id": "1-110", "ok": true}
+{"id": "1-111", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The shown words name neither the accuser nor the accused: \"This man\" is not identified as Jesus, and the Pharisees are not named, so a false accusation against Jesus cannot be seen.", "fix": {"quotes": ["But when the Pharisees heard it, they said, “This man does not cast out demons except by Beelzebul, the prince of the demons.”", "Knowing their thoughts, Jesus said to them, “Every kingdom divided against itself is brought to desolation, and every city or house divided against itself will not stand. If Satan casts out Satan, he is divided against himself. How then will his kingdom stand?"], "speakers": ["narrator", "opponent", "christ"]}}
+{"id": "1-116", "ok": true}
+{"id": "1-119", "ok": true}
+{"id": "1-120", "ok": true}
+{"id": "1-121", "ok": false, "code": "B5", "verdict": "fix", "wrong": "The second quote is half a comparison: \"so will the Son of Man be\" without \"as Jonah was three days and three nights in the belly of the huge fish\", so the shown words do not say what the sign of Jonah is.", "fix": {"quotes": ["An evil and adulterous generation seeks after a sign, but no sign will be given to it but the sign of Jonah the prophet.", "For as Jonah was three days and three nights in the belly of the huge fish, so will the Son of Man be three days and three nights in the heart of the earth."]}}
+{"id": "1-123", "ok": false, "code": "B3", "verdict": "fix", "wrong": "\"though someone greater than Jonah and Solomon is here\" gives the wrong link. The text gives the ground of the condemnation: \"for they repented at the preaching of Jonah; and behold, someone greater than Jonah is here.\"", "fix": {"why": "Jesus says the men of Nineveh and the Queen of the South will condemn this generation in the judgment, for the first repented at Jonah’s preaching, she came to hear Solomon, and someone greater is here."}}
+{"id": "1-124", "ok": true}
+{"id": "1-129", "ok": true}
+{"id": "1-130", "ok": true}

@@ -1,0 +1,139 @@
+{"id": "3-001", "ok": true}
+{"id": "3-002", "ok": false, "wrong": ["why: 'not for the work they did' is said by no one in the parable"], "verdict": "fix", "fix": {"why": "In the parable those who worked one hour are paid the same as those who worked all day, because the master is good and wishes to give it."}}
+{"id": "3-003", "ok": true}
+{"id": "3-005", "ok": true}
+{"id": "3-008", "ok": true}
+{"id": "3-009", "ok": true}
+{"id": "3-013", "ok": false, "wrong": ["source: an outline heading, 'in this matter'; does not itself speak of leading"], "verdict": "fix", "fix": {"sources": "drop mhc; use clarke 20:27: \"He should consider that true apostolic greatness consists in serving the followers of Christ with all the powers and talents he possesses.\""}}
+{"id": "3-014", "ok": true}
+{"id": "3-015", "ok": false, "wrong": ["search: 'i have found a ransom' is Job 33:24's wording, not this passage"], "verdict": "fix", "fix": {"search": "my redeemer"}}
+{"id": "3-017", "ok": true}
+{"id": "3-018", "ok": true}
+{"id": "3-020", "ok": true}
+{"id": "3-025", "ok": true}
+{"id": "3-026", "ok": true}
+{"id": "3-029", "ok": true}
+{"id": "3-030", "ok": true}
+{"id": "3-031", "ok": true}
+{"id": "3-033", "ok": true}
+{"id": "3-035", "ok": false, "wrong": ["quotes: last one is half a condition, with no outcome"], "verdict": "fix", "fix": {"quotes": ["Seeing a fig tree by the road, he came to it and found nothing on it but leaves.", "“Let there be no fruit from you forever!” Immediately the fig tree withered away.", "When the disciples saw it, they marveled", "Jesus answered them"]}}
+{"id": "3-036", "ok": false, "wrong": ["search: the passage says what faith does, not how to have more"], "verdict": "fix", "fix": {"search": "faith"}}
+{"id": "3-037", "ok": true}
+{"id": "3-040", "ok": false, "wrong": ["why: 'chief priests and elders' stands outside the range; name the verse"], "verdict": "fix", "fix": {"why": "Jesus tells the chief priests and elders (21:23) that tax collectors and prostitutes, who believed John, are entering God's Kingdom before them."}}
+{"id": "3-041", "ok": false, "wrong": ["quotes: 'I will not' is an answer shown without the father's request"], "verdict": "fix", "fix": {"quotes": ["A man had two sons, and he came to the first, and said, ‘Son, go work today in my vineyard.’", "He answered, ‘I will not,’ but afterward he changed his mind, and went.", "He came to the second, and said the same thing. He answered, ‘I’m going, sir,’ but he didn’t go.", "Which of the two did the will of his father?”"]}}
+{"id": "3-042", "ok": false, "wrong": ["quotes: 'I will not' lacks the request, and 'believed him' lacks John", "why: Jesus does not say outright that the son is like them"], "verdict": "fix", "fix": {"quotes": ["A man had two sons, and he came to the first, and said, ‘Son, go work today in my vineyard.’", "He answered, ‘I will not,’ but afterward he changed his mind, and went.", "For John came to you in the way of righteousness, and you didn’t believe him; but the tax collectors and the prostitutes believed him. When you saw it, you didn’t even repent afterward, that you might believe him."], "why": "A son who refused his father changed his mind and went; Jesus says tax collectors and prostitutes believed John, and reproves his hearers, who did not even repent afterward."}}
+{"id": "3-044", "ok": false, "wrong": ["quotes: 'them' and 'they' have no noun; the farmers are never shown"], "verdict": "fix", "fix": {"quotes": ["There was a man who was a master of a household who planted a vineyard, set a hedge about it, dug a wine press in it, built a tower, leased it out to farmers, and went into another country.", "But afterward he sent to them his son", "So they took him and threw him out of the vineyard, then killed him.", "‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes’?"]}}
+{"id": "3-045", "ok": false, "wrong": ["quotes: 'he', 'them' and 'they' come before any noun", "speakers: 'He will miserably destroy' is the leaders' answer, not Christ's"], "verdict": "fix", "fix": {"quotes": ["There was a man who was a master of a household who planted a vineyard, set a hedge about it, dug a wine press in it, built a tower, leased it out to farmers, and went into another country.", "But afterward he sent to them his son", "So they took him and threw him out of the vineyard, then killed him.", "When therefore the lord of the vineyard comes, what will he do to those farmers?”", "They told him, “He will miserably destroy those miserable men", "Therefore I tell you, God’s Kingdom will be taken away from you"], "speakers": ["christ", "opponent"]}}
+{"id": "3-046", "ok": false, "wrong": ["speakers: the second quote is the narrator's"], "verdict": "fix", "fix": {"speakers": ["christ", "narrator"]}}
+{"id": "3-047", "ok": false, "wrong": ["quotes: 'he' and 'them' lack nouns, and the son's rejection is not shown"], "verdict": "fix", "fix": {"quotes": ["There was a man who was a master of a household who planted a vineyard, set a hedge about it, dug a wine press in it, built a tower, leased it out to farmers, and went into another country.", "But afterward he sent to them his son", "So they took him and threw him out of the vineyard, then killed him.", "Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner."]}}
+{"id": "3-051", "ok": false, "wrong": ["quotes: 'throw him' does not show who is thrown out"], "verdict": "fix", "fix": {"quotes": ["the rest grabbed his servants, treated them shamefully, and killed them", "When the king heard that, he was angry, and sent his armies, destroyed those murderers, and burned their city.", "he saw there a man who didn’t have on wedding clothing", "Then the king said to the servants, ‘Bind him hand and foot, take him away, and throw him into the outer darkness."]}}
+{"id": "3-052", "ok": true}
+{"id": "3-053", "ok": true}
+{"id": "3-059", "ok": false, "wrong": ["quotes: God's words to Moses, on which the answer rests, are left out"], "verdict": "fix", "fix": {"quotes": ["Sadducees (those who say that there is no resurrection) came to him", "But Jesus answered them, “You are mistaken, not knowing the Scriptures, nor the power of God.", "But concerning the resurrection of the dead, haven’t you read that which was spoken to you by God, saying,", "‘I am the God of Abraham, and the God of Isaac, and the God of Jacob’? God is not the God of the dead, but of the living.”"]}}
+{"id": "3-065", "ok": false, "wrong": ["quotes: 'A second likewise' and 'these two' are shown without the first", "speakers: the lawyer was testing him (22:35), so opponent, not bystander"], "verdict": "fix", "fix": {"quotes": ["“Teacher, which is the greatest commandment in the law?”", "‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’", "A second likewise is this, ‘You shall love your neighbor as yourself.’", "The whole law and the prophets depend on these two commandments.”"], "speakers": ["opponent", "christ"]}}
+{"id": "3-072", "ok": true}
+{"id": "3-073", "ok": true}
+{"id": "3-074", "ok": false, "wrong": ["why: 'his own followers' narrows the hearers, who were the multitudes and his disciples"], "verdict": "fix", "fix": {"why": "Jesus sets teachers who lay heavy burdens on others and love the best seats against his hearers, among whom the greatest will be a servant."}}
+{"id": "3-077", "ok": true}
+{"id": "3-079", "ok": true}
+{"id": "3-081", "ok": true}
+{"id": "3-082", "ok": true}
+{"id": "3-084", "ok": true}
+{"id": "3-086", "ok": true}
+{"id": "3-088", "ok": true}
+{"id": "3-090", "ok": true}
+{"id": "3-091", "ok": true}
+{"id": "3-092", "ok": true}
+{"id": "3-093", "ok": false, "wrong": ["safe: 'inwardly you are full of hypocrisy and iniquity', shown with no addressee, could crush someone in spiritual-despair", "quotes: 'you' does not show that scribes and Pharisees are addressed"], "verdict": "unsafe", "for": ["spiritual-despair"], "fix": {"quotes": ["“Woe to you, scribes and Pharisees, hypocrites!", "first clean the inside of the cup and of the platter, that its outside may become clean also", "Even so you also outwardly appear righteous to men, but inwardly you are full of hypocrisy and iniquity."]}}
+{"id": "3-095", "ok": true}
+{"id": "3-096", "ok": true}
+{"id": "3-097", "ok": true}
+{"id": "3-100", "ok": false, "wrong": ["theme: love is the commentator's word; the text shows a longing refused", "search: 'unfailing love' is not said, and desolation follows (23:38)"], "verdict": "lower"}
+{"id": "3-108", "ok": true}
+{"id": "3-109", "ok": true}
+{"id": "3-110", "ok": true}
+{"id": "3-111", "ok": true}
+{"id": "3-113", "ok": false, "wrong": ["why: the text names iniquity multiplied as the cause of love growing cold"], "verdict": "fix", "fix": {"why": "Christ says that the love of many will grow cold because iniquity will be multiplied, but the one who endures to the end will be saved."}}
+{"id": "3-114", "ok": false, "wrong": ["why: drops the condition 'to the end'"], "verdict": "fix", "fix": {"why": "Christ tells his disciples beforehand that they will be oppressed, killed and hated for his name's sake, and that the one who endures to the end will be saved."}}
+{"id": "3-116", "ok": true}
+{"id": "3-119", "ok": true}
+{"id": "3-120", "ok": true}
+{"id": "3-121", "ok": true}
+{"id": "3-124", "ok": true}
+{"id": "3-126", "ok": true}
+{"id": "3-128", "ok": true}
+{"id": "3-130", "ok": true}
+{"id": "3-132", "ok": true}
+{"id": "3-133", "ok": true}
+{"id": "3-134", "ok": true}
+{"id": "3-135", "ok": true}
+{"id": "3-136", "ok": true}
+{"id": "3-137", "ok": true}
+{"id": "3-138", "ok": true}
+{"id": "3-004", "ok": true}
+{"id": "3-006", "ok": true}
+{"id": "3-007", "ok": true}
+{"id": "3-010", "ok": true}
+{"id": "3-011", "ok": true}
+{"id": "3-012", "ok": true}
+{"id": "3-016", "ok": true}
+{"id": "3-019", "ok": true}
+{"id": "3-021", "ok": true}
+{"id": "3-023", "ok": true}
+{"id": "3-024", "ok": true}
+{"id": "3-027", "ok": true}
+{"id": "3-028", "ok": true}
+{"id": "3-032", "ok": true}
+{"id": "3-034", "ok": true}
+{"id": "3-038", "ok": true}
+{"id": "3-039", "ok": true}
+{"id": "3-043", "ok": true}
+{"id": "3-048", "ok": true}
+{"id": "3-049", "ok": true}
+{"id": "3-050", "ok": true}
+{"id": "3-054", "ok": true}
+{"id": "3-055", "ok": true}
+{"id": "3-056", "ok": true}
+{"id": "3-057", "ok": true}
+{"id": "3-058", "ok": true}
+{"id": "3-060", "ok": true}
+{"id": "3-061", "ok": true}
+{"id": "3-062", "ok": true}
+{"id": "3-063", "ok": true}
+{"id": "3-064", "ok": true}
+{"id": "3-066", "ok": true}
+{"id": "3-067", "ok": true}
+{"id": "3-068", "ok": true}
+{"id": "3-069", "ok": true}
+{"id": "3-070", "ok": true}
+{"id": "3-071", "ok": true}
+{"id": "3-075", "ok": true}
+{"id": "3-076", "ok": true}
+{"id": "3-078", "ok": true}
+{"id": "3-080", "ok": true}
+{"id": "3-083", "ok": true}
+{"id": "3-085", "ok": true}
+{"id": "3-087", "ok": true}
+{"id": "3-089", "ok": true}
+{"id": "3-094", "ok": true}
+{"id": "3-098", "ok": true}
+{"id": "3-099", "ok": true}
+{"id": "3-101", "ok": true}
+{"id": "3-102", "ok": true}
+{"id": "3-103", "ok": true}
+{"id": "3-104", "ok": true}
+{"id": "3-105", "ok": true}
+{"id": "3-107", "ok": true}
+{"id": "3-112", "ok": true}
+{"id": "3-115", "ok": true}
+{"id": "3-117", "ok": true}
+{"id": "3-118", "ok": true}
+{"id": "3-122", "ok": true}
+{"id": "3-123", "ok": true}
+{"id": "3-125", "ok": true}
+{"id": "3-127", "ok": true}
+{"id": "3-129", "ok": true}
+{"id": "3-131", "ok": true}
+{"id": "3-139", "ok": true}
+{"id": "3-140", "ok": true}
+{"id": "3-141", "ok": true}

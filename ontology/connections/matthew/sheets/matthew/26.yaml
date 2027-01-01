@@ -30,7 +30,7 @@ records:
   - at: 26:6-13
     theme: good-works
     grade: direct
-    quotes: ["a woman came to him having an alabaster jar of very expensive ointment, and she poured it on his head as he sat at the table", "Why do you trouble the woman? She has done a good work for me."]
+    quotes: ["Now when Jesus was in Bethany, in the house of Simon the leper, a woman came to him having an alabaster jar of very expensive ointment, and she poured it on his head as he sat at the table.", Why do you trouble the woman? She has done a good work for me., "wherever this Good News is preached in the whole world, what this woman has done will also be spoken of as a memorial of her"]
     why: When the disciples call the woman's costly ointment a waste, Jesus defends her and calls what she did a good work done for him.
     speakers: [narrator, christ]
     treated: affirmed
@@ -64,10 +64,10 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
-  - at: 26:10-12
+  - at: 26:8-12
     theme: death-and-burial
     grade: direct
-    quotes: ["Why do you trouble the woman?", "For in pouring this ointment on my body, she did it to prepare me for burial."]
+    quotes: [Why do you trouble the woman? She has done a good work for me., "For in pouring this ointment on my body, she did it to prepare me for burial."]
     why: Jesus gives the woman's act its meaning himself; the ointment poured on his body prepares him for burial.
     speakers: [christ]
     treated: affirmed
@@ -98,13 +98,13 @@ records:
     mode: prophecy
     polarity: supports
     because: not-the-main-subject
-  - at: 26:14-16
+  - at: 26:3-16
     theme: betrayal
     grade: direct
-    quotes: ["Then one of the twelve, who was called Judas Iscariot, went to the chief priests", "So they weighed out for him thirty pieces of silver.", "From that time he sought opportunity to betray him."]
-    why: Judas, one of the twelve, offers to hand Jesus over for thirty pieces of silver and looks for his chance to betray him.
-    speakers: [narrator]
-    treated: affirmed
+    quotes: [They took counsel together that they might take Jesus by deceit and kill him., "Then one of the twelve, who was called Judas Iscariot, went to the chief priests and said, “What are you willing to give me if I deliver him to you?” So they weighed out for him thirty pieces of silver. From that time he sought opportunity to betray him."]
+    why: Judas, one of the twelve, asks the chief priests what they will give him to hand Jesus over, is paid thirty pieces of silver, and looks for his chance to betray him.
+    speakers: [narrator, opponent]
+    treated: doubtful
     mode: narrative
     polarity: supports
     sources:
@@ -132,12 +132,12 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
-  - at: 26:20-25
+  - at: 26:19-25
     theme: betrayal
     grade: central
-    quotes: ["Most certainly I tell you that one of you will betray me.", "He who dipped his hand with me in the dish will betray me.", "woe to that man through whom the Son of Man is betrayed!"]
+    quotes: ["The disciples did as Jesus commanded them, and they prepared the Passover.", "he was reclining at the table with the twelve disciples. As they were eating, he said, “Most certainly I tell you that one of you will betray me.", "He answered, “He who dipped his hand with me in the dish will betray me. The Son of Man goes even as it is written of him, but woe to that man through whom the Son of Man is betrayed!"]
     why: At the table Jesus says that one of the twelve, who dips his hand in the dish with him, will betray him, and speaks woe on that man.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -163,7 +163,7 @@ records:
     theme: lords-supper
     grade: central
     label: [christs-presence-in-the-supper, not-cited-for-a-side]
-    quotes: ["Jesus took bread, gave thanks for it, and broke it. He gave to the disciples and said, “Take, eat; this is my body.”", "He took the cup, gave thanks, and gave to them, saying, “All of you drink it,", "I will not drink of this fruit of the vine from now on, until that day when I drink it anew with you in my Father’s Kingdom"]
+    quotes: ["Jesus took bread, gave thanks for it, and broke it. He gave to the disciples and said, “Take, eat; this is my body.”", "He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins.", "I will not drink of this fruit of the vine from now on, until that day when I drink it anew with you in my Father’s Kingdom"]
     why: Jesus gives his disciples the bread and the cup, and promises to drink it anew with them in his Father's Kingdom.
     speakers: [narrator, christ]
     treated: affirmed
@@ -191,7 +191,7 @@ records:
     theme: the-cross
     grade: central
     label: [christs-presence-in-the-supper, not-cited-for-a-side]
-    quotes: ["He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins."]
+    quotes: ["Jesus took bread, gave thanks for it, and broke it. He gave to the disciples and said, “Take, eat; this is my body.” He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins."]
     why: Jesus says what his death is for; his blood is poured out for many for the remission of sins.
     speakers: [narrator, christ]
     treated: affirmed
@@ -202,13 +202,13 @@ records:
       - {id: barnes, locator: "26:28", sentence: "When, therefore, Jesus says his blood was shed for many, it is the same as saying that his life was given for many."}
     search: the blood of jesus
     safe: yes
-  - at: 26:27-28
+  - at: 26:26-28
     theme: forgiveness-of-sins
     grade: direct
     label: [christs-presence-in-the-supper, not-cited-for-a-side]
-    quotes: ["He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins"]
+    quotes: ["Jesus took bread, gave thanks for it, and broke it. He gave to the disciples and said, “Take, eat; this is my body.” He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins."]
     why: Jesus says that his blood is poured out for many so that sins are remitted.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -217,13 +217,13 @@ records:
       - {id: barnes, locator: "26:28", sentence: "That is, this is the appointed way by which God will pardon transgressions."}
     search: forgiveness of sins
     safe: yes
-  - at: 26:27-28
+  - at: 26:26-28
     theme: covenant
     grade: direct
     label: [christs-presence-in-the-supper, not-cited-for-a-side]
-    quotes: ["He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins"]
+    quotes: ["Jesus took bread, gave thanks for it, and broke it. He gave to the disciples and said, “Take, eat; this is my body.” He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins."]
     why: Jesus calls the cup his blood of the covenant; the oldest copies lack the word "new" here, and it is sure at Luke 22:20.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -270,7 +270,7 @@ records:
     grade: direct
     quotes: ["Then Jesus said to them, “All of you will be made to stumble because of me tonight, for it is written, ‘I will strike the shepherd, and the sheep of the flock will be scattered.’"]
     why: Jesus quotes what is written in Zechariah 13:7 and applies it to himself and to his disciples that night.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -284,7 +284,7 @@ records:
     grade: direct
     quotes: ["Then Jesus said to them", "But after I am raised up, I will go before you into Galilee."]
     why: Before his death Jesus tells the disciples who will stumble that he will be raised and will go before them into Galilee.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: promise
     to: the disciples on the night of the arrest
@@ -307,7 +307,7 @@ records:
   - at: 26:36-44
     theme: prayer
     grade: central
-    quotes: ["He went forward a little, fell on his face, and prayed, saying, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire.”", "Watch and pray, that you don’t enter into temptation."]
+    quotes: ["Then Jesus came with them to a place called Gethsemane, and said to his disciples, “Sit here, while I go there and pray.”", "He went forward a little, fell on his face, and prayed, saying, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire.”", "Watch and pray, that you don’t enter into temptation."]
     why: In deep sorrow Jesus prays three times to his Father, says what he wants and yields to him, and tells his disciples to pray.
     speakers: [narrator, christ]
     treated: affirmed
@@ -370,12 +370,12 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
-  - at: 26:38-42
+  - at: 26:36-42
     theme: surrender-to-god
     grade: central
-    quotes: ["My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire.", "My Father, if this cup can’t pass away from me unless I drink it, your desire be done."]
+    quotes: ["Then Jesus came with them to a place called Gethsemane, and said to his disciples, “Sit here, while I go there and pray.”", "He went forward a little, fell on his face, and prayed, saying, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire.", "Again, a second time he went away and prayed, saying, “My Father, if this cup can’t pass away from me unless I drink it, your desire be done."]
     why: Jesus asks his Father that the cup pass from him, and twice gives up his own desire for what the Father desires.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports
@@ -402,9 +402,9 @@ records:
     theme: messianic-prophecy
     grade: direct
     label: [war-and-peace, not-cited-for-a-side]
-    quotes: ["How then would the Scriptures be fulfilled that it must be so?", "Jesus said to the multitudes, “Have you come out as against a robber with swords and clubs to seize me?", "But all this has happened that the Scriptures of the prophets might be fulfilled."]
+    quotes: ["Jesus said to the multitudes, “Have you come out as against a robber with swords and clubs to seize me?", But all this has happened that the Scriptures of the prophets might be fulfilled.]
     why: Jesus says that his arrest happens so that the Scriptures of the prophets might be fulfilled; he names no single passage here.
-    speakers: [christ]
+    speakers: [narrator, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -426,26 +426,33 @@ records:
     because: not-the-main-subject
   - at: 26:53-56
     theme: providence
-    grade: supporting
+    grade: direct
     label: [war-and-peace, not-cited-for-a-side]
-    quotes: ["But all this has happened that the Scriptures of the prophets might be fulfilled."]
-    why: Even the arrest fulfils what was written and "must be so"; God's rule over events is gathered from this, not stated.
-    speakers: [christ]
+    quotes: ["Or do you think that I couldn’t ask my Father, and he would even now send me more than twelve legions of angels? How then would the Scriptures be fulfilled that it must be so?", "Jesus said to the multitudes, “Have you come out as against a robber with swords and clubs to seize me?", But all this has happened that the Scriptures of the prophets might be fulfilled.]
+    why: Jesus could ask his Father for more than twelve legions of angels, but the Scriptures say it must be so, and verse 56 says that all this has happened that they might be fulfilled.
+    speakers: [narrator, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    sources: [{id: mhc, locator: 26:56, sentence: "They could not have taken him, if he had not surrendered himself, and been delivered by the determinate counsel and foreknowledge of God, Acts ii. 23 ."}]
+    search: providence
+    safe: yes
+    not_for: [why did god let this happen to me]
+    was: not-the-main-subject
   - at: 26:53-56
     theme: power-of-gods-word
-    grade: supporting
+    grade: direct
     label: [war-and-peace, not-cited-for-a-side]
-    quotes: ["How then would the Scriptures be fulfilled that it must be so?"]
-    why: Jesus holds that what is written must come to pass; he says it to explain his arrest, not to teach about God's word.
-    speakers: [christ]
+    quotes: ["Or do you think that I couldn’t ask my Father, and he would even now send me more than twelve legions of angels? How then would the Scriptures be fulfilled that it must be so?", "Jesus said to the multitudes, “Have you come out as against a robber with swords and clubs to seize me?", But all this has happened that the Scriptures of the prophets might be fulfilled.]
+    why: Jesus will not ask for angels to rescue him, because the Scriptures that say it must be so would then not be fulfilled, and verse 56 says all this has happened to fulfil them.
+    speakers: [narrator, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
-    because: not-the-main-subject
+    sources: [{id: mhc, locator: 26:54, sentence: "Note, In all difficult cases, the word of God must be conclusive against our own counsels, and nothing must be done, nothing attempted, against the fulfilling of the scripture."}, {id: mhc, locator: 26:56, sentence: "Note, The scriptures are in the fulfilling every day; and all those scriptures which speak of the Messiah, had their full accomplishment in our Lord Jesus."}]
+    search: scripture cannot be broken
+    safe: yes
+    was: not-the-main-subject
   - at: 26:55-56
     theme: betrayal
     grade: supporting
@@ -489,9 +496,9 @@ records:
     theme: second-coming
     grade: direct
     label: [millennial-views, not-cited-for-a-side]
-    quotes: ["Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power, and coming on the clouds of the sky."]
-    why: Jesus answers the high priest that he will see the Son of Man coming on the clouds of the sky.
-    speakers: [christ]
+    quotes: ["The high priest answered him, “I adjure you by the living God that you tell us whether you are the Christ, the Son of God.” Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power, and coming on the clouds of the sky."]
+    why: On trial, Jesus tells the high priest, "you will see the Son of Man" coming on the clouds of the sky.
+    speakers: [narrator, opponent, christ]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -503,9 +510,9 @@ records:
   - at: 26:63-64
     theme: ascension
     grade: direct
-    quotes: ["Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power"]
+    quotes: ["The high priest answered him, “I adjure you by the living God that you tell us whether you are the Christ, the Son of God.” Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power"]
     why: Jesus, on trial, says he will be seen seated at the right hand of Power; he does not describe how he is taken up.
-    speakers: [christ]
+    speakers: [narrator, opponent, christ]
     treated: affirmed
     mode: prophecy
     polarity: supports
