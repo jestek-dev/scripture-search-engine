@@ -5,9 +5,10 @@ condition, its negatives, its own bars or the 20 measured pages with `main`. In 
 sweep critics read the four files below, and a change to any of them after the read reopens it.
 This file is what release steps 3 and 4 (`HANDOFF.md`) compare against, and what the signing
 statement names. Filed by the build session; the two statements below are the critics' own words,
-unshortened. Neither is to be summed up as "read whole" without its own table: both read three
-files whole by eye and the snapshot row by row for reference, label and source, with scores,
-digests and verse text compared by script.
+unshortened. Neither is to be summed up as "read whole" without its own table: both read every
+entry of three files by eye (the coverage critic in a printout that shows repeated values once
+and leaves the standard approval lines to a script; SA-11) and the snapshot row by row for
+reference, label and source, with scores, digests and verse text compared by script.
 
 ## The hashes to compare before signing and before merging
 
@@ -32,8 +33,9 @@ comment lines at the head say that `from` on an approved page is the approved fi
 kept word for word, and that the passages hold where the two do not add up. The sentence comes
 from `docs/rulings/crisis-page-declarations.yaml`, which the second reader read again (round 5,
 `declarations-round5.md`, sha256 c9440bc4...). The three changed lines were shown to both sweep
-critics; their confirmations are in the sweep's round 3 reviews beside this file. The other three
-files did not change.
+critics; their confirmations are in the sweep's round 3 reviews beside this file
+(`sweep-b-coverage-round3.md`, `sweep-b-regression-round3.md`: both say their read holds for the
+file at the new hash). The other three files did not change.
 
 If Jesse says yes to B4.1, `pages.snapshot.json` changes (four rows' labels). If he says no to
 B4.4(b), all four change. Either reopens the read for what changed, and this file is renewed.

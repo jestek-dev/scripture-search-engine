@@ -1101,3 +1101,23 @@ Both critics give the same four sha256 at 88ece5a: `eval/registers.json` b3ed791
 
 CI on 88ece5a (run 53050554255), as the critics read it: `plan-lints` green; Linux `verify` in the expected shape; Windows still running; the full-database job stopped in "Fetch pinned sources" on an HTTP 500 from archive.org for `treasury-of-david-03` (a host fault; the three finished runs before it passed that step).
 
+**Declarations, second reader round 5 (a15f11e)** (a881c6dc9c1c6188e; `declarations-round5.md`): PASS at sha256 c9440bc4d496d1bbe2a86657cf76e9a02fb3b477c28bc7a82836f242d4f2d0f4. One line differs from round 4, the sentence SA-9 corrects; it is true (Ecclesiastes 6:3 and Psalm 58:8 are the only verses that say "stillborn"; the page shows the first and leaves the second off). The reader records that it had passed the false sentence in rounds 1 to 4. The reading record is renewed.
+
+### Sweep round 2, commit 6fe6138 (same two critics; `sweep-b-coverage-round2.md`, `sweep-b-regression-round2.md`)
+
+Both: PASS for everything built, no blocker, no major. Coverage 9, consistency 9, result 9; regression 9, security 9. SA-1 to SA-6 closed; SA-7 accepted unchanged; SA-8 and the doubts go to Jesse. **SB-1 withdrawn by its critic as a fix for this release** (it predates the branch, the documents now warn, and a refusal would block a legitimate second signing); a recorded minor for the next. None of its six suggestions is a defect of this release. Both finished the one-time read of B2.4 and wrote statements, filed unshortened in `b2-4-one-time-read.md`.
+
+| ID | Sev | Finding | Outcome |
+|---|---|---|---|
+| SA-9 | minor | `harm-register.yaml`, `crisis-w-miscarriage`, `collisions`: said Psalm 58:8 stands on the page of `stillbirth`; that page leaves it off | fixed at its source (`crisis-page-declarations.yaml`), carried by the importer, declarations read again (round 5) |
+| SA-10 | minor | the `from` line of six approved pages does not add up to the passages shown; the wording is the approved file's | fixed without touching that wording: two header lines, written by the importer, say what `from` is and that the passages hold; the six are named to P02 |
+| SB-2 | minor | release steps: the hash comparison stood before the regeneration; and after the signature a bar or a negative of a measured page could be removed with no check turning red (shown: gauntlet ADMIT, lint pass, eval 962 of 962) | fixed in the steps: compared after the regeneration on the commit to be signed, and again on the head of the pull request before the merge, against the reading as it stood at the signed commit |
+| SB-3 | minor | `crisis-j11`: the condition counts 1 Corinthians 7:16, the page shows 7:10-15 (the page is stricter than its record) | not changed here: the text is the approved file's; goes to P02's next freeze with the known sentence of `crisis-d`; named to Jesse |
+| A doubt | for Jesse | Ezekiel 31:15 low on the two grief pages (Lebanon made to mourn for Pharaoh as a tree) | named in the closing report and to P02 |
+
+### Sweep round 3, commit bdd4bd0 (`sweep-b-coverage-round3.md`, `sweep-b-regression-round3.md`)
+
+**Both: PASS for everything that is built; no blocker, no major.** Coverage 9, consistency 9, result 9; regression 9 (SB-3 open by agreement), security 10. SA-9, SA-10 and SB-2 closed. Both read the three changed lines of `harm-register.yaml` (now sha256 76b254a311ee93b69455ebd8559c9d71e4c0a356e39d65d05d5b7b57b995fbe5) and say their B2.4 read holds for the file at the new hash; the other three files are unchanged. One wording minor, **SA-11** (the head of the filed read said "read three files whole by eye"; the coverage critic read every entry in a printout that shows repeated values once): fixed. The regression critic's suggestion (compare in step 4 with the reading as it stood at the signed commit) taken.
+
+**Both state the same thing about the whole: the build is UNVERIFIED while B4.1 is not built and B4.4(b) is unanswered, and for no other reason.** Sweep rounds used: 3 of 8.
+

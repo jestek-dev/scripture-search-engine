@@ -1,6 +1,9 @@
 # P01 rev 5, amendment B: what the two outside audits change
 
-Status: IN BUILD. Rev 1 APPROVED by Jesse, 2026-12-31, 12:23 Eastern ("Yes, approved"), commit
+Status: BUILD UNVERIFIED (2026-12-31, 19:15 Eastern): B0 to B3 and B5 to B8 passed their
+critics and the final sweep passed everything that is built (three rounds, last at bdd4bd0); B4
+stops on B4.1, which waits for Jesse's yes on one test value, and B4.4(b) waits for his own yes.
+No signature and no merge meanwhile. Rev 1 APPROVED by Jesse, 2026-12-31, 12:23 Eastern ("Yes, approved"), commit
 ccac920 (asked 12:00 Eastern: "Approve these fixes to build?"). Rev 2 AWAITING APPROVAL: B4.4(b)
 only. B4.1 and the wording of B7 are also open with him. Building had begun at
 12:00 on the draft branch, at the coordinator's request under his answer 1; commits 21860a2 (B4
