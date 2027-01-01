@@ -279,22 +279,24 @@ export function aliasPassageEvidence(alias: CuratedAliasRow, _verse: ScriptureVe
 /**
  * Why a passage stands on a whole-search page (0.15.0): somebody chose it for
  * this exact search. The source line names the record the choice rests on and
- * never says that a person reviewed it. `heldAnchor` is the reference of the
- * theme passage a wider choice contains, given only when the theme's own reason
- * is not on the row and both readers confirmed the theme is the search's subject.
+ * never says that a person reviewed it. `heldRange` is the part of a wider choice
+ * that its source names, so that the source is not credited with the other verses:
+ * the theme's own passage, given only when the theme's own reason is not on the row
+ * and both readers confirmed the theme is the search's subject; or the verses
+ * Torrey cites, given whenever the choice is wider than they are.
  */
 export function pageChoiceEvidence(
   alias: CuratedAliasRow,
-  heldAnchor: string | null,
+  heldRange: string | null,
   /** The theme's name, for a follower wider than the theme's own passage; a chosen passage carries its own. */
   followTheme: string | null = null,
 ): Evidence {
   const { warrant, warrantConceptLabel, warrantLocator } = alias.page!;
   const detail =
     warrant === 'torrey'
-      ? `; named in Torrey's topical textbook under: ${warrantLocator}`
-      : (warrant === 'anchor' || followTheme !== null) && heldAnchor !== null
-        ? `; includes ${heldAnchor} from the theme: ${followTheme ?? warrantConceptLabel}`
+      ? `; ${heldRange === null ? '' : `includes ${heldRange}, `}named in Torrey's topical textbook under: ${warrantLocator}`
+      : (warrant === 'anchor' || followTheme !== null) && heldRange !== null
+        ? `; includes ${heldRange} from the theme: ${followTheme ?? warrantConceptLabel}`
         : '';
   return {
     family: 'concept_anchor',

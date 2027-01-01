@@ -1,19 +1,19 @@
 # P01 rev 5, amendment B: what the two outside audits change
 
-Status: BUILD UNVERIFIED (2026-12-31, 19:15 Eastern): B0 to B3 and B5 to B8 passed their
-critics and the final sweep passed everything that is built (three rounds, last at bdd4bd0); B4
-stops on B4.1, which waits for Jesse's yes on one test value, and B4.4(b) waits for his own yes.
-No signature and no merge meanwhile. Rev 1 APPROVED by Jesse, 2026-12-31, 12:23 Eastern ("Yes, approved"), commit
-ccac920 (asked 12:00 Eastern: "Approve these fixes to build?"). Rev 2 AWAITING APPROVAL: B4.4(b)
-only. B4.1 and the wording of B7 are also open with him. Building had begun at
+Status: BUILD UNVERIFIED (2026-12-31, 22:45 Eastern): B0 to B3 and B5 to B8 passed their
+critics and the final sweep passed everything built at bdd4bd0; B4.1 is built since and is with
+its critic and the sweep critics. Rev 2 APPROVED by Jesse, 2026-12-31, 22:30 Eastern, commit
+d1149e0 ("1. Yes / 2. Sure / 3. Yes, I can sign myself", to B4.1's test value, B4.4(b), and the
+wording of B7). Rev 1 APPROVED by Jesse, 2026-12-31, 12:23 Eastern ("Yes, approved"), commit
+ccac920 (asked 12:00 Eastern: "Approve these fixes to build?"). Building had begun at
 12:00 on the draft branch, at the coordinator's request under his answer 1; commits 21860a2 (B4
 opposite words) and f8aef24 (B3) predate his yes and are covered by it. Changed since the text
-he approved, and marked where they stand: answer 7 is applied to `giving up` only (P02's
+he approved first, and marked where they stand: answer 7 is applied to `giving up` only (P02's
 objection; this is what he was told, that more verses come off `giving up`); B4.1 changes one
-existing test's expected value, which waits for his explicit yes and is not built; B4.4 is new.
-The governance note (B7) is copy draft and stays a draft until he approves its wording.
+existing test's expected value, on his explicit yes; B4.4 is new.
 
-**Revision 2, 2026-12-31 (plan critic round 4, A30 to A35). AWAITING HIS ANSWER on B4.4(b).**
+**Revision 2, 2026-12-31 (plan critic round 4, A30 to A35). APPROVED BY HIM at 22:30 Eastern.** What follows, to the
+end of this block, was written while his answer was open.
 The text he approved is the text at ccac920, which is the text the critic passed at 3d38fd7.
 All three changes named above were made after that text: c539c8d (answer 7 and the Torrey
 test) 90 seconds before his yes, and not what he had been asked about; f1c5682 (B4.4) during
@@ -64,14 +64,14 @@ passing text had said "on every word page".)
 - **Must:** no result of any registered or unregistered search changes except by B0's data and
   B4's labels. The one change of behaviour is B3: a limit that is not a whole number of zero or
   more now throws instead of returning a surprising list. Every check below is added to what
-  exists; none replaces or loosens an existing check. **One exception, revision 2, and only on
-  his yes:** B4.4(b) lets the importer and the build take a follower that names a theme and is
+  exists; none replaces or loosens an existing check. **One exception, revision 2, on
+  his yes of 22:30 Eastern:** B4.4(b) lets the importer and the build take a follower that names a theme and is
   wider than that theme's passage, which both refused before; in its place they refuse a
   `themeRange` that is not exactly one base passage of the theme inside the follower.
 - **Keep:** `ENGINE_VERSION` stays 0.15.0 and schema stays 10 (neither is released; the merge
   base is 0.14.0 and schema 9; B0 moves the layer fingerprint). The byte limit of
   `curated_aliases` in `eval/budgets.json` is not raised. One existing test's expected value
-  changes, in B4.1, and only on his explicit yes; no other does. The two baselines are
+  changes, in B4.1, on his explicit yes (22:30 Eastern); no other does. The two baselines are
   regenerated once, as rev 5 already says. (Revision 2: they were regenerated twice, at
   6560e20 after the second freeze and at 08de1b3 after the third, which his answer of 15:07
   brought after the first regeneration. Neither is signed, so no signature was spent.)
@@ -256,7 +256,8 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
    Where the two are equal the label is unchanged. Done when: the four pages the audit names
    (`good-samaritan`, `the-fall`, `i-keep-sinning`, `give-me-strength`) print the cited verses,
    and the five equal ones are byte for byte as before (proof: tests; cloud; PASS).
-   **This changes one existing expected value and waits for Jesse's explicit yes:**
+   **This changes one existing expected value, on Jesse's explicit yes (2026-12-31, 22:30
+   Eastern):**
    `eval/test/whole-search-pages.test.ts:150` sets up a page that shows Luke 6:27-28 where
    Torrey cites Luke 6:27, and expects `...; named in Torrey's topical textbook under: Enemies`.
    It becomes `...; includes Luke 6:27, named in Torrey's topical textbook under: Enemies`.
@@ -281,11 +282,11 @@ Touches: `engine/src/intents/concept.ts`, `engine/src/createEngine.ts`,
    come off (answer 7). On a single-word page a verse that prints the word in another sense
    stays and says `Shared word: <word>`, which is true of it: the verse does share the word.
 4. **Added in the build, after his approval, for P02's second freeze.** Revision 2: (a) is a
-   clarification of point 2 and is named to him in the closing report; **(b) awaits his yes**
-   (asked 2026-12-31, 16:31 Eastern), because it relaxes a refusal the importer and the build
+   clarification of point 2 and is named to him in the closing report; **(b) has his own yes**
+   (asked 2026-12-31, 16:31 Eastern; "Sure", 22:30), because it relaxes a refusal the importer and the build
    made before and changes the four labels of Titus 2:11-12 on `crisis-w-addiction` and
-   `crisis-w-alcoholism`. **No signature and no merge while this is unanswered; silence is not
-   a yes.** On no, both pages return to 2:11-12 with the theme label, and (b) comes out. That
+   `crisis-w-alcoholism`. The path for a no, kept as a
+   record: on no, both pages return to 2:11-12 with the theme label, and (b) comes out. That
    is not one commit (A36): the wider passage and its `themeRange` stand in the approved file
    `ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json`, in
    `ontology/aliases/answers.yaml`, the declarations, the harm register and
@@ -354,8 +355,8 @@ the usual train's flow is untouched; unsigned movement is always shown.
 ## B7. Who signs this release (governance). Tier Low, wording is Jesse's to approve
 
 `docs/governance/probe-baseline-review.md`, "Who can sign", points 1 to 3 stay as they are.
-Jesse has decided to sign this release himself (answer 3). COPY DRAFT of a dated note added
-under those points, for this release only:
+Jesse has decided to sign this release himself (answer 3). The dated note added
+under those points, in the wording he approved on 2026-12-31 at 22:30 Eastern, for this release only:
 
 > **Exception for 0.15.0 (Jesse, 2026-12-31).** Jesse signs the two baselines of 0.15.0
 > himself. He wrote none of its code or data files. He did decide or approve verse placements
@@ -410,19 +411,8 @@ no signature, no tag) and each works (proof: its transcript; cloud; PASS).
 
 ## What needs Jesse
 
-He approved amendment B to build on 2026-12-31 at 12:23 Eastern. Open with him now (revision 2):
+Nothing in this amendment. He approved it to build on 2026-12-31 at 12:23 Eastern, and at 22:30
+Eastern answered yes to the three questions of revision 2: B4.1's test value, B4.4(b), and the
+wording of B7. If a sweep critic finds fault with what B4.1 changed, it is settled before he signs.
 
-1. B4.1: yes or no to one existing test's expected value, so that four passages stop crediting
-   Torrey with verses he does not cite. Asked 12:24 Eastern. The path for a no is in B4.1.
-2. B4.4(b): yes or no to Titus 2:11-14 on `crisis-w-addiction` and `crisis-w-alcoholism`, which
-   needed one build rule relaxed after his approval. Asked 16:31 Eastern.
-3. B7: the wording of the governance note. It is copy draft and stays a draft until he approves
-   it. The text he approved said his approval covered the wording unless he said otherwise; he
-   is asked again rather than have the release rest on that.
-
-No signature and no merge while item 2 is unanswered, and no signature until the wording of
-item 3 is approved, because he signs under that note (A40). Item 1 needs no such bar: B4.1 has
-its own path for a no or for silence. Silence is not a yes to any of the three. If he says no
-to item 2 after the sweep, the changed parts go to the sweep critics again.
-
-Then, his as before: the outside reread, signing, merging, the mint and the tag.
+His as before: the outside reread, signing, merging, the mint and the tag.

@@ -5,12 +5,13 @@
  * of its own.
  */
 
-import { copyFileSync, mkdtempSync, rmSync } from 'node:fs';
+import { copyFileSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { parse } from 'yaml';
 
 import {
   createEngine, DEFAULT_BUDGETS, type ContentQueryPort, type DiscoveryResult, type ScriptureEngine,
@@ -161,7 +162,7 @@ describe('a page of chosen passages', () => {
       ['Chosen for this search', 40, CURATED],
     ]);
     expect(results[1]!.reasons[0]!.provenance!.sourceId).toBe('openbible-topics+torrey');
-    expect(said(results[2]!)).toEqual([['Chosen for this search', 40, `${CURATED}; named in Torrey's topical textbook under: Enemies`]]);
+    expect(said(results[2]!)).toEqual([['Chosen for this search', 40, `${CURATED}; includes Luke 6:27, named in Torrey's topical textbook under: Enemies`]]);
     const mixed = (await search(MIXED)).results;
     expect(said(mixed[0]!).map(([label, , source]) => [label, source])).toEqual([['Theme: Vengeance', expect.any(String)], ['Chosen for this search', CURATED]]);
     expect(said(mixed[1]!)).toEqual([['Chosen for this search', 40, CURATED]]);
@@ -169,6 +170,33 @@ describe('a page of chosen passages', () => {
     expect(said(mixed[2]!)).toEqual([['Chosen for this search', 40, CURATED]]);
     // What an app prints never carries the record's own bookkeeping.
     expect(JSON.stringify([results, mixed])).not.toMatch(/approved 2026|page A"/);
+  });
+
+  it("credits Torrey, on the repository's own pages, only with the verses he cites", () => {
+    interface Said { readonly reasons: readonly { readonly provenance: string | null }[] }
+    interface SnapshotRow extends Said { readonly reference: string; readonly verses: readonly Said[] }
+    const read = (path: string) => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
+    const entries = (parse(read('ontology/aliases/answers.yaml')) as {
+      answers: { id: string; passages: { range: string; warrant: { torrey?: { topic: string; range: string } } }[] }[];
+    }).answers;
+    const shown = (JSON.parse(read('eval/baselines/pages.snapshot.json')) as { pages: Record<string, SnapshotRow[]> }).pages;
+    const wider: string[] = [];
+    let equal = 0;
+    for (const { id, passages } of entries) {
+      for (const { range, warrant: { torrey: cited } } of passages) {
+        if (!cited) continue;
+        if (cited.range === range) equal += 1;
+        else wider.push(`${id}: ${range} includes ${cited.range}`);
+        const source = `${CURATED}; ${cited.range === range ? '' : `includes ${cited.range}, `}named in Torrey's topical textbook under: ${cited.topic}`;
+        const row = shown[id]!.find((candidate) => candidate.reference === range)!;
+        for (const part of [row, ...row.verses]) expect(part.reasons.map((reason) => reason.provenance)).toContain(source);
+      }
+    }
+    expect(wider).toEqual([
+      'good-samaritan: Luke 10:29-37 includes Luke 10:30-37', 'the-fall: Genesis 3:8-19 includes Genesis 3:19',
+      'i-keep-sinning: Romans 6:1-2 includes Romans 6:1', 'give-me-strength: Philippians 4:11-13 includes Philippians 4:13',
+    ]);
+    expect(equal).toBe(5);
   });
 
   it('shows a passage as one row, with each verse and why they stand together', async () => {

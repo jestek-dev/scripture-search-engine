@@ -24,10 +24,6 @@ A reviewer who cannot truthfully write down what they did not author must not
 sign. The approval schema makes that attestation an explicit field, so a
 rubber stamp is at least a visible lie rather than a default.
 
-<!-- COPY DRAFT (P01 amendment B7): the wording of the note below is Jesse's to
-approve. It is an open release check until he has, and this comment is removed
-then. -->
-
 > **Exception for 0.15.0 (Jesse, 2026-12-31).** Jesse signs the two baselines of 0.15.0
 > himself. He wrote none of its code or data files. He did decide or approve verse placements
 > in it, and his statement says so. They are recorded in full in the `jesseAnswers`,

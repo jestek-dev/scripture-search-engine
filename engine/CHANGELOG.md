@@ -63,7 +63,9 @@ version cannot ship.
   of that row carries a separate `Theme: …` reason. A chosen passage that rests
   on the maintainer's approval alone names no theme and carries no such line,
   whatever a theme holds inside it (Titus 2:11-14 on `crisis-k1`, Isaiah 54:4-6
-  on `crisis-j1`).
+  on `crisis-j1`). A chosen passage wider than the verses Torrey cites says so in
+  the same way: `…; includes Luke 10:30-37, named in Torrey's topical textbook
+  under: Parables of Christ`. Where the two are equal the line has no `includes`.
 - **`rankOptions.limit` must be a whole number of zero or more, or left out.**
   `createEngine` throws a `RangeError` for anything else (`-1` used to drop the
   last row of a page). `null` from a plain JavaScript app means the default;

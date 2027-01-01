@@ -1072,8 +1072,11 @@ function pageEvidence(
   // speaks at its curated weight and no less.
   const theme = anchor ? [conceptAnchorEvidence(anchor, 2, 2)] : [];
   if (page.kind === 'answer') {
+    const beyondTorrey =
+      page.warrant === 'torrey' &&
+      (page.warrantStartVerseId !== alias.startVerseId || page.warrantEndVerseId !== alias.endVerseId);
     const wider =
-      !anchor && page.sameSubject
+      beyondTorrey || (!anchor && page.sameSubject)
         ? sectionLabel(verse.bookName, page.warrantStartVerseId!, page.warrantEndVerseId!)
         : null;
     return [...theme, pageChoiceEvidence(alias, wider)];

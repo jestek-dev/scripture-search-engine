@@ -1,4 +1,4 @@
-# Jesse's answers of 2026-12-31: eleven at 11:41 Eastern and a twelfth at 15:07 (0.15.0, after the two outside audits)
+# Jesse's answers of 2026-12-31: eleven at 11:41 Eastern, a twelfth at 15:07, three more at 22:30 (0.15.0, after the two outside audits)
 
 A record, not a rule. It says what was asked, what he answered, which reader's
 doubt each answer settles, and where the answer is built. Nothing here is read
@@ -30,7 +30,7 @@ keeps off the other verses that hold the searched words in a different meaning.
 |---|---|---|---|---|
 | 1 | Fix what the audits found before releasing, or release and fix after? | Fix first. | Both audits said hold. | `plans/P01-a-plus-engine/AMENDMENT-B.md`, approved by him at 12:23 Eastern ("Yes, approved"). |
 | 2 | Everyday rewordings of a covered search (a word added, a contraction written out) do not open its page. Now, or next release? | Next release. They fail the same way on v0.14.0, so this release does not make them worse. | Codex and Google both measured it; so did we (a script made 265 from one in four of the sentence searches; a barred verse first in 47. On the pages as they stood after the second freeze: 268, and 57. After the third freeze of 15:07, below: 271, and 58). | Not built. `AMENDMENT-B.md`, "Not done here, and why"; the release notes say so plainly. |
-| 3 | Will he sign the two baselines of 0.15.0 himself? | Yes. | The governance document asks for a second person; the plan said he signs; the audits asked which. | `docs/governance/probe-baseline-review.md`, "Exception for 0.15.0". That it is for this release only, and that his statement names what he decided, was not part of this question: it is in amendment B, which he approved at 12:23 Eastern. The wording of the note is still a draft for him to approve. |
+| 3 | Will he sign the two baselines of 0.15.0 himself? | Yes. | The governance document asks for a second person; the plan said he signs; the audits asked which. | `docs/governance/probe-baseline-review.md`, "Exception for 0.15.0". That it is for this release only, and that his statement names what he decided, was not part of this question: it is in amendment B, which he approved at 12:23 Eastern. He approved the wording of the note at 22:30 Eastern (below). |
 | 4 | Ecclesiastes 6:3-5 on `stillbirth` | Stays, low on the page. | The audits doubted it; the critic kept it. | Page `W-stillbirth`. |
 | 5 | Job 21:10 on `miscarriage` | Stays, low on the page. | The audits doubted it; the critic kept it. | Page `W-miscarriage`. |
 | 6 | Judges 20:4-5 on `raped` | Stays, low on the page. | The audits doubted it; the critic kept it. | Page `W-raped`. |
@@ -103,16 +103,20 @@ rest wait and are listed as a known gap.
   agreed, kept the verse, and rewords the note in its next freeze. No searcher
   sees the note.
 
+## Three more answers, 22:30 Eastern
+
+Asked together on 2026-12-31 at 16:31 Eastern, as three lines each answerable
+yes. **His answer: "1. Yes / 2. Sure / 3. Yes, I can sign myself".**
+
+| # | Question | Answer | Where it is built |
+|---|---|---|---|
+| 1 | May one existing test line change, so that four passages stop crediting Torrey with verses he does not cite? | Yes. | `plans/P01-a-plus-engine/AMENDMENT-B.md`, B4.1: `good-samaritan` Luke 10:29-37, `the-fall` Genesis 3:8-19, `i-keep-sinning` Romans 6:1-2, `give-me-strength` Philippians 4:11-13. |
+| 2 | Does Titus 2:11-14 stay on `crisis-w-addiction` and `crisis-w-alcoholism`, where the topic list holds 2:11-12? | Yes. | `AMENDMENT-B.md`, B4.4(b), revision 2, which is approved by this answer. |
+| 3 | Is the wording of the note under which he signs 0.15.0 right? | Yes, and he signs himself. | `docs/governance/probe-baseline-review.md`, "Exception for 0.15.0". |
+
 ## What is still his
 
-Asked together on 2026-12-31 at 16:31 Eastern, and unanswered when this was
-written: the wording of the exception in question 3; one existing test line for
-the Torrey wording; and whether Titus 2:11-14 stays on `crisis-w-addiction` and
-`crisis-w-alcoholism`, where the topic list holds 2:11-12 (it needed one build
-rule relaxed after he approved the plan; on a no both pages return to 2:11-12).
-No signature and no merge while the Titus question or the wording is open;
-silence is not a yes. Then the outside reread, the signatures, the merge, the
-mint and the tag.
+The outside reread, the signatures, the merge, the mint and the tag.
 
 ## Where the verse-by-verse reasons are
 
