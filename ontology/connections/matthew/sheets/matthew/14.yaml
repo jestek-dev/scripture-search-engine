@@ -25,7 +25,7 @@ records:
       - {id: clarke, locator: "14:11", sentence: "A preacher of the Gospel has most to fear from this quarter: - the first of this profession lost his life for the sake of truth and chastity; and others, especially those who have any thing to do with men in power who are profligates, may learn what they are to expect in return for a faithful discharge of their duty."}
     search: persecuted for speaking gods word
     safe: no
-    unsafe_for: {illness-and-loss: "someone grieving a violent death meets a beheading told in detail"}
+    unsafe_for: {illness-and-loss: someone grieving a violent death meets a beheading told in detail, abuse: a violent man has an innocent prisoner killed to save face}
   - at: 14:3-5
     theme: courage
     grade: supporting
@@ -46,6 +46,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a violent death meets a beheading told in detail, abuse: a violent man has an innocent prisoner killed to save face}
   - at: 14:6-10
     theme: oaths-and-vows
     grade: direct
@@ -60,7 +62,7 @@ records:
       - {id: mhc, locator: "14:7", sentence: "Note, Promissory oaths are ensnaring things, and, when made rashly, are the products of inward corruption, and the occasion of many temptations."}
     search: oaths in the bible
     safe: no
-    unsafe_for: {illness-and-loss: "someone grieving a violent death meets a beheading ordered at a party"}
+    unsafe_for: {illness-and-loss: someone grieving a violent death meets a beheading told in detail, abuse: a violent man has an innocent prisoner killed to save face}
   - at: 14:12
     theme: death-and-burial
     grade: supporting
@@ -170,7 +172,7 @@ records:
       - {id: barnes, locator: "14:32", sentence: "John adds, Jn 6:21 that the ship was immediately at the land whither they went;--another proof, amidst this collection of wonders, that the Son of God was with them."}
     search: miracles of jesus
     safe: no
-    unsafe_for: {spiritual-despair: one who doubts hears his doubt reproved as he sinks (14:30-31), acute-anxiety: one who is afraid hears his fear answered as little faith (14:30-31)}
+    unsafe_for: {spiritual-despair: someone who doubts hears themselves scolded for it, acute-anxiety: someone who is afraid hears their fear answered as little faith, illness-and-loss: someone whose loved one drowned reads of a man saved from the water}
   - at: 14:24-27
     theme: fear-not
     grade: central
@@ -199,7 +201,7 @@ records:
       - {id: mhc, locator: "14:31", sentence: "Could we but believe more, we should doubt less."}
     search: doubt
     safe: no
-    unsafe_for: {spiritual-despair: "a doubter hears \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+    unsafe_for: {spiritual-despair: someone who doubts hears themselves scolded for it, acute-anxiety: someone who is afraid hears their fear answered as little faith, illness-and-loss: someone whose loved one drowned reads of a man saved from the water}
   - at: 14:28-31
     theme: deliverance
     grade: direct
@@ -213,7 +215,7 @@ records:
       - {id: clarke, locator: "14:31", sentence: "Jesus stretched forth his hand - Every moment we stand in need of Christ: while we stand - we are upheld by his power only; and when we are falling, or have fallen, we can be saved only by his mercy."}
     search: god will rescue you
     safe: no
-    unsafe_for: {spiritual-despair: "a doubter hears \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+    unsafe_for: {spiritual-despair: someone who doubts hears themselves scolded for it, acute-anxiety: someone who is afraid hears their fear answered as little faith, illness-and-loss: someone whose loved one drowned reads of a man saved from the water}
   - at: 14:28-31
     theme: faith
     grade: supporting
@@ -224,6 +226,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who doubts hears themselves scolded for it, acute-anxiety: someone who is afraid hears their fear answered as little faith, illness-and-loss: someone whose loved one drowned reads of a man saved from the water}
   - at: 14:30-31
     theme: prayer
     grade: supporting
@@ -234,6 +238,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who doubts hears themselves scolded for it, acute-anxiety: someone who is afraid hears their fear answered as little faith, illness-and-loss: someone whose loved one drowned reads of a man saved from the water}
   - at: 14:25-33
     theme: deity-of-christ
     grade: direct
@@ -248,7 +254,7 @@ records:
     consulted: {barnes: "They honoured him as the Son of God; he does not argue the deity here", clarke: "thinks sailors or passengers spoke, and that the phrase means a Divine person"}
     search: is jesus god
     safe: no
-    unsafe_for: {spiritual-despair: one who doubts hears his doubt reproved as he sinks (14:30-31), acute-anxiety: one who is afraid hears his fear answered as little faith (14:30-31)}
+    unsafe_for: {spiritual-despair: someone who doubts hears themselves scolded for it, acute-anxiety: someone who is afraid hears their fear answered as little faith, illness-and-loss: someone whose loved one drowned reads of a man saved from the water}
     question: god.jesus
   - at: 14:25-33
     theme: worship
@@ -263,7 +269,7 @@ records:
       - {id: barnes, locator: "14:32", sentence: "They came, therefore, and worshipped him, acknowledging him to be the Son of God."}
     search: worship
     safe: no
-    unsafe_for: {spiritual-despair: one who doubts hears his doubt reproved as he sinks (14:30-31), acute-anxiety: one who is afraid hears his fear answered as little faith (14:30-31)}
+    unsafe_for: {spiritual-despair: someone who doubts hears themselves scolded for it, acute-anxiety: someone who is afraid hears their fear answered as little faith, illness-and-loss: someone whose loved one drowned reads of a man saved from the water}
   - at: 14:34-36
     theme: prayer-for-healing
     grade: supporting

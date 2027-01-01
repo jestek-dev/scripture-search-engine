@@ -50,7 +50,8 @@ records:
       - {id: barnes, locator: "16:6", sentence: "They concealed the real tendency of their doctrines, they instilled them secretly into the mind, and they pervaded all the faculties, like leaven."}
       - {id: clarke, locator: "16:11", sentence: "They now perceived that he warned them against the superstition of the Pharisees, which produced hypocrisy, pride, envy, etc., and the false doctrine of the Sadducees, which denied the existence of a spiritual world, the immortality of the soul, the resurrection of the body, and the providence of God."}
     search: false teachers
-    safe: yes
+    safe: no
+    unsafe_for: {financial-ruin: someone with no food in the house hears the worry rebuked as little faith, spiritual-despair: someone who struggles to trust hears a scolding}
   - at: 16:8-10
     theme: gods-provision
     grade: supporting
@@ -61,6 +62,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {financial-ruin: someone with no food in the house hears the worry rebuked as little faith, spiritual-despair: someone who struggles to trust hears a scolding}
   - at: 16:8-10
     theme: faith
     grade: supporting
@@ -71,6 +74,8 @@ records:
     mode: teaching
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {financial-ruin: someone with no food in the house hears the worry rebuked as little faith, spiritual-despair: someone who struggles to trust hears a scolding}
   - at: 16:8-10
     theme: remembrance-and-memorials
     grade: supporting
@@ -330,6 +335,8 @@ records:
     mode: prophecy
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone crushed by guilt hears only that they will be repaid for what they did}
   - at: 16:27
     theme: glory-of-god
     grade: supporting
@@ -340,6 +347,8 @@ records:
     mode: prophecy
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone crushed by guilt hears only that they will be repaid for what they did}
   - at: 16:27
     theme: supremacy-of-christ
     grade: supporting
@@ -350,6 +359,8 @@ records:
     mode: prophecy
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone crushed by guilt hears only that they will be repaid for what they did}
   - at: 16:28
     theme: kingdom-of-heaven
     grade: supporting

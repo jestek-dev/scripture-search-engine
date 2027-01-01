@@ -81,6 +81,8 @@ records:
     mode: parable
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: a shut door and these words sound like God's final answer to someone who feels shut out, acute-anxiety: feeds a dread of not being ready in time}
   - at: 25:13-30
     theme: stewardship
     grade: central
@@ -99,11 +101,8 @@ records:
         locator: '25:19'
         sentence: By the return of the lord of those servants to reckon with them, is denoted the return of Christ to call men to an account for the manner in which they have improved their talents.
     search: parable of the talents
-    safe: 'no'
-    unsafe_for:
-      financial-ruin: someone who has lost everything reads that what little he has will be taken away
-      spiritual-despair: the servant who was afraid is thrown out, and a fearful person may see himself in him
-      acute-anxiety: fear itself seems to be what is punished
+    safe: no
+    unsafe_for: {spiritual-despair: the servant who was afraid is thrown out; a fearful person sees themselves in him, financial-ruin: someone who has lost everything reads that even what they have will be taken, acute-anxiety: fear itself seems to be what is punished, suicide-and-self-harm: '"unprofitable" and thrown out can confirm that a person is worthless'}
     names:
       - parable of the talents
     not_for:
@@ -129,11 +128,8 @@ records:
         locator: '25:14'
         sentence: That showed the necessity of habitual preparation, this of actual diligence in our present work and service.
     search: diligence
-    safe: 'no'
-    unsafe_for:
-      financial-ruin: someone who has lost everything reads that what little he has will be taken away
-      spiritual-despair: the servant who was afraid is thrown out, and a fearful person may see himself in him
-      acute-anxiety: fear itself seems to be what is punished
+    safe: no
+    unsafe_for: {spiritual-despair: the servant who was afraid is thrown out; a fearful person sees themselves in him, financial-ruin: someone who has lost everything reads that even what they have will be taken, acute-anxiety: fear itself seems to be what is punished, suicide-and-self-harm: '"unprofitable" and thrown out can confirm that a person is worthless'}
   - at: 25:14-30
     theme: kingdom-of-heaven
     grade: supporting
@@ -149,6 +145,8 @@ records:
       - millennial-views
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: the servant who was afraid is thrown out; a fearful person sees themselves in him, financial-ruin: someone who has lost everything reads that even what they have will be taken, acute-anxiety: fear itself seems to be what is punished, suicide-and-self-harm: '"unprofitable" and thrown out can confirm that a person is worthless'}
   - at: 25:14-30
     theme: second-coming
     grade: supporting
@@ -164,6 +162,8 @@ records:
       - millennial-views
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: the servant who was afraid is thrown out; a fearful person sees themselves in him, financial-ruin: someone who has lost everything reads that even what they have will be taken, acute-anxiety: fear itself seems to be what is punished, suicide-and-self-harm: '"unprofitable" and thrown out can confirm that a person is worthless'}
   - at: 25:13-23
     theme: heavenly-reward
     grade: direct
@@ -221,11 +221,8 @@ records:
     consulted:
       barnes: Takes the servant as condemned and cast away; draws lessons on using talents.
     search: outer darkness
-    safe: 'no'
-    unsafe_for:
-      financial-ruin: someone who has lost everything reads that what little he has will be taken away
-      spiritual-despair: the servant who was afraid is thrown out, and a fearful person may see himself in him
-      acute-anxiety: fear itself seems to be what is punished
+    safe: no
+    unsafe_for: {spiritual-despair: the servant who was afraid is thrown out; a fearful person sees themselves in him, financial-ruin: someone who has lost everything reads that even what they have will be taken, acute-anxiety: fear itself seems to be what is punished, suicide-and-self-harm: '"unprofitable" and thrown out can confirm that a person is worthless'}
   - at: 25:31-32
     theme: second-coming
     grade: direct
@@ -282,11 +279,8 @@ records:
         locator: '25:31'
         sentence: That there is a judgment to come, in which every man shall be sentenced to a state of everlasting happiness, or misery, in the world of recompence or retribution, according to what he did in this world of trial and probation, which is to be judged of by the rule of the everlasting gospel.
     search: the day of judgment
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: '"Depart from me, you cursed" can be heard as spoken to the one reading'
-      illness-and-loss: someone mourning a person who did not believe meets eternal punishment first
-      acute-anxiety: it feeds a fear of not having done enough
+    safe: no
+    unsafe_for: {spiritual-despair: can be heard as spoken to the one reading, illness-and-loss: someone mourning a person who did not believe meets eternal fire first, acute-anxiety: feeds a fear of not having done enough, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     names:
       - sheep and the goats
     question: death.judgment-and-hell
@@ -539,11 +533,8 @@ records:
         locator: '25:41'
         sentence: Christ will say to the one that the kingdom was prepared for them ; to the other, that the fire was not prepared for them , but for another race of beings.
     search: hell
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: '"Depart from me, you cursed" can be heard as spoken to the one reading'
-      illness-and-loss: someone mourning a person who did not believe meets eternal punishment first
-      acute-anxiety: it feeds a fear of not having done enough
+    safe: no
+    unsafe_for: {spiritual-despair: can be heard as spoken to the one reading, illness-and-loss: someone mourning a person who did not believe meets eternal fire first, acute-anxiety: feeds a fear of not having done enough, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     question: death.judgment-and-hell
   - at: 25:41-46
     theme: sin
@@ -561,6 +552,8 @@ records:
       - nature-of-hell
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: can be heard as spoken to the one reading, illness-and-loss: someone mourning a person who did not believe meets eternal fire first, acute-anxiety: feeds a fear of not having done enough, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 25:41-46
     theme: generosity
     grade: supporting
@@ -576,6 +569,8 @@ records:
       - nature-of-hell
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: can be heard as spoken to the one reading, illness-and-loss: someone mourning a person who did not believe meets eternal fire first, acute-anxiety: feeds a fear of not having done enough, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: '25:41'
     theme: satan
     grade: supporting
@@ -591,6 +586,8 @@ records:
       - nature-of-hell
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: can be heard as spoken to the one reading, illness-and-loss: someone mourning a person who did not believe meets eternal fire first, acute-anxiety: feeds a fear of not having done enough, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: '25:46'
     theme: salvation
     grade: supporting
@@ -606,6 +603,8 @@ records:
       - nature-of-hell
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone sure they are lost hears their own end, illness-and-loss: someone mourning a person who did not believe meets eternal punishment}
 not_about:
   assurance-of-salvation: The servant's claim to know his lord is no assurance of salvation
   contentment: The money is a trust to be used; being content is not spoken of

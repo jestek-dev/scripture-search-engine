@@ -1,0 +1,2151 @@
+{
+"found": [
+{
+"at": "Matthew 1:22-23",
+"theme": "messianic-prophecy",
+"g": "central",
+"r": "Matthew says Jesus' birth fulfils what the Lord spoke through the prophet, and quotes the virgin and Immanuel words.",
+"source": "Torrey Prophecies Respecting Christ @22, @23: Fulfilled",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/1.21-1.23/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 1:21",
+"theme": "salvation",
+"g": "central",
+"r": "The angel gives the reason for the name Jesus: he shall save his people from their sins.",
+"source": "barnes 1:21: The design of Jesus was, therefore, to save from sin;",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/1.21-1.21/salvation"
+]
+},
+{
+"at": "Matthew 1:22-23",
+"theme": "deity-of-christ",
+"g": "direct",
+"r": "The child Mary bears is called Immanuel, and Matthew interprets the name: God with us.",
+"source": "Torrey Christ is God @23: As Emmanuel",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/1.21-1.23/deity-of-christ"
+]
+},
+{
+"at": "Matthew 1:18-23",
+"theme": "incarnation",
+"g": "direct",
+"r": "A child conceived of the Holy Spirit is born to Mary, and his name means God with us.",
+"source": "clarke 1:23: So that we are to understand, God with us, to imply God incarnated - God in human nature.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/1.18-1.23/incarnation"
+]
+},
+{
+"at": "Matthew 1:22-23",
+"theme": "presence-of-god",
+"g": "direct",
+"r": "The name given to the child, Immanuel, is interpreted as God with us.",
+"source": "mhc 1:23: Immanuel signifies God with us; a mysterious name, but very precious;",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/1.21-1.23/presence-of-god"
+]
+},
+{
+"at": "Matthew 1:20-21",
+"theme": "angels",
+"g": "direct",
+"r": "An angel of the Lord appears to Joseph in a dream and brings God's word about the child.",
+"source": "Torrey Angels @20, @21: The conception of Christ",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/1.20-1.21/angels"
+]
+},
+{
+"at": "Matthew 1:18-20",
+"theme": "holy-spirit",
+"g": "direct",
+"r": "Narrator and angel both say that the child in Mary is conceived by the Holy Spirit's work.",
+"source": "mhc 1:20: That she had conceived by the power of the Holy Ghost; not by the power of nature.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/1.18-1.20/holy-spirit"
+]
+},
+{
+"at": "Matthew 8:1-4",
+"theme": "prayer-for-healing",
+"g": "central",
+"r": "A leper asks, leaving it to Jesus' will; Jesus touches him, says 'I want to', and he is cleansed.",
+"source": "mhc 8:2: And so it directs us, not only to apply ourselves to Christ, who has power over bodily diseases, for the cure of them",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/8.2-8.4/prayer-for-healing"
+]
+},
+{
+"at": "Matthew 8:1-4",
+"theme": "signs-and-wonders",
+"g": "direct",
+"r": "Jesus cleanses a leper at once by touch and word, and sends him to the priest as a testimony.",
+"source": "Torrey Miracles of Christ, The @3: Lepers cleansed",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/8.2-8.4/signs-and-wonders"
+]
+},
+{
+"at": "Matthew 8:5-13",
+"theme": "faith",
+"g": "central",
+"r": "The centurion trusts Jesus' bare word; Jesus marvels at so great a faith and answers as he believed.",
+"source": "clarke 8:10: I have not found so great an instance of confidence and faith in my power, even among the Jews, as this Roman, a Gentile, has shown himself to possess.",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "'as you have believed' can tell the unhealed their faith was too small"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.5-8.13/faith"
+]
+},
+{
+"at": "Matthew 8:5-13",
+"theme": "prayer-for-healing",
+"g": "direct",
+"r": "A centurion asks help for his paralyzed servant, and Jesus heals him from a distance that same hour.",
+"source": "mhc 8:13: We have here an account of Christ's curing the centurion's servant of a palsy.",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "healing comes 'as you have believed'"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.5-8.13/prayer-for-healing"
+]
+},
+{
+"at": "Matthew 8:5-13",
+"theme": "signs-and-wonders",
+"g": "direct",
+"r": "The servant is healed in that hour by Jesus' word alone, without his coming to the house.",
+"source": "barnes 8:13: No miracle could be more complete.",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "healing comes 'as you have believed'"
+},
+"state": "absent",
+"records": []
+},
+{
+"at": "Matthew 8:10-12",
+"theme": "gentile-inclusion",
+"g": "direct",
+"r": "Seeing a Roman's faith, Jesus says many from east and west will sit down with Abraham in the Kingdom.",
+"source": "mhc 8:11: That a great many of the Gentiles should be saved",
+"safe": "no",
+"unsafe_for": {
+"spiritual-despair": "it ends with people thrown into outer darkness"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.5-8.13/gentile-inclusion"
+]
+},
+{
+"at": "Matthew 8:11-12",
+"theme": "kingdom-of-heaven",
+"g": "direct",
+"r": "Jesus says who will sit down in the Kingdom of Heaven and who will be thrown out.",
+"source": "clarke 8:11: The rabbins represent the blessedness of the kingdom of God under the notion of a banquet.",
+"safe": "no",
+"unsafe_for": {
+"spiritual-despair": "it ends with people thrown into outer darkness"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.11-8.12/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 8:11-12",
+"theme": "hell",
+"g": "direct",
+"r": "Jesus warns of outer darkness, with weeping and gnashing of teeth, for the children of the Kingdom thrown out.",
+"source": "barnes 8:12: The image expresses the fact, that the wicked who are lost will be shut out from the light of heaven",
+"safe": "no",
+"unsafe_for": {
+"spiritual-despair": "a person who feels rejected may hear a verdict"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.11-8.12/hell"
+]
+},
+{
+"at": "Matthew 8:14-17",
+"theme": "prayer-for-healing",
+"g": "direct",
+"r": "Jesus heals Peter's mother-in-law and all the sick brought to him, as Isaiah said: he bore our diseases.",
+"source": "mhc 8:16: He healed all that were sick; all without exception",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "everyone brought was healed; the reader was not"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.14-8.17/prayer-for-healing"
+]
+},
+{
+"at": "Matthew 8:14-17",
+"theme": "signs-and-wonders",
+"g": "direct",
+"r": "A fever leaves at a touch, spirits go out at a word, and all the sick are healed.",
+"source": "Torrey Miracles of Christ, The @14, @15: Peter's wife's mother healed",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "everyone brought was healed; the reader was not"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.14-8.17/signs-and-wonders"
+]
+},
+{
+"at": "Matthew 8:16-17",
+"theme": "messianic-prophecy",
+"g": "direct",
+"r": "Matthew says Jesus' healings fulfil Isaiah's words: he took our infirmities and bore our diseases.",
+"source": "mhc 8:17: The accomplishment of the Old-Testament prophecies was the great thing Christ had in his eye, and the great proof of his being the Messiah",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "everyone sick was healed; the reader was not"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.14-8.17/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 8:18-22",
+"theme": "discipleship",
+"g": "central",
+"r": "Jesus tells two would-be followers the cost: no place to lay his head, and following before all else.",
+"source": "Torrey Self-Denial @21, @22: Preferring Christ to all earthly relations",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "'leave the dead to bury their own dead' wounds the newly bereaved"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.18-8.22/discipleship"
+]
+},
+{
+"at": "Matthew 8:21-22",
+"theme": "putting-god-first",
+"g": "direct",
+"r": "A disciple asks to bury his father first; Jesus says to follow him and leave that to others.",
+"source": "barnes 8:22: And the Saviour meant to teach by this, that nothing is to be allowed to divert the mind from religion; nothing to be an excuse for not following him.",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "'leave the dead to bury their own dead' wounds the newly bereaved"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.21-8.22/putting-god-first"
+]
+},
+{
+"at": "Matthew 8:23-27",
+"theme": "fear-not",
+"g": "direct",
+"r": "Jesus asks the disciples in the storm why they are fearful, then calms wind and sea.",
+"source": "mhc 8:26: The prevalence of our inordinate fears in a stormy day is owing to the weakness of our faith",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/8.23-8.27/fear-not"
+]
+},
+{
+"at": "Matthew 8:23-27",
+"theme": "faith",
+"g": "direct",
+"r": "Jesus traces the disciples' fear in the storm to little faith, and still saves them.",
+"source": "clarke 8:26: Faith is ever bold - incredulity always timid.",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/8.23-8.27/faith"
+]
+},
+{
+"at": "Matthew 8:23-27",
+"theme": "signs-and-wonders",
+"g": "direct",
+"r": "Jesus rebukes wind and sea, there is a great calm, and the men marvel.",
+"source": "Torrey Miracles of Christ, The @23: Tempest stilled",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/8.23-8.27/signs-and-wonders"
+]
+},
+{
+"at": "Matthew 8:26-27",
+"theme": "supremacy-of-christ",
+"g": "direct",
+"r": "Wind and sea obey Jesus' rebuke, and the men marvel that they do.",
+"source": "Torrey Power of Christ, The @27: Working miracles",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/8.26-8.27/supremacy-of-christ"
+]
+},
+{
+"at": "Matthew 8:28-34",
+"theme": "deliverance-from-demons",
+"g": "central",
+"r": "Two demon-possessed men meet Jesus; the demons beg, and go out of them at his word.",
+"source": "Torrey Miracles of Christ, The @28: Devils cast out",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "someone with a mental illness may take their condition for a demon"
+},
+"state": "settled-strong",
+"records": [
+"matthew/8.28-8.34/deliverance-from-demons"
+]
+},
+{
+"at": "Matthew 8:28-34",
+"theme": "signs-and-wonders",
+"g": "direct",
+"r": "At Jesus' one word the demons leave two men whom nobody could pass.",
+"source": "Torrey Miracles of Christ, The @28: Devils cast out",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "someone with a mental illness may take their condition for a demon"
+},
+"state": "lower",
+"records": [
+"matthew/8.28-8.34/signs-and-wonders"
+]
+},
+{
+"at": "Matthew 14:3-12",
+"theme": "courage",
+"g": "direct",
+"r": "John tells Herod to his face that his union with Herodias is not lawful, and is imprisoned and killed.",
+"source": "clarke 14:4: Here is an instance of zeal, fidelity, and courage, highly worthy of imitation.",
+"safe": "no",
+"unsafe_for": {
+"abuse": "the one who speaks up to a violent man is killed, with no rescue"
+},
+"state": "lower",
+"records": [
+"matthew/14.3-14.5/courage"
+]
+},
+{
+"at": "Matthew 14:3-12",
+"theme": "persecuted-for-gods-word",
+"g": "direct",
+"r": "A ruler binds, imprisons and beheads John, counted a prophet, after John says his union is not lawful.",
+"source": "mhc 14:3: We have here the story of John's martyrdom.",
+"safe": "no",
+"unsafe_for": {
+"abuse": "the one who speaks up to a violent man is killed, with no rescue"
+},
+"state": "settled-strong",
+"records": [
+"matthew/14.3-14.12/persecuted-for-gods-word"
+]
+},
+{
+"at": "Matthew 14:6-10",
+"theme": "oaths-and-vows",
+"g": "direct",
+"r": "Herod swears to give whatever is asked, and for his oaths' sake has John beheaded though grieved.",
+"source": "barnes 14:7: This was a foolish and wicked oath.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.6-14.10/oaths-and-vows"
+]
+},
+{
+"at": "Matthew 14:13-14",
+"theme": "mercy",
+"g": "direct",
+"r": "Jesus sees the great multitude, has compassion on them and heals their sick.",
+"source": "Torrey Compassion and Sympathy of Christ, The @14: Diseased",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.14-14.14/mercy"
+]
+},
+{
+"at": "Matthew 14:13-14",
+"theme": "prayer-for-healing",
+"g": "direct",
+"r": "Jesus heals the sick of the multitude out of compassion.",
+"source": "mhc 14:14: many of them were sick, and he, in compassion to them, healed them; for he came into the world to be the great Healer.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.14-14.14/prayer-for-healing"
+]
+},
+{
+"at": "Matthew 14:15-21",
+"theme": "gods-provision",
+"g": "central",
+"r": "With five loaves and two fish Jesus feeds the multitude; all eat, are filled, and twelve baskets remain.",
+"source": "mhc 14:16: that he might encourage us to depend upon him for the supply of our bodily wants.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.15-14.21/gods-provision"
+]
+},
+{
+"at": "Matthew 14:15-21",
+"theme": "signs-and-wonders",
+"g": "direct",
+"r": "Jesus feeds about five thousand men, besides women and children, with five loaves and two fish.",
+"source": "Torrey Miracles of Christ, The @15: The multitude fed",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.15-14.21/signs-and-wonders"
+]
+},
+{
+"at": "Matthew 14:23",
+"theme": "prayer",
+"g": "direct",
+"r": "Jesus sends the multitudes away and goes up the mountain by himself to pray.",
+"source": "Torrey Prayer, Private @23: Christ was constant in",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/14.22-14.23/prayer"
+]
+},
+{
+"at": "Matthew 14:24-27",
+"theme": "fear-not",
+"g": "central",
+"r": "To disciples crying out for fear on the sea Jesus says: Cheer up! It is I! Don't be afraid.",
+"source": "clarke 14:27: Nothing but this voice of Christ could, in such circumstances, have given courage and comfort to his disciples",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.24-14.27/fear-not"
+]
+},
+{
+"at": "Matthew 14:22-33",
+"theme": "signs-and-wonders",
+"g": "direct",
+"r": "Jesus walks on the sea, Peter walks to him, the wind ceases, and those aboard confess God's Son.",
+"source": "Torrey Miracles of Christ, The @25, @29, @32: His walking on the sea",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.22-14.33/signs-and-wonders"
+]
+},
+{
+"at": "Matthew 14:28-31",
+"theme": "doubt",
+"g": "direct",
+"r": "Peter sinks; Jesus catches him at once and then asks why he doubted.",
+"source": "mhc 14:31: Our discouraging doubts and fears are all owing to the weakness of our faith",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.28-14.31/doubt"
+]
+},
+{
+"at": "Matthew 14:28-31",
+"theme": "faith",
+"g": "direct",
+"r": "Peter walks at Jesus' word, sinks when he fears the wind, and is called a man of little faith.",
+"source": "clarke 14:30: It was not the violence of the winds, nor the raging of the waves, which endangered his life, but his littleness of faith.",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/14.28-14.31/faith"
+]
+},
+{
+"at": "Matthew 14:28-31",
+"theme": "deliverance",
+"g": "direct",
+"r": "Sinking, Peter cries 'Lord, save me!' and Jesus immediately takes hold of him.",
+"source": "mhc 14:30: Christ's time to save is, when we sink",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.28-14.31/deliverance"
+]
+},
+{
+"at": "Matthew 14:32-33",
+"theme": "worship",
+"g": "direct",
+"r": "When the wind ceases, those in the boat worship Jesus.",
+"source": "barnes 14:32: They came, therefore, and worshipped him, acknowledging him to be the Son of God.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.25-14.33/worship"
+]
+},
+{
+"at": "Matthew 14:32-33",
+"theme": "deity-of-christ",
+"g": "direct",
+"r": "Those in the boat worship Jesus and confess: You are truly the Son of God.",
+"source": "clarke 14:33: the words without the articles mean, in the common Jewish phrase, a Divine person.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/14.25-14.33/deity-of-christ"
+]
+},
+{
+"at": "Matthew 14:34-36",
+"theme": "prayer-for-healing",
+"g": "direct",
+"r": "The sick beg only to touch the fringe of Jesus' garment, and as many as touch are made whole.",
+"source": "clarke 14:35: And Jesus received and healed every man and woman of them.",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "everyone who touched was made well; the reader was not"
+},
+"state": "lower",
+"records": [
+"matthew/14.34-14.36/prayer-for-healing"
+]
+},
+{
+"at": "Matthew 14:34-36",
+"theme": "signs-and-wonders",
+"g": "direct",
+"r": "All the region's sick are brought, and as many as touch Jesus' garment are made whole.",
+"source": "Torrey Miracles @35, @36: Jesus was followed on account of",
+"safe": "no",
+"unsafe_for": {
+"illness-and-loss": "everyone who touched was made well; the reader was not"
+},
+"state": "lower",
+"records": [
+"matthew/14.34-14.36/signs-and-wonders"
+]
+},
+{
+"at": "Matthew 20:1-16",
+"theme": "grace-not-earned",
+"g": "central",
+"r": "The master pays the last as much as the first, by his own goodness and not by their hours.",
+"source": "mhc 20:8: no, it is of grace, free grace",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.1-20.16/grace-not-earned"
+]
+},
+{
+"at": "Matthew 20:1-16",
+"theme": "kingdom-of-heaven",
+"g": "central",
+"r": "Jesus says what the Kingdom of Heaven is like: a master who pays the last as the first.",
+"source": "barnes 20:1: Rewards shalt be bestowed in my kingdom, or on my followers, in the same manner as they were by a certain householder",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.1-20.16/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 20:1-16",
+"theme": "heavenly-reward",
+"g": "direct",
+"r": "In this parable of the Kingdom the wage is given at evening as the master pleases.",
+"source": "Torrey Reward of Saints, The @14, @15: Is of God's good pleasure",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/20.1-20.16/heavenly-reward"
+]
+},
+{
+"at": "Matthew 20:10-15",
+"theme": "envy-and-jealousy",
+"g": "direct",
+"r": "First-hired laborers resent equal pay for the last, and are asked: is your eye evil, because I am good?",
+"source": "barnes 20:15: The eye is called evil in such cases, because envy and malice show themselves directly in the eye.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.1-20.16/envy-and-jealousy"
+]
+},
+{
+"at": "Matthew 20:10-15",
+"theme": "grumbling-and-complaining",
+"g": "direct",
+"r": "The laborers murmur against the master over equal pay, and he answers that he does no wrong.",
+"source": "Torrey Murmuring @11: Illustrated",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.1-20.16/grumbling-and-complaining"
+]
+},
+{
+"at": "Matthew 20:17-19",
+"theme": "the-cross",
+"g": "direct",
+"r": "Jesus tells the twelve beforehand that he will be condemned, mocked, scourged and crucified.",
+"source": "Torrey Death of Christ, The @18, @19: Foretold by Christ",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.17-20.19/the-cross"
+]
+},
+{
+"at": "Matthew 20:17-19",
+"theme": "resurrection",
+"g": "direct",
+"r": "Jesus foretells that on the third day after his crucifixion he will be raised up.",
+"source": "Torrey Resurrection of Christ, The @19: Foretold by Himself",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.17-20.19/resurrection"
+]
+},
+{
+"at": "Matthew 20:20-23",
+"theme": "suffering-for-christ",
+"g": "direct",
+"r": "Asked for seats of honor, Jesus asks if the brothers can drink his cup, and says they will.",
+"source": "mhc 20:22: That to suffer for Christ is to drink of a cup",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/20.20-20.23/suffering-for-christ"
+]
+},
+{
+"at": "Matthew 20:25-28",
+"theme": "servanthood",
+"g": "central",
+"r": "Jesus says whoever would be great must be a servant, as the Son of Man came to serve.",
+"source": "Torrey Example of Christ, The @28: Ministering to others",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.25-20.28/servanthood"
+]
+},
+{
+"at": "Matthew 20:25-28",
+"theme": "leadership",
+"g": "central",
+"r": "Jesus sets rulers who lord it over people against his own: the great among them shall serve.",
+"source": "barnes 20:25: an office, therefore, which forbids them to lord it over God's heritage",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.25-20.28/leadership"
+]
+},
+{
+"at": "Matthew 20:20-28",
+"theme": "humble-exaltation",
+"g": "direct",
+"r": "Jesus answers a request for the highest seats: whoever desires to be first shall be bondservant.",
+"source": "Torrey Humility @26: Are greatest in Christ's kingdom",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/20.25-20.28/humble-exaltation"
+]
+},
+{
+"at": "Matthew 20:28",
+"theme": "the-cross",
+"g": "central",
+"r": "The Son of Man came to give his life as a ransom for many.",
+"source": "Torrey Atonement, The @28: Redemption by",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.28-20.28/the-cross"
+]
+},
+{
+"at": "Matthew 20:28",
+"theme": "redeemer",
+"g": "direct",
+"r": "Jesus says he gives his own life as a ransom for many.",
+"source": "Torrey Redemption @28: Is by Christ",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.28-20.28/redeemer"
+]
+},
+{
+"at": "Matthew 20:29-34",
+"theme": "mercy",
+"g": "direct",
+"r": "Two blind men cry for mercy over the crowd's rebuke; Jesus, moved with compassion, gives them sight.",
+"source": "clarke 20:34: The tender pity of Christ met the earnest cry of the blind men, and their immediate cure was the result.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.29-20.34/mercy"
+]
+},
+{
+"at": "Matthew 20:29-34",
+"theme": "prayer-for-healing",
+"g": "direct",
+"r": "Two blind men ask for their eyes to be opened, and Jesus touches them out of compassion.",
+"source": "clarke 20:34: The tender pity of Christ met the earnest cry of the blind men, and their immediate cure was the result.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/20.29-20.34/prayer-for-healing"
+]
+},
+{
+"at": "Matthew 22:1-14",
+"theme": "kingdom-of-heaven",
+"g": "central",
+"r": "Christ's own Kingdom parable: a king's wedding feast, guests who refuse, others brought in",
+"source": "mhc 22:1: Gospel preparations are here represented by a feast which a king made at the marriage of his son; such is the kingdom of heaven, such the provision made for precious souls, in and by the new covenant.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/22.1-22.14/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 22:1-14",
+"theme": "divine-judgment",
+"g": "direct",
+"r": "The king destroys the murderers and casts the unclothed guest into outer darkness",
+"source": "mhc 22:7: This points out very plainly the destruction of the Jews, and the burning of Jerusalem, by the Romans, forty years after this.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/22.1-22.14/divine-judgment"
+]
+},
+{
+"at": "Matthew 22:14",
+"theme": "election-and-predestination",
+"g": "direct",
+"r": "\"Many are called, but few chosen\": a whole saying on calling and choosing; no side taken",
+"source": "barnes 22:14: The Jews had been called, but few of them had been chosen to life.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/22.1-22.14/election-and-predestination"
+]
+},
+{
+"at": "Matthew 22:23-33",
+"theme": "resurrection-of-the-dead",
+"g": "central",
+"r": "Christ answers those who deny the resurrection: God is God of the living",
+"source": "Torrey Resurrection, The @29: Assumed and proved by our Lord",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/22.23-22.33/resurrection-of-the-dead"
+]
+},
+{
+"at": "Matthew 22:29-32",
+"theme": "studying-the-word",
+"g": "direct",
+"r": "\"You are mistaken, not knowing the Scriptures ... haven't you read\": error comes from not knowing Scripture",
+"source": "Torrey Scriptures, The @29: Ignorance of, a source of error",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/22.29-22.32/studying-the-word"
+]
+},
+{
+"at": "Matthew 22:37-40",
+"theme": "loving-others",
+"g": "central",
+"r": "Loving your neighbor as yourself is second to loving God; law and prophets depend on both",
+"source": "Torrey Love to Man @37: Is the second great commandment",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/22.34-22.40/loving-others"
+]
+},
+{
+"at": "Matthew 22:41-46",
+"theme": "messianic-prophecy",
+"g": "central",
+"r": "Christ cites Psalm 110:1 as David, in the Spirit, speaking of the Christ",
+"source": "clarke 22:44: That it is a prophetic declaration of the Messiah.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/22.41-22.46/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 23:1-7",
+"theme": "empty-worship",
+"g": "central",
+"r": "They say and don't do; all their works are done to be seen by men",
+"source": "Torrey Hypocrites @5: Ostentatious.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/23.1-23.7/empty-worship"
+]
+},
+{
+"at": "Matthew 23:23-28",
+"theme": "empty-worship",
+"g": "central",
+"r": "Herbs tithed, justice and mercy left undone; clean outside, full of hypocrisy within",
+"source": "Torrey Hypocrites @23: Exact in minor, but neglecting important duties.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/23.23-23.24/empty-worship",
+"matthew/23.25-23.28/empty-worship"
+]
+},
+{
+"at": "Matthew 23:8-12",
+"theme": "humble-exaltation",
+"g": "central",
+"r": "Whoever exalts himself will be humbled, and whoever humbles himself will be exalted",
+"source": "Torrey Pride @12: Abased.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/23.11-23.12/humble-exaltation"
+]
+},
+{
+"at": "Matthew 23:8-11",
+"theme": "servanthood",
+"g": "direct",
+"r": "The greatest among you will be your servant",
+"source": "jfb 23:11: But he that is greatest among you shall be your servant-- This plainly means, \"shall show that he is so by becoming your servant\"; as in Mt 20:27 , compared with Mr 10:44 .",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/23.8-23.11/servanthood"
+]
+},
+{
+"at": "Matthew 23:8-12",
+"theme": "leadership",
+"g": "direct",
+"r": "Christ forbids his disciples titles of rank; the greatest is to serve",
+"source": "mhc 23:11: \"He that is advanced to any place of dignity, trust, and honour, in the church, let him be your servant \"",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/23.1-23.12/leadership"
+]
+},
+{
+"at": "Matthew 23:16-22",
+"theme": "oaths-and-vows",
+"g": "central",
+"r": "Christ rejects the rules that excuse some oaths; swearing by heaven is swearing by God's throne",
+"source": "Torrey Swearing, Profane @16: Woe denounced against",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/23.16-23.22/oaths-and-vows"
+]
+},
+{
+"at": "Matthew 23:23",
+"theme": "mercy",
+"g": "direct",
+"r": "Mercy is named among the weightier matters of the law, which they ought to have done",
+"source": "Torrey Mercy @23: Hypocrites devoid of",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/23.23-23.24/mercy"
+]
+},
+{
+"at": "Matthew 23:23",
+"theme": "justice-and-oppression",
+"g": "direct",
+"r": "Justice is a weightier matter of the law, left undone by religious leaders",
+"source": "barnes 23:23: Justice to others, as magistrates, neighbours, citizens.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/23.23-23.24/justice-and-oppression"
+]
+},
+{
+"at": "Matthew 23:33",
+"theme": "hell",
+"g": "direct",
+"r": "\"How will you escape the judgment of Gehenna?\"",
+"source": "Torrey Death, Eternal @33: Damnation of hell.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/23.29-23.33/hell"
+]
+},
+{
+"at": "Matthew 23:29-36",
+"theme": "divine-judgment",
+"g": "central",
+"r": "Judgment for the blood of the righteous will come upon this generation",
+"source": "Torrey Punishment of the Wicked, The @34: Persecuting.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/23.29-23.36/divine-judgment"
+]
+},
+{
+"at": "Matthew 23:29-37",
+"theme": "persecuted-for-gods-word",
+"g": "direct",
+"r": "Their fathers killed the prophets; Jerusalem stones those sent to her",
+"source": "Torrey Prophets @34: Often put them to death.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/23.29-23.36/persecuted-for-gods-word"
+]
+},
+{
+"at": "Matthew 23:34-36",
+"theme": "suffering-for-christ",
+"g": "direct",
+"r": "Those Christ sends will be killed, crucified, scourged and persecuted from city to city",
+"source": "clarke 23:34: By prophets, wise men, and scribes, our Lord intends the evangelists, apostles, deacons, etc., who should be employed in proclaiming his Gospel",
+"safe": "no",
+"state": "lower",
+"records": [
+"matthew/23.34-23.36/suffering-for-christ"
+]
+},
+{
+"at": "Matthew 23:37",
+"theme": "gods-love",
+"g": "direct",
+"r": "Christ longed to gather Jerusalem's children as a hen gathers her chicks; they would not",
+"source": "mhc 23:37: Christ would have gathered them, First, With such a tenderness of affection as the hen does, which has, by instinct, a peculiar concern for her young ones.",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/23.37-23.39/gods-love"
+]
+},
+{
+"at": "Matthew 25:1-13",
+"theme": "second-coming",
+"g": "central",
+"r": "The bridegroom comes at midnight: watch, for you don't know the day (sure parallel 24:42-44)",
+"source": "Torrey Second Coming of Christ, The @6: Illustrated",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/25.1-25.13/second-coming"
+]
+},
+{
+"at": "Matthew 25:1-13",
+"theme": "kingdom-of-heaven",
+"g": "direct",
+"r": "A Kingdom parable: those ready go in to the feast, and the door is shut",
+"source": "mhc 25:1: That in general which is to be illustrated is, the kingdom of heaven, the state of things under the gospel, the external kingdom of Christ, and the administration and success of it.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/25.1-25.13/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 25:14-30",
+"theme": "stewardship",
+"g": "central",
+"r": "The whole talents parable: goods entrusted, accounts settled, faithfulness praised, the buried talent condemned",
+"source": "Torrey Faithfulness @23: Blessedness of, illustrated",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/25.13-25.30/stewardship"
+]
+},
+{
+"at": "Matthew 25:14-30",
+"theme": "work-and-diligence",
+"g": "direct",
+"r": "Two servants trade at once and gain; the one who hid his talent is called slothful",
+"source": "Torrey Idleness and Sloth @26: Illustrated",
+"safe": "no",
+"state": "lower",
+"records": [
+"matthew/25.14-25.30/work-and-diligence"
+]
+},
+{
+"at": "Matthew 25:19-23",
+"theme": "heavenly-reward",
+"g": "direct",
+"r": "At his return the lord rewards faithful servants: many things, and his joy",
+"source": "Torrey Reward of Saints, The @21: Entering into the joy of the Lord.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/25.13-25.23/heavenly-reward"
+]
+},
+{
+"at": "Matthew 25:30",
+"theme": "hell",
+"g": "direct",
+"r": "The unprofitable servant is thrown into the outer darkness, with weeping and gnashing of teeth",
+"source": "Torrey Death, Eternal @30: Outer darkness.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/25.24-25.30/hell"
+]
+},
+{
+"at": "Matthew 25:31-46",
+"theme": "divine-judgment",
+"g": "central",
+"r": "The Son of Man on his throne separates all nations, as sheep from goats",
+"source": "Torrey Judgment, The @32: All nations.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/25.31-25.46/divine-judgment"
+]
+},
+{
+"at": "Matthew 25:31-33",
+"theme": "second-coming",
+"g": "direct",
+"r": "The Son of Man comes in his glory with all the holy angels",
+"source": "Torrey Second Coming of Christ, The @31: In his own glory.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/25.31-25.32/second-coming"
+]
+},
+{
+"at": "Matthew 25:31-34",
+"theme": "kingdom-of-heaven",
+"g": "direct",
+"r": "The King calls the blessed to inherit the Kingdom prepared for them",
+"source": "Torrey Christ, the King @34: Declared by himself",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/25.34-25.40/kingdom-of-heaven"
+]
+},
+{
+"at": "Matthew 25:34",
+"theme": "heavenly-reward",
+"g": "direct",
+"r": "\"Inherit the Kingdom prepared for you from the foundation of the world\"",
+"source": "Torrey Reward of Saints, The @34: A kingdom.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/25.34-25.40/heavenly-reward"
+]
+},
+{
+"at": "Matthew 25:34",
+"theme": "inheritance",
+"g": "direct",
+"r": "The blessed of the Father inherit the prepared Kingdom",
+"source": "clarke 25:34: Inherit - The inheritance is only for the children of the family - if sons, then heirs, Gal 4:7 , but not otherwise.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/25.34-25.40/inheritance"
+]
+},
+{
+"at": "Matthew 25:34-40",
+"theme": "good-works",
+"g": "direct",
+"r": "The King names the deeds: feeding, clothing, welcoming, visiting; done to the least, done to him",
+"source": "Torrey Works, Good @34: In the judgment, will be an evidence of faith",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/25.34-25.40/good-works"
+]
+},
+{
+"at": "Matthew 25:34-40",
+"theme": "loving-others",
+"g": "direct",
+"r": "Care for the hungry, the stranger, the sick and prisoners is counted as done to Christ",
+"source": "Torrey Love to Man @35: Ministering to the wants of others.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/25.34-25.40/loving-others"
+]
+},
+{
+"at": "Matthew 25:34-40",
+"theme": "generosity",
+"g": "direct",
+"r": "Food, drink and clothing given to the least of his brothers were given to him",
+"source": "mhc 25:35: The expressions are parabolical, designed to introduce and impress these great truths, that Christ has a mighty regard to works of charity, and is especially pleased with kindnesses done to his people for his sake.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/25.34-25.40/generosity"
+]
+},
+{
+"at": "Matthew 25:41-46",
+"theme": "hell",
+"g": "central",
+"r": "\"Depart from me ... into the eternal fire\"; \"these will go away into eternal punishment\"",
+"source": "Torrey Hell @41: Everlasting fire.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/25.40-25.46/hell"
+]
+},
+{
+"at": "Matthew 26:1-2",
+"theme": "the-cross",
+"g": "direct",
+"r": "Christ foretells that he will be delivered up to be crucified at Passover",
+"source": "clarke 26:1: Christ predicts his being betrayed and crucified, Mat 26:1 , Mat 26:2 .",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.1-26.2/the-cross"
+]
+},
+{
+"at": "Matthew 26:26-28",
+"theme": "the-cross",
+"g": "central",
+"r": "Christ gives his own meaning: his blood poured out for many for remission of sins",
+"source": "Torrey Atonement, The @26: Commemorated in the Lord's supper",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.26-26.28/the-cross"
+]
+},
+{
+"at": "Matthew 26:26-28",
+"theme": "forgiveness-of-sins",
+"g": "direct",
+"r": "His blood is poured out for many for the remission of sins",
+"source": "Torrey Pardon @28: Through the blood of Christ.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.26-26.28/forgiveness-of-sins"
+]
+},
+{
+"at": "Matthew 26:26-28",
+"theme": "covenant",
+"g": "direct",
+"r": "\"My blood of the ... covenant\", poured out for many (\"new\" is sure at Luke 22:20)",
+"source": "mhc 26:28: The new covenant which is procured and ratified by the blood of Christ, is a charter of pardon, an act of indemnity, in order to a reconciliation between God and man",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.26-26.28/covenant"
+]
+},
+{
+"at": "Matthew 26:6-13",
+"theme": "good-works",
+"g": "direct",
+"r": "Christ defends the woman's costly anointing: \"She has done a good work for me\"",
+"source": "mhc 26:10: He calls it a good work ( v. 10 ), and says more in praise of it than could have been imagined",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.6-26.13/good-works"
+]
+},
+{
+"at": "Matthew 26:14-16",
+"theme": "betrayal",
+"g": "direct",
+"r": "One of the twelve sells Jesus for thirty pieces of silver and seeks his chance",
+"source": "mhc 26:14: What could be more base than this agreement which Judas here made with the chief priests, to betray Christ to them?",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.3-26.16/betrayal"
+]
+},
+{
+"at": "Matthew 26:14-16",
+"theme": "covetousness",
+"g": "direct",
+"r": "\"What are you willing to give me if I deliver him to you?\"",
+"source": "Torrey Covetousness @15: Judas.",
+"safe": "yes",
+"state": "lower",
+"records": [
+"matthew/26.14-26.16/covetousness"
+]
+},
+{
+"at": "Matthew 26:20-25",
+"theme": "betrayal",
+"g": "central",
+"r": "At table Jesus says one of the twelve, who dips with him, will betray him",
+"source": "mhc 26:23: It is base ingratitude to dip with Christ in the dish, and yet betray him.",
+"safe": "no",
+"state": "settled-strong",
+"records": [
+"matthew/26.19-26.25/betrayal"
+]
+},
+{
+"at": "Matthew 26:31",
+"theme": "messianic-prophecy",
+"g": "direct",
+"r": "Christ cites Zechariah 13:7 of himself and his scattered disciples",
+"source": "Torrey Prophecies Respecting Christ @31: Fulfilled.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.31-26.32/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 26:53-56",
+"theme": "messianic-prophecy",
+"g": "direct",
+"r": "Christ says his arrest happens so that the Scriptures of the prophets might be fulfilled",
+"source": "Torrey Prophecies Respecting Christ @56: Fulfilled.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.53-26.56/messianic-prophecy"
+]
+},
+{
+"at": "Matthew 26:36-46",
+"theme": "prayer",
+"g": "central",
+"r": "Christ in sorrow prays three times to his Father and tells the disciples to watch and pray",
+"source": "Torrey Prayer, Private @39: Christ was constant in",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.36-26.44/prayer"
+]
+},
+{
+"at": "Matthew 26:36-46",
+"theme": "surrender-to-god",
+"g": "central",
+"r": "\"Not what I desire, but what you desire ... your desire be done\"",
+"source": "Torrey Resignation @39: Christ set and example of",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.36-26.42/surrender-to-god"
+]
+},
+{
+"at": "Matthew 26:59-63",
+"theme": "slander-and-false-accusation",
+"g": "direct",
+"r": "The council seeks false testimony against Jesus; false witnesses come, and he stays silent",
+"source": "Torrey Slander @59: Witnesses against Christ.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.59-26.63/slander-and-false-accusation"
+]
+},
+{
+"at": "Matthew 26:59-66",
+"theme": "justice-and-oppression",
+"g": "direct",
+"r": "A court seeks false testimony to put an innocent man to death, then condemns him",
+"source": "clarke 26:66: All the forms of justice are here violated.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.57-26.68/justice-and-oppression"
+]
+},
+{
+"at": "Matthew 26:63-64",
+"theme": "second-coming",
+"g": "direct",
+"r": "\"You will see the Son of Man ... coming on the clouds of the sky\"",
+"source": "Torrey Second Coming of Christ, The @64: In clouds.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.63-26.64/second-coming"
+]
+},
+{
+"at": "Matthew 26:63-64",
+"theme": "ascension",
+"g": "direct",
+"r": "Christ tells the council they will see him sitting at the right hand of Power",
+"source": "mhc 26:64: Sit thou at my right hand; which denotes both the dignity and the dominion he is exalted to.",
+"safe": "yes",
+"state": "settled-strong",
+"records": [
+"matthew/26.63-26.64/ascension"
+]
+},
+{
+"at": "Matthew 26:69-75",
+"theme": "backsliding",
+"g": "direct",
+"r": "Peter denies three times that he knows Jesus, then weeps bitterly",
+"source": "Torrey Backsliding @70: Peter.",
+"safe": "no",
+"state": "lower",
+"records": [
+"matthew/26.69-26.75/backsliding"
+]
+},
+{
+"at": "Matthew 26:69-75",
+"theme": "repentance",
+"g": "direct",
+"r": "Peter remembers Jesus' word, goes out and weeps bitterly over his denial",
+"source": "Torrey Repentance @75: Peter.",
+"safe": "no",
+"state": "lower",
+"records": [
+"matthew/26.69-26.75/repentance"
+]
+}
+],
+"items": [
+{
+"ref": "Matthew 1:21",
+"theme": "salvation",
+"kind": "settled",
+"record": "matthew/1.21-1.21/salvation",
+"id": "m1-001"
+},
+{
+"ref": "Matthew 1:20-21",
+"theme": "guidance",
+"kind": "weak",
+"record": "matthew/1.20-1.21/guidance",
+"id": "m1-002"
+},
+{
+"ref": "Matthew 3:11-14",
+"theme": "witness-testimony",
+"kind": "settled",
+"record": "matthew/3.11-3.14/witness-testimony",
+"id": "m1-003"
+},
+{
+"ref": "Matthew 3:13-17",
+"theme": "baptism",
+"kind": "settled",
+"record": "matthew/3.13-3.17/baptism",
+"id": "m1-004"
+},
+{
+"ref": "Matthew 3:1-3",
+"theme": "witness-testimony",
+"kind": "settled",
+"record": "matthew/3.1-3.3/witness-testimony",
+"id": "m1-005"
+},
+{
+"ref": "Matthew 4:8-10",
+"theme": "idolatry",
+"kind": "settled",
+"record": "matthew/4.8-4.10/idolatry",
+"id": "m1-006"
+},
+{
+"ref": "Matthew 4:1-4",
+"theme": "studying-the-word",
+"kind": "settled",
+"record": "matthew/4.1-4.4/studying-the-word",
+"id": "m1-007"
+},
+{
+"ref": "Matthew 4:23",
+"theme": "messianic-prophecy",
+"kind": "weak",
+"record": "matthew/4.23-4.23/messianic-prophecy",
+"id": "m1-008"
+},
+{
+"ref": "Matthew 4:12-16",
+"theme": "light-and-darkness",
+"kind": "settled",
+"record": "matthew/4.12-4.16/light-and-darkness",
+"id": "m1-009"
+},
+{
+"ref": "Matthew 4:17",
+"theme": "kingdom-of-heaven",
+"kind": "settled",
+"record": "matthew/4.17-4.17/kingdom-of-heaven",
+"id": "m1-010"
+},
+{
+"ref": "Matthew 8:23-27",
+"theme": "signs-and-wonders",
+"kind": "settled",
+"record": "matthew/8.23-8.27/signs-and-wonders",
+"id": "m1-011"
+},
+{
+"ref": "Matthew 8:23-27",
+"theme": "faith",
+"kind": "found-lower",
+"found": 21,
+"id": "m1-012"
+},
+{
+"ref": "Matthew 8:23-27",
+"theme": "fear-not",
+"kind": "settled",
+"record": "matthew/8.23-8.27/fear-not",
+"id": "m1-013"
+},
+{
+"ref": "Matthew 8:26-27",
+"theme": "supremacy-of-christ",
+"kind": "found-lower",
+"found": 23,
+"id": "m1-014"
+},
+{
+"ref": "Matthew 8:28-34",
+"theme": "signs-and-wonders",
+"kind": "found-lower",
+"found": 25,
+"id": "m1-015"
+},
+{
+"ref": "Matthew 8:23-27",
+"theme": "deliverance",
+"kind": "settled",
+"record": "matthew/8.23-8.27/deliverance",
+"id": "m1-016"
+},
+{
+"ref": "Matthew 8:11-12",
+"theme": "hell",
+"kind": "settled",
+"record": "matthew/8.11-8.12/hell",
+"id": "m1-017"
+},
+{
+"ref": "Matthew 8:5-13",
+"theme": "prayer-for-healing",
+"kind": "settled",
+"record": "matthew/8.5-8.13/prayer-for-healing",
+"id": "m1-018"
+},
+{
+"ref": "Matthew 8:21-22",
+"theme": "putting-god-first",
+"kind": "settled",
+"record": "matthew/8.21-8.22/putting-god-first",
+"id": "m1-019"
+},
+{
+"ref": "Matthew 8:2",
+"theme": "worship",
+"kind": "weak",
+"record": "matthew/8.2-8.2/worship",
+"id": "m1-020"
+},
+{
+"ref": "Matthew 8:5-13",
+"theme": "signs-and-wonders",
+"kind": "found-absent",
+"found": 11,
+"id": "m1-021"
+},
+{
+"ref": "Matthew 9:35-36",
+"theme": "mercy",
+"kind": "settled",
+"record": "matthew/9.35-9.36/mercy",
+"id": "m1-022"
+},
+{
+"ref": "Matthew 9:14-15",
+"theme": "fasting",
+"kind": "settled",
+"record": "matthew/9.14-9.15/fasting",
+"id": "m1-023"
+},
+{
+"ref": "Matthew 9:2-8",
+"theme": "forgiveness-of-sins",
+"kind": "settled",
+"record": "matthew/9.2-9.8/forgiveness-of-sins",
+"id": "m1-024"
+},
+{
+"ref": "Matthew 9:32-34",
+"theme": "deliverance-from-demons",
+"kind": "settled",
+"record": "matthew/9.32-9.34/deliverance-from-demons",
+"id": "m1-025"
+},
+{
+"ref": "Matthew 10:16",
+"theme": "wisdom-from-god",
+"kind": "weak",
+"record": "matthew/10.16-10.16/wisdom-from-god",
+"id": "m1-026"
+},
+{
+"ref": "Matthew 10:24-25",
+"theme": "slander-and-false-accusation",
+"kind": "settled",
+"record": "matthew/10.24-10.25/slander-and-false-accusation",
+"id": "m1-027"
+},
+{
+"ref": "Matthew 10:26-31",
+"theme": "fear-not",
+"kind": "settled",
+"record": "matthew/10.26-10.31/fear-not",
+"id": "m1-028"
+},
+{
+"ref": "Matthew 10:16-23",
+"theme": "suffering-for-christ",
+"kind": "settled",
+"record": "matthew/10.16-10.23/suffering-for-christ",
+"id": "m1-029"
+},
+{
+"ref": "Matthew 10:21",
+"theme": "betrayal",
+"kind": "weak",
+"record": "matthew/10.21-10.21/betrayal",
+"id": "m1-030"
+},
+{
+"ref": "Matthew 10:9-10",
+"theme": "gods-provision",
+"kind": "weak",
+"record": "matthew/10.9-10.10/gods-provision",
+"id": "m1-031"
+},
+{
+"ref": "Matthew 10:24-25",
+"theme": "discipleship",
+"kind": "settled",
+"record": "matthew/10.24-10.25/discipleship",
+"id": "m1-032"
+},
+{
+"ref": "Matthew 11:27",
+"theme": "supremacy-of-christ",
+"kind": "settled",
+"record": "matthew/11.27-11.27/supremacy-of-christ",
+"id": "m1-033"
+},
+{
+"ref": "Matthew 11:11-12",
+"theme": "kingdom-of-heaven",
+"kind": "settled",
+"record": "matthew/11.11-11.12/kingdom-of-heaven",
+"id": "m1-034"
+},
+{
+"ref": "Matthew 11:20-24",
+"theme": "divine-judgment",
+"kind": "settled",
+"record": "matthew/11.20-11.24/divine-judgment",
+"id": "m1-035"
+},
+{
+"ref": "Matthew 11:27",
+"theme": "deity-of-christ",
+"kind": "weak",
+"record": "matthew/11.27-11.27/deity-of-christ",
+"id": "m1-036"
+},
+{
+"ref": "Matthew 11:2-6",
+"theme": "signs-and-wonders",
+"kind": "settled",
+"record": "matthew/11.2-11.6/signs-and-wonders",
+"id": "m1-037"
+},
+{
+"ref": "Matthew 12:31-32",
+"theme": "forgiveness-of-sins",
+"kind": "settled",
+"record": "matthew/12.31-12.32/forgiveness-of-sins",
+"id": "m1-038"
+},
+{
+"ref": "Matthew 12:24-28",
+"theme": "holy-spirit",
+"kind": "settled",
+"record": "matthew/12.24-12.28/holy-spirit",
+"id": "m1-039"
+},
+{
+"ref": "Matthew 12:1-8",
+"theme": "judging-others",
+"kind": "weak",
+"record": "matthew/12.1-12.8/judging-others",
+"id": "m1-040"
+},
+{
+"ref": "Matthew 12:33-37",
+"theme": "taming-the-tongue",
+"kind": "settled",
+"record": "matthew/12.33-12.37/taming-the-tongue",
+"id": "m1-041"
+},
+{
+"ref": "Matthew 12:17-21",
+"theme": "servant-of-the-lord",
+"kind": "settled",
+"record": "matthew/12.17-12.21/servant-of-the-lord",
+"id": "m1-042"
+},
+{
+"ref": "Matthew 12:11-12",
+"theme": "image-of-god",
+"kind": "weak",
+"record": "matthew/12.11-12.12/image-of-god",
+"id": "m1-043"
+},
+{
+"ref": "Matthew 12:9-15",
+"theme": "prayer-for-healing",
+"kind": "weak",
+"record": "matthew/12.9-12.15/prayer-for-healing",
+"id": "m1-044"
+},
+{
+"ref": "Matthew 12:33-35",
+"theme": "sin",
+"kind": "weak",
+"record": "matthew/12.33-12.35/sin",
+"id": "m1-045"
+},
+{
+"ref": "Matthew 14:3-12",
+"theme": "courage",
+"kind": "found-lower",
+"found": 26,
+"id": "m1-046"
+},
+{
+"ref": "Matthew 14:23",
+"theme": "prayer",
+"kind": "found-lower",
+"found": 33,
+"id": "m1-047"
+},
+{
+"ref": "Matthew 14:34-36",
+"theme": "signs-and-wonders",
+"kind": "found-lower",
+"found": 42,
+"id": "m1-048"
+},
+{
+"ref": "Matthew 14:22-33",
+"theme": "signs-and-wonders",
+"kind": "settled",
+"record": "matthew/14.22-14.33/signs-and-wonders",
+"id": "m1-049"
+},
+{
+"ref": "Matthew 14:28-31",
+"theme": "faith",
+"kind": "found-lower",
+"found": 37,
+"id": "m1-050"
+},
+{
+"ref": "Matthew 14:34-36",
+"theme": "prayer-for-healing",
+"kind": "found-lower",
+"found": 41,
+"id": "m1-051"
+},
+{
+"ref": "Matthew 15:32-38",
+"theme": "signs-and-wonders",
+"kind": "settled",
+"record": "matthew/15.32-15.38/signs-and-wonders",
+"id": "m2-001"
+},
+{
+"ref": "Matthew 15:21-28",
+"theme": "gentile-inclusion",
+"kind": "weak",
+"record": "matthew/15.21-15.28/gentile-inclusion",
+"id": "m2-002"
+},
+{
+"ref": "Matthew 15:7-9",
+"theme": "empty-worship",
+"kind": "settled",
+"record": "matthew/15.7-15.9/empty-worship",
+"id": "m2-003"
+},
+{
+"ref": "Matthew 15:21-28",
+"theme": "deliverance-from-demons",
+"kind": "settled",
+"record": "matthew/15.21-15.28/deliverance-from-demons",
+"id": "m2-004"
+},
+{
+"ref": "Matthew 15:7-9",
+"theme": "god-looks-at-the-heart",
+"kind": "weak",
+"record": "matthew/15.7-15.9/god-looks-at-the-heart",
+"id": "m2-005"
+},
+{
+"ref": "Matthew 15:10-20",
+"theme": "clean-and-unclean",
+"kind": "settled",
+"record": "matthew/15.10-15.20/clean-and-unclean",
+"id": "m2-006"
+},
+{
+"ref": "Matthew 15:18-20",
+"theme": "taming-the-tongue",
+"kind": "weak",
+"record": "matthew/15.18-15.20/taming-the-tongue",
+"id": "m2-007"
+},
+{
+"ref": "Matthew 16:18",
+"theme": "hell",
+"kind": "weak",
+"record": "matthew/16.18-16.18/hell",
+"id": "m2-008"
+},
+{
+"ref": "Matthew 16:21",
+"theme": "resurrection",
+"kind": "settled",
+"record": "matthew/16.21-16.21/resurrection",
+"id": "m2-009"
+},
+{
+"ref": "Matthew 16:15-17",
+"theme": "faith",
+"kind": "weak",
+"record": "matthew/16.15-16.17/faith",
+"id": "m2-010"
+},
+{
+"ref": "Matthew 17:5-8",
+"theme": "fear-not",
+"kind": "settled",
+"record": "matthew/17.5-17.8/fear-not",
+"id": "m2-011"
+},
+{
+"ref": "Matthew 17:19-21",
+"theme": "fasting",
+"kind": "weak",
+"record": "matthew/17.19-17.21/fasting",
+"id": "m2-012"
+},
+{
+"ref": "Matthew 18:23-35",
+"theme": "kingdom-of-heaven",
+"kind": "settled",
+"record": "matthew/18.23-18.35/kingdom-of-heaven",
+"id": "m2-013"
+},
+{
+"ref": "Matthew 18:15-20",
+"theme": "presence-of-god",
+"kind": "settled",
+"record": "matthew/18.15-18.20/presence-of-god",
+"id": "m2-014"
+},
+{
+"ref": "Matthew 18:7-9",
+"theme": "temptation",
+"kind": "settled",
+"record": "matthew/18.7-18.9/temptation",
+"id": "m2-015"
+},
+{
+"ref": "Matthew 18:3",
+"theme": "repentance",
+"kind": "settled",
+"record": "matthew/18.3-18.3/repentance",
+"id": "m2-016"
+},
+{
+"ref": "Matthew 18:21-35",
+"theme": "forgiving-others",
+"kind": "settled",
+"record": "matthew/18.21-18.35/forgiving-others",
+"id": "m2-017"
+},
+{
+"ref": "Matthew 19:18-19",
+"theme": "loving-others",
+"kind": "settled",
+"record": "matthew/19.18-19.19/loving-others",
+"id": "m2-018"
+},
+{
+"ref": "Matthew 19:13-15",
+"theme": "parenting",
+"kind": "weak",
+"record": "matthew/19.13-19.15/parenting",
+"id": "m2-019"
+},
+{
+"ref": "Matthew 19:23-26",
+"theme": "grace-not-earned",
+"kind": "weak",
+"record": "matthew/19.23-19.26/grace-not-earned",
+"id": "m2-020"
+},
+{
+"ref": "Matthew 19:3-6",
+"theme": "godly-marriage",
+"kind": "settled",
+"record": "matthew/19.3-19.6/godly-marriage",
+"id": "m2-021"
+},
+{
+"ref": "Matthew 19:1-2",
+"theme": "prayer-for-healing",
+"kind": "weak",
+"record": "matthew/19.1-19.2/prayer-for-healing",
+"id": "m2-022"
+},
+{
+"ref": "Matthew 19:13-15",
+"theme": "kingdom-of-heaven",
+"kind": "settled",
+"record": "matthew/19.13-19.15/kingdom-of-heaven",
+"id": "m2-023"
+},
+{
+"ref": "Matthew 19:13-15",
+"theme": "prayer",
+"kind": "weak",
+"record": "matthew/19.13-19.15/prayer",
+"id": "m2-024"
+},
+{
+"ref": "Matthew 20:20-28",
+"theme": "humble-exaltation",
+"kind": "found-lower",
+"found": 53,
+"id": "m2-025"
+},
+{
+"ref": "Matthew 20:1-16",
+"theme": "envy-and-jealousy",
+"kind": "settled",
+"record": "matthew/20.1-20.16/envy-and-jealousy",
+"id": "m2-026"
+},
+{
+"ref": "Matthew 20:1-16",
+"theme": "heavenly-reward",
+"kind": "found-lower",
+"found": 45,
+"id": "m2-027"
+},
+{
+"ref": "Matthew 20:20-23",
+"theme": "suffering-for-christ",
+"kind": "found-lower",
+"found": 50,
+"id": "m2-028"
+},
+{
+"ref": "Matthew 20:17-19",
+"theme": "resurrection",
+"kind": "settled",
+"record": "matthew/20.17-20.19/resurrection",
+"id": "m2-029"
+},
+{
+"ref": "Matthew 20:28",
+"theme": "redeemer",
+"kind": "settled",
+"record": "matthew/20.28-20.28/redeemer",
+"id": "m2-030"
+},
+{
+"ref": "Matthew 21:23-27",
+"theme": "witness-testimony",
+"kind": "weak",
+"record": "matthew/21.23-21.27/witness-testimony",
+"id": "m2-031"
+},
+{
+"ref": "Matthew 21:18-22",
+"theme": "signs-and-wonders",
+"kind": "settled",
+"record": "matthew/21.18-21.22/signs-and-wonders",
+"id": "m2-032"
+},
+{
+"ref": "Matthew 21:33-42",
+"theme": "messianic-prophecy",
+"kind": "settled",
+"record": "matthew/21.33-21.42/messianic-prophecy",
+"id": "m2-033"
+},
+{
+"ref": "Matthew 21:28-32",
+"theme": "repentance",
+"kind": "settled",
+"record": "matthew/21.28-21.32/repentance",
+"id": "m2-034"
+},
+{
+"ref": "Matthew 21:28-32",
+"theme": "kingdom-of-heaven",
+"kind": "settled",
+"record": "matthew/21.28-21.32/kingdom-of-heaven",
+"id": "m2-035"
+},
+{
+"ref": "Matthew 22:29-32",
+"theme": "resurrection",
+"kind": "weak",
+"record": "matthew/22.29-22.32/resurrection",
+"id": "m2-036"
+},
+{
+"ref": "Matthew 22:23-33",
+"theme": "resurrection-of-the-dead",
+"kind": "settled",
+"record": "matthew/22.23-22.33/resurrection-of-the-dead",
+"id": "m2-037"
+},
+{
+"ref": "Matthew 22:29-32",
+"theme": "studying-the-word",
+"kind": "found-lower",
+"found": 62,
+"id": "m2-038"
+},
+{
+"ref": "Matthew 22:15-22",
+"theme": "favoritism",
+"kind": "weak",
+"record": "matthew/22.15-22.22/favoritism",
+"id": "m2-039"
+},
+{
+"ref": "Matthew 23:13",
+"theme": "justice-and-oppression",
+"kind": "settled",
+"record": "matthew/23.13-23.13/justice-and-oppression",
+"id": "m2-040"
+},
+{
+"ref": "Matthew 23:37",
+"theme": "gods-love",
+"kind": "found-lower",
+"found": 77,
+"id": "m2-041"
+},
+{
+"ref": "Matthew 23:23-24",
+"theme": "justice-and-oppression",
+"kind": "settled",
+"record": "matthew/23.23-23.24/justice-and-oppression",
+"id": "m2-042"
+},
+{
+"ref": "Matthew 23:34-36",
+"theme": "suffering-for-christ",
+"kind": "found-lower",
+"found": 76,
+"id": "m2-043"
+},
+{
+"ref": "Matthew 25:34-40",
+"theme": "heavenly-reward",
+"kind": "settled",
+"record": "matthew/25.34-25.40/heavenly-reward",
+"id": "m2-044"
+},
+{
+"ref": "Matthew 25:34-40",
+"theme": "good-works",
+"kind": "settled",
+"record": "matthew/25.34-25.40/good-works",
+"id": "m2-045"
+},
+{
+"ref": "Matthew 25:34-40",
+"theme": "comforting-others",
+"kind": "weak",
+"record": "matthew/25.34-25.40/comforting-others",
+"id": "m2-046"
+},
+{
+"ref": "Matthew 25:24-30",
+"theme": "hell",
+"kind": "settled",
+"record": "matthew/25.24-25.30/hell",
+"id": "m2-047"
+},
+{
+"ref": "Matthew 25:14-30",
+"theme": "work-and-diligence",
+"kind": "found-lower",
+"found": 81,
+"id": "m2-048"
+},
+{
+"ref": "Matthew 25:34-40",
+"theme": "loving-others",
+"kind": "settled",
+"record": "matthew/25.34-25.40/loving-others",
+"id": "m2-049"
+},
+{
+"ref": "Matthew 26:69-75",
+"theme": "backsliding",
+"kind": "found-lower",
+"found": 109,
+"id": "m2-050"
+},
+{
+"ref": "Matthew 26:36-39",
+"theme": "serious-illness-and-dying",
+"kind": "weak",
+"record": "matthew/26.36-26.39/serious-illness-and-dying",
+"id": "m2-051"
+},
+{
+"ref": "Matthew 26:69-75",
+"theme": "repentance",
+"kind": "found-lower",
+"found": 110,
+"id": "m2-052"
+},
+{
+"ref": "Matthew 26:14-16",
+"theme": "covetousness",
+"kind": "found-lower",
+"found": 99,
+"id": "m2-053"
+},
+{
+"ref": "Matthew 26:55-56",
+"theme": "betrayal",
+"kind": "weak",
+"record": "matthew/26.55-26.56/betrayal",
+"id": "m2-054"
+},
+{
+"ref": "Matthew 26:14-16",
+"theme": "money-and-possessions",
+"kind": "weak",
+"record": "matthew/26.14-26.16/money-and-possessions",
+"id": "m2-055"
+},
+{
+"ref": "Matthew 26:53-56",
+"theme": "the-cross",
+"kind": "weak",
+"record": "matthew/26.53-26.56/the-cross",
+"id": "m2-056"
+},
+{
+"ref": "Matthew 28:8-9",
+"theme": "joy-in-the-lord",
+"kind": "weak",
+"record": "matthew/28.8-28.9/joy-in-the-lord",
+"id": "m2-057"
+},
+{
+"ref": "Matthew 28:18",
+"theme": "supremacy-of-christ",
+"kind": "settled",
+"record": "matthew/28.18-28.18/supremacy-of-christ",
+"id": "m2-058"
+}
+]
+}

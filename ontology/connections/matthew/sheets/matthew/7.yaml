@@ -52,6 +52,8 @@ records:
     to: his disciples on the mountain
     reach: 1 John 5:14 applies confidence in asking to believers
     polarity: supports
+    safe: no
+    unsafe_for: {illness-and-loss: read by someone who prayed for a life that was not spared, spiritual-despair: someone whose prayers seem unheard may conclude that God is not listening to them}
   - at: 7:7-8
     theme: seeking-god
     grade: supporting
@@ -64,6 +66,8 @@ records:
     to: his disciples on the mountain
     reach: 1 John 5:14 applies confidence in asking to believers
     polarity: supports
+    safe: no
+    unsafe_for: {illness-and-loss: read by someone who prayed for a life that was not spared, spiritual-despair: someone whose prayers seem unheard may conclude that God is not listening to them}
   - at: 7:9-11
     theme: gods-provision
     grade: direct
@@ -93,6 +97,8 @@ records:
     reach: Luke 13:23-24 gives a like command in answer to the question whether few are saved
     polarity: warns
     label: [nature-of-hell, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {spiritual-despair: someone afraid of being lost hears that few find life and many do not, illness-and-loss: a mourner may fear that the one who died was among the many}
   - at: 7:13-14
     theme: hell
     grade: supporting
@@ -106,6 +112,8 @@ records:
     reach: Luke 13:23-24 gives a like command
     polarity: warns
     label: [nature-of-hell, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {spiritual-despair: someone afraid of being lost hears that few find life and many do not, illness-and-loss: a mourner may fear that the one who died was among the many}
   - at: 7:15-20
     theme: false-prophets
     grade: central
@@ -121,8 +129,9 @@ records:
       - {id: mhc, locator: "7:15", sentence: "We have here a caution against false prophets, to take heed that we be not deceived and imposed upon by them."}
     search: how to recognize a false prophet
     question: god.false-teaching
-    safe: yes
+    safe: no
     label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    unsafe_for: {spiritual-despair: "said of false prophets, but someone who sees no good in their own life may hear themselves"}
   - at: 7:21
     theme: kingdom-of-heaven
     grade: direct
@@ -149,6 +158,8 @@ records:
     mode: teaching
     polarity: warns
     label: [perseverance, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {spiritual-despair: a believer who fears being rejected hears that calling on the Lord may not be enough, suicide-and-self-harm: '"Depart from me" can settle it for someone who already feels condemned'}
   - at: 7:21-23
     theme: divine-judgment
     grade: direct
@@ -163,7 +174,7 @@ records:
       - {id: barnes, locator: "7:22", sentence: "That is, in the last day, the day of judgment; the time when the principles of all pretenders to prophecy and piety shall be tried."}
     search: the day of judgment
     safe: no
-    unsafe_for: {spiritual-despair: "depart from me, read by a person who already believes God has cast them off"}
+    unsafe_for: {spiritual-despair: a believer who fears being rejected hears that calling on the Lord may not be enough, suicide-and-self-harm: '"Depart from me" can settle it for someone who already feels condemned'}
     label: [perseverance, not-cited-for-a-side]
   - at: 7:21-23
     theme: assurance-of-salvation
@@ -176,6 +187,8 @@ records:
     mode: teaching
     polarity: warns
     label: [perseverance, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {spiritual-despair: a believer who fears being rejected hears that calling on the Lord may not be enough, suicide-and-self-harm: '"Depart from me" can settle it for someone who already feels condemned'}
   - at: 7:21-23
     theme: empty-worship
     grade: supporting
@@ -187,6 +200,8 @@ records:
     mode: teaching
     polarity: warns
     label: [perseverance, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {spiritual-despair: a believer who fears being rejected hears that calling on the Lord may not be enough, suicide-and-self-harm: '"Depart from me" can settle it for someone who already feels condemned'}
   - at: 7:21-23
     theme: faith-and-works
     grade: supporting
@@ -198,6 +213,8 @@ records:
     mode: teaching
     polarity: warns
     label: [perseverance, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {spiritual-despair: a believer who fears being rejected hears that calling on the Lord may not be enough, suicide-and-self-harm: '"Depart from me" can settle it for someone who already feels condemned'}
   - at: 7:21-23
     theme: spiritual-gifts
     grade: supporting
@@ -209,6 +226,8 @@ records:
     mode: teaching
     polarity: warns
     label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {spiritual-despair: a believer who fears being rejected hears that calling on the Lord may not be enough, suicide-and-self-harm: '"Depart from me" can settle it for someone who already feels condemned'}
   - at: 7:28-29
     theme: supremacy-of-christ
     grade: supporting

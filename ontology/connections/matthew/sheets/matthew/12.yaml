@@ -202,6 +202,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: all who followed were healed; someone who follows him and is still sick is wounded}
   - at: 12:14-15
     theme: opposition-to-gods-work
     grade: supporting
@@ -246,6 +248,8 @@ records:
     mode: prophecy
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: all who followed were healed; someone who follows him and is still sick is wounded}
   - at: 12:17-21
     theme: servant-of-the-lord
     grade: central
@@ -360,9 +364,8 @@ records:
     consulted:
       jfb: says his enemies could not deny the miracle itself
     search: miracles of jesus
-    safe: 'no'
-    unsafe_for:
-      illness-and-loss: It ties a blind and mute man's condition to a demon, which could frighten or blame someone who is ill or disabled.
+    safe: no
+    unsafe_for: {illness-and-loss: ties blindness and muteness to a demon; can frighten or blame a disabled person, acute-anxiety: a frightened person may fear that a demon is in them}
     label:
       - healing-promised-now
       - not-cited-for-a-side
@@ -538,10 +541,8 @@ records:
     consulted:
       clarke: tells troubled readers that no one who believes in Christ's mission can commit this sin
     search: forgiveness of sins
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: Someone who dreads that they have committed the unpardonable sin may read their own doom here.
-      acute-anxiety: It can feed tormenting fear over a thought or a word already spoken.
+    safe: no
+    unsafe_for: {spiritual-despair: someone who dreads they have committed the unforgivable sin reads their own doom, acute-anxiety: feeds tormenting fear over a thought or a word already spoken, suicide-and-self-harm: someone sure they can never be forgiven may see no reason to go on living}
   - at: 12:31-32
     theme: holy-spirit
     grade: supporting
@@ -557,6 +558,8 @@ records:
     label:
       - continuation-or-cessation-of-gifts
       - not-cited-for-a-side
+    safe: no
+    unsafe_for: {spiritual-despair: someone who dreads they have committed the unforgivable sin reads their own doom, acute-anxiety: feeds tormenting fear over a thought or a word already spoken, suicide-and-self-harm: someone sure they can never be forgiven may see no reason to go on living}
   - at: 12:33-35
     theme: sin
     grade: supporting
@@ -569,6 +572,8 @@ records:
     mode: teaching
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who feels rotten inside hears that nothing good can come from them, abuse: someone always told that they are evil may hear it confirmed}
   - at: 12:33-37
     theme: taming-the-tongue
     grade: central
@@ -590,9 +595,8 @@ records:
         locator: '12:37'
         sentence: That is, words shall be the indication of the true principles of the heart; by words the heart shall be known, as the tree is by its fruit.
     search: careless words
-    safe: 'no'
-    unsafe_for:
-      acute-anxiety: Someone who already goes over every word in dread could take each careless one as a sentence passed on them.
+    safe: no
+    unsafe_for: {spiritual-despair: someone who feels rotten inside hears that nothing good can come from them, abuse: someone always told that they are evil may hear it confirmed, acute-anxiety: someone who goes over every word in dread takes each one as a sentence}
   - at: 12:36-37
     theme: divine-judgment
     grade: direct
@@ -650,6 +654,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone begging God for a sign hears themselves called evil for asking}
   - at: '12:41'
     theme: repentance
     grade: direct
@@ -708,6 +714,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who fears they repented too late hears that they will be condemned}
   - at: 12:43-45
     theme: deliverance-from-demons
     grade: supporting

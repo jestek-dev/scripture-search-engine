@@ -79,6 +79,8 @@ records:
     mode: teaching
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: a believer who feels nothing in worship hears that it is all in vain}
   - at: 15:7-9
     theme: god-looks-at-the-heart
     grade: supporting
@@ -104,7 +106,7 @@ records:
       - {id: barnes, locator: "15:11", sentence: "Christ replies, that what they should eat could not render them sinners."}
     search: clean and unclean
     safe: no
-    unsafe_for: {acute-anxiety: "someone tormented by unwanted thoughts hears that evil thoughts from the heart defile them"}
+    unsafe_for: {acute-anxiety: someone tormented by unwanted thoughts hears that these defile them, spiritual-despair: someone ashamed of their own heart hears only what is foul in it}
   - at: 15:12-14
     theme: false-prophets
     grade: direct
@@ -147,7 +149,7 @@ records:
     consulted: {clarke: "says the seeds of all sin are found in the unregenerate heart"}
     search: what is sin
     safe: no
-    unsafe_for: {acute-anxiety: "someone tormented by unwanted thoughts hears that evil thoughts from the heart defile them"}
+    unsafe_for: {acute-anxiety: someone tormented by unwanted thoughts hears that these defile them, spiritual-despair: someone ashamed of their own heart hears only what is foul in it}
     question: god.sin
   - at: 15:18-20
     theme: taming-the-tongue
@@ -169,6 +171,8 @@ records:
     mode: teaching
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {acute-anxiety: someone tormented by unwanted thoughts hears that these defile them, spiritual-despair: someone ashamed of their own heart hears only what is foul in it}
   - at: 15:21-28
     theme: faith
     grade: central
@@ -183,7 +187,7 @@ records:
       - {id: barnes, locator: "15:23", sentence: "This was done to test her faith, and that there might be exhibited to the apostles an example of the effect of persevering supplication."}
     search: faith
     safe: no
-    unsafe_for: {illness-and-loss: "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon", abuse: "a pleading foreign woman is met with silence and a word about dogs"}
+    unsafe_for: {illness-and-loss: "healing follows great faith, read by a parent whose child was not healed", abuse: a pleading woman is put off with a word about dogs, spiritual-despair: someone whose prayers go unanswered hears that help is for others}
   - at: 15:21-28
     theme: prayer
     grade: direct
@@ -198,7 +202,7 @@ records:
       - {id: mhc, locator: "15:22", sentence: "Note, It is the duty of parents to pray for their children, and to be earnest in prayer for them, especially for their souls;"}
     search: intercession
     safe: no
-    unsafe_for: {illness-and-loss: "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon", abuse: "a pleading foreign woman is met with silence and a word about dogs"}
+    unsafe_for: {illness-and-loss: "healing follows great faith, read by a parent whose child was not healed", abuse: a pleading woman is put off with a word about dogs, spiritual-despair: someone whose prayers go unanswered hears that help is for others}
   - at: 15:21-28
     theme: prayer-for-healing
     grade: direct
@@ -213,7 +217,7 @@ records:
       - {id: mhc, locator: "15:22", sentence: "It was the distress and trouble of her family, that now brought her to Christ; she came to him, not for teaching, but for healing; yet, because she came in faith, he did not reject her."}
     search: healing for the sick
     safe: no
-    unsafe_for: {illness-and-loss: "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon", abuse: "a pleading foreign woman is met with silence and a word about dogs"}
+    unsafe_for: {illness-and-loss: "healing follows great faith, read by a parent whose child was not healed", abuse: a pleading woman is put off with a word about dogs, spiritual-despair: someone whose prayers go unanswered hears that help is for others}
   - at: 15:21-28
     theme: deliverance-from-demons
     grade: direct
@@ -228,7 +232,7 @@ records:
     consulted: {mhc: "calls it the famous story of Christ's casting the devil out of her daughter"}
     search: demon possession
     safe: no
-    unsafe_for: {illness-and-loss: "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon", abuse: "a pleading foreign woman is met with silence and a word about dogs"}
+    unsafe_for: {illness-and-loss: "healing follows great faith, read by a parent whose child was not healed", abuse: a pleading woman is put off with a word about dogs, spiritual-despair: someone whose prayers go unanswered hears that help is for others}
   - at: 15:21-28
     theme: mercy
     grade: supporting
@@ -239,6 +243,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: "healing follows great faith, read by a parent whose child was not healed", abuse: a pleading woman is put off with a word about dogs, spiritual-despair: someone whose prayers go unanswered hears that help is for others}
   - at: 15:21-28
     theme: unanswered-prayer
     grade: supporting
@@ -249,6 +255,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: "healing follows great faith, read by a parent whose child was not healed", abuse: a pleading woman is put off with a word about dogs, spiritual-despair: someone whose prayers go unanswered hears that help is for others}
   - at: 15:21-28
     theme: gentile-inclusion
     grade: supporting
@@ -260,6 +268,8 @@ records:
     polarity: supports
     label: [israel-and-the-church, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: "healing follows great faith, read by a parent whose child was not healed", abuse: a pleading woman is put off with a word about dogs, spiritual-despair: someone whose prayers go unanswered hears that help is for others}
   - at: 15:25-28
     theme: humble-exaltation
     grade: supporting
@@ -270,6 +280,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: "healing follows great faith, read by a parent whose child was not healed", abuse: a pleading woman is put off with a word about dogs, spiritual-despair: someone whose prayers go unanswered hears that help is for others}
   - at: 15:29-31
     theme: signs-and-wonders
     grade: central

@@ -22,7 +22,7 @@ records:
     label: [nature-of-hell, not-cited-for-a-side]
     names: [wedding feast]
     safe: no
-    unsafe_for: {spiritual-despair: "A guest is bound and thrown into the outer darkness; someone sure they are unfit for God may see themselves in him."}
+    unsafe_for: {spiritual-despair: someone sure they are unfit for God sees themselves bound and cast out, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 22:1-14
     theme: divine-judgment
     grade: direct
@@ -38,7 +38,7 @@ records:
     label: [nature-of-hell, not-cited-for-a-side]
     names: [wedding feast]
     safe: no
-    unsafe_for: {spiritual-despair: "Shows a guest bound and cast out; a person who fears God has rejected them may hear a verdict."}
+    unsafe_for: {spiritual-despair: someone sure they are unfit for God sees themselves bound and cast out, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 22:1-14
     theme: election-and-predestination
     grade: direct
@@ -54,7 +54,7 @@ records:
     label: [election, not-cited-for-a-side]
     names: [wedding feast]
     safe: no
-    unsafe_for: {spiritual-despair: "\"Few chosen\" can convince someone in despair that they are not among them."}
+    unsafe_for: {spiritual-despair: someone sure they are unfit for God sees themselves bound and cast out, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 22:1-14
     theme: salvation
     grade: supporting
@@ -66,6 +66,8 @@ records:
     polarity: supports
     label: [nature-of-hell, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone sure they are unfit for God sees themselves bound and cast out, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 22:15-18
     theme: honesty
     grade: supporting
@@ -123,6 +125,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: can grieve someone newly widowed who longs to be husband or wife again there}
   - at: 22:29-32
     theme: studying-the-word
     grade: direct
@@ -149,6 +153,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: can grieve someone newly widowed who longs to be husband or wife again there}
   - at: 22:29-32
     theme: knowing-god
     grade: supporting
@@ -159,6 +165,8 @@ records:
     mode: teaching
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: can grieve someone newly widowed who longs to be husband or wife again there}
   - at: 22:34-40
     theme: loving-others
     grade: central

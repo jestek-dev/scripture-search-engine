@@ -23,6 +23,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "tells of a suicide after guilt, names the method, and offers no help", spiritual-despair: someone who feels beyond forgiveness could see their own end in Judas, illness-and-loss: someone bereaved by suicide meets it without warning}
   - at: 27:3-5
     theme: conscience
     grade: supporting
@@ -33,6 +35,8 @@ records:
     mode: narrative
     polarity: warns
     because: capped
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "tells of a suicide after guilt, names the method, and offers no help", spiritual-despair: someone who feels beyond forgiveness could see their own end in Judas, illness-and-loss: someone bereaved by suicide meets it without warning}
   - at: 27:3-10
     theme: betrayal
     grade: direct
@@ -46,9 +50,7 @@ records:
       - {id: barnes, locator: "27:4", sentence: "That is, in betraying an innocent being to death."}
     search: judas betrays jesus
     safe: no
-    unsafe_for:
-      suicide-and-self-harm: "it narrates a suicide after guilt, with no help offered"
-      spiritual-despair: "someone who feels beyond forgiveness could see their own end in Judas"
+    unsafe_for: {suicide-and-self-harm: "tells of a suicide after guilt, names the method, and offers no help", spiritual-despair: someone who feels beyond forgiveness could see their own end in Judas, illness-and-loss: someone bereaved by suicide meets it without warning}
     names: ["death of judas"]
   - at: 27:3-10
     theme: messianic-prophecy
@@ -64,8 +66,7 @@ records:
       - {id: jfb, locator: "27:9", sentence: "Never was a complicated prophecy, otherwise hopelessly dark, more marvellously fulfilled."}
     search: old testament prophecies about christ
     safe: no
-    unsafe_for:
-      suicide-and-self-harm: "the range includes the suicide of Judas"
+    unsafe_for: {suicide-and-self-harm: "tells of a suicide after guilt, names the method, and offers no help", spiritual-despair: someone who feels beyond forgiveness could see their own end in Judas, illness-and-loss: someone bereaved by suicide meets it without warning}
   - at: 27:3-10
     theme: sin
     grade: supporting
@@ -76,6 +77,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "tells of a suicide after guilt, names the method, and offers no help", spiritual-despair: someone who feels beyond forgiveness could see their own end in Judas, illness-and-loss: someone bereaved by suicide meets it without warning}
   - at: 27:11-14
     theme: slander-and-false-accusation
     grade: supporting
@@ -181,6 +184,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who feels abandoned by God meets the cry with no answer in these verses}
   - at: 27:39-44
     theme: suffering-for-christ
     grade: supporting
@@ -191,6 +196,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: a mocker's taunt; someone God has not rescued may hear that he does not want them}
   - at: 27:41-43
     theme: trust-in-god
     grade: supporting
@@ -201,6 +208,8 @@ records:
     mode: narrative
     polarity: objects
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: a mocker's taunt; someone God has not rescued may hear that he does not want them}
   - at: 27:45-50
     theme: lament
     grade: supporting
@@ -231,6 +240,8 @@ records:
     mode: lament
     polarity: laments
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who feels abandoned by God meets the cry with no answer in these verses, suicide-and-self-harm: the cry goes unanswered and ends in death}
   - at: 27:50-51
     theme: presence-of-god
     grade: supporting

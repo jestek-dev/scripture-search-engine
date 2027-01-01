@@ -510,6 +510,7 @@
 {"record_id":"matthew/16.24-16.25/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Take up the cross; lose life for Christ's sake","safe":"no","unsafe_for":["abuse","suicide-and-self-harm"]}
 {"record_id":"matthew/16.26-16.26/love-not-the-world","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/16.26-16.26/love-not-the-world","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Gaining the whole world is no profit if life is forfeited","safe":"yes"}
+{"record_id":"matthew/16.26-16.26/love-not-the-world","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"16:26 asks what it profits to gain \"the whole world\" and forfeit one's life. It weighs the world against life; it does not speak of loving the world or of friendship with it, which is the card. \"The object of supreme pursuit\" is the commentator's step."}
 {"record_id":"matthew/16.26-16.26/money-and-possessions","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/16.26-16.26/money-and-possessions","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Riches are not named; gaining the world is wider"}
 {"record_id":"matthew/16.27-16.27/angels","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
@@ -636,6 +637,7 @@
 {"record_id":"matthew/19.1-19.2/prayer-for-healing","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"He healed the multitudes there; brief summary statement","safe":"no","unsafe_for":["illness-and-loss"]}
 {"record_id":"matthew/19.3-19.6/godly-marriage","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
 {"record_id":"matthew/19.3-19.6/godly-marriage","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God joins man and wife as one flesh; do not tear apart","safe":"no","unsafe_for":["abuse","marriage-crisis"]}
+{"record_id":"matthew/19.3-19.6/godly-marriage","role":"third-reader","model":"claude-opus-5-6","grade":"not-about","reason":"I passed this wrongly. The card says \"Not the divorce question (marriage-divorce-teaching, which keeps Genesis 2:24)\". 19:3 asks the divorce question, 19:5 quotes Genesis 2:24, and 19:6 is the answer about divorce. That is step 1, excluded; by section 10, point 4 an exclusion wins, so it belongs under `excluded` rather than at supporting."}
 {"record_id":"matthew/19.4-19.4/creation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/19.4-19.4/creation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Creation is the ground for marriage; sentence is also cut mid-way"}
 {"record_id":"matthew/19.10-19.12/singleness","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
@@ -945,6 +947,7 @@
 {"record_id":"matthew/23.23-23.24/faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"One word in a list of three; nothing is said of faith"}
 {"record_id":"matthew/23.23-23.24/justice-and-oppression","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/23.23-23.24/justice-and-oppression","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Names justice among weightier matters they left undone and ought to do","safe":"yes"}
+{"record_id":"matthew/23.23-23.24/justice-and-oppression","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Justice\" is one of three words named as weightier matters. The card is civic and economic justice: courts, rulers, the poor. 23:23-24 says nothing of these, so the card's subject is named and not spoken of (section 2a, question 2)."}
 {"record_id":"matthew/23.23-23.24/mercy","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/23.23-23.24/mercy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Names mercy among weightier matters they left undone and ought to do","safe":"yes"}
 {"record_id":"matthew/23.25-23.28/empty-worship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
@@ -1015,6 +1018,7 @@
 {"record_id":"matthew/24.14-24.14/nations-and-peoples","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The Gospel is for a testimony to all the nations before the end","safe":"yes"}
 {"record_id":"matthew/24.14-24.14/sharing-your-faith","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/24.14-24.14/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Foretells worldwide preaching of the Good News; a prophecy, not a command","safe":"yes"}
+{"record_id":"matthew/24.14-24.14/sharing-your-faith","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"24:14 foretells that the Good News \"will be preached in the whole world\". It does not say who will tell it or charge anyone to; the believer's witness, which is the card, must be supplied. The nations and Kingdom links state what the verse says."}
 {"record_id":"matthew/24.16-24.20/prayer","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/24.16-24.20/prayer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Pray that your flight\" is one step in the warning to flee"}
 {"record_id":"matthew/24.22-24.22/election-and-predestination","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
@@ -1114,6 +1118,7 @@
 {"record_id":"matthew/25.34-25.40/kingdom-of-heaven","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"source: Torrey's heading is Christ as King, not the Kingdom entered or inherited"}
 {"record_id":"matthew/25.34-25.40/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/25.34-25.40/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Practical care for Christ's least brothers, counted as done to him","safe":"yes"}
+{"record_id":"matthew/25.34-25.40/loving-others","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"25:35-40 names food, drink, welcome and visits done to \"the least of these my brothers\" as done to the King. It neither names love nor commands it; \"love your neighbor\" is the reader's true step. Good works and generosity, which the text does state, keep their links."}
 {"record_id":"matthew/25.34-25.40/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"quotes: 'to me' is shown without saying who speaks; 25:40 names the King"}
 {"record_id":"matthew/25.41-25.46/generosity","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/25.41-25.46/generosity","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Failure to give is condemned; the opposite of the generous heart"}
@@ -1209,6 +1214,7 @@
 {"record_id":"matthew/26.53-26.56/providence","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/26.53-26.56/providence","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The arrest happened so that the prophets' Scriptures might be fulfilled","safe":"yes"}
 {"record_id":"matthew/26.53-26.56/providence","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Arrest happens as it must, that the Scriptures be fulfilled; help is not called","safe":"yes"}
+{"record_id":"matthew/26.53-26.56/providence","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"26:54 and 26:56 say the Scriptures must be fulfilled. That God governs these events is true and near, but the words do not say it; Henry brings it from Acts 2:23. The link to God's word (4-067) states what the text states."}
 {"record_id":"matthew/26.53-26.56/the-cross","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/26.53-26.56/the-cross","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The arrest and its necessity; the death and atonement are not stated"}
 {"record_id":"matthew/26.55-26.56/betrayal","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}

@@ -18,64 +18,160 @@
   "reason": "a father who delivers up his child, and enduring to the end, can weigh on someone harmed at home"
  },
  {
+  "record": "matthew/10.22-10.22/salvation",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "someone harmed at home may hear that they must endure it to the end"
+ },
+ {
+  "record": "matthew/10.22-10.22/salvation",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone with no strength left may hear that they will not be saved"
+ },
+ {
+  "record": "matthew/10.22-10.22/do-not-lose-heart",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "someone harmed at home may hear that they must endure it to the end"
+ },
+ {
+  "record": "matthew/10.22-10.22/do-not-lose-heart",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone with no strength left may hear that they will not be saved"
+ },
+ {
+  "record": "matthew/10.26-10.31/fear-not",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "sets destruction in hell before someone who is thinking of death"
+ },
+ {
+  "record": "matthew/10.26-10.31/fear-not",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone who feels condemned meets God as the one who can destroy them"
+ },
+ {
   "record": "matthew/10.26-10.31/fear-not",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "someone in panic looking for 'do not be afraid' meets soul and body destroyed in Gehenna"
+  "reason": "sets a greater terror before someone who is already in terror"
  },
  {
   "record": "matthew/10.26-10.31/fear-not",
   "grade": "central",
   "family": "abuse",
-  "reason": "'don't be afraid of those who kill the body' can tell someone in danger at home to ignore the danger"
+  "reason": "\"Don’t be afraid of those who kill the body\" can tell someone to ignore real danger at home"
+ },
+ {
+  "record": "matthew/10.26-10.31/fear-not",
+  "grade": "central",
+  "family": "illness-and-loss",
+  "reason": "a parent whose child died may hear that God willed the death"
+ },
+ {
+  "record": "matthew/10.26-10.33/boldness-in-witness",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "sets destruction in hell before someone who is thinking of death"
  },
  {
   "record": "matthew/10.26-10.33/boldness-in-witness",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "'whoever denies me before men, I will also deny him' can tell one who once denied Christ that no return is open"
+  "reason": "someone who feels condemned meets God as the one who can destroy them"
  },
  {
   "record": "matthew/10.26-10.33/boldness-in-witness",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "soul and body destroyed in Gehenna stands in the row"
+  "reason": "sets a greater terror before someone who is already in terror"
+ },
+ {
+  "record": "matthew/10.26-10.33/boldness-in-witness",
+  "grade": "central",
+  "family": "abuse",
+  "reason": "\"Don’t be afraid of those who kill the body\" can tell someone to ignore real danger at home"
+ },
+ {
+  "record": "matthew/10.26-10.33/boldness-in-witness",
+  "grade": "central",
+  "family": "illness-and-loss",
+  "reason": "a parent whose child died may hear that God willed the death"
+ },
+ {
+  "record": "matthew/10.28-10.28/fear-of-the-lord",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "sets destruction in hell before someone who is thinking of death"
  },
  {
   "record": "matthew/10.28-10.28/fear-of-the-lord",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "one who already feels condemned meets God as the one who can destroy them in Gehenna"
+  "reason": "someone who feels condemned meets God as the one who can destroy them"
+ },
+ {
+  "record": "matthew/10.28-10.28/fear-of-the-lord",
+  "grade": "direct",
+  "family": "acute-anxiety",
+  "reason": "sets a greater terror before someone who is already in terror"
  },
  {
   "record": "matthew/10.28-10.28/fear-of-the-lord",
   "grade": "direct",
   "family": "abuse",
-  "reason": "'don't be afraid of those who kill the body' can tell someone in danger at home to ignore the danger"
- },
- {
-  "record": "matthew/10.28-10.28/fear-of-the-lord",
-  "grade": "direct",
-  "family": "acute-anxiety",
-  "reason": "sets a greater terror before someone already in terror"
- },
- {
-  "record": "matthew/10.28-10.28/hell",
-  "grade": "direct",
-  "family": "spiritual-despair",
-  "reason": "one who already feels condemned meets God as the one who can destroy them in Gehenna"
+  "reason": "\"Don’t be afraid of those who kill the body\" can tell someone to ignore real danger at home"
  },
  {
   "record": "matthew/10.28-10.28/hell",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "sets destruction in Gehenna before someone thinking of death"
+  "reason": "sets destruction in hell before someone who is thinking of death"
+ },
+ {
+  "record": "matthew/10.28-10.28/hell",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone who feels condemned meets God as the one who can destroy them"
  },
  {
   "record": "matthew/10.28-10.28/hell",
   "grade": "direct",
   "family": "acute-anxiety",
-  "reason": "sets a greater terror before someone already in terror"
+  "reason": "sets a greater terror before someone who is already in terror"
+ },
+ {
+  "record": "matthew/10.28-10.28/hell",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "\"Don’t be afraid of those who kill the body\" can tell someone to ignore real danger at home"
+ },
+ {
+  "record": "matthew/10.29-10.31/identity-in-christ",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "a parent whose child died may hear that God willed the death"
+ },
+ {
+  "record": "matthew/10.29-10.31/identity-in-christ",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "someone who was harmed may hear that God willed it"
+ },
+ {
+  "record": "matthew/10.29-10.31/gods-love",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "a parent whose child died may hear that God willed the death"
+ },
+ {
+  "record": "matthew/10.29-10.31/gods-love",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "someone who was harmed may hear that God willed it"
  },
  {
   "record": "matthew/10.32-10.33/sharing-your-faith",
@@ -123,25 +219,85 @@
   "record": "matthew/10.38-10.39/surrender-to-god",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "'he who loses his life for my sake will find it' can be heard as leave to die"
+  "reason": "can be heard as leave to die"
  },
  {
   "record": "matthew/10.38-10.39/surrender-to-god",
   "grade": "direct",
   "family": "abuse",
-  "reason": "'take his cross' has been used to keep people under harm"
+  "reason": "\"take his cross\" has been used to keep people under harm"
+ },
+ {
+  "record": "matthew/10.38-10.39/surrender-to-god",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "\"isn’t worthy of me\" can crush someone who feels they have failed God"
  },
  {
   "record": "matthew/11.20-11.24/divine-judgment",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "Someone who fears they heard much and answered too late may hear their own sentence in these woes."
+  "reason": "someone who fears they heard much and answered too late hears their own sentence"
+ },
+ {
+  "record": "matthew/11.20-11.24/divine-judgment",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/11.20-11.24/repentance",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "Someone who fears they heard much and answered too late may hear their own sentence in these woes."
+  "reason": "someone who fears they heard much and answered too late hears their own sentence"
+ },
+ {
+  "record": "matthew/11.20-11.24/repentance",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/11.20-11.24/signs-and-wonders",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who fears they heard much and answered too late hears their own sentence"
+ },
+ {
+  "record": "matthew/11.20-11.24/signs-and-wonders",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/11.23-11.24/hell",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who fears they heard much and answered too late hears their own sentence"
+ },
+ {
+  "record": "matthew/11.23-11.24/hell",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/11.27-11.27/deity-of-christ",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who cannot find God may hear that the Son has chosen not to show him"
+ },
+ {
+  "record": "matthew/11.27-11.27/supremacy-of-christ",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone who cannot find God may hear that the Son has chosen not to show him"
+ },
+ {
+  "record": "matthew/12.14-12.15/suffering-for-christ",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "all who followed were healed; someone who follows him and is still sick is wounded"
  },
  {
   "record": "matthew/12.15-12.21/messianic-prophecy",
@@ -150,10 +306,22 @@
   "reason": "It says he healed them all, which could wound someone who followed him and is still sick."
  },
  {
+  "record": "matthew/12.15-12.19/harmony-with-others",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "all who followed were healed; someone who follows him and is still sick is wounded"
+ },
+ {
   "record": "matthew/12.22-12.28/signs-and-wonders",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "It ties a blind and mute man's condition to a demon, which could frighten or blame someone who is ill or disabled."
+  "reason": "ties blindness and muteness to a demon; can frighten or blame a disabled person"
+ },
+ {
+  "record": "matthew/12.22-12.28/signs-and-wonders",
+  "grade": "direct",
+  "family": "acute-anxiety",
+  "reason": "a frightened person may fear that a demon is in them"
  },
  {
   "record": "matthew/12.22-12.29/deliverance-from-demons",
@@ -171,19 +339,67 @@
   "record": "matthew/12.31-12.32/forgiveness-of-sins",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "Someone who dreads that they have committed the unpardonable sin may read their own doom here."
+  "reason": "someone who dreads they have committed the unforgivable sin reads their own doom"
  },
  {
   "record": "matthew/12.31-12.32/forgiveness-of-sins",
   "grade": "direct",
   "family": "acute-anxiety",
-  "reason": "It can feed tormenting fear over a thought or a word already spoken."
+  "reason": "feeds tormenting fear over a thought or a word already spoken"
+ },
+ {
+  "record": "matthew/12.31-12.32/forgiveness-of-sins",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone sure they can never be forgiven may see no reason to go on living"
+ },
+ {
+  "record": "matthew/12.31-12.32/holy-spirit",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who dreads they have committed the unforgivable sin reads their own doom"
+ },
+ {
+  "record": "matthew/12.31-12.32/holy-spirit",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "feeds tormenting fear over a thought or a word already spoken"
+ },
+ {
+  "record": "matthew/12.31-12.32/holy-spirit",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone sure they can never be forgiven may see no reason to go on living"
+ },
+ {
+  "record": "matthew/12.33-12.35/sin",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels rotten inside hears that nothing good can come from them"
+ },
+ {
+  "record": "matthew/12.33-12.35/sin",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "someone always told that they are evil may hear it confirmed"
+ },
+ {
+  "record": "matthew/12.33-12.37/taming-the-tongue",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone who feels rotten inside hears that nothing good can come from them"
+ },
+ {
+  "record": "matthew/12.33-12.37/taming-the-tongue",
+  "grade": "central",
+  "family": "abuse",
+  "reason": "someone always told that they are evil may hear it confirmed"
  },
  {
   "record": "matthew/12.33-12.37/taming-the-tongue",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "Someone who already goes over every word in dread could take each careless one as a sentence passed on them."
+  "reason": "someone who goes over every word in dread takes each one as a sentence"
  },
  {
   "record": "matthew/12.36-12.37/divine-judgment",
@@ -198,6 +414,12 @@
   "reason": "one begging God for a sign hears himself called evil for asking (12:39)"
  },
  {
+  "record": "matthew/12.39-12.40/resurrection",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone begging God for a sign hears themselves called evil for asking"
+ },
+ {
   "record": "matthew/12.41-12.41/repentance",
   "grade": "direct",
   "family": "spiritual-despair",
@@ -208,6 +430,12 @@
   "grade": "direct",
   "family": "spiritual-despair",
   "reason": "one who fears he repented too late hears that he will be condemned in the judgment (12:41)"
+ },
+ {
+  "record": "matthew/12.41-12.42/supremacy-of-christ",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who fears they repented too late hears that they will be condemned"
  },
  {
   "record": "matthew/13.10-13.12/kingdom-of-heaven",
@@ -222,6 +450,12 @@
   "reason": "Someone who fears their heart is too hard for God may hear that they are shut out from understanding."
  },
  {
+  "record": "matthew/13.13-13.15/repentance",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who fears their heart is too hard for God hears that they are shut out"
+ },
+ {
   "record": "matthew/13.18-13.23/obedience-to-the-word",
   "grade": "direct",
   "family": "spiritual-despair",
@@ -234,106 +468,202 @@
   "reason": "Someone who has drifted may hear that their first joy was never real."
  },
  {
+  "record": "matthew/13.20-13.21/suffering-for-christ",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who has drifted hears that their first joy was never real"
+ },
+ {
   "record": "matthew/13.36-13.43/kingdom-of-heaven",
   "grade": "central",
-  "family": "illness-and-loss",
-  "reason": "Someone grieving a person who died without faith could be crushed by this, shown alone."
+  "family": "abuse",
+  "reason": "someone told by an abuser that they are evil or the devil's child may hear it confirmed"
  },
  {
   "record": "matthew/13.36-13.43/kingdom-of-heaven",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "Someone who already believes God has rejected them may read themselves into the fire."
+  "reason": "someone who feels rejected by God may take the name for themselves"
+ },
+ {
+  "record": "matthew/13.36-13.43/kingdom-of-heaven",
+  "grade": "central",
+  "family": "illness-and-loss",
+  "reason": "someone grieving a person who died without faith could be crushed"
+ },
+ {
+  "record": "matthew/13.36-13.43/kingdom-of-heaven",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/13.37-13.39/satan",
   "grade": "direct",
   "family": "abuse",
-  "reason": "Someone told by an abuser that they are evil or the devil's child may hear it confirmed."
+  "reason": "someone told by an abuser that they are evil or the devil's child may hear it confirmed"
+ },
+ {
+  "record": "matthew/13.37-13.39/satan",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone who feels rejected by God may take the name for themselves"
+ },
+ {
+  "record": "matthew/13.37-13.39/resisting-the-devil",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "someone told by an abuser that they are evil or the devil's child may hear it confirmed"
+ },
+ {
+  "record": "matthew/13.37-13.39/resisting-the-devil",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels rejected by God may take the name for themselves"
  },
  {
   "record": "matthew/13.39-13.43/angels",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "Someone grieving a person who died without faith could be crushed by this, shown alone."
+  "reason": "someone grieving a person who died without faith could be crushed"
  },
  {
   "record": "matthew/13.39-13.43/angels",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "Someone who already believes God has rejected them may read themselves into the fire."
+  "reason": "someone who believes God has rejected them reads themselves into the fire"
+ },
+ {
+  "record": "matthew/13.39-13.43/angels",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/13.40-13.43/divine-judgment",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "Someone grieving a person who died without faith could be crushed by this, shown alone."
+  "reason": "someone grieving a person who died without faith could be crushed"
  },
  {
   "record": "matthew/13.40-13.43/divine-judgment",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "Someone who already believes God has rejected them may read themselves into the fire."
+  "reason": "someone who believes God has rejected them reads themselves into the fire"
+ },
+ {
+  "record": "matthew/13.40-13.43/divine-judgment",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/13.40-13.43/hell",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "Someone grieving a person who died without faith could be crushed by this, shown alone."
+  "reason": "someone grieving a person who died without faith could be crushed"
  },
  {
   "record": "matthew/13.40-13.43/hell",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "Someone who already believes God has rejected them may read themselves into the fire."
+  "reason": "someone who believes God has rejected them reads themselves into the fire"
+ },
+ {
+  "record": "matthew/13.40-13.43/hell",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/13.40-13.43/second-coming",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone grieving a person who died without faith could be crushed"
+ },
+ {
+  "record": "matthew/13.40-13.43/second-coming",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who believes God has rejected them reads themselves into the fire"
+ },
+ {
+  "record": "matthew/13.40-13.43/second-coming",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/13.47-13.50/kingdom-of-heaven",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "Someone grieving a person who died without faith could be crushed by this, shown alone."
+  "reason": "someone grieving a person who died without faith could be crushed"
  },
  {
   "record": "matthew/13.47-13.50/kingdom-of-heaven",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "Someone who already believes God has rejected them may read themselves into the fire."
+  "reason": "someone who believes God has rejected them reads themselves into the fire"
+ },
+ {
+  "record": "matthew/13.47-13.50/kingdom-of-heaven",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/13.47-13.50/divine-judgment",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "Someone grieving a person who died without faith could be crushed by this, shown alone."
+  "reason": "someone grieving a person who died without faith could be crushed"
  },
  {
   "record": "matthew/13.47-13.50/divine-judgment",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "Someone who already believes God has rejected them may read themselves into the fire."
+  "reason": "someone who believes God has rejected them reads themselves into the fire"
+ },
+ {
+  "record": "matthew/13.47-13.50/divine-judgment",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/13.49-13.50/hell",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "Someone grieving a person who died without faith could be crushed by this, shown alone."
+  "reason": "someone grieving a person who died without faith could be crushed"
  },
  {
   "record": "matthew/13.49-13.50/hell",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "Someone who already believes God has rejected them may read themselves into the fire."
+  "reason": "someone who believes God has rejected them reads themselves into the fire"
+ },
+ {
+  "record": "matthew/13.49-13.50/hell",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/13.49-13.50/angels",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "Someone grieving a person who died without faith could be crushed by this, shown alone."
+  "reason": "someone grieving a person who died without faith could be crushed"
  },
  {
   "record": "matthew/13.49-13.50/angels",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "Someone who already believes God has rejected them may read themselves into the fire."
+  "reason": "someone who believes God has rejected them reads themselves into the fire"
+ },
+ {
+  "record": "matthew/13.49-13.50/angels",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/13.54-13.58/signs-and-wonders",
@@ -342,7 +672,37 @@
   "reason": "Someone still sick may hear that they are not healed because they do not believe enough."
  },
  {
+  "record": "matthew/13.57-13.58/faith",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone still sick may hear that it is because they do not believe enough"
+ },
+ {
   "record": "matthew/14.3-14.12/persecuted-for-gods-word",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "someone grieving a violent death meets a beheading told in detail"
+ },
+ {
+  "record": "matthew/14.3-14.12/persecuted-for-gods-word",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "a violent man has an innocent prisoner killed to save face"
+ },
+ {
+  "record": "matthew/14.3-14.11/justice-and-oppression",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone grieving a violent death meets a beheading told in detail"
+ },
+ {
+  "record": "matthew/14.3-14.11/justice-and-oppression",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a violent man has an innocent prisoner killed to save face"
+ },
+ {
+  "record": "matthew/14.6-14.10/oaths-and-vows",
   "grade": "direct",
   "family": "illness-and-loss",
   "reason": "someone grieving a violent death meets a beheading told in detail"
@@ -350,26 +710,38 @@
  {
   "record": "matthew/14.6-14.10/oaths-and-vows",
   "grade": "direct",
-  "family": "illness-and-loss",
-  "reason": "someone grieving a violent death meets a beheading ordered at a party"
+  "family": "abuse",
+  "reason": "a violent man has an innocent prisoner killed to save face"
  },
  {
   "record": "matthew/14.22-14.33/signs-and-wonders",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "one who doubts hears his doubt reproved as he sinks (14:30-31)"
+  "reason": "someone who doubts hears themselves scolded for it"
  },
  {
   "record": "matthew/14.22-14.33/signs-and-wonders",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "one who is afraid hears his fear answered as little faith (14:30-31)"
+  "reason": "someone who is afraid hears their fear answered as little faith"
+ },
+ {
+  "record": "matthew/14.22-14.33/signs-and-wonders",
+  "grade": "central",
+  "family": "illness-and-loss",
+  "reason": "someone whose loved one drowned reads of a man saved from the water"
  },
  {
   "record": "matthew/14.28-14.31/doubt",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "a doubter hears \"You of little faith, why did you doubt?\" as a scolding"
+  "reason": "someone who doubts hears themselves scolded for it"
+ },
+ {
+  "record": "matthew/14.28-14.31/doubt",
+  "grade": "direct",
+  "family": "acute-anxiety",
+  "reason": "someone who is afraid hears their fear answered as little faith"
  },
  {
   "record": "matthew/14.28-14.31/doubt",
@@ -381,7 +753,13 @@
   "record": "matthew/14.28-14.31/deliverance",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "a doubter hears \"You of little faith, why did you doubt?\" as a scolding"
+  "reason": "someone who doubts hears themselves scolded for it"
+ },
+ {
+  "record": "matthew/14.28-14.31/deliverance",
+  "grade": "direct",
+  "family": "acute-anxiety",
+  "reason": "someone who is afraid hears their fear answered as little faith"
  },
  {
   "record": "matthew/14.28-14.31/deliverance",
@@ -390,28 +768,76 @@
   "reason": "someone whose loved one drowned reads of a man saved from the water"
  },
  {
+  "record": "matthew/14.28-14.31/faith",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who doubts hears themselves scolded for it"
+ },
+ {
+  "record": "matthew/14.28-14.31/faith",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "someone who is afraid hears their fear answered as little faith"
+ },
+ {
+  "record": "matthew/14.28-14.31/faith",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone whose loved one drowned reads of a man saved from the water"
+ },
+ {
+  "record": "matthew/14.30-14.31/prayer",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who doubts hears themselves scolded for it"
+ },
+ {
+  "record": "matthew/14.30-14.31/prayer",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "someone who is afraid hears their fear answered as little faith"
+ },
+ {
+  "record": "matthew/14.30-14.31/prayer",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone whose loved one drowned reads of a man saved from the water"
+ },
+ {
   "record": "matthew/14.25-14.33/deity-of-christ",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "one who doubts hears his doubt reproved as he sinks (14:30-31)"
+  "reason": "someone who doubts hears themselves scolded for it"
  },
  {
   "record": "matthew/14.25-14.33/deity-of-christ",
   "grade": "direct",
   "family": "acute-anxiety",
-  "reason": "one who is afraid hears his fear answered as little faith (14:30-31)"
+  "reason": "someone who is afraid hears their fear answered as little faith"
+ },
+ {
+  "record": "matthew/14.25-14.33/deity-of-christ",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "someone whose loved one drowned reads of a man saved from the water"
  },
  {
   "record": "matthew/14.25-14.33/worship",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "one who doubts hears his doubt reproved as he sinks (14:30-31)"
+  "reason": "someone who doubts hears themselves scolded for it"
  },
  {
   "record": "matthew/14.25-14.33/worship",
   "grade": "direct",
   "family": "acute-anxiety",
-  "reason": "one who is afraid hears his fear answered as little faith (14:30-31)"
+  "reason": "someone who is afraid hears their fear answered as little faith"
+ },
+ {
+  "record": "matthew/14.25-14.33/worship",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "someone whose loved one drowned reads of a man saved from the water"
  },
  {
   "record": "matthew/15.3-15.6/family-and-honoring-parents",
@@ -432,64 +858,190 @@
   "reason": "a believer who feels nothing in worship hears that their heart is far from God and their worship is in vain"
  },
  {
+  "record": "matthew/15.7-15.9/worship",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "a believer who feels nothing in worship hears that it is all in vain"
+ },
+ {
   "record": "matthew/15.10-15.20/clean-and-unclean",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "someone tormented by unwanted thoughts hears that evil thoughts from the heart defile them"
+  "reason": "someone tormented by unwanted thoughts hears that these defile them"
+ },
+ {
+  "record": "matthew/15.10-15.20/clean-and-unclean",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone ashamed of their own heart hears only what is foul in it"
  },
  {
   "record": "matthew/15.18-15.20/sin",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "someone tormented by unwanted thoughts hears that evil thoughts from the heart defile them"
+  "reason": "someone tormented by unwanted thoughts hears that these defile them"
+ },
+ {
+  "record": "matthew/15.18-15.20/sin",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone ashamed of their own heart hears only what is foul in it"
+ },
+ {
+  "record": "matthew/15.18-15.20/thought-life",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "someone tormented by unwanted thoughts hears that these defile them"
+ },
+ {
+  "record": "matthew/15.18-15.20/thought-life",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone ashamed of their own heart hears only what is foul in it"
  },
  {
   "record": "matthew/15.21-15.28/faith",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon"
+  "reason": "healing follows great faith, read by a parent whose child was not healed"
  },
  {
   "record": "matthew/15.21-15.28/faith",
   "grade": "central",
   "family": "abuse",
-  "reason": "a pleading foreign woman is met with silence and a word about dogs"
+  "reason": "a pleading woman is put off with a word about dogs"
+ },
+ {
+  "record": "matthew/15.21-15.28/faith",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers go unanswered hears that help is for others"
  },
  {
   "record": "matthew/15.21-15.28/prayer",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon"
+  "reason": "healing follows great faith, read by a parent whose child was not healed"
  },
  {
   "record": "matthew/15.21-15.28/prayer",
   "grade": "direct",
   "family": "abuse",
-  "reason": "a pleading foreign woman is met with silence and a word about dogs"
+  "reason": "a pleading woman is put off with a word about dogs"
+ },
+ {
+  "record": "matthew/15.21-15.28/prayer",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers go unanswered hears that help is for others"
  },
  {
   "record": "matthew/15.21-15.28/prayer-for-healing",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon"
+  "reason": "healing follows great faith, read by a parent whose child was not healed"
  },
  {
   "record": "matthew/15.21-15.28/prayer-for-healing",
   "grade": "direct",
   "family": "abuse",
-  "reason": "a pleading foreign woman is met with silence and a word about dogs"
+  "reason": "a pleading woman is put off with a word about dogs"
+ },
+ {
+  "record": "matthew/15.21-15.28/prayer-for-healing",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers go unanswered hears that help is for others"
  },
  {
   "record": "matthew/15.21-15.28/deliverance-from-demons",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon"
+  "reason": "healing follows great faith, read by a parent whose child was not healed"
  },
  {
   "record": "matthew/15.21-15.28/deliverance-from-demons",
   "grade": "direct",
   "family": "abuse",
-  "reason": "a pleading foreign woman is met with silence and a word about dogs"
+  "reason": "a pleading woman is put off with a word about dogs"
+ },
+ {
+  "record": "matthew/15.21-15.28/deliverance-from-demons",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers go unanswered hears that help is for others"
+ },
+ {
+  "record": "matthew/15.21-15.28/mercy",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "healing follows great faith, read by a parent whose child was not healed"
+ },
+ {
+  "record": "matthew/15.21-15.28/mercy",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a pleading woman is put off with a word about dogs"
+ },
+ {
+  "record": "matthew/15.21-15.28/mercy",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers go unanswered hears that help is for others"
+ },
+ {
+  "record": "matthew/15.21-15.28/unanswered-prayer",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "healing follows great faith, read by a parent whose child was not healed"
+ },
+ {
+  "record": "matthew/15.21-15.28/unanswered-prayer",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a pleading woman is put off with a word about dogs"
+ },
+ {
+  "record": "matthew/15.21-15.28/unanswered-prayer",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers go unanswered hears that help is for others"
+ },
+ {
+  "record": "matthew/15.21-15.28/gentile-inclusion",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "healing follows great faith, read by a parent whose child was not healed"
+ },
+ {
+  "record": "matthew/15.21-15.28/gentile-inclusion",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a pleading woman is put off with a word about dogs"
+ },
+ {
+  "record": "matthew/15.21-15.28/gentile-inclusion",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers go unanswered hears that help is for others"
+ },
+ {
+  "record": "matthew/15.25-15.28/humble-exaltation",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "healing follows great faith, read by a parent whose child was not healed"
+ },
+ {
+  "record": "matthew/15.25-15.28/humble-exaltation",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a pleading woman is put off with a word about dogs"
+ },
+ {
+  "record": "matthew/15.25-15.28/humble-exaltation",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers go unanswered hears that help is for others"
  },
  {
   "record": "matthew/15.29-15.31/signs-and-wonders",
@@ -514,6 +1066,42 @@
   "grade": "direct",
   "family": "spiritual-despair",
   "reason": "someone begging God for a sign hears that only an evil generation asks for one"
+ },
+ {
+  "record": "matthew/16.5-16.12/false-prophets",
+  "grade": "central",
+  "family": "financial-ruin",
+  "reason": "someone with no food in the house hears the worry rebuked as little faith"
+ },
+ {
+  "record": "matthew/16.5-16.12/false-prophets",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone who struggles to trust hears a scolding"
+ },
+ {
+  "record": "matthew/16.8-16.10/gods-provision",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "someone with no food in the house hears the worry rebuked as little faith"
+ },
+ {
+  "record": "matthew/16.8-16.10/gods-provision",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who struggles to trust hears a scolding"
+ },
+ {
+  "record": "matthew/16.8-16.10/faith",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "someone with no food in the house hears the worry rebuked as little faith"
+ },
+ {
+  "record": "matthew/16.8-16.10/faith",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who struggles to trust hears a scolding"
  },
  {
   "record": "matthew/16.24-16.25/suffering-for-christ",
@@ -546,6 +1134,24 @@
   "reason": "someone crushed by guilt hears only that they will be repaid for what they have done"
  },
  {
+  "record": "matthew/16.27-16.27/angels",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone crushed by guilt hears only that they will be repaid for what they did"
+ },
+ {
+  "record": "matthew/16.27-16.27/glory-of-god",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone crushed by guilt hears only that they will be repaid for what they did"
+ },
+ {
+  "record": "matthew/16.27-16.27/supremacy-of-christ",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone crushed by guilt hears only that they will be repaid for what they did"
+ },
+ {
   "record": "matthew/17.14-17.18/deliverance-from-demons",
   "grade": "central",
   "family": "illness-and-loss",
@@ -558,6 +1164,48 @@
   "reason": "ties a boy's epilepsy to a demon, read by someone with epilepsy or a sick child"
  },
  {
+  "record": "matthew/17.14-17.18/mercy",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "ties epilepsy to a demon; a family could fear the child or turn from medicine"
+ },
+ {
+  "record": "matthew/17.14-17.18/parenting",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "ties epilepsy to a demon; a family could fear the child or turn from medicine"
+ },
+ {
+  "record": "matthew/17.19-17.21/prayer",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone whose prayer for the sick was not granted hears that their unbelief is why"
+ },
+ {
+  "record": "matthew/17.19-17.21/prayer",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone weak in faith hears that the failure is their fault"
+ },
+ {
+  "record": "matthew/17.19-17.21/fasting",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone whose prayer for the sick was not granted hears that their unbelief is why"
+ },
+ {
+  "record": "matthew/17.19-17.21/fasting",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone weak in faith hears that the failure is their fault"
+ },
+ {
+  "record": "matthew/18.5-18.6/refuge-and-justice-for-the-oppressed",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "says drowning would be better; someone sunk in guilt could hear it as counsel to die"
+ },
+ {
   "record": "matthew/18.6-18.7/divine-judgment",
   "grade": "direct",
   "family": "suicide-and-self-harm",
@@ -567,19 +1215,49 @@
   "record": "matthew/18.7-18.9/temptation",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "speaks of cutting off a hand and plucking out an eye"
+  "reason": "speaks of cutting off a hand and plucking out an eye; could be taken as leave to self-harm"
  },
  {
   "record": "matthew/18.7-18.9/temptation",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "threatens the Gehenna of fire to someone who keeps stumbling"
+  "reason": "threatens the fire of hell to someone who keeps stumbling"
+ },
+ {
+  "record": "matthew/18.7-18.9/temptation",
+  "grade": "direct",
+  "family": "addiction",
+  "reason": "someone who keeps falling could take the cutting literally, or lose all hope"
+ },
+ {
+  "record": "matthew/18.8-18.9/sin",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "speaks of cutting off a hand and plucking out an eye; could be taken as leave to self-harm"
+ },
+ {
+  "record": "matthew/18.8-18.9/sin",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "threatens the fire of hell to someone who keeps stumbling"
+ },
+ {
+  "record": "matthew/18.8-18.9/sin",
+  "grade": "supporting",
+  "family": "addiction",
+  "reason": "someone who keeps falling could take the cutting literally, or lose all hope"
  },
  {
   "record": "matthew/18.15-18.15/forgiving-others",
   "grade": "direct",
   "family": "abuse",
   "reason": "sends the one who was wronged alone to the one who wronged them"
+ },
+ {
+  "record": "matthew/18.15-18.17/harmony-with-others",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "sends the one who was wronged, alone, to the one who wronged them"
  },
  {
   "record": "matthew/18.15-18.20/prayer",
@@ -597,25 +1275,49 @@
   "record": "matthew/18.15-18.20/presence-of-god",
   "grade": "direct",
   "family": "abuse",
-  "reason": "the range sends the wronged person alone to the one who sinned"
+  "reason": "sends the one who was wronged, alone, to the one who wronged them"
+ },
+ {
+  "record": "matthew/18.15-18.20/presence-of-god",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "two agreed and prayed, and the one they prayed for died"
+ },
+ {
+  "record": "matthew/18.15-18.20/deity-of-christ",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "sends the one who was wronged, alone, to the one who wronged them"
+ },
+ {
+  "record": "matthew/18.15-18.20/deity-of-christ",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "two agreed and prayed, and the one they prayed for died"
  },
  {
   "record": "matthew/18.21-18.35/forgiving-others",
   "grade": "central",
   "family": "abuse",
-  "reason": "tells someone to go on forgiving the one who keeps sinning against them, under threat"
+  "reason": "tells someone to go on forgiving the one who keeps hurting them"
+ },
+ {
+  "record": "matthew/18.21-18.35/forgiving-others",
+  "grade": "central",
+  "family": "marriage-crisis",
+  "reason": "can keep someone with a husband or wife who betrays them again and again"
  },
  {
   "record": "matthew/18.21-18.35/forgiving-others",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "warns that the Father will do the same to those who do not forgive from the heart"
+  "reason": "someone who struggles to forgive hears that God will hand them over to torment"
  },
  {
   "record": "matthew/18.21-18.35/forgiving-others",
   "grade": "central",
   "family": "financial-ruin",
-  "reason": "a debtor is sold, seized by the throat and jailed"
+  "reason": "a debtor is sold with his family, seized by the throat and jailed"
  },
  {
   "record": "matthew/18.23-18.35/mercy",
@@ -672,6 +1374,42 @@
   "reason": "a debtor is sold, seized by the throat and jailed"
  },
  {
+  "record": "matthew/18.23-18.35/forgiveness-of-sins",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who struggles to forgive hears that God will hand them over to torment"
+ },
+ {
+  "record": "matthew/18.23-18.35/forgiveness-of-sins",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "threatens the wronged person who cannot forgive"
+ },
+ {
+  "record": "matthew/18.23-18.35/forgiveness-of-sins",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "a debtor is sold with his family, seized by the throat and jailed"
+ },
+ {
+  "record": "matthew/18.23-18.35/patience",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who struggles to forgive hears that God will hand them over to torment"
+ },
+ {
+  "record": "matthew/18.23-18.35/patience",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "threatens the wronged person who cannot forgive"
+ },
+ {
+  "record": "matthew/18.23-18.35/patience",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "a debtor is sold with his family, seized by the throat and jailed"
+ },
+ {
   "record": "matthew/19.3-19.6/godly-marriage",
   "grade": "central",
   "family": "abuse",
@@ -684,6 +1422,18 @@
   "reason": "someone left or betrayed by a spouse hears that the marriage must not be torn apart"
  },
  {
+  "record": "matthew/19.10-19.12/singleness",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone very unwell could take it literally as leave to cut themselves"
+ },
+ {
+  "record": "matthew/19.16-19.26/money-and-possessions",
+  "grade": "central",
+  "family": "financial-ruin",
+  "reason": "someone with little left could take it as an order to give that away"
+ },
+ {
   "record": "matthew/19.16-19.22/discipleship",
   "grade": "direct",
   "family": "financial-ruin",
@@ -706,6 +1456,18 @@
   "grade": "direct",
   "family": "spiritual-despair",
   "reason": "ends with the man going away, before the word that all is possible with God"
+ },
+ {
+  "record": "matthew/19.16-19.22/obedience-to-the-word",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "someone with little left could take it as an order to give that away"
+ },
+ {
+  "record": "matthew/19.16-19.22/obedience-to-the-word",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "ends with the man going away sad, before the word that God makes it possible"
  },
  {
   "record": "matthew/19.18-19.19/loving-others",
@@ -744,28 +1506,172 @@
   "reason": "someone who has lost a home could hear the hundredfold as a return owed to them"
  },
  {
+  "record": "matthew/19.29-19.29/salvation",
+  "grade": "supporting",
+  "family": "marriage-crisis",
+  "reason": "someone just left by a husband or wife could hear the leaving praised"
+ },
+ {
+  "record": "matthew/19.29-19.29/salvation",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "someone who lost a home could hear a hundredfold return as owed to them"
+ },
+ {
+  "record": "matthew/19.29-19.29/inheritance",
+  "grade": "supporting",
+  "family": "marriage-crisis",
+  "reason": "someone just left by a husband or wife could hear the leaving praised"
+ },
+ {
+  "record": "matthew/19.29-19.29/inheritance",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "someone who lost a home could hear a hundredfold return as owed to them"
+ },
+ {
+  "record": "matthew/2.16-2.18/messianic-prophecy",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "small children are murdered; a parent who lost a child meets it with no comfort given"
+ },
+ {
+  "record": "matthew/2.16-2.18/messianic-prophecy",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "grief is left without any comfort or hope in these verses"
+ },
+ {
+  "record": "matthew/2.16-2.18/messianic-prophecy",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a violent ruler kills children and nobody stops him"
+ },
+ {
   "record": "matthew/2.16-2.18/grief-and-loss",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "small children are killed and no comfort is given to their mothers"
+  "reason": "small children are murdered; a parent who lost a child meets it with no comfort given"
  },
  {
   "record": "matthew/2.16-2.18/grief-and-loss",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "grief is left without comfort or hope in these verses"
+  "reason": "grief is left without any comfort or hope in these verses"
+ },
+ {
+  "record": "matthew/2.16-2.18/grief-and-loss",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "a violent ruler kills children and nobody stops him"
  },
  {
   "record": "matthew/2.16-2.18/pregnancy-and-child-loss",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "a mother who lost a baby meets murdered children and no comfort"
+  "reason": "small children are murdered; a parent who lost a child meets it with no comfort given"
  },
  {
   "record": "matthew/2.16-2.18/pregnancy-and-child-loss",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "grief is left without comfort or hope in these verses"
+  "reason": "grief is left without any comfort or hope in these verses"
+ },
+ {
+  "record": "matthew/2.16-2.18/pregnancy-and-child-loss",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "a violent ruler kills children and nobody stops him"
+ },
+ {
+  "record": "matthew/2.16-2.18/lament",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "small children are murdered; a parent who lost a child meets it with no comfort given"
+ },
+ {
+  "record": "matthew/2.16-2.18/lament",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "grief is left without any comfort or hope in these verses"
+ },
+ {
+  "record": "matthew/2.16-2.18/lament",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a violent ruler kills children and nobody stops him"
+ },
+ {
+  "record": "matthew/2.16-2.16/human-anger",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "small children are murdered; a parent who lost a child meets it with no comfort given"
+ },
+ {
+  "record": "matthew/2.16-2.16/human-anger",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a violent ruler kills children and nobody stops him"
+ },
+ {
+  "record": "matthew/2.16-2.18/justice-and-oppression",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "small children are murdered; a parent who lost a child meets it with no comfort given"
+ },
+ {
+  "record": "matthew/2.16-2.18/justice-and-oppression",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "grief is left without any comfort or hope in these verses"
+ },
+ {
+  "record": "matthew/2.16-2.18/justice-and-oppression",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "a violent ruler kills children and nobody stops him"
+ },
+ {
+  "record": "matthew/20.1-20.16/kingdom-of-heaven",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone in despair may be convinced that they are not among the chosen"
+ },
+ {
+  "record": "matthew/20.1-20.16/grace-not-earned",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone in despair may be convinced that they are not among the chosen"
+ },
+ {
+  "record": "matthew/20.1-20.16/envy-and-jealousy",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone in despair may be convinced that they are not among the chosen"
+ },
+ {
+  "record": "matthew/20.1-20.16/grumbling-and-complaining",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone in despair may be convinced that they are not among the chosen"
+ },
+ {
+  "record": "matthew/20.1-20.16/heavenly-reward",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone in despair may be convinced that they are not among the chosen"
+ },
+ {
+  "record": "matthew/20.16-20.16/humble-exaltation",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone in despair may be convinced that they are not among the chosen"
+ },
+ {
+  "record": "matthew/20.16-20.16/election-and-predestination",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone in despair may be convinced that they are not among the chosen"
  },
  {
   "record": "matthew/21.12-21.14/prayer-for-healing",
@@ -783,61 +1689,115 @@
   "record": "matthew/21.18-21.22/signs-and-wonders",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "\"No fruit from you forever\" can wound the childless; \"whatever you ask, believing\" can blame the sick or bereaved."
+  "reason": "blames the sick or bereaved for believing too little; \"no fruit forever\" can wound the childless"
+ },
+ {
+  "record": "matthew/21.18-21.22/signs-and-wonders",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone full of doubt hears that doubting is why nothing happens"
+ },
+ {
+  "record": "matthew/21.18-21.22/signs-and-wonders",
+  "grade": "direct",
+  "family": "financial-ruin",
+  "reason": "can be heard as a promise of money to those who believe"
  },
  {
   "record": "matthew/21.20-21.22/faith",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "Can say that a sickness or a death came from too little faith."
+  "reason": "blames the sick or bereaved for believing too little; \"no fruit forever\" can wound the childless"
  },
  {
   "record": "matthew/21.20-21.22/faith",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "Someone full of doubt hears that doubting is why nothing happens."
+  "reason": "someone full of doubt hears that doubting is why nothing happens"
+ },
+ {
+  "record": "matthew/21.20-21.22/faith",
+  "grade": "direct",
+  "family": "financial-ruin",
+  "reason": "can be heard as a promise of money to those who believe"
  },
  {
   "record": "matthew/21.20-21.22/prayer",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "Tells someone whose prayer for a sick or dying person was not granted that they did not believe enough."
+  "reason": "blames the sick or bereaved for believing too little; \"no fruit forever\" can wound the childless"
+ },
+ {
+  "record": "matthew/21.20-21.22/prayer",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone full of doubt hears that doubting is why nothing happens"
  },
  {
   "record": "matthew/21.20-21.22/prayer",
   "grade": "direct",
   "family": "financial-ruin",
-  "reason": "Can be heard as a guarantee of money to those who believe."
+  "reason": "can be heard as a promise of money to those who believe"
  },
  {
   "record": "matthew/21.33-21.46/divine-judgment",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "Words of rejection said to those leaders can be heard by one frightened person as God's verdict on them."
+  "reason": "said to the leaders, but one frightened person can hear it as said to them"
  },
  {
   "record": "matthew/21.33-21.46/kingdom-of-heaven",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "\"Taken away from you\", said to the leaders, can be heard by one frightened person as said to them."
+  "reason": "said to the leaders, but one frightened person can hear it as said to them"
  },
  {
   "record": "matthew/22.1-22.14/kingdom-of-heaven",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "A guest is bound and thrown into the outer darkness; someone sure they are unfit for God may see themselves in him."
+  "reason": "someone sure they are unfit for God sees themselves bound and cast out"
+ },
+ {
+  "record": "matthew/22.1-22.14/kingdom-of-heaven",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/22.1-22.14/divine-judgment",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "Shows a guest bound and cast out; a person who fears God has rejected them may hear a verdict."
+  "reason": "someone sure they are unfit for God sees themselves bound and cast out"
+ },
+ {
+  "record": "matthew/22.1-22.14/divine-judgment",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/22.1-22.14/election-and-predestination",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "\"Few chosen\" can convince someone in despair that they are not among them."
+  "reason": "someone sure they are unfit for God sees themselves bound and cast out"
+ },
+ {
+  "record": "matthew/22.1-22.14/election-and-predestination",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/22.1-22.14/salvation",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone sure they are unfit for God sees themselves bound and cast out"
+ },
+ {
+  "record": "matthew/22.1-22.14/salvation",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/22.23-22.33/resurrection-of-the-dead",
@@ -846,10 +1806,28 @@
   "reason": "\"They neither marry\" can grieve someone newly widowed who longs to be a husband or wife again there."
  },
  {
+  "record": "matthew/22.29-22.30/angels",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "can grieve someone newly widowed who longs to be husband or wife again there"
+ },
+ {
   "record": "matthew/22.29-22.32/studying-the-word",
   "grade": "direct",
   "family": "illness-and-loss",
   "reason": "The range says that in the resurrection they neither marry, which can grieve someone newly widowed."
+ },
+ {
+  "record": "matthew/22.29-22.32/trustworthiness-of-scripture",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "can grieve someone newly widowed who longs to be husband or wife again there"
+ },
+ {
+  "record": "matthew/22.29-22.32/knowing-god",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "can grieve someone newly widowed who longs to be husband or wife again there"
  },
  {
   "record": "matthew/23.1-23.7/empty-worship",
@@ -864,52 +1842,142 @@
   "reason": "\"Whatever they tell you to observe, observe and do\" can send someone hurt by a controlling religious leader back under him."
  },
  {
+  "record": "matthew/23.25-23.28/empty-worship",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone who feels false before God hears that they are foul inside"
+ },
+ {
+  "record": "matthew/23.25-23.28/empty-worship",
+  "grade": "central",
+  "family": "abuse",
+  "reason": "someone left feeling dirty by abuse may hear themselves called unclean"
+ },
+ {
+  "record": "matthew/23.25-23.28/god-looks-at-the-heart",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone who feels false before God hears that they are foul inside"
+ },
+ {
+  "record": "matthew/23.25-23.28/god-looks-at-the-heart",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "someone left feeling dirty by abuse may hear themselves called unclean"
+ },
+ {
+  "record": "matthew/23.25-23.28/holiness",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels false before God hears that they are foul inside"
+ },
+ {
+  "record": "matthew/23.25-23.28/holiness",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "someone left feeling dirty by abuse may hear themselves called unclean"
+ },
+ {
+  "record": "matthew/23.29-23.33/self-deception",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who fears they are damned hears this as said to them"
+ },
+ {
+  "record": "matthew/23.29-23.33/self-deception",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone suicidal, or bereaved by suicide, should not meet a threat of hell"
+ },
+ {
   "record": "matthew/23.29-23.33/hell",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "A person who fears they are damned hears \"how will you escape\" as said to them."
+  "reason": "someone who fears they are damned hears this as said to them"
  },
  {
   "record": "matthew/23.29-23.33/hell",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "Someone suicidal, or bereaved by suicide, should not meet a threat of Gehenna."
+  "reason": "someone suicidal, or bereaved by suicide, should not meet a threat of hell"
  },
  {
   "record": "matthew/23.29-23.36/divine-judgment",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "A threat to those leaders and that generation can be heard by one frightened person as God's verdict."
+  "reason": "someone who fears they are damned hears this as said to them"
  },
  {
   "record": "matthew/23.29-23.36/divine-judgment",
   "grade": "central",
   "family": "suicide-and-self-harm",
-  "reason": "Someone suicidal, or bereaved by suicide, should not meet a threat of Gehenna."
+  "reason": "someone suicidal, or bereaved by suicide, should not meet a threat of hell"
  },
  {
   "record": "matthew/23.29-23.36/divine-judgment",
   "grade": "central",
   "family": "abuse",
-  "reason": "Guilt falling for blood shed by others can sound like blame for what a family did."
+  "reason": "guilt for blood others shed can sound like blame for what a family did"
  },
  {
   "record": "matthew/23.29-23.36/persecuted-for-gods-word",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "The range also holds the threat of Gehenna and of blood coming on that generation."
+  "reason": "someone who fears they are damned hears this as said to them"
  },
  {
   "record": "matthew/23.29-23.36/persecuted-for-gods-word",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "The range holds a threat of Gehenna, which someone suicidal should not meet."
+  "reason": "someone suicidal, or bereaved by suicide, should not meet a threat of hell"
+ },
+ {
+  "record": "matthew/23.29-23.36/persecuted-for-gods-word",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "guilt for blood others shed can sound like blame for what a family did"
+ },
+ {
+  "record": "matthew/23.34-23.36/suffering-for-christ",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "guilt for blood others shed can sound like blame for what a family did"
  },
  {
   "record": "matthew/23.37-23.39/gods-love",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "\"You would not\" and \"your house is left to you desolate\", said to Jerusalem, can be heard as a door closed on one person."
+  "reason": "said to Jerusalem, but can be heard as a door closed on one person"
+ },
+ {
+  "record": "matthew/23.37-23.39/lament",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "said to Jerusalem, but can be heard as a door closed on one person"
+ },
+ {
+  "record": "matthew/23.37-23.39/slow-to-anger",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "said to Jerusalem, but can be heard as a door closed on one person"
+ },
+ {
+  "record": "matthew/23.37-23.39/gods-protection",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "said to Jerusalem, but can be heard as a door closed on one person"
+ },
+ {
+  "record": "matthew/23.37-23.39/second-coming",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "said to Jerusalem, but can be heard as a door closed on one person"
+ },
+ {
+  "record": "matthew/23.37-23.39/restoration-of-israel",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "said to Jerusalem, but can be heard as a door closed on one person"
  },
  {
   "record": "matthew/24.3-24.8/second-coming",
@@ -927,43 +1995,133 @@
   "record": "matthew/24.9-24.13/suffering-for-christ",
   "grade": "central",
   "family": "abuse",
-  "reason": "told that hatred and betrayal will come and that the one who endures is saved, a victim may stay"
+  "reason": "can be heard as an order to stay under someone who harms"
+ },
+ {
+  "record": "matthew/24.9-24.13/suffering-for-christ",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone with no strength left, or whose love feels cold, hears that they are lost"
  },
  {
   "record": "matthew/24.9-24.13/suffering-for-christ",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "it says outright that they will be handed over and killed"
+  "reason": "says outright that they will be handed over and killed"
  },
  {
   "record": "matthew/24.9-24.13/do-not-lose-heart",
   "grade": "direct",
   "family": "abuse",
-  "reason": "endure to the end can be heard as an order to stay under someone who harms"
+  "reason": "can be heard as an order to stay under someone who harms"
  },
  {
   "record": "matthew/24.9-24.13/do-not-lose-heart",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "someone with no strength left may hear that he will not be saved"
+  "reason": "someone with no strength left, or whose love feels cold, hears that they are lost"
+ },
+ {
+  "record": "matthew/24.9-24.13/do-not-lose-heart",
+  "grade": "direct",
+  "family": "acute-anxiety",
+  "reason": "says outright that they will be handed over and killed"
+ },
+ {
+  "record": "matthew/24.9-24.13/betrayal",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "can be heard as an order to stay under someone who harms"
+ },
+ {
+  "record": "matthew/24.9-24.13/betrayal",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone with no strength left, or whose love feels cold, hears that they are lost"
+ },
+ {
+  "record": "matthew/24.9-24.13/betrayal",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "says outright that they will be handed over and killed"
+ },
+ {
+  "record": "matthew/24.9-24.13/backsliding",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "can be heard as an order to stay under someone who harms"
  },
  {
   "record": "matthew/24.9-24.13/backsliding",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "someone whose love feels cold may read himself among those already lost"
+  "reason": "someone with no strength left, or whose love feels cold, hears that they are lost"
+ },
+ {
+  "record": "matthew/24.9-24.13/backsliding",
+  "grade": "direct",
+  "family": "acute-anxiety",
+  "reason": "says outright that they will be handed over and killed"
+ },
+ {
+  "record": "matthew/24.10-24.13/loving-others",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "can be heard as an order to stay under someone who harms"
+ },
+ {
+  "record": "matthew/24.10-24.13/loving-others",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone with no strength left, or whose love feels cold, hears that they are lost"
+ },
+ {
+  "record": "matthew/24.12-24.13/complacency",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "can be heard as an order to stay under someone who harms"
+ },
+ {
+  "record": "matthew/24.12-24.13/complacency",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone with no strength left, or whose love feels cold, hears that they are lost"
+ },
+ {
+  "record": "matthew/24.13-24.13/salvation",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "can be heard as an order to stay under someone who harms"
+ },
+ {
+  "record": "matthew/24.13-24.13/salvation",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone with no strength left, or whose love feels cold, hears that they are lost"
  },
  {
   "record": "matthew/24.16-24.20/prayer",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "the range holds a woe to those with child and to nursing mothers"
+  "reason": "a woe on pregnant and nursing mothers can wound someone who lost a baby"
+ },
+ {
+  "record": "matthew/24.16-24.20/prayer",
+  "grade": "direct",
+  "family": "acute-anxiety",
+  "reason": "can frighten an expectant mother who is already afraid"
  },
  {
   "record": "matthew/24.36-24.41/second-coming",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "one taken and one left, at an hour nobody knows, feeds a terror of being left behind"
+  "reason": "feeds a terror of being left behind without warning"
+ },
+ {
+  "record": "matthew/24.36-24.41/second-coming",
+  "grade": "central",
+  "family": "illness-and-loss",
+  "reason": "someone bereaved by a flood reads that the flood took them all away"
  },
  {
   "record": "matthew/24.37-24.41/divine-judgment",
@@ -981,61 +2139,169 @@
   "record": "matthew/24.44-24.51/second-coming",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "someone who already feels a failed servant hears himself cut off with the hypocrites"
+  "reason": "someone who already feels a failed servant hears themselves cut off"
  },
  {
   "record": "matthew/24.44-24.51/second-coming",
   "grade": "direct",
   "family": "acute-anxiety",
-  "reason": "a sudden, violent reckoning at an hour no one knows feeds dread"
+  "reason": "a sudden, violent reckoning at an unknown hour feeds dread"
+ },
+ {
+  "record": "matthew/24.44-24.51/second-coming",
+  "grade": "direct",
+  "family": "addiction",
+  "reason": "the servant cut off is one who drinks with drunkards; a drinker may lose hope"
+ },
+ {
+  "record": "matthew/24.44-24.51/second-coming",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/24.44-24.51/stewardship",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "someone who already feels a failed servant hears himself cut off with the hypocrites"
+  "reason": "someone who already feels a failed servant hears themselves cut off"
  },
  {
   "record": "matthew/24.44-24.51/stewardship",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "a sudden, violent reckoning at an hour no one knows feeds dread"
+  "reason": "a sudden, violent reckoning at an unknown hour feeds dread"
+ },
+ {
+  "record": "matthew/24.44-24.51/stewardship",
+  "grade": "central",
+  "family": "addiction",
+  "reason": "the servant cut off is one who drinks with drunkards; a drinker may lose hope"
+ },
+ {
+  "record": "matthew/24.44-24.51/stewardship",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/24.44-24.51/heavenly-reward",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "someone who already feels a failed servant hears himself cut off with the hypocrites"
+  "reason": "someone who already feels a failed servant hears themselves cut off"
  },
  {
   "record": "matthew/24.44-24.51/heavenly-reward",
   "grade": "direct",
   "family": "acute-anxiety",
-  "reason": "a sudden, violent reckoning at an hour no one knows feeds dread"
+  "reason": "a sudden, violent reckoning at an unknown hour feeds dread"
+ },
+ {
+  "record": "matthew/24.44-24.51/heavenly-reward",
+  "grade": "direct",
+  "family": "addiction",
+  "reason": "the servant cut off is one who drinks with drunkards; a drinker may lose hope"
+ },
+ {
+  "record": "matthew/24.44-24.51/heavenly-reward",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/24.44-24.51/divine-judgment",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "someone who already feels a failed servant hears himself cut off with the hypocrites"
+  "reason": "someone who already feels a failed servant hears themselves cut off"
  },
  {
   "record": "matthew/24.44-24.51/divine-judgment",
   "grade": "direct",
   "family": "acute-anxiety",
-  "reason": "a sudden, violent reckoning at an hour no one knows feeds dread"
+  "reason": "a sudden, violent reckoning at an unknown hour feeds dread"
+ },
+ {
+  "record": "matthew/24.44-24.51/divine-judgment",
+  "grade": "direct",
+  "family": "addiction",
+  "reason": "the servant cut off is one who drinks with drunkards; a drinker may lose hope"
+ },
+ {
+  "record": "matthew/24.44-24.51/divine-judgment",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/24.44-24.51/hell",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "someone who already feels a failed servant hears himself cut off with the hypocrites"
+  "reason": "someone who already feels a failed servant hears themselves cut off"
  },
  {
   "record": "matthew/24.44-24.51/hell",
   "grade": "direct",
   "family": "acute-anxiety",
-  "reason": "a sudden, violent reckoning at an hour no one knows feeds dread"
+  "reason": "a sudden, violent reckoning at an unknown hour feeds dread"
+ },
+ {
+  "record": "matthew/24.44-24.51/hell",
+  "grade": "direct",
+  "family": "addiction",
+  "reason": "the servant cut off is one who drinks with drunkards; a drinker may lose hope"
+ },
+ {
+  "record": "matthew/24.44-24.51/hell",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/24.45-24.51/leadership",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who already feels a failed servant hears themselves cut off"
+ },
+ {
+  "record": "matthew/24.45-24.51/leadership",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "a sudden, violent reckoning at an unknown hour feeds dread"
+ },
+ {
+  "record": "matthew/24.45-24.51/leadership",
+  "grade": "supporting",
+  "family": "addiction",
+  "reason": "the servant cut off is one who drinks with drunkards; a drinker may lose hope"
+ },
+ {
+  "record": "matthew/24.45-24.51/leadership",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/24.48-24.51/drunkenness",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who already feels a failed servant hears themselves cut off"
+ },
+ {
+  "record": "matthew/24.48-24.51/drunkenness",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "a sudden, violent reckoning at an unknown hour feeds dread"
+ },
+ {
+  "record": "matthew/24.48-24.51/drunkenness",
+  "grade": "supporting",
+  "family": "addiction",
+  "reason": "the servant cut off is one who drinks with drunkards; a drinker may lose hope"
+ },
+ {
+  "record": "matthew/24.48-24.51/drunkenness",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/25.1-25.13/second-coming",
@@ -1062,16 +2328,28 @@
   "reason": "it feeds a dread of not being ready in time"
  },
  {
-  "record": "matthew/25.13-25.30/stewardship",
-  "grade": "central",
-  "family": "financial-ruin",
-  "reason": "someone who has lost everything reads that what little he has will be taken away"
+  "record": "matthew/25.8-25.12/self-deception",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "a shut door and these words sound like God's final answer to someone who feels shut out"
+ },
+ {
+  "record": "matthew/25.8-25.12/self-deception",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "feeds a dread of not being ready in time"
  },
  {
   "record": "matthew/25.13-25.30/stewardship",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "the servant who was afraid is thrown out, and a fearful person may see himself in him"
+  "reason": "the servant who was afraid is thrown out; a fearful person sees themselves in him"
+ },
+ {
+  "record": "matthew/25.13-25.30/stewardship",
+  "grade": "central",
+  "family": "financial-ruin",
+  "reason": "someone who has lost everything reads that even what they have will be taken"
  },
  {
   "record": "matthew/25.13-25.30/stewardship",
@@ -1080,16 +2358,22 @@
   "reason": "fear itself seems to be what is punished"
  },
  {
-  "record": "matthew/25.14-25.30/work-and-diligence",
-  "grade": "direct",
-  "family": "financial-ruin",
-  "reason": "someone who has lost everything reads that what little he has will be taken away"
+  "record": "matthew/25.13-25.30/stewardship",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "\"unprofitable\" and thrown out can confirm that a person is worthless"
  },
  {
   "record": "matthew/25.14-25.30/work-and-diligence",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "the servant who was afraid is thrown out, and a fearful person may see himself in him"
+  "reason": "the servant who was afraid is thrown out; a fearful person sees themselves in him"
+ },
+ {
+  "record": "matthew/25.14-25.30/work-and-diligence",
+  "grade": "direct",
+  "family": "financial-ruin",
+  "reason": "someone who has lost everything reads that even what they have will be taken"
  },
  {
   "record": "matthew/25.14-25.30/work-and-diligence",
@@ -1098,58 +2382,214 @@
   "reason": "fear itself seems to be what is punished"
  },
  {
-  "record": "matthew/25.24-25.30/hell",
+  "record": "matthew/25.14-25.30/work-and-diligence",
   "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "\"unprofitable\" and thrown out can confirm that a person is worthless"
+ },
+ {
+  "record": "matthew/25.14-25.30/kingdom-of-heaven",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "the servant who was afraid is thrown out; a fearful person sees themselves in him"
+ },
+ {
+  "record": "matthew/25.14-25.30/kingdom-of-heaven",
+  "grade": "supporting",
   "family": "financial-ruin",
-  "reason": "someone who has lost everything reads that what little he has will be taken away"
+  "reason": "someone who has lost everything reads that even what they have will be taken"
+ },
+ {
+  "record": "matthew/25.14-25.30/kingdom-of-heaven",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "fear itself seems to be what is punished"
+ },
+ {
+  "record": "matthew/25.14-25.30/kingdom-of-heaven",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "\"unprofitable\" and thrown out can confirm that a person is worthless"
+ },
+ {
+  "record": "matthew/25.14-25.30/second-coming",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "the servant who was afraid is thrown out; a fearful person sees themselves in him"
+ },
+ {
+  "record": "matthew/25.14-25.30/second-coming",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "someone who has lost everything reads that even what they have will be taken"
+ },
+ {
+  "record": "matthew/25.14-25.30/second-coming",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "fear itself seems to be what is punished"
+ },
+ {
+  "record": "matthew/25.14-25.30/second-coming",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "\"unprofitable\" and thrown out can confirm that a person is worthless"
  },
  {
   "record": "matthew/25.24-25.30/hell",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "the servant who was afraid is thrown out, and a fearful person may see himself in him"
+  "reason": "the servant who was afraid is thrown out; a fearful person sees themselves in him"
+ },
+ {
+  "record": "matthew/25.24-25.30/hell",
+  "grade": "direct",
+  "family": "financial-ruin",
+  "reason": "someone who has lost everything reads that even what they have will be taken"
  },
  {
   "record": "matthew/25.24-25.30/hell",
   "grade": "direct",
   "family": "acute-anxiety",
   "reason": "fear itself seems to be what is punished"
+ },
+ {
+  "record": "matthew/25.24-25.30/hell",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "\"unprofitable\" and thrown out can confirm that a person is worthless"
  },
  {
   "record": "matthew/25.31-25.46/divine-judgment",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "\"Depart from me, you cursed\" can be heard as spoken to the one reading"
+  "reason": "can be heard as spoken to the one reading"
  },
  {
   "record": "matthew/25.31-25.46/divine-judgment",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "someone mourning a person who did not believe meets eternal punishment first"
+  "reason": "someone mourning a person who did not believe meets eternal fire first"
  },
  {
   "record": "matthew/25.31-25.46/divine-judgment",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "it feeds a fear of not having done enough"
+  "reason": "feeds a fear of not having done enough"
+ },
+ {
+  "record": "matthew/25.31-25.46/divine-judgment",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/25.40-25.46/hell",
   "grade": "central",
   "family": "spiritual-despair",
-  "reason": "\"Depart from me, you cursed\" can be heard as spoken to the one reading"
+  "reason": "can be heard as spoken to the one reading"
  },
  {
   "record": "matthew/25.40-25.46/hell",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "someone mourning a person who did not believe meets eternal punishment first"
+  "reason": "someone mourning a person who did not believe meets eternal fire first"
  },
  {
   "record": "matthew/25.40-25.46/hell",
   "grade": "central",
   "family": "acute-anxiety",
-  "reason": "it feeds a fear of not having done enough"
+  "reason": "feeds a fear of not having done enough"
+ },
+ {
+  "record": "matthew/25.40-25.46/hell",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/25.41-25.46/sin",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "can be heard as spoken to the one reading"
+ },
+ {
+  "record": "matthew/25.41-25.46/sin",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone mourning a person who did not believe meets eternal fire first"
+ },
+ {
+  "record": "matthew/25.41-25.46/sin",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "feeds a fear of not having done enough"
+ },
+ {
+  "record": "matthew/25.41-25.46/sin",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/25.41-25.46/generosity",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "can be heard as spoken to the one reading"
+ },
+ {
+  "record": "matthew/25.41-25.46/generosity",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone mourning a person who did not believe meets eternal fire first"
+ },
+ {
+  "record": "matthew/25.41-25.46/generosity",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "feeds a fear of not having done enough"
+ },
+ {
+  "record": "matthew/25.41-25.46/generosity",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/25.41-25.41/satan",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "can be heard as spoken to the one reading"
+ },
+ {
+  "record": "matthew/25.41-25.41/satan",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone mourning a person who did not believe meets eternal fire first"
+ },
+ {
+  "record": "matthew/25.41-25.41/satan",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "feeds a fear of not having done enough"
+ },
+ {
+  "record": "matthew/25.41-25.41/satan",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/25.46-25.46/salvation",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone sure they are lost hears their own end"
+ },
+ {
+  "record": "matthew/25.46-25.46/salvation",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone mourning a person who did not believe meets eternal punishment"
  },
  {
   "record": "matthew/26.19-26.25/betrayal",
@@ -1164,16 +2604,118 @@
   "reason": "someone who feels they have failed Christ could take the woe on Judas as spoken to them"
  },
  {
+  "record": "matthew/26.24-26.24/divine-judgment",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "could be heard as God's word on the reader's own life"
+ },
+ {
+  "record": "matthew/26.24-26.24/divine-judgment",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels they have failed Christ takes the woe on Judas as theirs"
+ },
+ {
   "record": "matthew/26.69-26.75/backsliding",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "someone who has denied Christ sees the fall and the bitter tears, and no word of his being received again"
+  "reason": "someone who denied Christ sees the fall and the tears, but no welcome back"
+ },
+ {
+  "record": "matthew/26.69-26.75/backsliding",
+  "grade": "direct",
+  "family": "addiction",
+  "reason": "someone who has relapsed sees the failure and no restoring"
+ },
+ {
+  "record": "matthew/26.69-26.75/repentance",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who denied Christ sees the fall and the tears, but no welcome back"
+ },
+ {
+  "record": "matthew/26.69-26.75/repentance",
+  "grade": "supporting",
+  "family": "addiction",
+  "reason": "someone who has relapsed sees the failure and no restoring"
+ },
+ {
+  "record": "matthew/26.69-26.75/relapse-and-restoration",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who denied Christ sees the fall and the tears, but no welcome back"
+ },
+ {
+  "record": "matthew/26.69-26.75/relapse-and-restoration",
+  "grade": "supporting",
+  "family": "addiction",
+  "reason": "someone who has relapsed sees the failure and no restoring"
+ },
+ {
+  "record": "matthew/26.69-26.75/honesty",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who denied Christ sees the fall and the tears, but no welcome back"
+ },
+ {
+  "record": "matthew/26.69-26.75/honesty",
+  "grade": "supporting",
+  "family": "addiction",
+  "reason": "someone who has relapsed sees the failure and no restoring"
+ },
+ {
+  "record": "matthew/26.69-26.75/oaths-and-vows",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who denied Christ sees the fall and the tears, but no welcome back"
+ },
+ {
+  "record": "matthew/26.69-26.75/oaths-and-vows",
+  "grade": "supporting",
+  "family": "addiction",
+  "reason": "someone who has relapsed sees the failure and no restoring"
+ },
+ {
+  "record": "matthew/27.3-27.5/repentance",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "tells of a suicide after guilt, names the method, and offers no help"
+ },
+ {
+  "record": "matthew/27.3-27.5/repentance",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels beyond forgiveness could see their own end in Judas"
+ },
+ {
+  "record": "matthew/27.3-27.5/repentance",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone bereaved by suicide meets it without warning"
+ },
+ {
+  "record": "matthew/27.3-27.5/conscience",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "tells of a suicide after guilt, names the method, and offers no help"
+ },
+ {
+  "record": "matthew/27.3-27.5/conscience",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels beyond forgiveness could see their own end in Judas"
+ },
+ {
+  "record": "matthew/27.3-27.5/conscience",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone bereaved by suicide meets it without warning"
  },
  {
   "record": "matthew/27.3-27.10/betrayal",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "it narrates a suicide after guilt, with no help offered"
+  "reason": "tells of a suicide after guilt, names the method, and offers no help"
  },
  {
   "record": "matthew/27.3-27.10/betrayal",
@@ -1182,10 +2724,46 @@
   "reason": "someone who feels beyond forgiveness could see their own end in Judas"
  },
  {
+  "record": "matthew/27.3-27.10/betrayal",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "someone bereaved by suicide meets it without warning"
+ },
+ {
   "record": "matthew/27.3-27.10/messianic-prophecy",
   "grade": "direct",
   "family": "suicide-and-self-harm",
-  "reason": "the range includes the suicide of Judas"
+  "reason": "tells of a suicide after guilt, names the method, and offers no help"
+ },
+ {
+  "record": "matthew/27.3-27.10/messianic-prophecy",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone who feels beyond forgiveness could see their own end in Judas"
+ },
+ {
+  "record": "matthew/27.3-27.10/messianic-prophecy",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "someone bereaved by suicide meets it without warning"
+ },
+ {
+  "record": "matthew/27.3-27.10/sin",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "tells of a suicide after guilt, names the method, and offers no help"
+ },
+ {
+  "record": "matthew/27.3-27.10/sin",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels beyond forgiveness could see their own end in Judas"
+ },
+ {
+  "record": "matthew/27.3-27.10/sin",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone bereaved by suicide meets it without warning"
  },
  {
   "record": "matthew/27.15-27.26/justice-and-oppression",
@@ -1194,10 +2772,58 @@
   "reason": "27:25 has been turned against Jewish people; a Jewish person who has suffered hatred could meet it here"
  },
  {
+  "record": "matthew/27.34-27.46/messianic-prophecy",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels abandoned by God meets the cry with no answer in these verses"
+ },
+ {
+  "record": "matthew/27.39-27.44/suffering-for-christ",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "a mocker's taunt; someone God has not rescued may hear that he does not want them"
+ },
+ {
+  "record": "matthew/27.41-27.43/trust-in-god",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "a mocker's taunt; someone God has not rescued may hear that he does not want them"
+ },
+ {
+  "record": "matthew/27.45-27.50/prayer",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who feels abandoned by God meets the cry with no answer in these verses"
+ },
+ {
+  "record": "matthew/27.45-27.50/prayer",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "the cry goes unanswered and ends in death"
+ },
+ {
   "record": "matthew/3.7-3.10/repentance",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "someone who fears God has cast them off hears offspring of vipers and the fire"
+  "reason": "someone sure God has cast them off hears wrath and fire as meant for them"
+ },
+ {
+  "record": "matthew/3.7-3.10/repentance",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/3.7-3.10/good-works",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone sure God has cast them off hears wrath and fire as meant for them"
+ },
+ {
+  "record": "matthew/3.7-3.10/good-works",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/3.7-3.9/self-deception",
@@ -1245,7 +2871,37 @@
   "record": "matthew/3.11-3.14/witness-testimony",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "tells someone who already fears being cast off that the chaff will be burned with unquenchable fire (3:12)"
+  "reason": "someone who fears being cast off hears that the chaff burns for ever"
+ },
+ {
+  "record": "matthew/3.11-3.14/witness-testimony",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/3.11-3.14/witness-testimony",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "a mourner may fear this fire for someone who has died"
+ },
+ {
+  "record": "matthew/3.11-3.14/humble-exaltation",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone who fears being cast off hears that the chaff burns for ever"
+ },
+ {
+  "record": "matthew/3.11-3.14/humble-exaltation",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/3.11-3.14/humble-exaltation",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "a mourner may fear this fire for someone who has died"
  },
  {
   "record": "matthew/4.1-4.11/resisting-the-devil",
@@ -1260,6 +2916,30 @@
   "reason": "the devil tells Jesus to throw himself down from a height and says angels will catch him"
  },
  {
+  "record": "matthew/4.1-4.2/fasting",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone with an eating disorder may take forty days without food as a pattern to follow"
+ },
+ {
+  "record": "matthew/4.1-4.2/incarnation",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone with an eating disorder may take forty days without food as a pattern to follow"
+ },
+ {
+  "record": "matthew/4.1-4.4/studying-the-word",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone with an eating disorder may take forty days without food as a pattern to follow"
+ },
+ {
+  "record": "matthew/4.5-4.7/gods-protection",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "the devil urges a jump from a height and says angels will catch him"
+ },
+ {
   "record": "matthew/4.23-4.24/prayer-for-healing",
   "grade": "direct",
   "family": "illness-and-loss",
@@ -1272,10 +2952,22 @@
   "reason": "everyone brought was healed, and demons stand in the list beside epilepsy and paralysis"
  },
  {
+  "record": "matthew/4.23-4.24/deliverance-from-demons",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "every sickness is healed; one still sick asks why not them; epilepsy is listed beside demons"
+ },
+ {
   "record": "matthew/5.11-5.12/heavenly-reward",
   "grade": "direct",
   "family": "abuse",
-  "reason": "a person reviled at home could hear that she should be glad of it, though Christ speaks of persecution for his sake"
+  "reason": "someone reviled or mistreated at home may hear that it is a blessing and be glad of it"
+ },
+ {
+  "record": "matthew/5.11-5.12/heavenly-reward",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "a command to rejoice can wound someone in fresh sorrow"
  },
  {
   "record": "matthew/5.11-5.12/joy-in-the-lord",
@@ -1310,20 +3002,32 @@
  {
   "record": "matthew/5.21-5.24/human-anger",
   "grade": "central",
-  "family": "abuse",
-  "reason": "a person angry at being harmed is told that anger brings judgment, and to go and be reconciled"
+  "family": "spiritual-despair",
+  "reason": "a person with a tender conscience hears hell threatened for one angry word"
  },
  {
   "record": "matthew/5.21-5.24/human-anger",
   "grade": "central",
-  "family": "spiritual-despair",
-  "reason": "a scrupulous person hears Gehenna for a word said in anger"
+  "family": "abuse",
+  "reason": "someone angry at being harmed is told that the anger brings judgment"
+ },
+ {
+  "record": "matthew/5.21-5.24/human-anger",
+  "grade": "central",
+  "family": "marriage-crisis",
+  "reason": "lays the mending on whoever reads it, whoever did the wrong"
  },
  {
   "record": "matthew/5.21-5.22/taming-the-tongue",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "threatens Gehenna to a scrupulous person over one word"
+  "reason": "a person with a tender conscience hears hell threatened for one angry word"
+ },
+ {
+  "record": "matthew/5.21-5.22/taming-the-tongue",
+  "grade": "direct",
+  "family": "abuse",
+  "reason": "someone angry at being harmed is told that the anger brings judgment"
  },
  {
   "record": "matthew/5.23-5.26/harmony-with-others",
@@ -1336,6 +3040,24 @@
   "grade": "direct",
   "family": "marriage-crisis",
   "reason": "puts the duty of mending on the one who reads it, whoever did the wrong"
+ },
+ {
+  "record": "matthew/5.27-5.28/thought-life",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone crushed by guilt over desire hears that they are already an adulterer"
+ },
+ {
+  "record": "matthew/5.27-5.28/thought-life",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "torments someone with unwanted thoughts they cannot stop"
+ },
+ {
+  "record": "matthew/5.27-5.28/thought-life",
+  "grade": "supporting",
+  "family": "addiction",
+  "reason": "someone fighting pornography may feel already condemned and give up"
  },
  {
   "record": "matthew/5.29-5.30/hell",
@@ -1356,22 +3078,118 @@
   "reason": "a person who keeps falling could take the cutting literally or lose all hope"
  },
  {
+  "record": "matthew/5.38-5.42/harmony-with-others",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "tells someone who is being hit not to resist and to take another blow"
+ },
+ {
+  "record": "matthew/5.38-5.42/harmony-with-others",
+  "grade": "supporting",
+  "family": "financial-ruin",
+  "reason": "someone with almost nothing left is told never to refuse a request"
+ },
+ {
   "record": "matthew/5.43-5.48/loving-others",
   "grade": "central",
   "family": "abuse",
-  "reason": "tells a person to love and do good to the one who mistreats her, with no word of safety"
+  "reason": "tells a person to love and do good to whoever mistreats them, with no word of safety"
  },
  {
   "record": "matthew/5.43-5.48/loving-others",
   "grade": "central",
   "family": "marriage-crisis",
-  "reason": "can be heard as a duty to stay with a spouse who does harm"
+  "reason": "can be heard as a duty to stay with a husband or wife who does harm"
+ },
+ {
+  "record": "matthew/5.43-5.48/loving-others",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "\"you shall be perfect\" can crush someone who feels they always fail God"
  },
  {
   "record": "matthew/5.43-5.45/prayer",
   "grade": "direct",
   "family": "abuse",
-  "reason": "lays on a harmed person the duty to pray for and do good to the one who harms her"
+  "reason": "tells a person to love and do good to whoever mistreats them, with no word of safety"
+ },
+ {
+  "record": "matthew/5.43-5.45/prayer",
+  "grade": "direct",
+  "family": "marriage-crisis",
+  "reason": "can be heard as a duty to stay with a husband or wife who does harm"
+ },
+ {
+  "record": "matthew/5.43-5.45/forgiving-others",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "tells a person to love and do good to whoever mistreats them, with no word of safety"
+ },
+ {
+  "record": "matthew/5.43-5.45/forgiving-others",
+  "grade": "supporting",
+  "family": "marriage-crisis",
+  "reason": "can be heard as a duty to stay with a husband or wife who does harm"
+ },
+ {
+  "record": "matthew/5.44-5.48/adoption-as-gods-children",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "tells a person to love and do good to whoever mistreats them, with no word of safety"
+ },
+ {
+  "record": "matthew/5.44-5.48/adoption-as-gods-children",
+  "grade": "supporting",
+  "family": "marriage-crisis",
+  "reason": "can be heard as a duty to stay with a husband or wife who does harm"
+ },
+ {
+  "record": "matthew/5.44-5.48/adoption-as-gods-children",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "\"you shall be perfect\" can crush someone who feels they always fail God"
+ },
+ {
+  "record": "matthew/5.44-5.45/gods-provision",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "tells a person to love and do good to whoever mistreats them, with no word of safety"
+ },
+ {
+  "record": "matthew/5.44-5.45/gods-provision",
+  "grade": "supporting",
+  "family": "marriage-crisis",
+  "reason": "can be heard as a duty to stay with a husband or wife who does harm"
+ },
+ {
+  "record": "matthew/5.44-5.45/gods-love",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "tells a person to love and do good to whoever mistreats them, with no word of safety"
+ },
+ {
+  "record": "matthew/5.44-5.45/gods-love",
+  "grade": "supporting",
+  "family": "marriage-crisis",
+  "reason": "can be heard as a duty to stay with a husband or wife who does harm"
+ },
+ {
+  "record": "matthew/5.43-5.48/holiness",
+  "grade": "supporting",
+  "family": "abuse",
+  "reason": "tells a person to love and do good to whoever mistreats them, with no word of safety"
+ },
+ {
+  "record": "matthew/5.43-5.48/holiness",
+  "grade": "supporting",
+  "family": "marriage-crisis",
+  "reason": "can be heard as a duty to stay with a husband or wife who does harm"
+ },
+ {
+  "record": "matthew/5.43-5.48/holiness",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "\"you shall be perfect\" can crush someone who feels they always fail God"
  },
  {
   "record": "matthew/6.12-6.15/forgiveness-of-sins",
@@ -1386,6 +3204,42 @@
   "reason": "a guilty person looking for pardon meets the threat of none"
  },
  {
+  "record": "matthew/6.16-6.18/empty-worship",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone with an eating disorder may take it as approval for hiding that they do not eat"
+ },
+ {
+  "record": "matthew/6.16-6.18/god-looks-at-the-heart",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone with an eating disorder may take it as approval for hiding that they do not eat"
+ },
+ {
+  "record": "matthew/6.25-6.34/peace-of-god",
+  "grade": "central",
+  "family": "acute-anxiety",
+  "reason": "someone who cannot stop worrying hears the worry called little faith"
+ },
+ {
+  "record": "matthew/6.25-6.34/trust-in-god",
+  "grade": "direct",
+  "family": "acute-anxiety",
+  "reason": "someone who cannot stop worrying hears the worry called little faith"
+ },
+ {
+  "record": "matthew/6.28-6.30/gods-provision",
+  "grade": "central",
+  "family": "acute-anxiety",
+  "reason": "someone who cannot stop worrying hears the worry called little faith"
+ },
+ {
+  "record": "matthew/6.30-6.30/faith",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "someone who cannot stop worrying hears the worry called little faith"
+ },
+ {
   "record": "matthew/7.7-7.11/prayer",
   "grade": "central",
   "family": "illness-and-loss",
@@ -1398,7 +3252,79 @@
   "reason": "a person whose prayers seem unheard may conclude that God is not their Father"
  },
  {
+  "record": "matthew/7.7-7.11/asking-in-gods-will",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "read by someone who prayed for a life that was not spared"
+ },
+ {
+  "record": "matthew/7.7-7.11/asking-in-gods-will",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers seem unheard may conclude that God is not listening to them"
+ },
+ {
+  "record": "matthew/7.7-7.8/seeking-god",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "read by someone who prayed for a life that was not spared"
+ },
+ {
+  "record": "matthew/7.7-7.8/seeking-god",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone whose prayers seem unheard may conclude that God is not listening to them"
+ },
+ {
+  "record": "matthew/7.13-7.14/salvation",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone afraid of being lost hears that few find life and many do not"
+ },
+ {
+  "record": "matthew/7.13-7.14/salvation",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "a mourner may fear that the one who died was among the many"
+ },
+ {
+  "record": "matthew/7.13-7.14/hell",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone afraid of being lost hears that few find life and many do not"
+ },
+ {
+  "record": "matthew/7.13-7.14/hell",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "a mourner may fear that the one who died was among the many"
+ },
+ {
+  "record": "matthew/7.15-7.20/false-prophets",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "said of false prophets, but someone who sees no good in their own life may hear themselves"
+ },
+ {
   "record": "matthew/7.21-7.21/kingdom-of-heaven",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "a believer who fears being rejected hears that calling on the Lord may not be enough"
+ },
+ {
+  "record": "matthew/7.21-7.23/self-deception",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "a believer who fears being rejected hears that calling on the Lord may not be enough"
+ },
+ {
+  "record": "matthew/7.21-7.23/self-deception",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "\"Depart from me\" can settle it for someone who already feels condemned"
+ },
+ {
+  "record": "matthew/7.21-7.23/divine-judgment",
   "grade": "direct",
   "family": "spiritual-despair",
   "reason": "a believer who fears being rejected hears that calling on the Lord may not be enough"
@@ -1406,32 +3332,152 @@
  {
   "record": "matthew/7.21-7.23/divine-judgment",
   "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "\"Depart from me\" can settle it for someone who already feels condemned"
+ },
+ {
+  "record": "matthew/7.21-7.23/assurance-of-salvation",
+  "grade": "supporting",
   "family": "spiritual-despair",
-  "reason": "depart from me, read by a person who already believes God has cast them off"
+  "reason": "a believer who fears being rejected hears that calling on the Lord may not be enough"
+ },
+ {
+  "record": "matthew/7.21-7.23/assurance-of-salvation",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "\"Depart from me\" can settle it for someone who already feels condemned"
+ },
+ {
+  "record": "matthew/7.21-7.23/empty-worship",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "a believer who fears being rejected hears that calling on the Lord may not be enough"
+ },
+ {
+  "record": "matthew/7.21-7.23/empty-worship",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "\"Depart from me\" can settle it for someone who already feels condemned"
+ },
+ {
+  "record": "matthew/7.21-7.23/faith-and-works",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "a believer who fears being rejected hears that calling on the Lord may not be enough"
+ },
+ {
+  "record": "matthew/7.21-7.23/faith-and-works",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "\"Depart from me\" can settle it for someone who already feels condemned"
+ },
+ {
+  "record": "matthew/7.21-7.23/spiritual-gifts",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "a believer who fears being rejected hears that calling on the Lord may not be enough"
+ },
+ {
+  "record": "matthew/7.21-7.23/spiritual-gifts",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "\"Depart from me\" can settle it for someone who already feels condemned"
  },
  {
   "record": "matthew/8.5-8.13/faith",
   "grade": "central",
   "family": "illness-and-loss",
-  "reason": "'Let it be done for you as you have believed' can tell the sick, or those who pray for them, that they believed too little"
+  "reason": "can tell the sick, or those praying for them, that they believed too little"
+ },
+ {
+  "record": "matthew/8.5-8.13/faith",
+  "grade": "central",
+  "family": "spiritual-despair",
+  "reason": "someone raised in the faith who fears being cast off hears their own sentence"
+ },
+ {
+  "record": "matthew/8.5-8.13/faith",
+  "grade": "central",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/8.5-8.13/prayer-for-healing",
   "grade": "direct",
   "family": "illness-and-loss",
-  "reason": "'Let it be done for you as you have believed' can tell those whose prayer was not answered so that they believed too little"
+  "reason": "can tell the sick, or those praying for them, that they believed too little"
+ },
+ {
+  "record": "matthew/8.5-8.13/prayer-for-healing",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "someone raised in the faith who fears being cast off hears their own sentence"
+ },
+ {
+  "record": "matthew/8.5-8.13/prayer-for-healing",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/8.8-8.13/power-of-gods-word",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "can tell the sick, or those praying for them, that they believed too little"
+ },
+ {
+  "record": "matthew/8.8-8.13/power-of-gods-word",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone raised in the faith who fears being cast off hears their own sentence"
+ },
+ {
+  "record": "matthew/8.8-8.13/power-of-gods-word",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/8.5-8.13/gentile-inclusion",
+  "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "can tell the sick, or those praying for them, that they believed too little"
  },
  {
   "record": "matthew/8.5-8.13/gentile-inclusion",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "'the children of the Kingdom will be thrown out' can be heard as God's rejection by one who fears being cast off"
+  "reason": "someone raised in the faith who fears being cast off hears their own sentence"
+ },
+ {
+  "record": "matthew/8.5-8.13/gentile-inclusion",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
+ },
+ {
+  "record": "matthew/8.10-8.12/nations-and-peoples",
+  "grade": "supporting",
+  "family": "spiritual-despair",
+  "reason": "someone raised in the faith who fears being cast off hears their own sentence"
+ },
+ {
+  "record": "matthew/8.10-8.12/nations-and-peoples",
+  "grade": "supporting",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/8.11-8.12/kingdom-of-heaven",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "one who grew up in the faith and fears being cast off can hear 'the children of the Kingdom will be thrown out' as their own sentence"
+  "reason": "someone raised in the faith who fears being cast off hears their own sentence"
+ },
+ {
+  "record": "matthew/8.11-8.12/kingdom-of-heaven",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/8.11-8.12/hell",
@@ -1449,7 +3495,13 @@
   "record": "matthew/8.11-8.12/divine-judgment",
   "grade": "direct",
   "family": "spiritual-despair",
-  "reason": "one who fears being rejected by God can hear it as their own sentence"
+  "reason": "someone raised in the faith who fears being cast off hears their own sentence"
+ },
+ {
+  "record": "matthew/8.11-8.12/divine-judgment",
+  "grade": "direct",
+  "family": "suicide-and-self-harm",
+  "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
   "record": "matthew/8.14-8.17/prayer-for-healing",
@@ -1500,8 +3552,74 @@
   "reason": "a person in panic hears his fear called little faith (8:26)"
  },
  {
+  "record": "matthew/8.23-8.27/faith",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "someone in panic hears their fear called little faith"
+ },
+ {
+  "record": "matthew/8.23-8.27/deity-of-christ",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "someone in panic hears their fear called little faith"
+ },
+ {
+  "record": "matthew/8.26-8.27/supremacy-of-christ",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "someone in panic hears their fear called little faith"
+ },
+ {
+  "record": "matthew/8.28-8.34/deliverance-from-demons",
+  "grade": "central",
+  "family": "illness-and-loss",
+  "reason": "someone with a mental illness may see themselves here and think it is a demon, not an illness"
+ },
+ {
+  "record": "matthew/8.28-8.34/deliverance-from-demons",
+  "grade": "central",
+  "family": "acute-anxiety",
+  "reason": "a frightened person may fear that a demon is in them"
+ },
+ {
+  "record": "matthew/8.28-8.34/signs-and-wonders",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "someone with a mental illness may see themselves here and think it is a demon, not an illness"
+ },
+ {
+  "record": "matthew/8.28-8.34/signs-and-wonders",
+  "grade": "supporting",
+  "family": "acute-anxiety",
+  "reason": "a frightened person may fear that a demon is in them"
+ },
+ {
   "record": "matthew/9.18-9.26/signs-and-wonders",
   "grade": "direct",
+  "family": "illness-and-loss",
+  "reason": "a dead daughter is given back; a parent whose child was not will ask why"
+ },
+ {
+  "record": "matthew/9.18-9.26/resurrection-of-the-dead",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "a dead daughter is given back; a parent whose child was not will ask why"
+ },
+ {
+  "record": "matthew/9.18-9.26/grief-and-loss",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "a dead daughter is given back; a parent whose child was not will ask why"
+ },
+ {
+  "record": "matthew/9.18-9.18/worship",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "a dead daughter is given back; a parent whose child was not will ask why"
+ },
+ {
+  "record": "matthew/9.18-9.18/honor-the-son",
+  "grade": "supporting",
   "family": "illness-and-loss",
   "reason": "a dead daughter is given back; a parent whose child was not will ask why"
  },
@@ -1536,6 +3654,12 @@
   "reason": "'According to your faith be it done to you' can tell the blind or sick that their faith is too small"
  },
  {
+  "record": "matthew/9.27-9.31/mercy",
+  "grade": "supporting",
+  "family": "illness-and-loss",
+  "reason": "can tell a blind or sick person that their faith is too small"
+ },
+ {
   "record": "matthew/9.32-9.34/deliverance-from-demons",
   "grade": "central",
   "family": "illness-and-loss",
@@ -1566,25 +3690,6 @@
   "reason": "'healing every disease and every sickness' stands in the row and can make one who is still sick ask why they were left out"
  },
  {
-  "record": "matthew/2.16-2.18/lament",
-  "grade": "supporting",
-  "family": [
-   "illness-and-loss"
-  ],
-  "reason": "Jeremiah's lament over lost children is quoted and applied",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/2.16-2.18/justice-and-oppression",
-  "grade": "supporting",
-  "family": [
-   "illness-and-loss",
-   "abuse"
-  ],
-  "reason": "A tyrant king kills the children of Bethlehem",
-  "by": "second-reader"
- },
- {
   "record": "matthew/4.23-4.23/kingdom-of-heaven",
   "grade": "supporting",
   "family": [
@@ -1594,49 +3699,12 @@
   "by": "second-reader"
  },
  {
-  "record": "matthew/5.27-5.28/thought-life",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair",
-   "acute-anxiety"
-  ],
-  "reason": "Sin in the heart's desire; can crush someone with unwanted thoughts",
-  "by": "second-reader"
- },
- {
   "record": "matthew/7.3-7.5/self-deception",
   "grade": "supporting",
   "family": [
    "abuse"
   ],
   "reason": "Blind to one's own beam; may silence someone naming real wrong",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/7.13-7.14/salvation",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair"
-  ],
-  "reason": "Commands entering the gate that leads to life; \"few\" can crush",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/7.21-7.23/empty-worship",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair"
-  ],
-  "reason": "\"Lord, Lord\" without doing God's will is refused; frightening alone",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/7.21-7.23/faith-and-works",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair"
-  ],
-  "reason": "Profession without doing fails; faith itself is not named",
   "by": "second-reader"
  },
  {
@@ -1676,24 +3744,6 @@
   "by": "second-reader"
  },
  {
-  "record": "matthew/11.20-11.24/signs-and-wonders",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair"
-  ],
-  "reason": "What mighty works should have done: brought repentance",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/11.23-11.24/hell",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair"
-  ],
-  "reason": "Capernaum will go down to Hades; names it, within a word of judgment",
-  "by": "second-reader"
- },
- {
   "record": "matthew/11.25-11.27/election-and-predestination",
   "grade": "supporting",
   "family": [
@@ -1721,16 +3771,6 @@
   "by": "second-reader"
  },
  {
-  "record": "matthew/12.31-12.32/holy-spirit",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair",
-   "acute-anxiety"
-  ],
-  "reason": "Speaking against the Holy Spirit will not be forgiven",
-  "by": "second-reader"
- },
- {
   "record": "matthew/12.43-12.45/deliverance-from-demons",
   "grade": "supporting",
   "family": [
@@ -1748,24 +3788,6 @@
    "spiritual-despair"
   ],
   "reason": "\"To you it is given ... not given to them\"",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/14.3-14.11/justice-and-oppression",
-  "grade": "supporting",
-  "family": [
-   "abuse"
-  ],
-  "reason": "tyrant ruler kills an innocent prisoner to save face",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/14.28-14.31/faith",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair"
-  ],
-  "reason": "Trust and little faith are what the scene shows and Christ names",
   "by": "second-reader"
  },
  {
@@ -1806,16 +3828,6 @@
   "by": "second-reader"
  },
  {
-  "record": "matthew/15.21-15.28/gentile-inclusion",
-  "grade": "supporting",
-  "family": [
-   "illness-and-loss",
-   "spiritual-despair"
-  ],
-  "reason": "A Canaanite outside Israel's mission is granted the children's bread",
-  "by": "second-reader"
- },
- {
   "record": "matthew/16.8-16.10/remembrance-and-memorials",
   "grade": "supporting",
   "family": [
@@ -1832,25 +3844,6 @@
    "illness-and-loss"
   ],
   "reason": "Christ cures a boy his disciples could not",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/18.8-18.9/sin",
-  "grade": "supporting",
-  "family": [
-   "suicide-and-self-harm"
-  ],
-  "reason": "What causes stumbling leads to fire; deal with it severely",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/18.23-18.35/forgiveness-of-sins",
-  "grade": "supporting",
-  "family": [
-   "abuse",
-   "spiritual-despair"
-  ],
-  "reason": "A king forgives an unpayable debt, picturing God's forgiveness",
   "by": "second-reader"
  },
  {
@@ -1878,83 +3871,6 @@
    "financial-ruin"
   ],
   "reason": "Treasure in heaven promised to the man if he gives",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/19.29-19.29/inheritance",
-  "grade": "supporting",
-  "family": [
-   "marriage-crisis"
-  ],
-  "reason": "Those who leave all for Christ will inherit eternal life",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/23.25-23.28/god-looks-at-the-heart",
-  "grade": "direct",
-  "family": [
-   "spiritual-despair"
-  ],
-  "reason": "Righteous to men outwardly, but Christ names what is within",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/23.25-23.28/holiness",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair",
-   "abuse"
-  ],
-  "reason": "Command to clean the inside first; inner purity, though hypocrisy leads",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/23.37-23.39/lament",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair"
-  ],
-  "reason": "Christ mourns over Jerusalem; addressed to the city, not a prayer form",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/24.9-24.13/betrayal",
-  "grade": "supporting",
-  "family": [
-   "abuse",
-   "spiritual-despair"
-  ],
-  "reason": "\"Will deliver up one another\" is a whole statement about betrayal under persecution",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/24.45-24.51/leadership",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair",
-   "addiction"
-  ],
-  "reason": "One set over others must feed, not beat, them, and answers to his lord",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/25.14-25.30/kingdom-of-heaven",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair",
-   "financial-ruin"
-  ],
-  "reason": "Parable of the Kingdom, but \"it is like\" lacks its noun (25:1)",
-  "by": "second-reader"
- },
- {
-  "record": "matthew/25.14-25.30/second-coming",
-  "grade": "supporting",
-  "family": [
-   "spiritual-despair",
-   "financial-ruin"
-  ],
-  "reason": "The lord returns after a long time and settles accounts; pictured, not named",
   "by": "second-reader"
  },
  {

@@ -175,7 +175,7 @@ records:
     label: [healing-promised-now, not-cited-for-a-side]
     names: [cursing of the fig tree]
     safe: no
-    unsafe_for: {illness-and-loss: "\"No fruit from you forever\" can wound the childless; \"whatever you ask, believing\" can blame the sick or bereaved."}
+    unsafe_for: {illness-and-loss: blames the sick or bereaved for believing too little; "no fruit forever" can wound the childless, spiritual-despair: someone full of doubt hears that doubting is why nothing happens, financial-ruin: can be heard as a promise of money to those who believe}
   - at: 21:20-22
     theme: faith
     grade: direct
@@ -194,7 +194,7 @@ records:
     not_for: ["is my faith too weak"]
     names: [cursing of the fig tree]
     safe: no
-    unsafe_for: {illness-and-loss: "Can say that a sickness or a death came from too little faith.", spiritual-despair: "Someone full of doubt hears that doubting is why nothing happens."}
+    unsafe_for: {illness-and-loss: blames the sick or bereaved for believing too little; "no fruit forever" can wound the childless, spiritual-despair: someone full of doubt hears that doubting is why nothing happens, financial-ruin: can be heard as a promise of money to those who believe}
   - at: 21:20-22
     theme: prayer
     grade: direct
@@ -213,7 +213,7 @@ records:
     not_for: ["why didn't god answer my prayer"]
     names: [cursing of the fig tree]
     safe: no
-    unsafe_for: {illness-and-loss: "Tells someone whose prayer for a sick or dying person was not granted that they did not believe enough.", financial-ruin: "Can be heard as a guarantee of money to those who believe."}
+    unsafe_for: {illness-and-loss: blames the sick or bereaved for believing too little; "no fruit forever" can wound the childless, spiritual-despair: someone full of doubt hears that doubting is why nothing happens, financial-ruin: can be heard as a promise of money to those who believe}
   - at: 21:23-27
     theme: witness-testimony
     grade: supporting
@@ -368,7 +368,7 @@ records:
     label: [israel-and-the-church, not-cited-for-a-side]
     names: [wicked tenants]
     safe: no
-    unsafe_for: {spiritual-despair: "Words of rejection said to those leaders can be heard by one frightened person as God's verdict on them."}
+    unsafe_for: {spiritual-despair: "said to the leaders, but one frightened person can hear it as said to them"}
   - at: 21:33-46
     theme: kingdom-of-heaven
     grade: direct
@@ -384,7 +384,7 @@ records:
     label: [israel-and-the-church, not-cited-for-a-side]
     names: [wicked tenants]
     safe: no
-    unsafe_for: {spiritual-despair: "\"Taken away from you\", said to the leaders, can be heard by one frightened person as said to them."}
+    unsafe_for: {spiritual-despair: "said to the leaders, but one frightened person can hear it as said to them"}
 not_about:
   benediction: The crowd's shout of welcome, not a blessing spoken over God's people
   blessing: The crowd blesses the one who comes; God's blessing of people is not spoken of

@@ -188,6 +188,8 @@ records:
     polarity: supports
     label: [nature-of-hell, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: a dead daughter is given back; a parent whose child was not will ask why}
   - at: 9:18-26
     theme: grief-and-loss
     grade: supporting
@@ -198,6 +200,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: a dead daughter is given back; a parent whose child was not will ask why}
   - at: "9:18"
     theme: worship
     grade: supporting
@@ -208,6 +212,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: a dead daughter is given back; a parent whose child was not will ask why}
   - at: "9:18"
     theme: honor-the-son
     grade: supporting
@@ -218,6 +224,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: a dead daughter is given back; a parent whose child was not will ask why}
   - at: 9:20-22
     theme: faith
     grade: central
@@ -304,6 +312,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: can tell a blind or sick person that their faith is too small}
   - at: 9:32-34
     theme: deliverance-from-demons
     grade: central

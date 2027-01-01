@@ -187,7 +187,8 @@ records:
       - {id: mhc, locator: "6:16", sentence: "We are here cautioned against hypocrisy in fasting, as before in almsgiving, and in prayer."}
       - {id: jfb, locator: "6:16", sentence: "They went about with a slovenly appearance, and ashes sprinkled on their head. that they may appear unto men to fast-- It was not the deed, but reputation for the deed which they sought; and with this view those hypocrites multiplied their fasts."}
     search: religious hypocrisy
-    safe: yes
+    safe: no
+    unsafe_for: {suicide-and-self-harm: someone with an eating disorder may take it as approval for hiding that they do not eat}
   - at: 6:16-18
     theme: god-looks-at-the-heart
     grade: supporting
@@ -200,6 +201,8 @@ records:
     to: his disciples
     reach: Christ gives one warning for giving, prayer and fasting alike in 6:1-18
     polarity: supports
+    safe: no
+    unsafe_for: {suicide-and-self-harm: someone with an eating disorder may take it as approval for hiding that they do not eat}
   - at: 6:19-21
     theme: heavenly-reward
     grade: direct
@@ -256,8 +259,9 @@ records:
       - {id: barnes, locator: "6:25", sentence: "The general design of this paragraph, which closes the chapter, is to warn his disciples against avarice and anxiety about the supply of their wants."}
     search: do not be anxious
     question: emotions.fear-and-worry
-    safe: yes
+    safe: no
     names: [lilies of the field]
+    unsafe_for: {acute-anxiety: someone who cannot stop worrying hears the worry called little faith}
   - at: 6:25-34
     theme: trust-in-god
     grade: direct
@@ -271,8 +275,9 @@ records:
       - {id: torrey, locator: "Care, Overmuch", point: "God’s providential goodness should keep us from", other_points: ["About earthly things, forbidden", "Uselessness of"]}
       - {id: barnes, locator: "6:26", sentence: "Put confidence, then, in that Universal Parent that feeds all the fowls of the air, and fear not that he will also supply your wants."}
     search: trust
-    safe: yes
+    safe: no
     names: [lilies of the field]
+    unsafe_for: {acute-anxiety: someone who cannot stop worrying hears the worry called little faith}
   - at: 6:28-30
     theme: gods-provision
     grade: central
@@ -286,8 +291,9 @@ records:
       - {id: torrey, locator: "Gifts of God, The", point: "Food and raiment."}
       - {id: barnes, locator: "6:28", sentence: "When he thus clothes a lily--a fair flower, soon to perish--will he be unmindful of his children?"}
     search: god will provide
-    safe: yes
+    safe: no
     names: [lilies of the field]
+    unsafe_for: {acute-anxiety: someone who cannot stop worrying hears the worry called little faith}
   - at: 6:26
     theme: identity-in-christ
     grade: supporting
@@ -308,6 +314,8 @@ records:
     treated: affirmed
     mode: teaching
     polarity: supports
+    safe: no
+    unsafe_for: {acute-anxiety: someone who cannot stop worrying hears the worry called little faith}
 not_about:
   gods-love: love here is a servant's for his master, or the hypocrites' for being seen
   holiness: God's name is to be kept holy; the disciples' own holiness is not spoken of

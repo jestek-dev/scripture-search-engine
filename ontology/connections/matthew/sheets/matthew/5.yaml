@@ -157,7 +157,7 @@ records:
       - {id: clarke, locator: "5:12", sentence: "Their reward in heaven is a great one."}
     search: rewards in heaven
     safe: no
-    unsafe_for: {abuse: "a person reviled at home could hear that she should be glad of it, though Christ speaks of persecution for his sake"}
+    unsafe_for: {abuse: someone reviled or mistreated at home may hear that it is a blessing and be glad of it, illness-and-loss: a command to rejoice can wound someone in fresh sorrow}
   - at: 5:11-12
     theme: joy-in-the-lord
     grade: direct
@@ -303,7 +303,7 @@ records:
       - {id: barnes, locator: "5:22", sentence: "That is anger without a cause ; that is, unjustly, rashly, hastily, where no offence had been given or intended."}
     search: anger
     safe: no
-    unsafe_for: {abuse: "a person angry at being harmed is told that anger brings judgment, and to go and be reconciled", spiritual-despair: "a scrupulous person hears Gehenna for a word said in anger"}
+    unsafe_for: {spiritual-despair: a person with a tender conscience hears hell threatened for one angry word, abuse: someone angry at being harmed is told that the anger brings judgment, marriage-crisis: "lays the mending on whoever reads it, whoever did the wrong"}
   - at: 5:21-22
     theme: taming-the-tongue
     grade: direct
@@ -317,7 +317,7 @@ records:
       - {id: barnes, locator: "5:22", sentence: "Jesus teaches here, that to use such words is a violation of the sixth commandment."}
     search: calling people fools
     safe: no
-    unsafe_for: {spiritual-despair: "threatens Gehenna to a scrupulous person over one word"}
+    unsafe_for: {spiritual-despair: a person with a tender conscience hears hell threatened for one angry word, abuse: someone angry at being harmed is told that the anger brings judgment}
   - at: 5:23-26
     theme: harmony-with-others
     grade: direct
@@ -345,6 +345,8 @@ records:
     treated: affirmed
     mode: teaching
     polarity: warns
+    safe: no
+    unsafe_for: {spiritual-despair: someone crushed by guilt over desire hears that they are already an adulterer, acute-anxiety: torments someone with unwanted thoughts they cannot stop, addiction: someone fighting pornography may feel already condemned and give up}
   - at: 5:29-30
     theme: hell
     grade: direct
@@ -390,6 +392,8 @@ records:
     reach: Romans 12:17-19 and 1 Peter 2:23 turn believers from paying back evil
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {abuse: tells someone who is being hit not to resist and to take another blow, financial-ruin: someone with almost nothing left is told never to refuse a request}
   - at: 5:43-48
     theme: loving-others
     grade: central
@@ -406,7 +410,7 @@ records:
       - {id: mhc, locator: "5:44", sentence: "Note, it is the great duty of Christians to love their enemies; we cannot have complacency in one that is openly wicked and profane, nor put a confidence in one that we know to be deceitful; nor are we to love all alike; but we must pay respect to the human nature, and so far honour all men: we must take notice, with pleasure, of that even in our enemies which is amiable and commendable; ingenuousness, good temper, learning, and moral virtue, kindness to others, profession of religion, &c., and love that, though they are our enemies; we must have a compassion for them, and a good will toward them."}
     search: love your enemies
     safe: no
-    unsafe_for: {abuse: "tells a person to love and do good to the one who mistreats her, with no word of safety", marriage-crisis: "can be heard as a duty to stay with a spouse who does harm"}
+    unsafe_for: {abuse: "tells a person to love and do good to whoever mistreats them, with no word of safety", marriage-crisis: can be heard as a duty to stay with a husband or wife who does harm, spiritual-despair: '"you shall be perfect" can crush someone who feels they always fail God'}
     label: [war-and-peace, not-cited-for-a-side]
   - at: 5:43-45
     theme: prayer
@@ -424,7 +428,7 @@ records:
       - {id: mhc, locator: "5:44", sentence: "That when at any time we meet with such usage, we have an opportunity of showing our conformity both to the precept and to the example of Christ, by praying for them who thus abuse us."}
     search: intercession
     safe: no
-    unsafe_for: {abuse: "lays on a harmed person the duty to pray for and do good to the one who harms her"}
+    unsafe_for: {abuse: "tells a person to love and do good to whoever mistreats them, with no word of safety", marriage-crisis: can be heard as a duty to stay with a husband or wife who does harm}
     label: [war-and-peace, not-cited-for-a-side]
   - at: 5:43-45
     theme: forgiving-others
@@ -439,6 +443,8 @@ records:
     reach: Romans 12:14 and 12:20 give believers the same command
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {abuse: "tells a person to love and do good to whoever mistreats them, with no word of safety", marriage-crisis: can be heard as a duty to stay with a husband or wife who does harm}
   - at: 5:44-48
     theme: adoption-as-gods-children
     grade: supporting
@@ -452,6 +458,8 @@ records:
     reach: Ephesians 5:1 tells believers to imitate God as beloved children
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {abuse: "tells a person to love and do good to whoever mistreats them, with no word of safety", marriage-crisis: can be heard as a duty to stay with a husband or wife who does harm, spiritual-despair: '"you shall be perfect" can crush someone who feels they always fail God'}
   - at: 5:44-45
     theme: gods-provision
     grade: supporting
@@ -463,6 +471,8 @@ records:
     mode: teaching
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {abuse: "tells a person to love and do good to whoever mistreats them, with no word of safety", marriage-crisis: can be heard as a duty to stay with a husband or wife who does harm}
   - at: 5:44-45
     theme: gods-love
     grade: supporting
@@ -474,6 +484,8 @@ records:
     mode: teaching
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {abuse: "tells a person to love and do good to whoever mistreats them, with no word of safety", marriage-crisis: can be heard as a duty to stay with a husband or wife who does harm}
   - at: 5:43-48
     theme: holiness
     grade: supporting
@@ -487,6 +499,8 @@ records:
     reach: 1 Peter 1:15-16 asks likeness to God of believers, as holiness
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {abuse: "tells a person to love and do good to whoever mistreats them, with no word of safety", marriage-crisis: can be heard as a duty to stay with a husband or wife who does harm, spiritual-despair: '"you shall be perfect" can crush someone who feels they always fail God'}
 not_about:
   comforting-others: God's comfort for mourners is promised; no one is told to comfort another
   deliverance: loving enemies is commanded; no rescue from them is spoken of

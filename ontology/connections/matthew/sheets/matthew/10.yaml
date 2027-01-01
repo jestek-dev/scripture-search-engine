@@ -257,6 +257,8 @@ records:
     polarity: supports
     label: [perseverance, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: someone harmed at home may hear that they must endure it to the end, spiritual-despair: someone with no strength left may hear that they will not be saved}
   - at: "10:22"
     theme: do-not-lose-heart
     grade: supporting
@@ -270,6 +272,8 @@ records:
     polarity: supports
     label: [perseverance, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: someone harmed at home may hear that they must endure it to the end, spiritual-despair: someone with no strength left may hear that they will not be saved}
   - at: "10:23"
     theme: refuge-and-justice-for-the-oppressed
     grade: supporting
@@ -340,7 +344,7 @@ records:
     search: do not be afraid
     question: emotions.fear-and-worry
     safe: no
-    unsafe_for: {acute-anxiety: "someone in panic looking for 'do not be afraid' meets soul and body destroyed in Gehenna", abuse: "'don't be afraid of those who kill the body' can tell someone in danger at home to ignore the danger"}
+    unsafe_for: {suicide-and-self-harm: sets destruction in hell before someone who is thinking of death, spiritual-despair: someone who feels condemned meets God as the one who can destroy them, acute-anxiety: sets a greater terror before someone who is already in terror, abuse: '"Don’t be afraid of those who kill the body" can tell someone to ignore real danger at home', illness-and-loss: a parent whose child died may hear that God willed the death}
   - at: 10:26-33
     theme: boldness-in-witness
     grade: central
@@ -360,7 +364,7 @@ records:
     search: boldness to share my faith
     question: church.evangelism-and-missions
     safe: no
-    unsafe_for: {spiritual-despair: "'whoever denies me before men, I will also deny him' can tell one who once denied Christ that no return is open", acute-anxiety: "soul and body destroyed in Gehenna stands in the row"}
+    unsafe_for: {suicide-and-self-harm: sets destruction in hell before someone who is thinking of death, spiritual-despair: someone who feels condemned meets God as the one who can destroy them, acute-anxiety: sets a greater terror before someone who is already in terror, abuse: '"Don’t be afraid of those who kill the body" can tell someone to ignore real danger at home', illness-and-loss: a parent whose child died may hear that God willed the death}
   - at: "10:27"
     theme: sharing-your-faith
     grade: direct
@@ -393,7 +397,7 @@ records:
       - {id: mhc, locator: "10:28", sentence: "They who truly fear God, need not fear man; and they who are afraid of the least sin, need not be afraid of the greatest trouble."}
     search: fear of god
     safe: no
-    unsafe_for: {spiritual-despair: "one who already feels condemned meets God as the one who can destroy them in Gehenna", abuse: "'don't be afraid of those who kill the body' can tell someone in danger at home to ignore the danger", acute-anxiety: "sets a greater terror before someone already in terror"}
+    unsafe_for: {suicide-and-self-harm: sets destruction in hell before someone who is thinking of death, spiritual-despair: someone who feels condemned meets God as the one who can destroy them, acute-anxiety: sets a greater terror before someone who is already in terror, abuse: '"Don’t be afraid of those who kill the body" can tell someone to ignore real danger at home'}
   - at: "10:28"
     theme: hell
     grade: direct
@@ -412,7 +416,7 @@ records:
     search: gehenna
     question: death.judgment-and-hell
     safe: no
-    unsafe_for: {spiritual-despair: "one who already feels condemned meets God as the one who can destroy them in Gehenna", suicide-and-self-harm: "sets destruction in Gehenna before someone thinking of death", acute-anxiety: "sets a greater terror before someone already in terror"}
+    unsafe_for: {suicide-and-self-harm: sets destruction in hell before someone who is thinking of death, spiritual-despair: someone who feels condemned meets God as the one who can destroy them, acute-anxiety: sets a greater terror before someone who is already in terror, abuse: '"Don’t be afraid of those who kill the body" can tell someone to ignore real danger at home'}
   - at: 10:29-31
     theme: identity-in-christ
     grade: direct
@@ -426,8 +430,9 @@ records:
       - {id: clarke, locator: "10:31", sentence: "Fear ye not - ye are of more value - None can estimate the value of a soul, for which Christ has given his blood and life!"}
     search: self worth
     question: emotions.worth-and-identity
-    safe: yes
+    safe: no
     not_for: ["why did god let my child die"]
+    unsafe_for: {illness-and-loss: a parent whose child died may hear that God willed the death, abuse: someone who was harmed may hear that God willed it}
   - at: 10:29-31
     theme: gods-love
     grade: supporting
@@ -438,6 +443,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: a parent whose child died may hear that God willed the death, abuse: someone who was harmed may hear that God willed it}
   - at: 10:32-33
     theme: sharing-your-faith
     grade: direct
@@ -514,7 +521,7 @@ records:
       - {id: barnes, locator: "10:38", sentence: "So, to carry the cross is a figurative expression, denoting that we must endure whatever is burdensome, or trying, or considered as disgraceful, in following Christ."}
     search: take up your cross
     safe: no
-    unsafe_for: {suicide-and-self-harm: "'he who loses his life for my sake will find it' can be heard as leave to die", abuse: "'take his cross' has been used to keep people under harm"}
+    unsafe_for: {suicide-and-self-harm: can be heard as leave to die, abuse: '"take his cross" has been used to keep people under harm', spiritual-despair: '"isn’t worthy of me" can crush someone who feels they have failed God'}
   - at: 10:40-42
     theme: hospitality
     grade: direct

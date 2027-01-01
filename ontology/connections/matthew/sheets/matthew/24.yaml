@@ -141,10 +141,8 @@ records:
         locator: '24:9'
         sentence: It is the cause that makes the martyr, and comforts him; it was for Christ's sake that they were thus hated; their professing and preaching his name incensed the nations so much against them; the devil, finding a fatal shock thereby given to his kingdom, and that his time was likely to be short, came down, having great wrath.
     search: persecution
-    safe: 'no'
-    unsafe_for:
-      abuse: told that hatred and betrayal will come and that the one who endures is saved, a victim may stay
-      acute-anxiety: it says outright that they will be handed over and killed
+    safe: no
+    unsafe_for: {abuse: can be heard as an order to stay under someone who harms, spiritual-despair: "someone with no strength left, or whose love feels cold, hears that they are lost", acute-anxiety: says outright that they will be handed over and killed}
   - at: 24:9-13
     theme: do-not-lose-heart
     grade: direct
@@ -169,10 +167,8 @@ records:
         locator: '24:13'
         sentence: He that bears afflictions and persecutions faithfully--that constantly adheres to his religion, and does not shrink till death--shall be saved, or shall enter heaven.
     search: tempted to give up
-    safe: 'no'
-    unsafe_for:
-      abuse: endure to the end can be heard as an order to stay under someone who harms
-      spiritual-despair: someone with no strength left may hear that he will not be saved
+    safe: no
+    unsafe_for: {abuse: can be heard as an order to stay under someone who harms, spiritual-despair: "someone with no strength left, or whose love feels cold, hears that they are lost", acute-anxiety: says outright that they will be handed over and killed}
   - at: 24:9-13
     theme: betrayal
     grade: supporting
@@ -188,6 +184,8 @@ records:
       - held:end-times
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: can be heard as an order to stay under someone who harms, spiritual-despair: "someone with no strength left, or whose love feels cold, hears that they are lost", acute-anxiety: says outright that they will be handed over and killed}
   - at: 24:9-13
     theme: backsliding
     grade: direct
@@ -214,9 +212,8 @@ records:
         locator: '24:10'
         sentence: Many shall stumble, fall, apostatize, from a profession of religion.
     search: falling away from the faith
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: someone whose love feels cold may read himself among those already lost
+    safe: no
+    unsafe_for: {abuse: can be heard as an order to stay under someone who harms, spiritual-despair: "someone with no strength left, or whose love feels cold, hears that they are lost", acute-anxiety: says outright that they will be handed over and killed}
   - at: 24:10-13
     theme: loving-others
     grade: supporting
@@ -233,6 +230,8 @@ records:
       - held:end-times
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: can be heard as an order to stay under someone who harms, spiritual-despair: "someone with no strength left, or whose love feels cold, hears that they are lost"}
   - at: 24:12-13
     theme: complacency
     grade: supporting
@@ -248,6 +247,8 @@ records:
       - held:end-times
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: can be heard as an order to stay under someone who harms, spiritual-despair: "someone with no strength left, or whose love feels cold, hears that they are lost"}
   - at: '24:13'
     theme: salvation
     grade: supporting
@@ -265,6 +266,8 @@ records:
     because: not-the-main-subject
     to: the disciples, who would be hated for his name
     reach: '"He who endures" is open to any disciple, with its condition'
+    safe: no
+    unsafe_for: {abuse: can be heard as an order to stay under someone who harms, spiritual-despair: "someone with no strength left, or whose love feels cold, hears that they are lost"}
   - at: '24:11'
     theme: false-prophets
     grade: direct
@@ -370,9 +373,8 @@ records:
         locator: '24:20'
         sentence: Yet it was right to pray for a mitigation of the circumstances, that it might be as mild as possible.
     search: prayer
-    safe: 'no'
-    unsafe_for:
-      illness-and-loss: the range holds a woe to those with child and to nursing mothers
+    safe: no
+    unsafe_for: {illness-and-loss: a woe on pregnant and nursing mothers can wound someone who lost a baby, acute-anxiety: can frighten an expectant mother who is already afraid}
   - at: '24:22'
     theme: election-and-predestination
     grade: supporting
@@ -582,9 +584,8 @@ records:
     consulted:
       mhc: 'Agrees: a certain day, its time unknown, and a surprise like the flood.'
     search: the second coming
-    safe: 'no'
-    unsafe_for:
-      acute-anxiety: one taken and one left, at an hour nobody knows, feeds a terror of being left behind
+    safe: no
+    unsafe_for: {acute-anxiety: feeds a terror of being left behind without warning, illness-and-loss: someone bereaved by a flood reads that the flood took them all away}
   - at: 24:37-41
     theme: divine-judgment
     grade: direct
@@ -636,10 +637,8 @@ records:
     consulted:
       clarke: 'Agrees: all should live expecting the master''s return; applies it to ministers.'
     search: the return of christ
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
-      acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+    safe: no
+    unsafe_for: {spiritual-despair: someone who already feels a failed servant hears themselves cut off, acute-anxiety: "a sudden, violent reckoning at an unknown hour feeds dread", addiction: the servant cut off is one who drinks with drunkards; a drinker may lose hope, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 24:44-51
     theme: stewardship
     grade: central
@@ -665,10 +664,8 @@ records:
         locator: '24:46'
         sentence: But there is a peculiar blessedness secured to them that approve themselves faithful stewards, and are found so doing.
     search: faithful steward
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
-      acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+    safe: no
+    unsafe_for: {spiritual-despair: someone who already feels a failed servant hears themselves cut off, acute-anxiety: "a sudden, violent reckoning at an unknown hour feeds dread", addiction: the servant cut off is one who drinks with drunkards; a drinker may lose hope, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     names:
       - name: parable of the faithful and wise servant
         proposed: true
@@ -690,10 +687,8 @@ records:
         locator: '24:47'
         sentence: Faithful servants of Christ shall be rewarded.
     search: eternal reward
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
-      acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+    safe: no
+    unsafe_for: {spiritual-despair: someone who already feels a failed servant hears themselves cut off, acute-anxiety: "a sudden, violent reckoning at an unknown hour feeds dread", addiction: the servant cut off is one who drinks with drunkards; a drinker may lose hope, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 24:44-51
     theme: divine-judgment
     grade: direct
@@ -714,10 +709,8 @@ records:
         locator: '24:51'
         sentence: It is not, perhaps, here to be taken literally, but signifies that the wicked servant should be severely punished.
     search: gods judgment
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
-      acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+    safe: no
+    unsafe_for: {spiritual-despair: someone who already feels a failed servant hears themselves cut off, acute-anxiety: "a sudden, violent reckoning at an unknown hour feeds dread", addiction: the servant cut off is one who drinks with drunkards; a drinker may lose hope, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 24:44-51
     theme: hell
     grade: direct
@@ -738,10 +731,8 @@ records:
         locator: '24:51'
         sentence: The unfaithful and wicked minister of God, who lives without expectation or fear of judgment, shall suffer the severest punishment inflicted on sinners in the world of woe.
     search: weeping and gnashing of teeth
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
-      acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+    safe: no
+    unsafe_for: {spiritual-despair: someone who already feels a failed servant hears themselves cut off, acute-anxiety: "a sudden, violent reckoning at an unknown hour feeds dread", addiction: the servant cut off is one who drinks with drunkards; a drinker may lose hope, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 24:45-51
     theme: leadership
     grade: supporting
@@ -758,6 +749,8 @@ records:
       - held:end-times
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who already feels a failed servant hears themselves cut off, acute-anxiety: "a sudden, violent reckoning at an unknown hour feeds dread", addiction: the servant cut off is one who drinks with drunkards; a drinker may lose hope, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 24:45-47
     theme: blessing
     grade: supporting
@@ -788,6 +781,8 @@ records:
       - held:end-times
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who already feels a failed servant hears themselves cut off, acute-anxiety: "a sudden, violent reckoning at an unknown hour feeds dread", addiction: the servant cut off is one who drinks with drunkards; a drinker may lose hope, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
 not_about:
   assurance-of-salvation: '"If possible" is said of deceivers'' aim; no one is assured of salvation here'
   godly-marriage: Marrying is only part of ordinary life before the flood

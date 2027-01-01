@@ -120,7 +120,7 @@ records:
       - {id: barnes, locator: "3:8", sentence: "Meet for repentance , Fit for repentance; appropriate to it--the proper expression of repentance."}
     search: turn from sin
     safe: no
-    unsafe_for: {spiritual-despair: "someone who fears God has cast them off hears offspring of vipers and the fire"}
+    unsafe_for: {spiritual-despair: someone sure God has cast them off hears wrath and fire as meant for them, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     label: [baptism-and-salvation, not-cited-for-a-side]
   - at: 3:7-10
     theme: good-works
@@ -134,6 +134,8 @@ records:
     reach: Acts 26:20 has Paul calling Jews and Gentiles alike to do works worthy of repentance.
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone sure God has cast them off hears wrath and fire as meant for them, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 3:7-9
     theme: self-deception
     grade: direct
@@ -228,7 +230,7 @@ records:
       - {id: jfb, locator: "3:14", sentence: "But it were a pity if, in the glory of this testimony to Christ, we should miss the beautiful spirit in which it was borne--\"Lord, must I baptize Thee?"}
     search: testimony of john the baptist
     safe: no
-    unsafe_for: {spiritual-despair: tells someone who already fears being cast off that the chaff will be burned with unquenchable fire (3:12)}
+    unsafe_for: {spiritual-despair: someone who fears being cast off hears that the chaff burns for ever, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out, illness-and-loss: a mourner may fear this fire for someone who has died}
     label: [nature-of-hell, not-cited-for-a-side]
   - at: 3:11-14
     theme: humble-exaltation
@@ -241,6 +243,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who fears being cast off hears that the chaff burns for ever, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out, illness-and-loss: a mourner may fear this fire for someone who has died}
   - at: 3:13-17
     theme: baptism
     grade: central

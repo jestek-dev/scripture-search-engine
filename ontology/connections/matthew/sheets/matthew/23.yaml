@@ -283,7 +283,8 @@ records:
       - {id: barnes, locator: "23:27", sentence: "Their outward conduct appeared well; but their hearts were full of hypocrisy, envy, pride, lust, and malice--fitly represented by the corruption within a whited tomb."}
     search: hypocrites in the bible
     names: [woes to the pharisees]
-    safe: yes
+    safe: no
+    unsafe_for: {spiritual-despair: someone who feels false before God hears that they are foul inside, abuse: someone left feeling dirty by abuse may hear themselves called unclean}
   - at: 23:25-28
     theme: god-looks-at-the-heart
     grade: direct
@@ -297,7 +298,8 @@ records:
       - {id: clarke, locator: "23:25", sentence: "A man may appear clean without, who is unclean within; but outward purity will not avail in the sight of God, where inward holiness is wanting."}
     search: man looks at the outward appearance
     names: [woes to the pharisees]
-    safe: yes
+    safe: no
+    unsafe_for: {spiritual-despair: someone who feels false before God hears that they are foul inside, abuse: someone left feeling dirty by abuse may hear themselves called unclean}
   - at: 23:25-28
     theme: holiness
     grade: supporting
@@ -308,6 +310,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who feels false before God hears that they are foul inside, abuse: someone left feeling dirty by abuse may hear themselves called unclean}
   - at: 23:29-33
     theme: self-deception
     grade: supporting
@@ -318,6 +322,8 @@ records:
     mode: teaching
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who fears they are damned hears this as said to them, suicide-and-self-harm: "someone suicidal, or bereaved by suicide, should not meet a threat of hell"}
   - at: 23:29-33
     theme: hell
     grade: direct
@@ -334,7 +340,7 @@ records:
     label: [nature-of-hell, not-cited-for-a-side]
     names: [woes to the pharisees]
     safe: no
-    unsafe_for: {spiritual-despair: "A person who fears they are damned hears \"how will you escape\" as said to them.", suicide-and-self-harm: "Someone suicidal, or bereaved by suicide, should not meet a threat of Gehenna."}
+    unsafe_for: {spiritual-despair: someone who fears they are damned hears this as said to them, suicide-and-self-harm: "someone suicidal, or bereaved by suicide, should not meet a threat of hell"}
   - at: 23:29-36
     theme: divine-judgment
     grade: central
@@ -351,7 +357,7 @@ records:
     label: [nature-of-hell, not-cited-for-a-side]
     names: [woes to the pharisees]
     safe: no
-    unsafe_for: {spiritual-despair: "A threat to those leaders and that generation can be heard by one frightened person as God's verdict.", suicide-and-self-harm: "Someone suicidal, or bereaved by suicide, should not meet a threat of Gehenna.", abuse: "Guilt falling for blood shed by others can sound like blame for what a family did."}
+    unsafe_for: {spiritual-despair: someone who fears they are damned hears this as said to them, suicide-and-self-harm: "someone suicidal, or bereaved by suicide, should not meet a threat of hell", abuse: guilt for blood others shed can sound like blame for what a family did}
   - at: 23:29-36
     theme: persecuted-for-gods-word
     grade: direct
@@ -367,7 +373,7 @@ records:
     search: persecuted prophets
     names: [woes to the pharisees]
     safe: no
-    unsafe_for: {spiritual-despair: "The range also holds the threat of Gehenna and of blood coming on that generation.", suicide-and-self-harm: "The range holds a threat of Gehenna, which someone suicidal should not meet."}
+    unsafe_for: {spiritual-despair: someone who fears they are damned hears this as said to them, suicide-and-self-harm: "someone suicidal, or bereaved by suicide, should not meet a threat of hell", abuse: guilt for blood others shed can sound like blame for what a family did}
   - at: 23:34-36
     theme: suffering-for-christ
     grade: supporting
@@ -378,6 +384,8 @@ records:
     mode: prophecy
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: guilt for blood others shed can sound like blame for what a family did}
   - at: 23:37-39
     theme: gods-love
     grade: direct
@@ -392,7 +400,7 @@ records:
     search: unfailing love
     label: [election, not-cited-for-a-side]
     safe: no
-    unsafe_for: {spiritual-despair: "\"You would not\" and \"your house is left to you desolate\", said to Jerusalem, can be heard as a door closed on one person."}
+    unsafe_for: {spiritual-despair: "said to Jerusalem, but can be heard as a door closed on one person"}
   - at: 23:37-39
     theme: lament
     grade: supporting
@@ -404,6 +412,8 @@ records:
     polarity: laments
     label: [election, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "said to Jerusalem, but can be heard as a door closed on one person"}
   - at: 23:37-39
     theme: slow-to-anger
     grade: supporting
@@ -415,6 +425,8 @@ records:
     polarity: laments
     label: [election, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "said to Jerusalem, but can be heard as a door closed on one person"}
   - at: 23:37-39
     theme: gods-protection
     grade: supporting
@@ -426,6 +438,8 @@ records:
     polarity: laments
     label: [election, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "said to Jerusalem, but can be heard as a door closed on one person"}
   - at: 23:37-39
     theme: second-coming
     grade: supporting
@@ -437,6 +451,8 @@ records:
     polarity: laments
     label: [israel-and-the-church, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "said to Jerusalem, but can be heard as a door closed on one person"}
   - at: 23:37-39
     theme: restoration-of-israel
     grade: supporting
@@ -448,6 +464,8 @@ records:
     polarity: laments
     label: [israel-and-the-church, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "said to Jerusalem, but can be heard as a door closed on one person"}
 not_about:
   backsliding: The leaders leave justice undone; nobody is described drifting from faith
   blessing: A welcome quoted from a psalm, not God's blessing given to people

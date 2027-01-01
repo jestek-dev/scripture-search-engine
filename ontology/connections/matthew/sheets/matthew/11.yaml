@@ -239,9 +239,8 @@ records:
     consulted:
       jfb: takes it of a judgment still future, of people and not of buildings
     search: the day of judgment
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: Someone who fears they heard much and answered too late may hear their own sentence in these woes.
+    safe: no
+    unsafe_for: {spiritual-despair: someone who fears they heard much and answered too late hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     label:
       - nature-of-hell
       - not-cited-for-a-side
@@ -265,9 +264,8 @@ records:
     consulted:
       mhc: says their sin was that they would not repent
     search: repentance
-    safe: 'no'
-    unsafe_for:
-      spiritual-despair: Someone who fears they heard much and answered too late may hear their own sentence in these woes.
+    safe: no
+    unsafe_for: {spiritual-despair: someone who fears they heard much and answered too late hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     label:
       - baptism-and-salvation
       - not-cited-for-a-side
@@ -286,6 +284,8 @@ records:
     label:
       - healing-promised-now
       - not-cited-for-a-side
+    safe: no
+    unsafe_for: {spiritual-despair: someone who fears they heard much and answered too late hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 11:23-24
     theme: hell
     grade: supporting
@@ -301,6 +301,8 @@ records:
     label:
       - nature-of-hell
       - not-cited-for-a-side
+    safe: no
+    unsafe_for: {spiritual-despair: someone who fears they heard much and answered too late hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 11:25-26
     theme: thanksgiving
     grade: direct
@@ -398,6 +400,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who cannot find God may hear that the Son has chosen not to show him}
   - at: '11:27'
     theme: supremacy-of-christ
     grade: direct
@@ -410,8 +414,9 @@ records:
     polarity: supports
     sources: [{id: barnes, locator: 11:27, sentence: "It means that Christ has control over all things, for the good of his church; that the government of the universe is committed to him as Mediator , that he may redeem his people, and guide them to glory, Eph 1:20-22 ."}]
     search: is christ supreme over all
-    safe: yes
+    safe: no
     was: not-the-main-subject
+    unsafe_for: {spiritual-despair: someone who cannot find God may hear that the Son has chosen not to show him}
   - at: 11:27-28
     theme: knowing-god
     grade: central

@@ -90,6 +90,8 @@ records:
     mode: teaching
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {suicide-and-self-harm: says drowning would be better; someone sunk in guilt could hear it as counsel to die}
   - at: 18:6-7
     theme: divine-judgment
     grade: direct
@@ -128,10 +130,8 @@ records:
     to: the disciples who asked who is greatest
     reach: put as "if your hand ... causes you to stumble", to anyone who would enter into life
     search: how to resist temptation
-    safe: 'no'
-    unsafe_for:
-      suicide-and-self-harm: speaks of cutting off a hand and plucking out an eye
-      spiritual-despair: threatens the Gehenna of fire to someone who keeps stumbling
+    safe: no
+    unsafe_for: {suicide-and-self-harm: speaks of cutting off a hand and plucking out an eye; could be taken as leave to self-harm, spiritual-despair: threatens the fire of hell to someone who keeps stumbling, addiction: "someone who keeps falling could take the cutting literally, or lose all hope"}
     label:
       - nature-of-hell
       - not-cited-for-a-side
@@ -156,6 +156,8 @@ records:
       - nature-of-hell
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {suicide-and-self-harm: speaks of cutting off a hand and plucking out an eye; could be taken as leave to self-harm, spiritual-despair: threatens the fire of hell to someone who keeps stumbling, addiction: "someone who keeps falling could take the cutting literally, or lose all hope"}
   - at: '18:11'
     theme: salvation
     grade: supporting
@@ -274,6 +276,8 @@ records:
       - church-polity
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: "sends the one who was wronged, alone, to the one who wronged them"}
   - at: 18:15-20
     theme: prayer
     grade: direct
@@ -315,9 +319,8 @@ records:
     to: the disciples, as he taught them how the assembly deals with a sinning brother
     reach: stated of any two or three gathered in his name
     search: the presence of god
-    safe: 'no'
-    unsafe_for:
-      abuse: the range sends the wronged person alone to the one who sinned
+    safe: no
+    unsafe_for: {abuse: "sends the one who was wronged, alone, to the one who wronged them", illness-and-loss: "two agreed and prayed, and the one they prayed for died"}
     not_for:
       - i am all alone
     label:
@@ -344,6 +347,8 @@ records:
       - church-polity
       - not-cited-for-a-side
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: "sends the one who was wronged, alone, to the one who wronged them", illness-and-loss: "two agreed and prayed, and the one they prayed for died"}
   - at: 18:21-35
     theme: forgiving-others
     grade: central
@@ -359,11 +364,8 @@ records:
       barnes: 'agrees: one great truth, the duty of forgiving our brethren'
     search: seventy times seven
     question: relationships.forgiving-others
-    safe: 'no'
-    unsafe_for:
-      abuse: tells someone to go on forgiving the one who keeps sinning against them, under threat
-      spiritual-despair: warns that the Father will do the same to those who do not forgive from the heart
-      financial-ruin: a debtor is sold, seized by the throat and jailed
+    safe: no
+    unsafe_for: {abuse: tells someone to go on forgiving the one who keeps hurting them, marriage-crisis: can keep someone with a husband or wife who betrays them again and again, spiritual-despair: someone who struggles to forgive hears that God will hand them over to torment, financial-ruin: "a debtor is sold with his family, seized by the throat and jailed"}
     names:
       - unforgiving servant
     sources:
@@ -465,6 +467,8 @@ records:
     names:
       - unforgiving servant
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who struggles to forgive hears that God will hand them over to torment, abuse: threatens the wronged person who cannot forgive, financial-ruin: "a debtor is sold with his family, seized by the throat and jailed"}
   - at: 18:23-35
     theme: patience
     grade: supporting
@@ -477,6 +481,8 @@ records:
     mode: parable
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who struggles to forgive hears that God will hand them over to torment, abuse: threatens the wronged person who cannot forgive, financial-ruin: "a debtor is sold with his family, seized by the throat and jailed"}
 not_about:
   contentment: The debts are in a parable about forgiving, not about money or being content
   deliverance: The servant is delivered to tormentors, not rescued

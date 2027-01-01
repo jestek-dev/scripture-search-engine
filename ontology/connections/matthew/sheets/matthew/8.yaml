@@ -96,7 +96,7 @@ records:
     question: walk.faith-and-doubt
     names: ["centurions servant"]
     safe: no
-    unsafe_for: {illness-and-loss: "'Let it be done for you as you have believed' can tell the sick, or those who pray for them, that they believed too little"}
+    unsafe_for: {illness-and-loss: "can tell the sick, or those praying for them, that they believed too little", spiritual-despair: someone raised in the faith who fears being cast off hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 8:5-13
     theme: prayer-for-healing
     grade: direct
@@ -111,7 +111,7 @@ records:
       - {id: barnes, locator: "8:9", sentence: "He had full confidence in the ability of Jesus to heal his servant, and requested him simply to give the command."}
     search: healing for the sick
     safe: no
-    unsafe_for: {illness-and-loss: "'Let it be done for you as you have believed' can tell those whose prayer was not answered so that they believed too little"}
+    unsafe_for: {illness-and-loss: "can tell the sick, or those praying for them, that they believed too little", spiritual-despair: someone raised in the faith who fears being cast off hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 8:5-10
     theme: humble-exaltation
     grade: supporting
@@ -134,6 +134,8 @@ records:
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: "can tell the sick, or those praying for them, that they believed too little", spiritual-despair: someone raised in the faith who fears being cast off hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 8:5-13
     theme: gentile-inclusion
     grade: direct
@@ -149,7 +151,7 @@ records:
       - {id: barnes, locator: "8:11", sentence: "Jesus takes occasion, from the faith of a Roman centurion, to state this conversion would not be solitary; that many pagans--many from the east and west-- would be converted to the gospel, and be saved, as Abraham, Isaac, and Jacob were."}
     search: gentiles in the bible
     safe: no
-    unsafe_for: {spiritual-despair: "'the children of the Kingdom will be thrown out' can be heard as God's rejection by one who fears being cast off"}
+    unsafe_for: {illness-and-loss: "can tell the sick, or those praying for them, that they believed too little", spiritual-despair: someone raised in the faith who fears being cast off hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 8:10-12
     theme: nations-and-peoples
     grade: supporting
@@ -161,6 +163,8 @@ records:
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone raised in the faith who fears being cast off hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 8:11-12
     theme: kingdom-of-heaven
     grade: direct
@@ -175,7 +179,7 @@ records:
       - {id: mhc, locator: "8:11", sentence: "In the great day it will not avail men to have been children of the kingdom, either as Jews or as Christians; for men will then be judged, not by what they were called, but by what they were."}
     search: enter the kingdom
     safe: no
-    unsafe_for: {spiritual-despair: "one who grew up in the faith and fears being cast off can hear 'the children of the Kingdom will be thrown out' as their own sentence"}
+    unsafe_for: {spiritual-despair: someone raised in the faith who fears being cast off hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 8:11-12
     theme: hell
     grade: direct
@@ -207,7 +211,7 @@ records:
       - {id: mhc, locator: "8:12", sentence: "In the great day it will not avail men to have been children of the kingdom, either as Jews or as Christians; for men will then be judged, not by what they were called, but by what they were."}
     search: gods judgment
     safe: no
-    unsafe_for: {spiritual-despair: "one who fears being rejected by God can hear it as their own sentence"}
+    unsafe_for: {spiritual-despair: someone raised in the faith who fears being cast off hears their own sentence, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 8:14-17
     theme: prayer-for-healing
     grade: direct
@@ -357,6 +361,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {acute-anxiety: someone in panic hears their fear called little faith}
   - at: 8:23-27
     theme: deity-of-christ
     grade: supporting
@@ -367,6 +373,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {acute-anxiety: someone in panic hears their fear called little faith}
   - at: 8:26-27
     theme: supremacy-of-christ
     grade: supporting
@@ -377,6 +385,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {acute-anxiety: someone in panic hears their fear called little faith}
   - at: 8:28-34
     theme: deliverance-from-demons
     grade: central
@@ -392,8 +402,9 @@ records:
     search: demon possession
     question: god.satan-and-demons
     names: ["gerasene demoniac"]
-    safe: yes
+    safe: no
     not_for: ["what does the bible say about mental illness"]
+    unsafe_for: {illness-and-loss: "someone with a mental illness may see themselves here and think it is a demon, not an illness", acute-anxiety: a frightened person may fear that a demon is in them}
   - at: 8:28-34
     theme: signs-and-wonders
     grade: supporting
@@ -405,6 +416,8 @@ records:
     polarity: supports
     label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: "someone with a mental illness may see themselves here and think it is a demon, not an illness", acute-anxiety: a frightened person may fear that a demon is in them}
 excluded:
   surrender-to-god: its card leaves the foxes-have-holes sayings (Luke 9:57-62) to discipleship
 not_about:

@@ -109,6 +109,8 @@ records:
     label:
       - baptism-and-salvation
       - not-cited-for-a-side
+    safe: no
+    unsafe_for: {spiritual-despair: someone who fears their heart is too hard for God hears that they are shut out}
   - at: 13:16-17
     theme: blessing
     grade: direct
@@ -223,6 +225,8 @@ records:
     mode: parable
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone who has drifted hears that their first joy was never real}
   - at: '13:22'
     theme: money-and-possessions
     grade: direct
@@ -329,10 +333,8 @@ records:
         locator: '13:36'
         sentence: The good seed was the children of the kingdom; that is, of the kingdom of God, or Christians.
     search: parables of the kingdom
-    safe: 'no'
-    unsafe_for: &id001
-      illness-and-loss: Someone grieving a person who died without faith could be crushed by this, shown alone.
-      spiritual-despair: Someone who already believes God has rejected them may read themselves into the fire.
+    safe: no
+    unsafe_for: {abuse: someone told by an abuser that they are evil or the devil's child may hear it confirmed, spiritual-despair: someone who feels rejected by God may take the name for themselves, illness-and-loss: someone grieving a person who died without faith could be crushed, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     label:
       - millennial-views
       - not-cited-for-a-side
@@ -356,9 +358,8 @@ records:
     consulted:
       barnes: says hypocrites and unbelievers in the church are the work of Satan
     search: who is satan in the bible
-    safe: 'no'
-    unsafe_for:
-      abuse: Someone told by an abuser that they are evil or the devil's child may hear it confirmed.
+    safe: no
+    unsafe_for: {abuse: someone told by an abuser that they are evil or the devil's child may hear it confirmed, spiritual-despair: someone who feels rejected by God may take the name for themselves}
     question: god.satan-and-demons
   - at: 13:37-39
     theme: resisting-the-devil
@@ -372,6 +373,8 @@ records:
     mode: parable
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {abuse: someone told by an abuser that they are evil or the devil's child may hear it confirmed, spiritual-despair: someone who feels rejected by God may take the name for themselves}
   - at: 13:39-43
     theme: angels
     grade: direct
@@ -396,8 +399,8 @@ records:
       - nature-of-hell
       - not-cited-for-a-side
     search: angels in the bible
-    safe: 'no'
-    unsafe_for: *id001
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a person who died without faith could be crushed, spiritual-despair: someone who believes God has rejected them reads themselves into the fire, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     question: god.angels
   - at: 13:40-43
     theme: divine-judgment
@@ -418,8 +421,8 @@ records:
     consulted:
       barnes: says they remain together till the end and are then separated
     search: gods judgment
-    safe: 'no'
-    unsafe_for: *id001
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a person who died without faith could be crushed, spiritual-despair: someone who believes God has rejected them reads themselves into the fire, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     question: death.judgment-and-hell
     label:
       - nature-of-hell
@@ -441,8 +444,8 @@ records:
     consulted:
       jfb: adds nothing on the furnace itself
     search: weeping and gnashing of teeth
-    safe: 'no'
-    unsafe_for: *id001
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a person who died without faith could be crushed, spiritual-despair: someone who believes God has rejected them reads themselves into the fire, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     question: death.judgment-and-hell
     label:
       - nature-of-hell
@@ -462,6 +465,8 @@ records:
     label:
       - nature-of-hell
       - not-cited-for-a-side
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a person who died without faith could be crushed, spiritual-despair: someone who believes God has rejected them reads themselves into the fire, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: '13:43'
     theme: heavenly-reward
     grade: direct
@@ -550,8 +555,8 @@ records:
       - nature-of-hell
       - not-cited-for-a-side
     search: parables of the kingdom
-    safe: 'no'
-    unsafe_for: *id001
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a person who died without faith could be crushed, spiritual-despair: someone who believes God has rejected them reads themselves into the fire, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
   - at: 13:47-50
     theme: divine-judgment
     grade: central
@@ -568,8 +573,8 @@ records:
         locator: '13:47'
         sentence: Our Saviour never fails to keep before our minds the great truth that there is to be a day of judgment, and that there will be a separation of the good and evil.
     search: gods judgment
-    safe: 'no'
-    unsafe_for: *id001
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a person who died without faith could be crushed, spiritual-despair: someone who believes God has rejected them reads themselves into the fire, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     question: death.judgment-and-hell
     label:
       - nature-of-hell
@@ -591,8 +596,8 @@ records:
     consulted:
       barnes: says the most striking accounts of hell come from the Saviour himself
     search: weeping and gnashing of teeth
-    safe: 'no'
-    unsafe_for: *id001
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a person who died without faith could be crushed, spiritual-despair: someone who believes God has rejected them reads themselves into the fire, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     question: death.judgment-and-hell
     label:
       - nature-of-hell
@@ -616,8 +621,8 @@ records:
       - nature-of-hell
       - not-cited-for-a-side
     search: angels in the bible
-    safe: 'no'
-    unsafe_for: *id001
+    safe: no
+    unsafe_for: {illness-and-loss: someone grieving a person who died without faith could be crushed, spiritual-despair: someone who believes God has rejected them reads themselves into the fire, suicide-and-self-harm: someone who already thinks they deserve to die meets fire or being cast out}
     question: god.angels
   - at: 13:51-52
     theme: discipleship
@@ -698,6 +703,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: someone still sick may hear that it is because they do not believe enough}
 not_about:
   creation: Only 'the foundation of the world' is named; nothing is said of God creating
   guidance: '''Yes, Lord'' answers a question; no direction for a life is given'

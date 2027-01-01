@@ -32,7 +32,7 @@ records:
     mode: parable
     polarity: supports
     search: parables of the kingdom
-    safe: 'yes'
+    safe: no
     names:
       - workers in the vineyard
     label:
@@ -42,6 +42,7 @@ records:
       - id: mhc
         locator: '20:1'
         sentence: To represent to us the kingdom of heaven ( v. 1 ), that is, the way and method of the gospel dispensation.
+    unsafe_for: {spiritual-despair: someone in despair may be convinced that they are not among the chosen}
   - at: 20:1-16
     theme: grace-not-earned
     grade: direct
@@ -53,7 +54,7 @@ records:
     mode: parable
     polarity: supports
     search: unmerited favor
-    safe: 'yes'
+    safe: no
     not_for: &id001
       - my boss cheated me out of my wages
     names:
@@ -62,6 +63,7 @@ records:
       - id: mhc
         locator: '20:2'
         sentence: This doth not prove that the reward of our obedience to God is of works, or of debt (no, it is of grace, free grace, Rom. iv. 4 ), or that there is any proportion between our services and heaven's glories; no, when we have done all, we are unprofitable servants; but it is to signify that there is a reward set before us, and a sufficient one.
+    unsafe_for: {spiritual-despair: someone in despair may be convinced that they are not among the chosen}
   - at: 20:1-16
     theme: envy-and-jealousy
     grade: direct
@@ -76,7 +78,7 @@ records:
       jfb: calls it unworthy envy of a neighbor
     search: envious of others
     question: emotions.jealousy-and-bitterness
-    safe: 'yes'
+    safe: no
     not_for: *id001
     names:
       - workers in the vineyard
@@ -84,6 +86,7 @@ records:
       - id: barnes
         locator: '20:15'
         sentence: The eye is called evil in such cases, because envy and malice show themselves directly in the eye.
+    unsafe_for: {spiritual-despair: someone in despair may be convinced that they are not among the chosen}
   - at: 20:1-16
     theme: grumbling-and-complaining
     grade: direct
@@ -97,7 +100,7 @@ records:
     consulted:
       mhc: takes it of murmuring at how God gives
     search: grumbling
-    safe: 'yes'
+    safe: no
     not_for: *id001
     names:
       - workers in the vineyard
@@ -105,6 +108,7 @@ records:
       - id: torrey
         locator: Murmuring
         point: Illustrated
+    unsafe_for: {spiritual-despair: someone in despair may be convinced that they are not among the chosen}
   - at: 20:1-16
     theme: heavenly-reward
     grade: supporting
@@ -119,6 +123,8 @@ records:
     names:
       - workers in the vineyard
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone in despair may be convinced that they are not among the chosen}
   - at: '20:16'
     theme: humble-exaltation
     grade: supporting
@@ -131,6 +137,8 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: someone in despair may be convinced that they are not among the chosen}
   - at: '20:16'
     theme: election-and-predestination
     grade: supporting
@@ -146,6 +154,8 @@ records:
     label:
       - election
       - not-cited-for-a-side
+    safe: no
+    unsafe_for: {spiritual-despair: someone in despair may be convinced that they are not among the chosen}
   - at: 20:17-19
     theme: the-cross
     grade: direct

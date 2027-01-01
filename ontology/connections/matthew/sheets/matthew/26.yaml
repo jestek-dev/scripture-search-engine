@@ -159,6 +159,8 @@ records:
     mode: prophecy
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {suicide-and-self-harm: could be heard as God's word on the reader's own life, spiritual-despair: someone who feels they have failed Christ takes the woe on Judas as theirs}
   - at: 26:26-29
     theme: lords-supper
     grade: central
@@ -426,7 +428,7 @@ records:
     because: not-the-main-subject
   - at: 26:53-56
     theme: providence
-    grade: direct
+    grade: supporting
     label: [war-and-peace, not-cited-for-a-side]
     quotes: ["Or do you think that I couldn’t ask my Father, and he would even now send me more than twelve legions of angels? How then would the Scriptures be fulfilled that it must be so?", "Jesus said to the multitudes, “Have you come out as against a robber with swords and clubs to seize me?", But all this has happened that the Scriptures of the prophets might be fulfilled.]
     why: Jesus could ask his Father for more than twelve legions of angels, but the Scriptures say it must be so, and verse 56 says that all this has happened that they might be fulfilled.
@@ -438,7 +440,7 @@ records:
     search: providence
     safe: yes
     not_for: [why did god let this happen to me]
-    was: not-the-main-subject
+    because: not-the-main-subject
   - at: 26:53-56
     theme: power-of-gods-word
     grade: direct
@@ -555,8 +557,7 @@ records:
       - {id: clarke, locator: "26:70", sentence: "Before, he followed at a distance, now he denies; this is the second gradation in his fall."}
     search: falling away from the faith
     safe: no
-    unsafe_for:
-      spiritual-despair: "someone who has denied Christ sees the fall and the bitter tears, and no word of his being received again"
+    unsafe_for: {spiritual-despair: "someone who denied Christ sees the fall and the tears, but no welcome back", addiction: someone who has relapsed sees the failure and no restoring}
     names: ["peters denial"]
   - at: 26:69-75
     theme: repentance
@@ -569,6 +570,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "someone who denied Christ sees the fall and the tears, but no welcome back", addiction: someone who has relapsed sees the failure and no restoring}
   - at: 26:69-75
     theme: relapse-and-restoration
     grade: supporting
@@ -579,6 +582,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "someone who denied Christ sees the fall and the tears, but no welcome back", addiction: someone who has relapsed sees the failure and no restoring}
   - at: 26:69-75
     theme: honesty
     grade: supporting
@@ -589,6 +594,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "someone who denied Christ sees the fall and the tears, but no welcome back", addiction: someone who has relapsed sees the failure and no restoring}
   - at: 26:69-75
     theme: oaths-and-vows
     grade: supporting
@@ -599,6 +606,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {spiritual-despair: "someone who denied Christ sees the fall and the tears, but no welcome back", addiction: someone who has relapsed sees the failure and no restoring}
 not_about:
   betrayal-and-marriage-crisis: Judas is a disciple, not a husband, wife or other intimate
   deliverance: No one is rescued; Jesus is handed over

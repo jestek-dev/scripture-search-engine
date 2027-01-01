@@ -48,6 +48,8 @@ records:
     mode: narrative
     polarity: supports
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: small children are murdered; a parent who lost a child meets it with no comfort given, suicide-and-self-harm: grief is left without any comfort or hope in these verses, abuse: a violent ruler kills children and nobody stops him}
   - at: 2:19-23
     theme: messianic-prophecy
     grade: direct
@@ -261,7 +263,7 @@ records:
       - {id: barnes, locator: "2:17", sentence: "The language and the image aptly and beautifully expressed the sorrows of the mothers in Bethlehem, when Herod slew their infant children."}
     search: my child died
     safe: no
-    unsafe_for: {illness-and-loss: "small children are killed and no comfort is given to their mothers", suicide-and-self-harm: "grief is left without comfort or hope in these verses"}
+    unsafe_for: {illness-and-loss: small children are murdered; a parent who lost a child meets it with no comfort given, suicide-and-self-harm: grief is left without any comfort or hope in these verses, abuse: a violent ruler kills children and nobody stops him}
     names: ["slaughter of the innocents"]
   - at: 2:16-18
     theme: pregnancy-and-child-loss
@@ -276,7 +278,7 @@ records:
       - {id: clarke, locator: "2:18", sentence: "As if he had said, Bethlehem at this time resembled Rama; for as Rachel might be said to weep over her children, which were slaughtered or gone into captivity; so in Bethlehem, the mothers lamented bitterly their children, because they were slain."}
     search: lost my child
     safe: no
-    unsafe_for: {illness-and-loss: "a mother who lost a baby meets murdered children and no comfort", suicide-and-self-harm: "grief is left without comfort or hope in these verses"}
+    unsafe_for: {illness-and-loss: small children are murdered; a parent who lost a child meets it with no comfort given, suicide-and-self-harm: grief is left without any comfort or hope in these verses, abuse: a violent ruler kills children and nobody stops him}
     label: ["held:abortion", not-cited-for-a-side]
   - at: 2:16-18
     theme: lament
@@ -288,6 +290,8 @@ records:
     mode: lament
     polarity: laments
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: small children are murdered; a parent who lost a child meets it with no comfort given, suicide-and-self-harm: grief is left without any comfort or hope in these verses, abuse: a violent ruler kills children and nobody stops him}
   - at: 2:16
     theme: human-anger
     grade: supporting
@@ -298,6 +302,8 @@ records:
     mode: narrative
     polarity: warns
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: small children are murdered; a parent who lost a child meets it with no comfort given, abuse: a violent ruler kills children and nobody stops him}
   - at: 2:16-18
     theme: justice-and-oppression
     grade: supporting
@@ -308,6 +314,8 @@ records:
     mode: narrative
     polarity: laments
     because: not-the-main-subject
+    safe: no
+    unsafe_for: {illness-and-loss: small children are murdered; a parent who lost a child meets it with no comfort given, suicide-and-self-harm: grief is left without any comfort or hope in these verses, abuse: a violent ruler kills children and nobody stops him}
 not_about:
   comforting-others: Rachel refuses comfort; no one is shown or told how to comfort
   fear-not: Joseph is afraid of Archelaus; no one tells him not to fear
