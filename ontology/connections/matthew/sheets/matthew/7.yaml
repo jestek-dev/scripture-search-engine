@@ -1,0 +1,241 @@
+book: Matthew
+chapter: 7
+units:
+  - [1, 5, "Do not judge; take the beam from your own eye first"]
+  - [6, 6, "Do not give what is holy to dogs or pearls to pigs"]
+  - [7, 11, "Ask, seek, knock: the Father gives good things to those who ask"]
+  - [12, 12, "Do to others what you want them to do to you"]
+  - [13, 14, "The narrow gate to life and the broad way to destruction"]
+  - [15, 20, "Beware of false prophets; know them by their fruits"]
+  - [21, 23, "Not everyone who says Lord, Lord, will enter the Kingdom"]
+  - [24, 27, "Two builders: hearing and doing, hearing and not doing"]
+  - [28, 29, "The crowds are astonished at the authority of his teaching"]
+records:
+  - at: 7:3-5
+    theme: self-deception
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Why do you see the speck that is in your brother’s eye, but don’t consider the beam that is in your own eye?"]
+    why: The one who judges overlooks the beam in his own eye; the verses are about judging, and do not say he deceives himself.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+  - at: 7:7-11
+    theme: prayer
+    grade: central
+    quotes: ["Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you.", "how much more will your Father who is in heaven give good things to those who ask him!"]
+    why: Christ tells his disciples to ask, seek and knock, because the Father in heaven gives good things to those who ask him.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: his disciples on the mountain (5:1-2), with the crowds listening (7:28)
+    reach: 1 John 5:14 applies confidence in asking to believers, when they ask according to God's will
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prayer, point: "Commanded"}
+      - {id: mhc, locator: "7:7", sentence: "Our Saviour, in the foregoing chapter, had spoken of prayer as a commanded duty, by which God is honoured, and which, if done aright, shall be rewarded; here he speaks of it as the appointed means of obtaining what we need, especially grace to obey the precepts he had given, some of which are so displeasing to flesh and blood."}
+      - {id: barnes, locator: "7:7", sentence: "That is, every one that asks aright, that prays in faith, and in submission to the will of God."}
+    search: ask and it will be given to you
+    safe: no
+    unsafe_for: {illness-and-loss: "everyone who asks receives, read by one who prayed for a life that was not spared", spiritual-despair: "a person whose prayers seem unheard may conclude that God is not their Father"}
+    not_for: ["why doesnt god answer my prayers"]
+  - at: 7:7-11
+    theme: asking-in-gods-will
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["how much more will your Father who is in heaven give good things to those who ask him!"]
+    why: Christ grounds asking in the Father's goodness; asking according to his will is not named here.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: his disciples on the mountain
+    reach: 1 John 5:14 applies confidence in asking to believers
+    polarity: supports
+  - at: 7:7-8
+    theme: seeking-god
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Seek, and you will find."]
+    why: Seeking stands beside asking and knocking as a word for prayer; Christ does not say that God is the one sought.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: his disciples on the mountain
+    reach: 1 John 5:14 applies confidence in asking to believers
+    polarity: supports
+  - at: 7:9-11
+    theme: gods-provision
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["how much more will your Father who is in heaven give good things to those who ask him!"]
+    why: The Father gives good things to those who ask; the saying encourages prayer and does not say that every need is supplied.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: his disciples on the mountain
+    reach: 1 John 5:14 applies confidence in asking to believers
+    polarity: supports
+  - at: 7:13-14
+    theme: salvation
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["How narrow is the gate and the way is restricted that leads to life!"]
+    why: Christ bids his hearers enter by the gate that leads to life; how a person is saved is not explained here.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his hearers on the mountain
+    reach: Luke 13:23-24 gives a like command in answer to the question whether few are saved
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 7:13-14
+    theme: hell
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["for the gate is wide and the way is broad that leads to destruction"]
+    why: The broad way is said to lead to destruction; hell is not named, and the command is to enter the narrow gate.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his hearers on the mountain
+    reach: Luke 13:23-24 gives a like command
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 7:15-20
+    theme: false-prophets
+    grade: central
+    quotes: ["Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravening wolves. By their fruits you will know them.", "Even so, every good tree produces good fruit, but the corrupt tree produces evil fruit."]
+    why: Christ warns of false prophets who look like sheep and are wolves within, and says they are known by their fruits, as a tree is.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his hearers on the mountain
+    reach: 1 John 4:1 tells believers to test the spirits, because many false prophets have gone out
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "7:15", sentence: "We have here a caution against false prophets, to take heed that we be not deceived and imposed upon by them."}
+    search: how to recognize a false prophet
+    question: god.false-teaching
+    safe: yes
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 7:21
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["Not everyone who says to me, ‘Lord, Lord,’ will enter into the Kingdom of Heaven, but he who does the will of my Father who is in heaven."]
+    why: Christ says that not all who call him Lord will enter the Kingdom of Heaven, but the one who does his Father's will.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "7:21", sentence: "Saying and doing are two things, often parted in conversation of men: he that said, I go, sir, stirred never a step ( ch. xxi. 30 ); but these two things God has joined in his command, and let no man that puts them asunder think to enter into the kingdom of heaven."}
+    search: enter the kingdom
+    safe: no
+    unsafe_for: {spiritual-despair: "a believer who fears being rejected hears that calling on the Lord may not be enough"}
+    label: [perseverance, not-cited-for-a-side]
+  - at: 7:21-23
+    theme: self-deception
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Many will tell me in that day, ‘Lord, Lord, didn’t we prophesy in your name, in your name cast out demons, and in your name do many mighty works?’ Then I will tell them, ‘I never knew you."]
+    why: Many plead their works and are told that Christ never knew them; that they had deceived themselves is a step the reader supplies.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, not-cited-for-a-side]
+  - at: 7:21-23
+    theme: divine-judgment
+    grade: direct
+    quotes: ["Many will tell me in that day, ‘Lord, Lord, didn’t we prophesy in your name, in your name cast out demons, and in your name do many mighty works?’ Then I will tell them, ‘I never knew you. Depart from me, you who work iniquity.’"]
+    why: Christ speaks of a day when he himself will send away those who work iniquity, whatever they did in his name.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Judgment, The", point: "The wicked shall be condemned in"}
+      - {id: barnes, locator: "7:22", sentence: "That is, in the last day, the day of judgment; the time when the principles of all pretenders to prophecy and piety shall be tried."}
+    search: the day of judgment
+    safe: no
+    unsafe_for: {spiritual-despair: "depart from me, read by a person who already believes God has cast them off"}
+    label: [perseverance, not-cited-for-a-side]
+  - at: 7:21-23
+    theme: assurance-of-salvation
+    grade: supporting
+    because: capped
+    quotes: ["I never knew you. Depart from me, you who work iniquity."]
+    why: This is a warning to those who claim Christ and work iniquity, and not a ground of assurance.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, not-cited-for-a-side]
+  - at: 7:21-23
+    theme: empty-worship
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Not everyone who says to me, ‘Lord, Lord,’ will enter into the Kingdom of Heaven, but he who does the will of my Father who is in heaven."]
+    why: Calling Christ Lord without doing the Father's will is rejected; the subject is who enters the Kingdom, not worship.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, not-cited-for-a-side]
+  - at: 7:21-23
+    theme: faith-and-works
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Not everyone who says to me, ‘Lord, Lord,’ will enter into the Kingdom of Heaven, but he who does the will of my Father who is in heaven."]
+    why: Christ sets saying "Lord" against doing the Father's will; faith is not named, so the link to works is drawn by the reader.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [perseverance, not-cited-for-a-side]
+  - at: 7:21-23
+    theme: spiritual-gifts
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Lord, Lord, didn’t we prophesy in your name, in your name cast out demons, and in your name do many mighty works?"]
+    why: Prophesying and mighty works are what the rejected plead; the verses say they prove nothing, and teach no more about gifts.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 7:28-29
+    theme: supremacy-of-christ
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["for he taught them with authority, and not like the scribes"]
+    why: The crowds are astonished that Jesus teaches with authority; his rule over all things is not spoken of.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+not_about:
+  day-of-the-lord: "\"that day\" is the day Christ judges; the phrase itself is not used"
+  deliverance-from-demons: casting out demons is a plea of the rejected; no deliverance is told
+  do-not-lose-heart: the house stands because its builder does Christ's words; discouragement is not addressed
+  gathering-together: a house is built on rock; believers meeting together is not spoken of
+  guidance: doing the Father's will is meant, not being shown which way to go
+  holiness: what is holy must not be thrown to dogs; being holy is not commanded
+  second-coming: eyes here hold a speck and a beam; Christ's return is not described
+  the-name-of-god: works are claimed in Christ's name; the name of God is not explained
+  work-and-diligence: mighty works and works of iniquity, not labor
+link_enough:
+  obedience-to-the-word: "7:12 sums up the law as how to treat others, which is loving-others'"
+words_only: [good-works, i-am-sayings, knowing-god, putting-god-first, sharing-your-faith, surrender-to-god, the-house-of-god, those-who-never-heard]
+torrey_no:
+  "Murmuring @2": the verse is about judging others; no one complains against God
+  "Reproof @5": the one who corrects is addressed, not the one who receives it or the church
+  "Gifts of God, The @7": "7:7 is a call to ask; what the Father gives is said in 7:9-11"
+  "Adoption @7": asking is the subject; the Father's goodness is why, not how one becomes his child
+  "Law of God, The @12": the golden rule sums up the law; loving-others holds it
+  "Prophecy @22": "the false prophets are in 7:15-20; here any who claim works are meant"
+  "Steadfastness @24": hearing and doing is the point; going on when discouraged is not
+  "Steadfastness @25": the house stands on rock; going on when discouraged is not the point
+questions_for_jesse:
+  - "prayer is linked by hand to 7:7 alone, \"Ask, and it will be given you\", without the Father's \"good things\" of 7:11; shown alone it reads as a guarantee. Is it kept off crisis searches?"

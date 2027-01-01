@@ -1,0 +1,627 @@
+book: Matthew
+chapter: 26
+units:
+  - [1, 5, "Jesus says he will be crucified at Passover; the leaders plot to take and kill him"]
+  - [6, 13, "A woman pours costly ointment on Jesus; he calls it a good work, done for his burial"]
+  - [14, 16, "Judas agrees to hand Jesus over for thirty pieces of silver"]
+  - [17, 19, "The disciples prepare the Passover"]
+  - [20, 25, "At the table Jesus says one of the twelve will betray him, and speaks woe on that man"]
+  - [26, 30, "Jesus gives the bread and the cup, his body and his blood of the covenant"]
+  - [31, 35, "Jesus foretells that all will stumble and that he will be raised; Peter says he never will"]
+  - [36, 46, "Gethsemane: in deep sorrow Jesus prays three times and yields to the Father's will"]
+  - [47, 56, "Judas kisses Jesus; he is seized, refuses the sword, and says the Scriptures must be fulfilled"]
+  - [57, 68, "The council seeks false testimony; Jesus says who he is and is condemned and beaten"]
+  - [69, 75, "Peter denies Jesus three times, remembers his word and weeps bitterly"]
+records:
+  - at: 26:1-2
+    theme: the-cross
+    label: [healing-promised-now, not-cited-for-a-side]
+    grade: direct
+    quotes: ["You know that after two days the Passover is coming, and the Son of Man will be delivered up to be crucified."]
+    why: Jesus tells his disciples beforehand that the Son of Man will be handed over and crucified at the Passover.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "26:1", sentence: "Christ predicts his being betrayed and crucified, Mat 26:1 , Mat 26:2 ."}
+    search: the cross
+    safe: yes
+  - at: 26:6-13
+    theme: good-works
+    grade: direct
+    quotes: ["a woman came to him having an alabaster jar of very expensive ointment, and she poured it on his head as he sat at the table", "Why do you trouble the woman? She has done a good work for me."]
+    why: When the disciples call the woman's costly ointment a waste, Jesus defends her and calls what she did a good work done for him.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "26:13", sentence: "This should be told to her honour and credit, as a memorial of her piety and self-denial; and it is right that the good deeds of the pious should be recorded and had in recollection."}
+    consulted: {mhc: "praises her kindness to Christ and his defence of her"}
+    search: good deeds
+    safe: yes
+    not_for: ["does God care about the poor"]
+    names: ["anointing at bethany"]
+  - at: 26:6-13
+    theme: generosity
+    label: [tithing, not-cited-for-a-side]
+    grade: supporting
+    quotes: ["having an alabaster jar of very expensive ointment, and she poured it on his head"]
+    why: A woman spends very expensive ointment on Jesus; he defends the deed, but the passage is not teaching about giving.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:6-13
+    theme: worship
+    grade: supporting
+    quotes: ["She has done a good work for me."]
+    why: Jesus accepts a costly act of honour done to him, though the text does not call it worship.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:10-12
+    theme: death-and-burial
+    grade: direct
+    quotes: ["Why do you trouble the woman?", "For in pouring this ointment on my body, she did it to prepare me for burial."]
+    why: Jesus gives the woman's act its meaning himself; the ointment poured on his body prepares him for burial.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "26:12", sentence: "Anciently, bodies were anointed and embalmed for the purpose of the sepulchre."}
+    consulted: {clarke: "reads the word as embalming, as in Genesis 50:2-3"}
+    search: burial customs in the bible
+    safe: yes
+  - at: 26:13
+    theme: remembrance-and-memorials
+    grade: supporting
+    quotes: ["what this woman has done will also be spoken of as a memorial of her"]
+    why: Jesus promises that the woman's deed will be told as her memorial; it is not a command to remember what God has done.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:13
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["wherever this Good News is preached in the whole world"]
+    why: Jesus takes for granted that the Good News will be preached in the whole world; his point is the woman's memorial.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:14-16
+    theme: betrayal
+    grade: direct
+    quotes: ["Then one of the twelve, who was called Judas Iscariot, went to the chief priests", "So they weighed out for him thirty pieces of silver.", "From that time he sought opportunity to betray him."]
+    why: Judas, one of the twelve, offers to hand Jesus over for thirty pieces of silver and looks for his chance to betray him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "26:16", sentence: "The word means to deliver into the hands of an enemy by treachery or breach of trust; to do it while friendship or faithfulness is professed ."}
+    consulted: {mhc: "one of Christ's twelve chosen friends betrayed him"}
+    search: who betrayed jesus
+    safe: yes
+  - at: 26:14-16
+    theme: money-and-possessions
+    grade: supporting
+    quotes: ["So they weighed out for him thirty pieces of silver."]
+    why: Judas asks what he will be paid for Jesus and is given silver; the text draws no lesson about riches.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 26:14-16
+    theme: covetousness
+    grade: supporting
+    quotes: ["What are you willing to give me if I deliver him to you?"]
+    why: Judas asks for a price before he hands Jesus over; the text shows the bargain and does not name his desire.
+    speakers: [opponent]
+    treated: doubtful
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 26:20-25
+    theme: betrayal
+    grade: central
+    quotes: ["Most certainly I tell you that one of you will betray me.", "He who dipped his hand with me in the dish will betray me.", "woe to that man through whom the Son of Man is betrayed!"]
+    why: At the table Jesus says that one of the twelve, who dips his hand in the dish with him, will betray him, and speaks woe on that man.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "26:23", sentence: "It is base ingratitude to dip with Christ in the dish, and yet betray him."}
+    search: betrayed by a friend
+    safe: no
+    unsafe_for:
+      suicide-and-self-harm: "'better for that man if he had not been born' could be heard as God's word on the reader's own life"
+      spiritual-despair: "someone who feels they have failed Christ could take the woe on Judas as spoken to them"
+  - at: 26:24
+    theme: divine-judgment
+    label: [nature-of-hell, not-cited-for-a-side]
+    grade: supporting
+    quotes: ["woe to that man through whom the Son of Man is betrayed!"]
+    why: Jesus speaks woe on his betrayer, though what happens was written beforehand; he does not describe the judgment itself.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    because: not-the-main-subject
+  - at: 26:26-29
+    theme: lords-supper
+    grade: central
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    quotes: ["Jesus took bread, gave thanks for it, and broke it. He gave to the disciples and said, “Take, eat; this is my body.”", "He took the cup, gave thanks, and gave to them, saying, “All of you drink it,", "I will not drink of this fruit of the vine from now on, until that day when I drink it anew with you in my Father’s Kingdom"]
+    why: Jesus gives his disciples the bread and the cup, and promises to drink it anew with them in his Father's Kingdom.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Communion of the Lord’s Supper", point: "Instituted", other_points: ["Both bread and wine are necessary to be received in"]}
+      - {id: mhc, locator: "26:26", sentence: "We have here the institution of the great gospel ordinance of the Lord's supper, which was received of the Lord."}
+    search: communion
+    question: church.lords-supper
+    safe: yes
+    names: ["last supper"]
+  - at: 26:26-27
+    theme: thanksgiving
+    grade: supporting
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    quotes: ["Jesus took bread, gave thanks for it, and broke it"]
+    why: Jesus gives thanks for the bread and for the cup on the night he is betrayed; it is a step in the giving of the Supper.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:26-28
+    theme: the-cross
+    grade: central
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    quotes: ["He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins."]
+    why: Jesus says what his death is for; his blood is poured out for many for the remission of sins.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Atonement, The", point: "Commemorated in the Lord’s supper"}
+      - {id: barnes, locator: "26:28", sentence: "When, therefore, Jesus says his blood was shed for many, it is the same as saying that his life was given for many."}
+    search: the blood of jesus
+    safe: yes
+  - at: 26:27-28
+    theme: forgiveness-of-sins
+    grade: direct
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    quotes: ["He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins"]
+    why: Jesus says that his blood is poured out for many so that sins are remitted.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Pardon, point: "Through the blood of Christ."}
+      - {id: barnes, locator: "26:28", sentence: "That is, this is the appointed way by which God will pardon transgressions."}
+    search: forgiveness of sins
+    safe: yes
+  - at: 26:27-28
+    theme: covenant
+    grade: direct
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    quotes: ["He took the cup, gave thanks, and gave to them, saying, “All of you drink it, for this is my blood of the new covenant, which is poured out for many for the remission of sins"]
+    why: Jesus calls the cup his blood of the covenant; the oldest copies lack the word "new" here, and it is sure at Luke 22:20.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "26:28", sentence: "So Jesus says the covenant which God is about to form with men, the new covenant, or the gospel economy, is sealed or ratified with his blood."}
+    search: the new covenant
+    safe: yes
+  - at: 26:27-28
+    theme: salvation
+    grade: supporting
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    quotes: ["which is poured out for many for the remission of sins"]
+    why: Jesus' blood is poured out for the remission of sins; the saying gives the ground of salvation, not how a person is saved.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:29
+    theme: kingdom-of-heaven
+    grade: supporting
+    label: [christs-presence-in-the-supper, not-cited-for-a-side]
+    quotes: ["until that day when I drink it anew with you in my Father’s Kingdom"]
+    why: Jesus looks to a day when he will drink anew with his disciples in the Kingdom; the saying is about this last cup.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples at the table with Jesus
+    reach: The Supper looks to his coming, 1 Corinthians 11:26
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:30
+    theme: praise
+    grade: supporting
+    quotes: ["When they had sung a hymn, they went out to the Mount of Olives."]
+    why: Jesus and his disciples sing a hymn before they go out to the Mount of Olives; it is one step in the account.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:31-32
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["Then Jesus said to them, “All of you will be made to stumble because of me tonight, for it is written, ‘I will strike the shepherd, and the sheep of the flock will be scattered.’"]
+    why: Jesus quotes what is written in Zechariah 13:7 and applies it to himself and to his disciples that night.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+      - {id: mhc, locator: "26:31", sentence: "It is quoted from Zech. xiii. 7 ."}
+    search: old testament prophecies about christ
+    safe: yes
+  - at: 26:31-32
+    theme: resurrection
+    grade: direct
+    quotes: ["Then Jesus said to them", "But after I am raised up, I will go before you into Galilee."]
+    why: Before his death Jesus tells the disciples who will stumble that he will be raised and will go before them into Galilee.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples on the night of the arrest
+    reach: The promise was kept, Matthew 28:7 and 28:16-17; believers read it as witness to his rising
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "26:32", sentence: "But after I am risen again - Don't lose your confidence; for though I shall appear for a time to be wholly left to wicked men, and be brought under the power of death, yet I will rise again, and triumph over all your enemies and mine."}
+    search: the resurrection of jesus
+    safe: yes
+  - at: 26:31-35
+    theme: self-deception
+    grade: supporting
+    quotes: ["Even if all will be made to stumble because of you, I will never be made to stumble."]
+    why: Peter is sure he will never stumble, and Jesus tells him he will deny him three times that night.
+    speakers: [faithful-person]
+    treated: corrected
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 26:36-44
+    theme: prayer
+    grade: central
+    quotes: ["He went forward a little, fell on his face, and prayed, saying, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire.”", "Watch and pray, that you don’t enter into temptation."]
+    why: In deep sorrow Jesus prays three times to his Father, says what he wants and yields to him, and tells his disciples to pray.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prayer, Private", point: "Christ was constant in"}
+      - {id: barnes, locator: "26:39", sentence: "In this he has left a model of prayer in all times of affliction."}
+    search: how to pray
+    question: walk.prayer
+    safe: yes
+    names: [gethsemane]
+  - at: 26:36-44
+    theme: unanswered-prayer
+    grade: supporting
+    quotes: ["He left them again, went away, and prayed a third time, saying the same words."]
+    why: Three times Jesus asks that the cup pass if it can, and he goes on to drink it; the text does not say how he was answered.
+    speakers: [narrator]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:36-39
+    theme: lament
+    grade: supporting
+    quotes: ["My soul is exceedingly sorrowful, even to death. Stay here and watch with me."]
+    why: Jesus tells his friends how deep his sorrow is and takes it to his Father; the passage does not teach the practice of lament.
+    speakers: [christ]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+  - at: 26:36-39
+    theme: serious-illness-and-dying
+    grade: supporting
+    quotes: ["My soul is exceedingly sorrowful, even to death. Stay here and watch with me."]
+    why: With his own death near, Jesus is severely troubled, asks his friends to stay and prays; the passage is not about illness.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:36-39
+    theme: incarnation
+    grade: supporting
+    quotes: ["began to be sorrowful and severely troubled"]
+    why: Jesus feels real human sorrow and trouble; the passage shows this and does not state that the Word became flesh.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:38-40
+    theme: loneliness
+    grade: supporting
+    quotes: ["Stay here and watch with me.", "What, couldn’t you watch with me for one hour?"]
+    why: In his sorrow Jesus asks three friends to stay awake with him and finds them asleep; the account is told for his prayer.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:38-42
+    theme: surrender-to-god
+    grade: central
+    quotes: ["My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire.", "My Father, if this cup can’t pass away from me unless I drink it, your desire be done."]
+    why: Jesus asks his Father that the cup pass from him, and twice gives up his own desire for what the Father desires.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Resignation, point: "Christ set and example of"}
+      - {id: barnes, locator: "26:39", sentence: "Yet he sought to do the will of God."}
+    search: surrender to god
+    safe: yes
+    not_for: ["does god want me to stay with someone who hurts me"]
+  - at: 26:47-54
+    theme: vengeance
+    grade: supporting
+    label: [war-and-peace, not-cited-for-a-side]
+    quotes: ["Put your sword back into its place, for all those who take the sword will die by the sword."]
+    why: Jesus stops the disciple who struck the high priest's servant; the blow was to defend him, and revenge is not named.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the disciple who drew his sword at the arrest
+    reach: The reason Jesus gives speaks of all who take the sword; Christians differ on how far it reaches
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:53-56
+    theme: messianic-prophecy
+    grade: direct
+    label: [war-and-peace, not-cited-for-a-side]
+    quotes: ["How then would the Scriptures be fulfilled that it must be so?", "Jesus said to the multitudes, “Have you come out as against a robber with swords and clubs to seize me?", "But all this has happened that the Scriptures of the prophets might be fulfilled."]
+    why: Jesus says that his arrest happens so that the Scriptures of the prophets might be fulfilled; he names no single passage here.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+      - {id: barnes, locator: "26:54", sentence: "That is, the scriptures which foretold of his dying for the world."}
+    search: prophecies about jesus
+    safe: yes
+  - at: 26:53-56
+    theme: the-cross
+    grade: supporting
+    label: [war-and-peace, not-cited-for-a-side]
+    quotes: ["do you think that I couldn’t ask my Father, and he would even now send me more than twelve legions of angels?"]
+    why: Jesus could have asked for angels and did not, so he goes to his death willingly; the cross itself is not spoken of.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:53-56
+    theme: providence
+    grade: supporting
+    label: [war-and-peace, not-cited-for-a-side]
+    quotes: ["But all this has happened that the Scriptures of the prophets might be fulfilled."]
+    why: Even the arrest fulfils what was written and "must be so"; God's rule over events is gathered from this, not stated.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:53-56
+    theme: power-of-gods-word
+    grade: supporting
+    label: [war-and-peace, not-cited-for-a-side]
+    quotes: ["How then would the Scriptures be fulfilled that it must be so?"]
+    why: Jesus holds that what is written must come to pass; he says it to explain his arrest, not to teach about God's word.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:55-56
+    theme: betrayal
+    grade: supporting
+    quotes: ["Then all the disciples left him and fled."]
+    why: At the arrest all the disciples leave Jesus and run; they abandon him, which the text does not call betrayal.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:59-63
+    theme: slander-and-false-accusation
+    grade: central
+    quotes: ["the chief priests, the elders, and the whole council sought false testimony against Jesus, that they might put him to death, and they found none", "But Jesus stayed silent."]
+    why: The council looks for false testimony so that Jesus can be put to death, false witnesses come forward, and he stays silent.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Slander, point: "Witnesses against Christ.", other_points: ["Christ was exposed to"]}
+      - {id: clarke, locator: "26:61", sentence: "It is very easy, by means of a few small alterations, to render the most holy things and innocent persons odious to the world, and even to take away the life of the innocent."}
+    search: falsely accused
+    safe: yes
+    not_for: ["should i keep quiet about abuse"]
+    names: ["jesus before the high priest"]
+  - at: 26:57-68
+    theme: justice-and-oppression
+    grade: direct
+    quotes: ["the chief priests, the elders, and the whole council sought false testimony against Jesus, that they might put him to death"]
+    why: The judges themselves look for false testimony so that they can put Jesus to death, and then they condemn him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "26:59", sentence: "All the council sought false witness - What a prostitution of justice! - they first resolve to ruin him, and then seek the proper means of effecting it: they declare him criminal, and after that do all they can to fix some crime upon him, that they may appear to have some shadow of justice on their side when they put him to death."}
+    search: corrupt leaders
+    safe: yes
+  - at: 26:63-64
+    theme: second-coming
+    grade: direct
+    label: [millennial-views, not-cited-for-a-side]
+    quotes: ["Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power, and coming on the clouds of the sky."]
+    why: Jesus answers the high priest that he will see the Son of Man coming on the clouds of the sky.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Second Coming of Christ, The", point: "In clouds."}
+      - {id: mhc, locator: "26:64", sentence: "[2.] He refers himself, for the proof of this, to his second coming, and indeed to his whole estate of exaltation."}
+    search: jesus is coming back
+    safe: yes
+  - at: 26:63-64
+    theme: ascension
+    grade: direct
+    quotes: ["Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power"]
+    why: Jesus, on trial, says he will be seen seated at the right hand of Power; he does not describe how he is taken up.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "26:64", sentence: "Sit thou at my right hand; which denotes both the dignity and the dominion he is exalted to."}
+    search: seated at the right hand
+    safe: yes
+  - at: 26:63-64
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["sitting at the right hand of Power, and coming on the clouds of the sky"]
+    why: Jesus answers in words like those of Psalm 110:1 and Daniel 7:13, without saying that he quotes them.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:67-68
+    theme: servant-of-the-lord
+    grade: supporting
+    quotes: ["Then they spat in his face and beat him with their fists"]
+    why: Jesus is spat on and struck, like the servant in Isaiah 50:6; Matthew does not name that passage here.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:69-75
+    theme: backsliding
+    grade: direct
+    label: [perseverance, not-cited-for-a-side]
+    quotes: ["You were also with Jesus, the Galilean!” But he denied it before them all, saying, “I don’t know what you are talking about.”", "Then he began to curse and to swear, “I don’t know the man!”", "Peter remembered the word which Jesus had said to him"]
+    why: Peter, who had said he would never stumble, denies Jesus three times, the last with cursing and swearing, and then weeps bitterly.
+    speakers: [faithful-person]
+    treated: corrected
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Backsliding, point: "Peter."}
+      - {id: clarke, locator: "26:70", sentence: "Before, he followed at a distance, now he denies; this is the second gradation in his fall."}
+    search: falling away from the faith
+    safe: no
+    unsafe_for:
+      spiritual-despair: "someone who has denied Christ sees the fall and the bitter tears, and no word of his being received again"
+    names: ["peters denial"]
+  - at: 26:69-75
+    theme: repentance
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    grade: supporting
+    quotes: ["Then he went out and wept bitterly."]
+    why: Peter remembers the word of Jesus and weeps bitterly over his denial; his sorrow is shown, his turning back is not told here.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 26:69-75
+    theme: relapse-and-restoration
+    grade: supporting
+    quotes: ["Before the rooster crows, you will deny me three times.", "Then he went out and wept bitterly."]
+    why: Peter fails three times after promising he would not, and weeps; the chapter ends before he is restored.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 26:69-75
+    theme: honesty
+    grade: supporting
+    quotes: ["Again he denied it with an oath, “I don’t know the man.”"]
+    why: Peter lies about knowing Jesus; the account is told for his denial of Jesus, not to teach about truthfulness.
+    speakers: [faithful-person]
+    treated: corrected
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 26:69-75
+    theme: oaths-and-vows
+    grade: supporting
+    quotes: ["Again he denied it with an oath, “I don’t know the man.”"]
+    why: Peter backs his lie with an oath; the oath is a detail of the denial.
+    speakers: [faithful-person]
+    treated: corrected
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+not_about:
+  betrayal-and-marriage-crisis: Judas is a disciple, not a husband, wife or other intimate
+  deliverance: No one is rescued; Jesus is handed over
+  friendship: "“Friend” is said to the betrayer; nothing is taught about friendship"
+  gathering-together: The shared words are about a building, not believers meeting
+  good-news-for-the-poor: The poor are mentioned; no good news is announced to them
+  guidance: No one seeks or is given direction for life
+  honor-the-son: Jesus says who he is; no one honours or worships him
+  priesthood: Caiaphas is named as judge; nothing is said of priestly work or Christ's priesthood
+  servanthood: Jesus' sorrow is told; no one serves another here
+  rest-for-the-weary: The disciples' sleep is a failure to watch, not rest given
+  work-and-diligence: The “good work” is a deed for Jesus, not labour
+  wrestling-with-god: Jesus asks and yields; the card keeps surrender apart from this theme
+excluded:
+  temptation: The card leaves Matthew 26:41 to freedom-from-bondage
+link_enough:
+  passover: "26:2 only dates the crucifixion by the feast; the preparation is what is linked"
+words_only: [appointed-feasts, assurance-of-salvation, courage, creation, day-of-the-lord, discipleship, do-not-lose-heart, empowered-by-the-spirit, false-prophets, god-sees-my-suffering, gods-provision, holy-spirit, hope-in-despair, individual-responsibility, justification-by-faith, knowing-god, mortality, no-other-gospel, obedience-to-the-word, putting-god-first, refuge-in-trouble, resurrection-of-the-dead, sabbath-rest, seeking-god, sexual-purity, strength-in-weakness, studying-the-word, the-breath-of-life, the-house-of-god, those-who-never-heard, trinity, unity-of-the-church, walking-by-the-spirit, watchman-and-warning, witness-testimony, zion-city-of-god]
+torrey_no:
+  "Alliance and Society With the Enemies of God @14": Judas sells Jesus; nothing is said of partnership with unbelievers
+  "Prophecies Respecting Christ @15": Matthew names no prophecy here; he does so at 27:9
+  "Offence @31": the disciples stumble over Jesus' arrest, not over a doubtful matter
+  "Temptation @41": the card leaves this verse to freedom-from-bondage
+  "Human Nature of Christ, The @67": he is beaten; nothing is said of his becoming man
+  "Watchfulness @38": they are to stay awake with Jesus that night, not for his return
+  "Watchfulness @40": they are to stay awake with Jesus that night, not for his return
+  "Watchfulness @41": neither the devil nor the Lord's return is named
+  "Enemies @48": the kiss is the sign of betrayal, not teaching on enemies
+  "Enemies @49": the kiss is the sign of betrayal, not teaching on enemies
+  "Hypocrites @49": Judas deceives others, not himself, and it is not worship
+  "Persecution @52": a disciple is stopped from fighting; no believer suffers persecution
+  "Blasphemy @64": the charge is false; God's name is not the subject
+  "Blasphemy @65": the charge is false; God's name is not the subject

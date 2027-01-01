@@ -1,0 +1,353 @@
+book: Matthew
+chapter: 4
+units:
+  - [1, 11, "The devil tempts Jesus three times; Jesus answers from Scripture and the devil leaves"]
+  - [12, 16, "Jesus settles in Galilee, and Isaiah's great light dawns on people in darkness"]
+  - [17, 17, "Jesus begins to preach: repent, the Kingdom of Heaven is at hand"]
+  - [18, 22, "Jesus calls four fishermen, who leave all at once and follow him"]
+  - [23, 25, "Jesus teaches, preaches and heals all over Galilee, and great crowds follow"]
+records:
+  - at: 4:1-11
+    theme: resisting-the-devil
+    grade: central
+    quotes: ["Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil.", "Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’” Then the devil left him"]
+    why: Jesus meets each of the devil's three temptations with what is written, orders him away, and the devil leaves him.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Devil, The", point: "In resisting his temptations.", other_points: ["Tempted Christ", "Presumptuous.", "Perverts the Scripture"]}
+      - {id: barnes, locator: "4:4", sentence: "We are to meet the temptations of Satan, as the Saviour did, with the plain and positive declarations of Scripture."}
+    search: resist the devil
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "the devil tells Jesus to throw himself down from a height and says angels will catch him"}
+    not_for: ["jumping off a building"]
+    names: ["temptation of jesus"]
+  - at: 4:1-11
+    theme: satan
+    grade: direct
+    quotes: ["Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil.", "Then Jesus said to him, “Get behind me, Satan!", "Then the devil left him"]
+    why: The devil, called the tempter and Satan, tells Jesus to make bread, quotes a psalm to have him jump, and asks for worship; Jesus sends him away.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Devil, The", point: "Tempted Christ", other_points: ["Presumptuous.", "Perverts the Scripture", "In resisting his temptations."]}
+    consulted: {barnes: "agrees; says Satan perverts Scripture and is repelled by Scripture rightly applied"}
+    search: satan in the bible
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "the devil tells Jesus to throw himself down from a height and says angels will catch him"}
+  - at: 4:1
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil."]
+    why: The Spirit leads Jesus into the wilderness; the sentence opens the account of his temptation and says no more of the Spirit.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 4:1
+    theme: walking-by-the-spirit
+    grade: supporting
+    quotes: ["Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil."]
+    why: Jesus is led by the Spirit, here to one place for one trial; the verse does not teach a believer's daily walk.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:1-2
+    theme: fasting
+    grade: supporting
+    quotes: ["When he had fasted forty days and forty nights, he was hungry afterward."]
+    why: Jesus fasts forty days and forty nights and is hungry; it sets the scene for the first temptation, and nothing is taught about fasting.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:1-2
+    theme: incarnation
+    grade: supporting
+    quotes: ["When he had fasted forty days and forty nights, he was hungry afterward."]
+    why: Jesus grows hungry as any man would; that God became man is not what the verse is saying.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:1-4
+    theme: studying-the-word
+    grade: direct
+    quotes: ["Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil.", "But he answered, “It is written, ‘Man shall not live by bread alone, but by every word that proceeds out of God’s mouth.’”"]
+    why: Hungry and told to make bread, Jesus answers from Scripture, in words found at Deuteronomy 8:3, that man lives by every word from God's mouth.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Scriptures, The", point: "Supporting life.", other_points: ["Christ sanctioned, by appealing to them", "Used against our spiritual enemies."]}
+    consulted: {barnes: "differs: takes word as whatever God commands for food, not Scripture"}
+    search: the word of god
+    safe: yes
+    not_for: ["i have no money for food", "anorexia"]
+  - at: 4:5-7
+    theme: gods-protection
+    grade: supporting
+    quotes: ["Then the devil took him into the holy city. He set him on the pinnacle of the temple", "Jesus said to him, “Again, it is written, ‘You shall not test the Lord, your God.’”"]
+    why: The devil turns a psalm's promise of angels into a dare, and Jesus refuses to put God to the test with it.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    not_for: ["jumping off a building"]
+    because: not-the-main-subject
+  - at: 4:8-10
+    theme: worship
+    grade: central
+    quotes: ["Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”"]
+    why: Offered the world's kingdoms for one act of worship, Jesus sends Satan away with the command to worship the Lord God and serve him only.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Satan, as the written rule Jesus himself keeps, first given to Israel
+    reach: It is the law at Deuteronomy 6:13, and the angel in Revelation 22:9 tells John the same, worship God.
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "4:10", sentence: "Note, Religious worship is due to God only, and must not be given to any creature; it is a flower of the crown which cannot be alienated, a branch of God's glory which he will not give to another, and which he would not give to his own Son, by obliging all men to honour the Son, even as they honour the Father, if he had not been God, equal to him, and one with him."}
+    search: worship the lord
+    safe: yes
+  - at: 4:8-10
+    theme: idolatry
+    grade: direct
+    quotes: ["Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”"]
+    why: Satan asks Jesus to worship him in return for the kingdoms of the world, and Jesus refuses because only the Lord God may be worshipped.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Idolatry, point: "Worshipping demons."}
+    consulted: {mhc: "agrees; calls it a temptation to the blackest idolatry"}
+    search: false gods
+    safe: yes
+  - at: 4:8-10
+    theme: no-other-god
+    grade: supporting
+    quotes: ["You shall worship the Lord your God, and you shall serve him only."]
+    why: Jesus says the Lord God alone is to be served; the words forbid another worship and do not say that no other god exists.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Satan, as the written rule Jesus himself keeps, first given to Israel
+    reach: It is the law at Deuteronomy 6:13, and the angel in Revelation 22:9 tells John the same, worship God.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:8-10
+    theme: love-not-the-world
+    grade: supporting
+    quotes: ["showed him all the kingdoms of the world and their glory"]
+    why: Jesus refuses the kingdoms of the world and their glory when the price is worshipping Satan; his answer is about worship, not loving the world.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 4:11
+    theme: angels
+    grade: supporting
+    quotes: ["Then the devil left him, and behold, angels came and served him."]
+    why: When the devil has gone, angels come and serve Jesus; it closes the account of his temptation in a few words.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:12-16
+    theme: messianic-prophecy
+    grade: central
+    quotes: ["Now when Jesus heard that John was delivered up, he withdrew into Galilee.", "that it might be fulfilled which was spoken through Isaiah the prophet", "the people who sat in darkness saw a great light"]
+    why: Matthew says Jesus went to live by the sea in Zebulun and Naphtali so that Isaiah's word about a great light there, at Isaiah 9:1-2, might be fulfilled.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+      - {id: clarke, locator: "4:16", sentence: "Christ began his ministry in Galilee, and frequented this uncultivated place more than he did Jerusalem and other parts of Judea: here his preaching was peculiarly needful; and by this was the prophecy fulfilled."}
+    search: prophecies about jesus
+    safe: yes
+  - at: 4:12-16
+    theme: light-and-darkness
+    grade: direct
+    quotes: ["Now when Jesus heard that John was delivered up, he withdrew into Galilee.", "the people who sat in darkness saw a great light; to those who sat in the region and shadow of death, to them light has dawned."]
+    why: When Jesus comes to live in Galilee, Matthew says Isaiah's word is fulfilled, that light has dawned on people who sat in darkness.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "4:16", sentence: "The heavenly sun was continually eclipsed to them, till this glorious time, when Jesus Christ, the true light, shone forth in the beauty of holiness and truth."}
+    search: light and darkness
+    safe: yes
+  - at: 4:17
+    theme: repentance
+    grade: central
+    quotes: ["From that time, Jesus began to preach, and to say, “Repent! For the Kingdom of Heaven is at hand.”"]
+    why: Jesus begins his preaching with the command to repent, and gives the nearness of the Kingdom of Heaven as the reason.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: command
+    to: the people of Galilee when Jesus began to preach
+    reach: In Luke 24:47 Christ sends the preaching of repentance and remission of sins to all the nations.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "By Christ."}
+      - {id: clarke, locator: "4:17", sentence: "Every preacher commissioned by God to proclaim salvation to a lost world, begins his work with preaching the doctrine of repentance."}
+    search: repentance
+    safe: yes
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 4:17
+    theme: kingdom-of-heaven
+    grade: central
+    quotes: ["From that time, Jesus began to preach, and to say, “Repent! For the Kingdom of Heaven is at hand.”"]
+    why: Jesus announces that the Kingdom of Heaven is at hand, and calls people to repent because of it.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: command
+    to: the people of Galilee when Jesus began to preach
+    reach: Jesus sends the twelve out with the same announcement in Matthew 10:7, and the gospel of the Kingdom to all nations in 24:14.
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "4:17", sentence: "Repent, for the kingdom of heaven is at hand; for the gospel is the same for substance under various dispensations; the commands the same, and the reasons to enforce them the same; an angel from heaven dares not preach any other gospel ( Gal. i. 8 ), and will preach this, for it is the everlasting gospel."}
+    search: kingdom of heaven meaning
+    safe: yes
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 4:17-22
+    theme: discipleship
+    grade: central
+    quotes: ["From that time, Jesus began to preach", "he saw two brothers: Simon, who is called Peter, and Andrew, his brother", "He said to them, “Come after me, and I will make you fishers for men.” They immediately left their nets and followed him.", "They immediately left the boat and their father, and followed him."]
+    why: Jesus calls two pairs of brothers from their fishing to come after him, and at once they leave nets, boat and father and follow.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "4:19", sentence: "Receive my doctrines, imitate me in my conduct - in every respect be my disciples."}
+      - {id: barnes, locator: "4:22", sentence: "We should be the followers of Jesus."}
+    search: follow jesus
+    safe: yes
+    names: ["calling of the disciples"]
+  - at: 4:17-22
+    theme: surrender-to-god
+    grade: supporting
+    quotes: ["From that time, Jesus began to preach", "They immediately left the boat and their father, and followed him."]
+    why: Four fishermen leave their work and family at Jesus' call; Matthew reports what they did and asks no one here to do the same.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: capped
+  - at: 4:17-20
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["Come after me, and I will make you fishers for men."]
+    why: Jesus promises to make Peter and Andrew fishers for men; the picture is not explained here, and it is said to these two.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: Simon Peter and Andrew
+    reach: The wider command to make disciples of all nations comes in Matthew 28:19-20.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:23
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["Jesus went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom"]
+    why: Jesus preaches the Good News of the Kingdom through Galilee; this summary names his message and does not open it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 4:23-24
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["Jesus went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people.", "They brought to him all who were sick, afflicted with various diseases and torments, possessed with demons, epileptics, and paralytics; and he healed them."]
+    why: Jesus heals every disease among the people of Galilee, and the sick who are brought to him are healed; it is an account, not a promise to every sick person.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "4:23", sentence: "What a powerful physician Christ was; he went about not only teaching, but healing, and both with his word, that he might magnify that above all his name."}
+    search: healing for the sick
+    safe: no
+    unsafe_for: {illness-and-loss: "everyone brought was healed, and demons stand in the list beside epilepsy and paralysis"}
+    not_for: ["why has god not healed me"]
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 4:23-25
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["Jesus went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people.", "The report about him went out into all Syria."]
+    why: Jesus heals every disease as he preaches, the report of him spreads through Syria, and great crowds follow him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Many and divers diseases healed"}
+    consulted: {barnes: "agrees that his fame spread by his power of working miracles"}
+    search: miracles of jesus
+    safe: no
+    unsafe_for: {illness-and-loss: "everyone brought was healed, and demons stand in the list beside epilepsy and paralysis"}
+    label: [healing-promised-now, not-cited-for-a-side]
+  - at: 4:23-24
+    theme: deliverance-from-demons
+    grade: supporting
+    quotes: ["possessed with demons, epileptics, and paralytics; and he healed them."]
+    why: People possessed with demons are among the many brought to Jesus and healed; they are one name in the list.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 4:23
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["preaching the Good News of the Kingdom, and healing every disease and every sickness among the people"]
+    why: Jesus preaches good news and heals, as Isaiah 35:5-6 and 61:1 look for; Matthew cites no prophecy in this verse.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  deity-of-christ: Jesus quotes the law about the Lord God and does not name himself there
+  glory-of-god: The glory shown is that of the world's kingdoms, not God's
+  guidance: The Spirit brings Jesus to a trial; no direction for living is given
+  holiness: The holy city is a place; no call to be holy
+  honor-the-son: The command is to worship God; worship of Jesus is not spoken of
+  serious-illness-and-dying: Shadow of death pictures a people in darkness, not a dying person
+  testing: Israel's rule not to test God, not God testing his people
+words_only: [deliverance, do-not-lose-heart, empowered-by-the-spirit, false-prophets, family-reconciliation, trinity, walking-in-the-light, zion-city-of-god]
+torrey_no:
+  "Life, Spiritual @4": living by God's word, not new birth, growth or abiding in Christ
+  "Scriptures, The @7": Jesus answers from Scripture; the verse itself is about not testing God
+  "Scriptures, The @10": Jesus answers from Scripture; the verse itself is about whom to worship
+  "Glory @8": the world's glory as a bait, not a reward in heaven
+  "Self-Denial @8": Jesus refuses Satan's price; the verse is about worship
+  "Prayer @10": worship and service owed to God; prayer is not mentioned
+  "Death, Spiritual @16": darkness and the shadow of death; sin is not named
+  "Missionary Work By Ministers @23": Christ's own preaching, not our telling others
+  "Persecution @17": nothing here about persecution or hypocrites
+  "Gospel, The @23": names the Good News, not the poor or a rival gospel
+questions_for_jesse:
+  - "temptation is linked by hand to 4:1-11, which holds the devil's words throw yourself down (4:6). On the list for passages that could wound: keep it in the theme, but off searches by someone thinking of suicide."
+proposals:
+  - "4:5-7 could wound a person thinking of suicide whatever theme brings it: read alone, 4:6 tells someone to jump and says angels will catch him. Jesus refuses it in 4:7."

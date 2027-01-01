@@ -1,0 +1,423 @@
+book: Matthew
+chapter: 8
+units:
+  - [1, 4, "A leper asks to be made clean; Jesus is willing, touches him, and sends him to the priest"]
+  - [5, 13, "A centurion trusts Christ's bare word; many will come from east and west into the Kingdom"]
+  - [14, 17, "Peter's mother-in-law and the evening crowd are healed, as Isaiah said"]
+  - [18, 22, "Two would-be followers hear what following Jesus costs"]
+  - [23, 27, "Jesus sleeps in the storm, questions their fear, and calms the sea"]
+  - [28, 34, "Two fierce men are freed from demons; the city begs Jesus to leave"]
+records:
+  - at: 8:2-4
+    theme: prayer-for-healing
+    grade: central
+    quotes: ["a leper came to him and worshiped him, saying, “Lord, if you want to, you can make me clean.”", "Jesus stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately his leprosy was cleansed."]
+    why: A leper asks Jesus to make him clean, leaving it to what Jesus wants, and Jesus touches him, says he wants to, and cleanses him.
+    speakers: [narrator, faithful-person, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "8:2", sentence: "This was an exhibition of great faith, and also an acknowledgment of his dependence on the will of Jesus, in order to be healed."}
+    consulted: {jfb: "agrees; dwells on the leper's doubt whether Jesus was willing"}
+    search: healing for the sick
+    question: body.sickness
+    names: ["jesus heals a leper"]
+    safe: yes
+    not_for: ["why has god not healed me"]
+  - at: 8:2-4
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["Jesus stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately his leprosy was cleansed.", "go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them"]
+    why: Jesus cleanses a leper at once by touch and word, and sends him to the priest with the gift Moses commanded, as a testimony to them.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Lepers cleansed"}
+      - {id: barnes, locator: "8:4", sentence: "Show thyself to the priest , and get his testimony to the reality of the cure, as a proof to the people that the healing is genuine."}
+    search: miracles of jesus
+    safe: yes
+    not_for: ["why has god not healed me"]
+  - at: 8:2-4
+    theme: clean-and-unclean
+    grade: supporting
+    quotes: ["go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them"]
+    why: The man asks to be made clean, and Jesus sends him to the priest with the gift Moses commanded; the account is told for the healing.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [covenant-continuity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "8:2"
+    theme: worship
+    grade: supporting
+    quotes: ["a leper came to him and worshiped him"]
+    why: The leper worships Jesus as he comes; it is how he approaches, and the account goes on to his healing.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: "8:2"
+    theme: honor-the-son
+    grade: supporting
+    quotes: ["a leper came to him and worshiped him, saying, “Lord, if you want to, you can make me clean.”"]
+    why: A leper worships Jesus and is not corrected, but the text does not say what he meant by it or make it the point.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:5-13
+    theme: faith
+    grade: central
+    quotes: ["The centurion answered, “Lord, I’m not worthy for you to come under my roof. Just say the word, and my servant will be healed.", "When Jesus heard it, he marveled and said to those who followed, “Most certainly I tell you, I haven’t found so great a faith, not even in Israel."]
+    why: A centurion is sure that a word from Jesus is enough to heal his servant, and Jesus marvels and calls this a faith greater than he has found in Israel.
+    speakers: [faithful-person, narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "8:10", sentence: "The word faith , here, means confidence , or belief that Christ had power to heal his servant."}
+    consulted: {mhc: "agrees; joins the centurion's faith to his humility"}
+    search: what is faith
+    question: walk.faith-and-doubt
+    names: ["centurions servant"]
+    safe: no
+    unsafe_for: {illness-and-loss: "'Let it be done for you as you have believed' can tell the sick, or those who pray for them, that they believed too little"}
+  - at: 8:5-13
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["a centurion came to him, asking him for help, saying, “Lord, my servant lies in the house paralyzed, grievously tormented.”", "Jesus said to him, “I will come and heal him.”", "His servant was healed in that hour."]
+    why: A centurion asks Jesus to help his paralyzed servant, and the servant is healed in that hour; the account is told first for the centurion's faith.
+    speakers: [narrator, faithful-person, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "8:9", sentence: "He had full confidence in the ability of Jesus to heal his servant, and requested him simply to give the command."}
+    search: healing for the sick
+    safe: no
+    unsafe_for: {illness-and-loss: "'Let it be done for you as you have believed' can tell those whose prayer was not answered so that they believed too little"}
+  - at: 8:5-10
+    theme: humble-exaltation
+    grade: supporting
+    quotes: ["Lord, I’m not worthy for you to come under my roof."]
+    why: The centurion says he is not worthy to have Jesus under his roof; what Jesus praises is his faith, and nothing is said of God lifting him up.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 8:8-13
+    theme: power-of-gods-word
+    grade: supporting
+    quotes: ["Just say the word, and my servant will be healed.", "His servant was healed in that hour."]
+    why: The centurion trusts that Jesus has only to say the word, and the servant is healed; the account is about his faith, not about Scripture's lasting power.
+    speakers: [faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 8:10-12
+    theme: gentile-inclusion
+    grade: direct
+    quotes: ["I haven’t found so great a faith, not even in Israel.", "I tell you that many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven"]
+    why: Of a centurion whose faith he has not found matched in Israel, Jesus says many will come from east and west and sit with Abraham, Isaac and Jacob.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "8:11", sentence: "The faith of the centurion was but a specimen of the conversion of the Gentiles, and a preface to their adoption into the church."}
+      - {id: barnes, locator: "8:11", sentence: "Jesus takes occasion, from the faith of a Roman centurion, to state this conversion would not be solitary; that many pagans--many from the east and west-- would be converted to the gospel, and be saved, as Abraham, Isaac, and Jacob were."}
+    search: gentiles in the bible
+    safe: no
+    unsafe_for: {spiritual-despair: "'the children of the Kingdom will be thrown out' can be heard as God's rejection by one who fears being cast off"}
+  - at: 8:10-12
+    theme: nations-and-peoples
+    grade: supporting
+    quotes: ["many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven"]
+    why: Jesus says many will come from east and west into the Kingdom; he speaks of who enters, not of the nations as such.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 8:11-12
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven, but the children of the Kingdom will be thrown out into the outer darkness"]
+    why: Jesus says who will sit down in the Kingdom of Heaven, many from east and west, and that the children of the Kingdom will be thrown out.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "8:11", sentence: "In the great day it will not avail men to have been children of the kingdom, either as Jews or as Christians; for men will then be judged, not by what they were called, but by what they were."}
+    search: enter the kingdom
+    safe: no
+    unsafe_for: {spiritual-despair: "one who grew up in the faith and fears being cast off can hear 'the children of the Kingdom will be thrown out' as their own sentence"}
+  - at: 8:11-12
+    theme: hell
+    grade: direct
+    quotes: ["the children of the Kingdom will be thrown out into the outer darkness. There will be weeping and gnashing of teeth."]
+    why: Jesus warns that children of the Kingdom will be thrown out into the outer darkness, where there will be weeping and gnashing of teeth.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "8:12", sentence: "Go to a damp, dark, solitary, and squalid dungeon; see a miserable and enraged victim; add to his sufferings the idea of eternity, and then remember that this after all is but an image , a faint image, of hell!"}
+    search: outer darkness
+    question: death.judgment-and-hell
+    safe: no
+    unsafe_for: {spiritual-despair: "one who fears being rejected by God can hear it as their own sentence", suicide-and-self-harm: "a threat of being thrown out into darkness, met by someone who already feels condemned"}
+  - at: 8:11-12
+    theme: divine-judgment
+    grade: direct
+    quotes: ["the children of the Kingdom will be thrown out into the outer darkness. There will be weeping and gnashing of teeth."]
+    why: Jesus announces that children of the Kingdom will be thrown out, while many from east and west sit down in it.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Punishment of the Wicked, The", point: "Darkness."}
+      - {id: mhc, locator: "8:12", sentence: "In the great day it will not avail men to have been children of the kingdom, either as Jews or as Christians; for men will then be judged, not by what they were called, but by what they were."}
+    search: gods judgment
+    safe: no
+    unsafe_for: {spiritual-despair: "one who fears being rejected by God can hear it as their own sentence"}
+  - at: 8:14-17
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever. He touched her hand, and the fever left her.", "He cast out the spirits with a word, and healed all who were sick"]
+    why: Jesus heals Peter's mother-in-law of a fever by a touch, and that evening heals all who were sick, as Isaiah's words had said.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "8:17", sentence: "This was done by his miraculous power in healing the sick."}
+    consulted: {mhc: "says Christ bore sickness away by the miracles of his life"}
+    search: verses about healing
+    safe: no
+    unsafe_for: {illness-and-loss: "'healed all who were sick' can make one who is still sick ask why they were left out"}
+  - at: 8:14-17
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever. He touched her hand, and the fever left her.", "He cast out the spirits with a word, and healed all who were sick, that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”"]
+    why: Jesus casts out spirits with a word and heals the sick, and Matthew says this fulfilled what Isaiah had spoken.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Peter’s wife’s mother healed"}
+      - {id: barnes, locator: "8:14", sentence: "The miracle was direct and complete."}
+    search: miracles of jesus
+    safe: no
+    unsafe_for: {illness-and-loss: "'healed all who were sick' can make one who is still sick ask why they were left out"}
+  - at: 8:14-17
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever. He touched her hand, and the fever left her.", "He cast out the spirits with a word, and healed all who were sick, that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”"]
+    why: Matthew says that Jesus' healings happened so that Isaiah's words, "He took our infirmities and bore our diseases", might be fulfilled.
+    speakers: [narrator, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: clarke, locator: "8:17", sentence: "Christ fulfils the prophecies in all respects, and is himself the completion and truth of them, as being the lamb and victim of God, which, bears and takes away the sin of the world."}
+    consulted: {barnes: "agrees that Matthew cites Isaiah 53 and that Christ did this in healing the sick"}
+    search: prophecies about jesus
+    safe: no
+    unsafe_for: {illness-and-loss: "'healed all who were sick' and 'bore our diseases' can tell one who is still sick that they ought to be well"}
+  - at: 8:16-17
+    theme: servant-of-the-lord
+    grade: supporting
+    quotes: ["that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”"]
+    why: Matthew applies to Jesus' healings a line from Isaiah's song of the suffering servant (Isaiah 53:4), though he does not speak here of the servant.
+    speakers: [narrator, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 8:18-22
+    theme: discipleship
+    grade: central
+    quotes: ["A scribe came and said to him, “Teacher, I will follow you wherever you go.”", "Jesus said to him, “The foxes have holes and the birds of the sky have nests, but the Son of Man has nowhere to lay his head.”", "But Jesus said to him, “Follow me, and leave the dead to bury their own dead.”"]
+    why: Jesus tells one who offers to follow that the Son of Man has no place to lay his head, and tells another to follow him before burying his father.
+    speakers: [narrator, bystander, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Self-Denial", point: "Preferring Christ to all earthly relations.", other_points: ["Christ set an example of"]}
+      - {id: barnes, locator: "8:22", sentence: "And the Saviour meant to teach by this, that nothing is to be allowed to divert the mind from religion; nothing to be an excuse for not following him."}
+    search: cost of discipleship
+    question: walk.obedience
+    safe: no
+    unsafe_for: {illness-and-loss: "'leave the dead to bury their own dead' is a hard word to someone who has just lost a parent"}
+  - at: 8:21-22
+    theme: putting-god-first
+    grade: direct
+    quotes: ["Another of his disciples said to him, “Lord, allow me first to go and bury my father.” But Jesus said to him, “Follow me, and leave the dead to bury their own dead.”"]
+    why: A disciple asks to bury his father first, and Jesus tells him to follow him and leave that to others.
+    speakers: [faithful-person, christ]
+    treated: affirmed
+    mode: command
+    to: a disciple who asked to go first and bury his father
+    reach: A word to one man; the same claim on first place is laid on everyone in Matthew 6:33 and 10:37
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "8:22", sentence: "And the Saviour meant to teach by this, that nothing is to be allowed to divert the mind from religion; nothing to be an excuse for not following him."}
+    search: priorities
+    safe: no
+    unsafe_for: {illness-and-loss: "'leave the dead to bury their own dead' is a hard word to someone who has just lost a parent"}
+  - at: 8:23-27
+    theme: fear-not
+    grade: direct
+    quotes: ["The disciples came to him and woke him up, saying, “Save us, Lord! We are dying!” He said to them, “Why are you fearful, O you of little faith?” Then he got up, rebuked the wind and the sea, and there was a great calm."]
+    why: In a storm that covers the boat Jesus asks his disciples why they are fearful, calls them of little faith, and brings a great calm.
+    speakers: [narrator, faithful-person, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "8:26", sentence: "He does not chide them for disturbing him with their prayers, but for disturbing themselves with their fears."}
+    consulted: {barnes: "says they should have remembered he had power to save"}
+    search: do not be afraid
+    question: emotions.fear-and-worry
+    names: ["jesus calms the storm"]
+    safe: no
+    unsafe_for: {acute-anxiety: "'Why are you fearful, O you of little faith?' can tell someone in panic that the panic proves weak faith"}
+  - at: 8:23-27
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["The disciples came to him and woke him up, saying, “Save us, Lord! We are dying!”", "Then he got up, rebuked the wind and the sea, and there was a great calm. The men marveled, saying, “What kind of man is this, that even the wind and the sea obey him?”"]
+    why: Jesus rebukes the wind and the sea and they are calm, and the men marvel and ask what kind of man this is.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Tempest stilled"}
+      - {id: barnes, locator: "8:27", sentence: "No scene could have been more grand than this display of the power of Jesus."}
+    search: miracles of jesus
+    safe: no
+    unsafe_for: {acute-anxiety: "'Why are you fearful, O you of little faith?' stands in the row and can tell someone in panic that the panic proves weak faith"}
+  - at: 8:23-27
+    theme: deliverance
+    grade: direct
+    quotes: ["The disciples came to him and woke him up, saying, “Save us, Lord! We are dying!”", "Then he got up, rebuked the wind and the sea, and there was a great calm."]
+    why: The disciples cry to Jesus to save them from a storm they think will kill them, and he stills it.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "8:26", sentence: "You should not have forgotten that he had power to save, and that with him you are safe."}
+    consulted: {mhc: "speaks of Christ's power and grace put forth for their succour"}
+    search: deliverance in the bible
+    safe: no
+    unsafe_for: {acute-anxiety: "'Why are you fearful, O you of little faith?' stands in the row and can tell someone in panic that the panic proves weak faith", illness-and-loss: "someone whose loved one drowned or was not rescued may ask why these were"}
+  - at: 8:23-27
+    theme: faith
+    grade: supporting
+    quotes: ["He said to them, “Why are you fearful, O you of little faith?”"]
+    why: Jesus calls his frightened disciples people of little faith; the account goes on to the calm and the question of who he is.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:23-27
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["The men marveled, saying, “What kind of man is this, that even the wind and the sea obey him?”"]
+    why: The wind and the sea obey Jesus and the men ask what kind of man he is; the question is left open here, not answered.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:26-27
+    theme: supremacy-of-christ
+    grade: supporting
+    quotes: ["rebuked the wind and the sea, and there was a great calm", "even the wind and the sea obey him"]
+    why: The wind and the sea obey Jesus; the verses tell of this one act and do not speak of his rank over all creation.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 8:28-34
+    theme: deliverance-from-demons
+    grade: central
+    quotes: ["two people possessed by demons met him there, coming out of the tombs, exceedingly fierce, so that nobody could pass that way", "He said to them, “Go!” They came out and went into the herd of pigs", "Those who fed them fled and went away into the city and told everything, including what happened to those who were possessed with demons. Behold, all the city came out to meet Jesus."]
+    why: Two fierce men possessed by demons meet Jesus; the demons beg him, and at his one word "Go!" they come out of the men.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Devils cast out"}
+      - {id: mhc, locator: "8:28", sentence: "We have here the story of Christ's casting the devils out of two men that were possessed."}
+    search: demon possession
+    question: god.satan-and-demons
+    names: ["gerasene demoniac"]
+    safe: yes
+    not_for: ["what does the bible say about mental illness"]
+  - at: 8:28-34
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["told everything, including what happened to those who were possessed with demons"]
+    why: The herdsmen tell the city what Jesus did for the possessed men, and the city begs him to leave; the account is told for the deliverance.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+excluded:
+  surrender-to-god: its card leaves the foxes-have-holes sayings (Luke 9:57-62) to discipleship
+not_about:
+  death-and-burial: burying the father is what the disciple must leave, not teaching on burial
+  guidance: no one seeks or is given direction here
+  honesty: '"lying" here is a sick woman in bed'
+  jesus-the-only-way: says who enters the Kingdom, not that Christ is the only way
+  kindness: no one is called to be kind; the word match is scattered
+  sharing-your-faith: the healed man is told to tell nobody
+  spiritual-gifts: the gift is the leper's offering under Moses' law
+  the-house-of-god: the house is the centurion's own
+words_only: [adoption-as-gods-children, ascension, backsliding, caring-for-aging-parents, do-not-lose-heart, empowered-by-the-spirit, faith-and-works, forgiveness-of-sins, god-sees-my-suffering, grace-not-earned, hope-in-despair, obedience-to-the-word, salvation, satan, servanthood, studying-the-word, zion-city-of-god]
+torrey_no:
+  "Servants @9": the servant who does as he is told is an illustration of authority
+  "Riches @10": faith is praised; riches are not mentioned
+  "Human Nature of Christ, The @20": tells of his homelessness, not of the Word becoming flesh
+  "Poor, The @20": a warning to a follower, not good news or justice for the poor
+  "Human Nature of Christ, The @24": a detail of the storm; nothing is said of becoming flesh
+proposals:
+  - "8:28-34 for deliverance-from-demons: the clearest words (8:31, 'The demons begged him') cannot be quoted, because the desk then takes the narrator's words for the demons' and caps the record"
+  - "8:16-17 must not be offered under the-cross as a promise of healing now: Matthew speaks of the healings of that evening; 1 Peter 2:24 is where the New Testament reads Isaiah 53 of sins borne on the tree"
+  - "8:29 (the demons call Jesus Son of God) was left out of deity-of-christ: the speaker is an unclean spirit; Matthew 16:16-17 is the sure place"

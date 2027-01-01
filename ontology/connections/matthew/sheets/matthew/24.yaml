@@ -1,0 +1,847 @@
+book: Matthew
+chapter: 24
+units:
+- - 1
+  - 2
+  - The temple buildings will be thrown down
+- - 3
+  - 8
+  - The disciples ask for the sign; deceivers, wars and disasters are not yet the end
+- - 9
+  - 14
+  - Hatred, betrayal and cold love; the one who endures; the Good News to all nations
+- - 15
+  - 22
+  - Flee Judea when the abomination stands; great suffering, shortened for the chosen
+- - 23
+  - 28
+  - Do not believe false christs; the Son of Man comes like lightning
+- - 29
+  - 31
+  - The Son of Man comes on the clouds and his angels gather the chosen
+- - 32
+  - 35
+  - The fig tree; this generation; Christ's words will not pass away
+- - 36
+  - 41
+  - No one knows the day; it will be as in Noah's days
+- - 42
+  - 44
+  - Watch and be ready, as for a thief
+- - 45
+  - 51
+  - The faithful servant set over all, and the evil servant punished
+records:
+- at: 24:1-2
+  theme: the-house-of-god
+  grade: supporting
+  quotes:
+  - there will not be left here one stone on another, that will not be thrown down
+  why: Christ tells his disciples that the temple buildings they show him will be thrown down; he says nothing here of God dwelling there.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:3-8
+  theme: second-coming
+  grade: direct
+  quotes:
+  - What is the sign of your coming, and of the end of the age?
+  - You will hear of wars and rumors of wars. See that you aren’t troubled, for all this must happen, but the end is not yet.
+  why: The disciples ask for the sign of Christ's coming; he warns them against deceivers and says wars must happen, but the end is not yet.
+  speakers:
+  - christ
+  - faithful-person
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Second Coming of Christ, The
+    point: Signs preceding
+  consulted:
+    barnes: Reads these signs of the years before Jerusalem fell; also heard of the end.
+  search: the second coming
+  safe: 'no'
+  unsafe_for:
+    acute-anxiety: wars, famines, plagues and earthquakes, called only the beginning, feed a fear of the news
+- at: 24:4-5
+  theme: false-prophets
+  grade: direct
+  quotes:
+  - Be careful that no one leads you astray. For many will come in my name, saying, ‘I am the Christ,’ and will lead many astray.
+  why: Christ warns his disciples to be careful, because many will come in his name, claim to be the Christ, and lead many astray.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  to: the disciples, privately, on the Mount of Olives
+  reach: Mark 13:37 carries the charge to watch from this talk to all
+  sources:
+  - id: torrey
+    locator: Doctrines, False
+    point: Deceive many.
+  - id: mhc
+    locator: '24:4'
+    sentence: Christ here foretels the going forth of deceivers; he begins with a caution, Take heed that no man deceive you.
+  search: false teachers
+  safe: 'yes'
+- at: '24:6'
+  theme: fear-not
+  grade: direct
+  quotes:
+  - You will hear of wars and rumors of wars. See that you aren’t troubled, for all this must happen, but the end is not yet.
+  why: Christ tells his disciples not to be troubled when they hear of wars, because this must happen and is not yet the end.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  to: the disciples, privately, on the Mount of Olives
+  reach: said to them about news of wars; not a promise that war will not come near
+  sources:
+  - id: mhc
+    locator: '24:6'
+    sentence: Note, There is need of constant care and watchfulness to keep trouble from the heart when there are wars abroad; and it is against the mind of Christ, that his people should have troubled hearts even in troublous times.
+  search: do not be afraid
+  safe: 'no'
+  unsafe_for:
+    acute-anxiety: a frightened person is told first that wars must happen, with worse named in the next verse
+- at: 24:9-13
+  theme: suffering-for-christ
+  grade: central
+  quotes:
+  - Then they will deliver you up to oppression and will kill you. You will be hated by all of the nations for my name’s sake.
+  - But he who endures to the end will be saved.
+  why: Christ tells his disciples beforehand that they will be oppressed, killed and hated for his name's sake, and that the one who endures will be saved.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Martyrdom
+    point: Forewarned of.
+  - id: mhc
+    locator: '24:9'
+    sentence: It is the cause that makes the martyr, and comforts him; it was for Christ's sake that they were thus hated; their professing and preaching his name incensed the nations so much against them; the devil, finding a fatal shock thereby given to his kingdom, and that his time was likely to be short, came down, having great wrath.
+  search: persecution
+  safe: 'no'
+  unsafe_for:
+    abuse: told that hatred and betrayal will come and that the one who endures is saved, a victim may stay
+    acute-anxiety: it says outright that they will be handed over and killed
+- at: 24:9-13
+  theme: do-not-lose-heart
+  grade: direct
+  quotes:
+  - Because iniquity will be multiplied, the love of many will grow cold. But he who endures to the end will be saved.
+  why: When hatred, betrayal and false prophets make many people's love grow cold, Christ says that the one who endures to the end will be saved.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  to: the disciples, who would be hated for his name
+  reach: '"He who endures" is open to any disciple; the endurance stays part of the promise'
+  sources:
+  - id: torrey
+    locator: Perseverance
+    point: Promises to
+  - id: barnes
+    locator: '24:13'
+    sentence: He that bears afflictions and persecutions faithfully--that constantly adheres to his religion, and does not shrink till death--shall be saved, or shall enter heaven.
+  search: tempted to give up
+  safe: 'no'
+  unsafe_for:
+    abuse: endure to the end can be heard as an order to stay under someone who harms
+    spiritual-despair: someone with no strength left may hear that he will not be saved
+- at: 24:9-13
+  theme: betrayal
+  grade: supporting
+  quotes:
+  - Then many will stumble, and will deliver up one another, and will hate one another.
+  why: Under persecution many will stumble, and will deliver up and hate one another; it is one of several troubles Christ lists.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:9-13
+  theme: backsliding
+  grade: direct
+  quotes:
+  - Then many will stumble, and will deliver up one another, and will hate one another.
+  - the love of many will grow cold
+  - But he who endures to the end will be saved.
+  why: Christ foretells that many will stumble and the love of many will grow cold, and sets beside them the one who endures to the end.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Apostates
+    point: Persecution tends to make
+    other_points:
+    - Shall abound in the latter days
+  - id: barnes
+    locator: '24:10'
+    sentence: Many shall stumble, fall, apostatize, from a profession of religion.
+  search: falling away from the faith
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: someone whose love feels cold may read himself among those already lost
+- at: 24:10-13
+  theme: loving-others
+  grade: supporting
+  quotes:
+  - will hate one another
+  - Because iniquity will be multiplied, the love of many will grow cold.
+  why: Christ foretells hatred among people and love growing cold as iniquity spreads; he describes love failing and does not here command it.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:12-13
+  theme: complacency
+  grade: supporting
+  quotes:
+  - Because iniquity will be multiplied, the love of many will grow cold.
+  why: The love of many will grow cold because iniquity is multiplied; the text speaks of love cooling, not of a settled, lukewarm ease.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: '24:13'
+  theme: salvation
+  grade: supporting
+  quotes:
+  - But he who endures to the end will be saved.
+  why: Christ says that the one who endures to the end will be saved; the verse is about enduring, not about how a person is first saved.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+  to: the disciples, who would be hated for his name
+  reach: '"He who endures" is open to any disciple, with its condition'
+- at: '24:11'
+  theme: false-prophets
+  grade: direct
+  quotes:
+  - Many false prophets will arise and will lead many astray.
+  why: Christ foretells that many false prophets will arise and that many people will be led astray by them.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '24:11'
+    sentence: '[1.] There should appear false prophets ( v. 11-24 ); the deceivers would pretend to divine inspiration, an immediate mission, and a spirit of prophecy, when it was all a lie.'
+  search: false prophets
+  safe: 'yes'
+- at: '24:14'
+  theme: nations-and-peoples
+  grade: direct
+  quotes:
+  - This Good News of the Kingdom will be preached in the whole world for a testimony to all the nations, and then the end will come.
+  why: Christ says the Good News of the Kingdom will be preached in the whole world as a testimony to all the nations before the end comes.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Heathen, The
+    point: The gospel to be preached to
+  - id: mhc
+    locator: '24:14'
+    sentence: This gospel, sooner or later, is to be preached in all the world, to every creature, and all nations are to be discipled by it; for in it Christ is to be Salvation to the ends of the earth; for this end the gift of tongues was the first-fruits of the Spirit.
+  search: all nations
+  safe: 'yes'
+- at: '24:14'
+  theme: sharing-your-faith
+  grade: direct
+  quotes:
+  - This Good News of the Kingdom will be preached in the whole world for a testimony to all the nations, and then the end will come.
+  why: Christ says that the Good News of the Kingdom will be preached in the whole world, for a testimony to all the nations.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '24:14'
+    sentence: It is likewise intimated that even in times of temptation, trouble, and persecution, the gospel of the kingdom shall be preached and propagated, and shall force its way through the greatest opposition.
+  search: evangelism
+  safe: 'yes'
+- at: '24:14'
+  theme: kingdom-of-heaven
+  grade: direct
+  quotes:
+  - This Good News of the Kingdom will be preached in the whole world for a testimony to all the nations, and then the end will come.
+  why: Christ calls the message the Good News of the Kingdom and says it will be preached in the whole world before the end.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '24:14'
+    sentence: It is called the gospel of the kingdom, because it reveals the kingdom of grace, which leads to the kingdom of glory; sets up Christ's kingdom in this world; and secures ours in the other world.
+  search: kingdom
+  safe: 'yes'
+- at: 24:16-20
+  theme: prayer
+  grade: direct
+  quotes:
+  - then let those who are in Judea flee to the mountains
+  - Pray that your flight will not be in the winter nor on a Sabbath
+  why: Christ tells those who will have to flee Judea to pray that their flight will not fall in winter or on a Sabbath.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  to: the disciples, of those who would flee from Judea
+  reach: said of one flight; it shows Christ telling people in danger to pray about its circumstances
+  sources:
+  - id: barnes
+    locator: '24:20'
+    sentence: Yet it was right to pray for a mitigation of the circumstances, that it might be as mild as possible.
+  search: prayer
+  safe: 'no'
+  unsafe_for:
+    illness-and-loss: the range holds a woe to those with child and to nursing mothers
+- at: '24:22'
+  theme: election-and-predestination
+  grade: supporting
+  quotes:
+  - But for the sake of the chosen ones, those days will be shortened.
+  why: Christ says the days of great suffering will be shortened for the sake of the chosen ones; how they were chosen is not said.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:23-26
+  theme: false-prophets
+  grade: central
+  quotes:
+  - Then if any man tells you, ‘Behold, here is the Christ!’ or, ‘There!’ don’t believe it. For false christs and false prophets will arise, and they will show great signs and wonders, so as to lead astray, if possible, even the chosen ones.
+  why: Christ warns that false christs and false prophets will show great signs, and tells his disciples not to believe those who announce them.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  to: the disciples, privately, on the Mount of Olives
+  reach: Mark 13:37 carries the charge to watch from this talk to all
+  sources:
+  - id: torrey
+    locator: Miracles Through Evil Agents
+    point: By false christs.
+    other_points:
+    - By false prophets.
+  - id: barnes
+    locator: '24:23'
+    sentence: You have evidence that the Messiah has come, and you are not to be deceived by the plausible pretensions of others.
+  search: how to recognize a false prophet
+  safe: 'yes'
+- at: 24:23-26
+  theme: signs-and-wonders
+  grade: direct
+  quotes:
+  - For false christs and false prophets will arise, and they will show great signs and wonders, so as to lead astray, if possible, even the chosen ones.
+  why: Christ warns that false christs and false prophets will show great signs and wonders in order to lead people astray.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Miraculous Gifts of the Holy Spirit
+    point: Counterfeited by Antichrist
+  consulted:
+    mhc: Calls the signs a show; adds polemic that is not used here.
+  search: signs and wonders
+  safe: 'yes'
+- at: 24:26-27
+  theme: second-coming
+  grade: central
+  quotes:
+  - For as the lightning flashes from the east, and is seen even to the west, so will the coming of the Son of Man be.
+  why: Christ says his coming will be like lightning seen from east to west, so no one need believe reports that he is hidden somewhere.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Second Coming of Christ, The
+    point: As the lightning.
+    other_points:
+    - Signs preceding
+  consulted:
+    mhc: Reads the lightning first of the gospel's spread; not followed here.
+  search: the return of christ
+  safe: 'yes'
+- at: 24:30-31
+  theme: second-coming
+  grade: central
+  quotes:
+  - Then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of the sky with power and great glory
+  - He will send out his angels with a great sound of a trumpet, and they will gather together his chosen ones from the four winds
+  why: Christ says that all the tribes of the earth will see him come on the clouds with power, and his angels will gather his chosen ones.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Second Coming of Christ, The
+    point: In clouds.
+    other_points:
+    - With power and great glory.
+    - Signs preceding
+  - id: barnes
+    locator: '24:30'
+    sentence: Probably this refers more directly to his coming at the last day, though it may also mean that the evidence of his coming to destroy Jerusalem shall then be seen.
+  search: jesus is coming back
+  safe: 'yes'
+- at: 24:30-31
+  theme: angels
+  grade: direct
+  quotes:
+  - Then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of the sky with power and great glory
+  - He will send out his angels with a great sound of a trumpet, and they will gather together his chosen ones from the four winds
+  why: When the Son of Man comes, he will send out his angels with a trumpet, and they will gather his chosen ones from everywhere.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Angels
+    point: Shall execute the purposes of Christ
+  - id: mhc
+    locator: '24:31'
+    sentence: Secondly, These attendants shall be employed by him as officers of the court in the judgment of that day; they are now ministering spirits sent forth by him ( Heb. i. 14 ), and will be so then.
+  search: angels in the bible
+  safe: 'yes'
+- at: 24:30-31
+  theme: glory-of-god
+  grade: supporting
+  quotes:
+  - Then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of the sky with power and great glory
+  why: The Son of Man is seen coming with power and great glory; the glory belongs to how he comes, and the coming is the point.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:29-31
+  theme: day-of-the-lord
+  grade: supporting
+  quotes:
+  - the sun will be darkened, the moon will not give its light
+  - they will see the Son of Man coming on the clouds of the sky
+  why: Christ speaks of sun and moon darkened, as Isaiah 13:10 does of the day of the LORD; he does not use that name here.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:32-33
+  theme: second-coming
+  grade: supporting
+  quotes:
+  - when you see all these things, know that he is near, even at the doors
+  why: As leaves show that summer is near, these signs show "he is near"; the Greek has no stated subject, and "he" is the translation's.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:36-41
+  theme: second-coming
+  grade: central
+  quotes:
+  - But no one knows of that day and hour, not even the angels of heaven, but my Father only. As the days of Noah were, so will the coming of the Son of Man be.
+  why: Christ says only the Father knows the day, and his coming will find people at ordinary life, as the flood did in Noah's days.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Second Coming of Christ, The
+    point: Time of, unknown
+    other_points:
+    - Shall be surprised by.
+    - Signs preceding
+  consulted:
+    mhc: 'Agrees: a certain day, its time unknown, and a surprise like the flood.'
+  search: the second coming
+  safe: 'no'
+  unsafe_for:
+    acute-anxiety: one taken and one left, at an hour nobody knows, feeds a terror of being left behind
+- at: 24:37-41
+  theme: divine-judgment
+  grade: direct
+  quotes:
+  - As the days of Noah were, so will the coming of the Son of Man be.
+  - For as in those days which were before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noah entered into the ship, and they didn’t know until the flood came and took them all away, so will the coming of the Son of Man be
+  why: Christ sets his coming beside the flood, which took them all away while they ate, drank and married and did not know.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '24:39'
+    sentence: As the flood took away the sinners of the old world, irresistibly and irrecoverably; so shall secure sinners, that mocked at Christ and his coming, be taken away by the wrath of the Lamb, when the great day of his wrath comes, which will be like the coming of the deluge, a destruction which there is no fleeing from.
+  search: the flood
+  safe: 'no'
+  unsafe_for:
+    acute-anxiety: one taken and one left, at an hour nobody knows, feeds a terror of being left behind
+    illness-and-loss: someone bereaved by a flood or sudden disaster reads that the flood took them all away
+- at: 24:44-51
+  theme: second-coming
+  grade: direct
+  quotes:
+  - Therefore also be ready, for in an hour that you don’t expect, the Son of Man will come.
+  - But if that evil servant should say in his heart, ‘My lord is delaying his coming,’ and begins to beat his fellow servants, and eat and drink with the drunkards, the lord of that servant will come in a day when he doesn’t expect it and in an hour when he doesn’t know it, and will cut him in pieces and appoint his portion with the hypocrites.
+  why: Christ says he will come at an unexpected hour, and pictures a servant who counts on his lord's delay and is caught by his return.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Second Coming of Christ, The
+    point: Should be ready for.
+    other_points:
+    - Unexpectedly.
+    - Blessedness of being prepared for
+    - Presume upon the delay of.
+    - Signs preceding
+  consulted:
+    clarke: 'Agrees: all should live expecting the master''s return; applies it to ministers.'
+  search: the return of christ
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
+    acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+- at: 24:44-51
+  theme: stewardship
+  grade: central
+  quotes:
+  - Therefore also be ready, for in an hour that you don’t expect, the Son of Man will come.
+  - Who then is the faithful and wise servant, whom his lord has set over his household, to give them their food in due season? Blessed is that servant whom his lord finds doing so when he comes.
+  why: To those who must be ready for his coming, Christ pictures a servant set over his lord's household, blessed if found faithful and punished if not.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Faithfulness
+    point: Blessedness of, illustrated
+    other_points:
+    - The service of God.
+  - id: mhc
+    locator: '24:46'
+    sentence: But there is a peculiar blessedness secured to them that approve themselves faithful stewards, and are found so doing.
+  search: faithful steward
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
+    acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+  names:
+  - name: parable of the faithful and wise servant
+    proposed: true
+- at: 24:44-51
+  theme: heavenly-reward
+  grade: direct
+  quotes:
+  - Therefore also be ready, for in an hour that you don’t expect, the Son of Man will come.
+  - Blessed is that servant whom his lord finds doing so when he comes. Most certainly I tell you that he will set him over all that he has.
+  why: In Christ's picture of his coming, the servant found faithful is called blessed and set over all that his lord has.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '24:47'
+    sentence: Faithful servants of Christ shall be rewarded.
+  search: eternal reward
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
+    acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+- at: 24:44-51
+  theme: divine-judgment
+  grade: direct
+  quotes:
+  - Therefore also be ready, for in an hour that you don’t expect, the Son of Man will come.
+  - But if that evil servant should say in his heart, ‘My lord is delaying his coming,’ and begins to beat his fellow servants, and eat and drink with the drunkards, the lord of that servant will come in a day when he doesn’t expect it and in an hour when he doesn’t know it, and will cut him in pieces and appoint his portion with the hypocrites.
+  why: Christ warns that he comes unexpectedly, and pictures a servant who beats others and drinks, whose lord returns and punishes him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '24:51'
+    sentence: It is not, perhaps, here to be taken literally, but signifies that the wicked servant should be severely punished.
+  search: gods judgment
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
+    acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+- at: 24:44-51
+  theme: hell
+  grade: direct
+  quotes:
+  - Therefore also be ready, for in an hour that you don’t expect, the Son of Man will come.
+  - But if that evil servant should say in his heart, ‘My lord is delaying his coming,’ and begins to beat his fellow servants, and eat and drink with the drunkards, the lord of that servant will come in a day when he doesn’t expect it and in an hour when he doesn’t know it, and will cut him in pieces and appoint his portion with the hypocrites. That is where the weeping and grinding of teeth will be.
+  why: Christ ends the warning with the evil servant's portion among the hypocrites, where there will be weeping and grinding of teeth.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '24:51'
+    sentence: The unfaithful and wicked minister of God, who lives without expectation or fear of judgment, shall suffer the severest punishment inflicted on sinners in the world of woe.
+  search: weeping and gnashing of teeth
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: someone who already feels a failed servant hears himself cut off with the hypocrites
+    acute-anxiety: a sudden, violent reckoning at an hour no one knows feeds dread
+- at: 24:45-51
+  theme: leadership
+  grade: supporting
+  quotes:
+  - whom his lord has set over his household, to give them their food in due season
+  - begins to beat his fellow servants
+  why: A servant set over others feeds them in due season or beats them, and answers to his lord; the text does not name church leaders.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:45-47
+  theme: blessing
+  grade: supporting
+  quotes:
+  - Blessed is that servant whom his lord finds doing so when he comes.
+  why: Christ calls blessed the servant whom his lord finds faithfully at work; the saying is about being found faithful.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 24:48-51
+  theme: drunkenness
+  grade: supporting
+  quotes:
+  - begins to beat his fellow servants, and eat and drink with the drunkards
+  why: Drinking with the drunkards is one mark of the evil servant whom his lord punishes; the parable is about being ready.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: warns
+  label:
+  - held:end-times
+  - not-cited-for-a-side
+  because: not-the-main-subject
+not_about:
+  assurance-of-salvation: '"If possible" is said of deceivers'' aim; no one is assured of salvation here'
+  godly-marriage: Marrying is only part of ordinary life before the flood
+  gods-holy-name: The disciples are hated for Christ's name; God does not act for his name here
+  gods-love: The love that grows cold is people's, not God's
+  guidance: The disciples show the buildings; nothing on God directing a life
+  holiness: '"Holy place" names where the abomination stands; no call to be holy'
+  jesus-the-only-way: False christs are refused, but the one way to God is not stated
+  knowing-god: Not knowing the hour of his coming is not about knowing God
+  no-other-gospel: The Good News is preached everywhere; no different gospel is named or refused
+  sabbath-rest: The Sabbath is only a hard day for flight; its rest is not taught
+  servant-of-the-lord: A household servant in a parable, not Isaiah's servant
+words_only:
+- ascension
+- deliverance
+- freedom-from-bondage
+- honor-the-son
+- light-and-darkness
+- love-not-the-world
+- near-to-the-brokenhearted
+- new-creation
+- obedience-to-the-word
+- praying-for-leaders
+- repentance
+- resurrection
+- spiritual-growth
+- surrender-to-god
+- the-first-and-the-last
+- the-name-of-god
+torrey_no:
+  Offence @10: Stumbling under persecution, not doubtful matters between believers
+  Affections, The @12: Love grown cold is foretold; neither love for God nor the mind is taught
+  Prophets @15: Daniel is cited for his words, not for his suffering or a watchman's charge
+  Counsels and Purposes of God, The @36: The day is known to the Father; his rule over events is not discussed
+  Wisdom of God, The @36: The Father alone knows the day; nothing on creation's design or hearts
+  Jews, The @38: The verse is about Noah's days, not Israel
+  Servants @46: A picture of readiness, not teaching about slavery
+  Servants @49: A picture of an unready servant, not teaching about slavery
+  Servants @50: A picture of the lord's return, not teaching about slavery
+  Long-Suffering of God, The @48: The servant counts on delay; the text does not call it God's patience
+  Long-Suffering of God, The @49: The servant's violence and drinking; God's patience is not mentioned
+  Self-Delusion @48: He presumes on delay; the text does not say he deceives himself
+  Hypocrites @51: Hypocrites are only named as sharing his portion
+proposals:
+- 'A theme for watchfulness or readiness: 24:42-51 and 25:1-13 are there for it, and second-coming only borders on it.'
+- '24:36: the oldest manuscripts add "nor the Son" (sure at Mark 13:32); the WEB lacks it here. Add the verse to the brief''s list, and let no record claim Christ knew the hour from Matthew''s silence.'
+- 'Caution, 24:19: "woe to those who are with child and to nursing mothers" must not meet a search about pregnancy or losing a baby.'
+- 'Caution, 24:6-8 and 24:21: true, yet unfit for someone searching in fear after a disaster or war.'
+- 'Caution, 24:15: the abomination of desolation is not named as the antichrist here; no record ties them.'
+- 24:34, "this generation", is read differently by Christians; no record rests on it.
+- 24:4-5 and 24:23-26 are filed under false-prophets; 24:5 speaks of false christs, for which no theme exists.

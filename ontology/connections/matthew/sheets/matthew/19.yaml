@@ -1,0 +1,642 @@
+book: Matthew
+chapter: 19
+units:
+- - 1
+  - 2
+  - Jesus goes into Judea and heals the multitudes
+- - 3
+  - 9
+  - 'Divorce: what God has joined together, and why Moses allowed it'
+- - 10
+  - 12
+  - Not marrying, for those to whom it is given
+- - 13
+  - 15
+  - Jesus welcomes the little children
+- - 16
+  - 22
+  - The young man who went away sad because of his great possessions
+- - 23
+  - 26
+  - How hard it is for the rich; with God all things are possible
+- - 27
+  - 30
+  - What those who left everything for Jesus will have
+records:
+- at: 19:1-2
+  theme: prayer-for-healing
+  grade: supporting
+  quotes:
+  - Great multitudes followed him, and he healed them there.
+  why: Matthew reports that Jesus healed the multitudes that followed him beyond the Jordan; no prayer is mentioned,
+    and the verse is a step on the way.
+  speakers:
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 19:3-6
+  theme: godly-marriage
+  grade: central
+  quotes:
+  - For this cause a man shall leave his father and mother, and shall be joined to his wife; and the two shall become
+    one flesh
+  - So that they are no more two, but one flesh. What therefore God has joined together, don’t let man tear apart.
+  why: 'Asked about divorce, Jesus goes back to the beginning: husband and wife become one flesh, and it is God
+    who has joined them together.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  search: biblical marriage
+  safe: 'no'
+  unsafe_for:
+    abuse: could be heard as forbidding someone in danger to leave
+    marriage-crisis: someone left or betrayed by a spouse hears that the marriage must not be torn apart
+  label:
+  - divorce-and-remarriage
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Husbands
+    point: To dwell with them for life.
+    other_points:
+    - To regard them as themselves.
+  - id: barnes
+    locator: '19:4'
+    sentence: Instead of referring to the opinions of either party, Jesus called their attention to the original
+      design of marriage, to the authority of Moses--an authority acknowledged by them both.
+- at: '19:4'
+  theme: creation
+  grade: supporting
+  quotes:
+  - he who made them from the beginning made them male and female
+  why: Jesus says the Creator made them male and female from the beginning, as the ground of his answer on marriage.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  label:
+  - creation-days
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 19:10-12
+  theme: singleness
+  grade: direct
+  quotes:
+  - If this is the case of the man with his wife, it is not expedient to marry.
+  - Not all men can receive this saying, but those to whom it is given.
+  - there are eunuchs who made themselves eunuchs for the Kingdom of Heaven’s sake. He who is able to receive it,
+    let him receive it.
+  why: When the disciples say it is better not to marry, Jesus answers that this is for those to whom it is given,
+    some of them for the Kingdom of Heaven's sake.
+  speakers:
+  - faithful-person
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  consulted:
+    barnes: takes 'this saying' as the disciples' word that it was good not to marry
+  search: gift of singleness
+  safe: 'yes'
+  not_for:
+  - i am single and lonely
+  label:
+  - held:gender-identity
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '19:11'
+    sentence: Christ allowed what the disciples said, It is good not to marry; not as an objection against the prohibition
+      of divorce, as they intended it, but as giving them a rule (perhaps no less unpleasing to them), that they
+      who have the gift of continence, and are not under any necessity of marrying, do best if they continue single
+      ( 1 Cor. vii. 1 ); for they that are unmarried have opportunity, if they have but a heart, to care more for
+      the things of the Lord, how they may please the Lord ( 1 Cor. vii. 32-34 ), being less encumbered with the
+      cares of this life, and having a greater vacancy of thought and time to mind better things.
+- at: 19:13-15
+  theme: parenting
+  grade: direct
+  quotes:
+  - Then little children were brought to him that he should lay his hands on them and pray; and the disciples rebuked
+    them.
+  - Allow the little children, and don’t forbid them to come to me; for the Kingdom of Heaven belongs to ones like
+    these.
+  why: Little children are brought to Jesus for his touch and prayer; he overrules the disciples who rebuke it,
+    and lays his hands on the children.
+  speakers:
+  - narrator
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  consulted:
+    mhc: probably their parents or guardians brought them; the text does not say who
+  search: prayer for my child
+  question: family.raising-children
+  safe: 'yes'
+  not_for:
+  - my child died
+  label:
+  - baptism-mode-or-subjects
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Parents
+    point: To bring them to Christ.
+- at: 19:13-15
+  theme: kingdom-of-heaven
+  grade: direct
+  quotes:
+  - Allow the little children, and don’t forbid them to come to me; for the Kingdom of Heaven belongs to ones like
+    these.
+  why: Jesus tells the disciples not to keep little children from him, because the Kingdom of Heaven belongs to
+    ones like these.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  search: kingdom of heaven meaning
+  safe: 'yes'
+  label:
+  - baptism-mode-or-subjects
+  - not-cited-for-a-side
+  sources:
+  - id: clarke
+    locator: '19:14'
+    sentence: 'A great part of God''s kingdom is composed of such literally; and those only who resemble little
+      children shall be received into it: see on Mat 18:3 (note).'
+- at: 19:13-15
+  theme: prayer
+  grade: supporting
+  quotes:
+  - little children were brought to him that he should lay his hands on them and pray
+  why: People bring little children to Jesus so that he will pray for them; the account is told for his welcome
+    of the children.
+  speakers:
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  label:
+  - baptism-mode-or-subjects
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 19:13-15
+  theme: youth
+  grade: supporting
+  quotes:
+  - Allow the little children, and don’t forbid them to come to me
+  why: Jesus welcomes little children and will not have them kept from him; he says it to the disciples, not to
+    the young.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  label:
+  - baptism-mode-or-subjects
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 19:16-26
+  theme: money-and-possessions
+  grade: central
+  quotes:
+  - If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven;
+    and come, follow me.
+  - he went away sad, for he was one who had great possessions
+  - it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom
+  - With men this is impossible, but with God all things are possible.
+  why: A young man with great possessions goes away sad rather than sell and follow; Jesus says how hard it is for
+    the rich to enter, yet possible with God.
+  speakers:
+  - christ
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  consulted:
+    clarke: 'agrees: riches are a great obstacle to salvation'
+  search: rich young ruler
+  question: money.wealth-and-greed
+  safe: 'no'
+  unsafe_for:
+    financial-ruin: someone with little left could take 'sell what you have' as an order to give it away
+  names:
+  - rich young ruler
+  sources:
+  - id: torrey
+    locator: Riches
+    point: Rejecting Christ.
+    other_points:
+    - Give of them to the poor.
+    - Young man.
+- at: 19:16-22
+  theme: discipleship
+  grade: direct
+  quotes:
+  - If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven;
+    and come, follow me.
+  - But when the young man heard this, he went away sad, for he was one who had great possessions.
+  why: Jesus calls a young man to sell what he has, give to the poor and follow him; the young man goes away sad
+    because he has great possessions.
+  speakers:
+  - christ
+  - narrator
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: a young man with great possessions who asked what he still lacked
+  reach: the command to sell was given to him; the call to follow reaches all disciples (16:24)
+  search: cost of discipleship
+  safe: 'no'
+  unsafe_for:
+    financial-ruin: someone with little left could take 'sell what you have' as an order to give it away
+    spiritual-despair: ends with the man going away, before the word that all is possible with God
+  names:
+  - rich young ruler
+  sources:
+  - id: mhc
+    locator: '19:21'
+    sentence: To sell all, and give to the poor, will not serve, unless we come, and follow Christ.
+- at: 19:16-22
+  theme: surrender-to-god
+  grade: direct
+  quotes:
+  - If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven;
+    and come, follow me.
+  - But when the young man heard this, he went away sad, for he was one who had great possessions.
+  why: Jesus asks a young man to let go of all he owns and follow him, and the young man goes away sad because he
+    has great possessions.
+  speakers:
+  - christ
+  - narrator
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: a young man with great possessions who asked what he still lacked
+  reach: the command to sell was given to him; the call to deny oneself and follow reaches all disciples (16:24)
+  consulted:
+    clarke: 'agrees: his heart was too much attached to his possessions'
+  search: surrender to god
+  safe: 'no'
+  unsafe_for:
+    financial-ruin: someone with little left could take 'sell what you have' as an order to give it away
+    spiritual-despair: ends with the man going away, before the word that all is possible with God
+  names:
+  - rich young ruler
+  sources:
+  - id: torrey
+    locator: Devotedness to God
+    point: Giving up all for Christ.
+- at: 19:16-22
+  theme: obedience-to-the-word
+  grade: supporting
+  quotes:
+  - if you want to enter into life, keep the commandments
+  why: Jesus points the young man to the commandments, but the account goes on to what he still lacks; it does not
+    teach that keeping them earns life.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: the young man who asked what good thing he must do
+  reach: read with 19:25-26, where being saved is impossible with men
+  because: not-the-main-subject
+- at: '19:17'
+  theme: no-other-god
+  grade: supporting
+  quotes:
+  - No one is good but one, that is, God
+  why: Jesus says only God is good; the oldest manuscripts read 'there is one who is good', and that there is one
+    God is not the point here (compare Mark 10:18).
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 19:18-19
+  theme: loving-others
+  grade: direct
+  quotes:
+  - You shall love your neighbor as yourself
+  why: Among the commandments Jesus names to the young man is the command to love one's neighbor as oneself.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: law
+  polarity: supports
+  to: the young man who asked which commandments to keep
+  reach: Jesus calls it the second great commandment (22:39), and Paul applies it to believers (Romans 13:9)
+  search: love your neighbor
+  safe: 'no'
+  unsafe_for:
+    abuse: the range also says 'Honor your father and your mother' to someone a parent has harmed
+  label:
+  - war-and-peace
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '19:18'
+    sentence: This commandment means evidently, 1st. that we should not injure our neighbour in his person, property,
+      or character.
+- at: 19:18-19
+  theme: family-and-honoring-parents
+  grade: direct
+  quotes:
+  - Honor your father and your mother
+  why: Jesus names honoring father and mother among the commandments he tells the young man to keep.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: law
+  polarity: supports
+  to: the young man who asked which commandments to keep
+  reach: Paul applies the same commandment to believers (Ephesians 6:2)
+  search: honor your father and mother
+  question: family.honouring-parents
+  safe: 'no'
+  unsafe_for:
+    abuse: presses someone a parent has harmed to honor that parent
+  sources:
+  - id: barnes
+    locator: '19:18'
+    sentence: That is, 1st. obey them , keep their commands, Co 3:20, Eph 6:1,2,3 .
+- at: '19:21'
+  theme: generosity
+  grade: supporting
+  quotes:
+  - sell what you have, and give to the poor
+  why: Jesus tells one rich man to give what he has to the poor; what it tests is whether he will let go and follow.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: a young man with great possessions
+  reach: a command to that man, not a rule that every believer sell everything
+  label:
+  - tithing
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 19:23-26
+  theme: salvation
+  grade: central
+  quotes:
+  - Who then can be saved?
+  - With men this is impossible, but with God all things are possible.
+  why: Hearing how hard it is for the rich to enter the Kingdom, the disciples ask who can be saved; Jesus answers
+    that it is impossible with men, but not with God.
+  speakers:
+  - faithful-person
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  consulted:
+    mhc: 'agrees: nothing less than the almighty grace of God'
+  search: how can i be saved
+  question: god.how-to-be-saved
+  safe: 'yes'
+  label:
+  - perseverance
+  - not-cited-for-a-side
+  sources:
+  - id: clarke
+    locator: '19:26'
+    sentence: 'Therefore the salvation of the rich is represented as possible only to him: and indeed the words
+      seem to intimate, that it requires more than common exertions of Omnipotence to save a rich man.'
+- at: 19:23-26
+  theme: kingdom-of-heaven
+  grade: direct
+  quotes:
+  - a rich man will enter into the Kingdom of Heaven with difficulty
+  - it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom
+  - With men this is impossible, but with God all things are possible.
+  why: Jesus tells his disciples how hard it is for a rich man to enter God's Kingdom, and that what is impossible
+    with men is possible with God.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  search: enter the kingdom
+  safe: 'yes'
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '19:23'
+    sentence: '[1.] He saith that it is a hard thing for a rich man to be a good Christian, and to be saved; to
+      enter into the kingdom of heaven, either here or hereafter.'
+- at: 19:23-26
+  theme: grace-not-earned
+  grade: supporting
+  quotes:
+  - With men this is impossible, but with God all things are possible.
+  why: Jesus says being saved is impossible with men and possible with God; that it is a gift and not earned is
+    not said here in so many words.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 19:27-30
+  theme: discipleship
+  grade: central
+  quotes:
+  - Behold, we have left everything and followed you. What then will we have?
+  - Everyone who has left houses, or brothers, or sisters, or father, or mother, or wife, or children, or lands,
+    for my name’s sake, will receive one hundred times, and will inherit eternal life.
+  why: Peter says the disciples have left everything to follow Jesus, and Jesus promises a hundredfold and eternal
+    life to everyone who has left home or family for his name's sake.
+  speakers:
+  - faithful-person
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: the twelve who had left everything, and then "everyone" who has done so
+  reach: 19:29 opens the promise to everyone who has left these for Christ's name; the thrones are for the twelve
+  consulted:
+    mhc: headed 'The Recompense of Christ's Followers'
+  search: cost of discipleship
+  safe: 'no'
+  unsafe_for: &id001
+    marriage-crisis: speaks of leaving wife and children; someone just left by a spouse could hear it praised
+    financial-ruin: someone who has lost a home could hear the hundredfold as a return owed to them
+  label:
+  - israel-and-the-church
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Self-Denial
+    point: Reward of
+    other_points:
+    - Apostles.
+- at: 19:27-30
+  theme: heavenly-reward
+  grade: central
+  quotes:
+  - What then will we have?
+  - in the regeneration when the Son of Man will sit on the throne of his glory, you also will sit on twelve thrones
+  - Everyone who has left houses, or brothers, or sisters, or father, or mother, or wife, or children, or lands,
+    for my name’s sake, will receive one hundred times, and will inherit eternal life.
+  why: Peter asks what those who left everything will have; Jesus promises the twelve thrones when he reigns, and
+    everyone who left all for him a hundredfold and eternal life.
+  speakers:
+  - faithful-person
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: the twelve who had left everything, and then "everyone" who has done so
+  reach: 19:29 opens the promise to everyone who has left these for Christ's name; the thrones are for the twelve
+  consulted:
+    barnes: '19:29 is not literal: what will be worth a hundred times as much'
+  search: eternal reward
+  safe: 'no'
+  unsafe_for: *id001
+  label:
+  - israel-and-the-church
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Reward of Saints, The
+    point: Sitting in judgment with Christ.
+- at: '19:21'
+  theme: heavenly-reward
+  grade: supporting
+  quotes:
+  - you will have treasure in heaven
+  why: Jesus promises the young man treasure in heaven if he sells and gives; the promise serves the call to follow.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: a young man with great possessions, if he sells what he has and follows
+  reach: 6:20 gives all disciples the command to lay up treasure in heaven
+  because: not-the-main-subject
+- at: '19:28'
+  theme: second-coming
+  grade: supporting
+  quotes:
+  - when the Son of Man will sit on the throne of his glory
+  why: Jesus speaks of the time when he will sit on the throne of his glory, to say what the twelve will receive;
+    his coming itself is not described.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: the twelve
+  reach: the thrones are promised to the twelve alone
+  label:
+  - israel-and-the-church
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: '19:29'
+  theme: salvation
+  grade: supporting
+  quotes:
+  - will inherit eternal life
+  why: Eternal life is promised to everyone who has left home or family for Christ's name, as the end of a promise
+    about what following him brings.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: everyone who has left home, family or lands for his name
+  reach: stated of everyone who has done so
+  label:
+  - perseverance
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: '19:29'
+  theme: inheritance
+  grade: supporting
+  quotes:
+  - for my name’s sake, will receive one hundred times, and will inherit eternal life
+  why: Jesus says those who leave all for his name will inherit eternal life; inheritance is the word for the gift,
+    not the subject.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: everyone who has left home, family or lands for his name
+  reach: stated of everyone who has done so
+  because: not-the-main-subject
+- at: '19:30'
+  theme: humble-exaltation
+  grade: supporting
+  quotes:
+  - But many will be last who are first, and first who are last.
+  why: Jesus says many who are first will be last and the last first; he does not say here that humility is what
+    makes the difference.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+not_about:
+  covetousness: He will not part with his own goods; he does not want another's
+  deity-of-christ: Jesus says only God is good and makes no open claim about himself
+  do-not-lose-heart: No one is discouraged or told to keep going
+  gods-holy-name: Here people leave all for Jesus' name; God does not act for his own
+  gods-love: The only love named is love of neighbor
+  good-news-for-the-poor: A rich man is told to give; nothing is announced to the poor
+  hope-in-despair: The phrase 'give up' is not here; the man is sad over his possessions
+  jesus-the-only-way: Says salvation is possible only with God, not that Christ is the only way
+  judging-others: The twelve judging Israel is an office given to them, not fault-finding
+  loving-god: Love for God is not spoken of; the man is called to follow
+  sharing-your-faith: No one is told to tell others about Jesus
+excluded:
+  hardness-of-heart: The card leaves 19:8 inside the divorce teaching's span
+link_enough:
+  marriage-divorce-teaching: Verse 10 turns to not marrying; the teaching on divorce is in 19:3-9
+words_only:
+- adoption-as-gods-children
+- ascension
+- false-prophets
+- glory-of-god
+- god-looks-at-the-heart
+- gods-plan-for-israel
+- guidance
+- honor-the-son
+- idolatry
+- studying-the-word
+- testing
+- the-name-of-god
+torrey_no:
+  Divorce @10: the disciples' answer is about not marrying; the teaching on divorce is 19:3-9
+  Goodness of God, The @17: God's goodness is named, but not his mercy or his provision
+  Self-Righteousness @20: the text does not say the young man deceived himself or worshiped for show
+  Perfection @21: '''perfect'' names what the young man lacked; growth and holiness are not taught'
+  Miracles of Christ, The @23: no miracle is told in these verses
+  Pilgrims and Strangers @27: they left all to follow Jesus; living as strangers is not spoken of
+  Courts of Justice @28: the twelve judging Israel, not courts or oppression
+  Devotedness to God @28: the verse gives the promise; the call to give up all is 19:21
+  Devotedness to God @29: the verse gives the promise; the call to give up all is 19:21
+  Husbands @29: leaving a wife for Christ's name, not what makes a good marriage
+proposals:
+- 'Speaker: the lists have no value for the disciples as a group; faithful-person is used for them at 19:25 and
+  for Peter at 19:27.'
+- 19:3-6 also carries a held subject (sexual-ethics, 19:4-6); the disputed subject is named in the label, as section
+  9 point 6 asks.
+- 19:10-12 quotes 19:12, which the desk lists under a held subject; the wider range is offered because 'those to
+  whom it is given' stands in 19:11.

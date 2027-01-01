@@ -1,0 +1,486 @@
+book: Matthew
+chapter: 20
+units:
+- - 1
+  - 16
+  - 'The laborers in the vineyard: the last paid like the first, because the master is good'
+- - 17
+  - 19
+  - Jesus tells the twelve that he will be crucified and raised
+- - 20
+  - 23
+  - A mother asks for the seats of honor; Jesus speaks of his cup
+- - 24
+  - 28
+  - Not lording it over others but serving, as the Son of Man gave his life
+- - 29
+  - 34
+  - Two blind men cry for mercy and receive their sight
+records:
+- at: 20:1-16
+  theme: kingdom-of-heaven
+  grade: central
+  quotes:
+  - For the Kingdom of Heaven is like a man who was the master of a household, who went out early in the morning
+    to hire laborers for his vineyard
+  - These last have spent one hour, and you have made them equal to us
+  - It is my desire to give to this last just as much as to you.
+  - So the last will be first, and the first last.
+  why: Jesus likens the Kingdom of Heaven to a master who pays those hired last the same as those hired first, because
+    he is good.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  search: parables of the kingdom
+  safe: 'yes'
+  names:
+  - workers in the vineyard
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '20:1'
+    sentence: To represent to us the kingdom of heaven ( v. 1 ), that is, the way and method of the gospel dispensation.
+- at: 20:1-16
+  theme: grace-not-earned
+  grade: direct
+  quotes:
+  - ‘These last have spent one hour, and you have made them equal to us who have borne the burden of the day and
+    the scorching heat!’
+  - It is my desire to give to this last just as much as to you. Isn’t it lawful for me to do what I want to with
+    what I own? Or is your eye evil, because I am good?
+  why: In the parable those who worked one hour are paid the full day's wage, not for the work they did but because
+    the master is good and wishes to give it.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  search: unmerited favor
+  safe: 'yes'
+  not_for: &id001
+  - my boss cheated me out of my wages
+  names:
+  - workers in the vineyard
+  sources:
+  - id: mhc
+    locator: '20:2'
+    sentence: This doth not prove that the reward of our obedience to God is of works, or of debt (no, it is of
+      grace, free grace, Rom. iv. 4 ), or that there is any proportion between our services and heaven's glories;
+      no, when we have done all, we are unprofitable servants; but it is to signify that there is a reward set before
+      us, and a sufficient one.
+- at: 20:1-16
+  theme: envy-and-jealousy
+  grade: direct
+  quotes:
+  - ‘These last have spent one hour, and you have made them equal to us who have borne the burden of the day and
+    the scorching heat!’
+  - It is my desire to give to this last just as much as to you. Isn’t it lawful for me to do what I want to with
+    what I own? Or is your eye evil, because I am good?
+  why: The laborers hired first resent that the last are made equal to them, and the master asks whether their eye
+    is evil because he is good to others.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  consulted:
+    jfb: calls it unworthy envy of a neighbor
+  search: envious of others
+  question: emotions.jealousy-and-bitterness
+  safe: 'yes'
+  not_for: *id001
+  names:
+  - workers in the vineyard
+  sources:
+  - id: barnes
+    locator: '20:15'
+    sentence: The eye is called evil in such cases, because envy and malice show themselves directly in the eye.
+- at: 20:1-16
+  theme: grumbling-and-complaining
+  grade: direct
+  quotes:
+  - When they received it, they murmured against the master of the household
+  - Friend, I am doing you no wrong. Didn’t you agree with me for a denarius?
+  - Or is your eye evil, because I am good?
+  why: The laborers hired first murmur against the master over his goodness to the last, and he answers that he
+    has done them no wrong.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  consulted:
+    mhc: takes it of murmuring at how God gives
+  search: grumbling
+  safe: 'yes'
+  not_for: *id001
+  names:
+  - workers in the vineyard
+  sources:
+  - id: torrey
+    locator: Murmuring
+    point: Illustrated
+- at: 20:1-16
+  theme: heavenly-reward
+  grade: supporting
+  quotes:
+  - they each received a denarius
+  why: The laborers' wage is given as the master pleases, the last like the first; that the wage is a reward in
+    heaven is not said in the parable.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  names:
+  - workers in the vineyard
+  because: not-the-main-subject
+- at: '20:16'
+  theme: humble-exaltation
+  grade: supporting
+  quotes:
+  - So the last will be first, and the first last.
+  why: Jesus closes the parable with the last made first and the first last; humility is not named as the reason.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: '20:16'
+  theme: election-and-predestination
+  grade: supporting
+  quotes:
+  - For many are called, but few are chosen.
+  why: The saying sets the many called beside the few chosen; the oldest manuscripts lack it here, and it is sure
+    at Matthew 22:14.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: capped
+  label:
+  - election
+  - not-cited-for-a-side
+- at: 20:17-19
+  theme: the-cross
+  grade: direct
+  quotes:
+  - the Son of Man will be delivered to the chief priests and scribes, and they will condemn him to death, and will
+    hand him over to the Gentiles to mock, to scourge, and to crucify; and the third day he will be raised up
+  why: On the way to Jerusalem Jesus tells the twelve that he will be condemned, mocked, scourged and crucified,
+    and raised on the third day.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  consulted:
+    clarke: the third time he told them of his sufferings and death
+  search: the cross
+  question: god.jesus
+  safe: 'yes'
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Death of Christ, The
+    point: Foretold by Christ.
+- at: 20:17-19
+  theme: resurrection
+  grade: direct
+  quotes:
+  - the Son of Man will be delivered to the chief priests and scribes, and they will condemn him to death
+  - and the third day he will be raised up
+  why: Before he reaches Jerusalem Jesus tells the twelve that he will be put to death and on the third day be raised
+    up.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  consulted:
+    mhc: he joins his resurrection to the mention of his death
+  search: the resurrection of jesus
+  safe: 'yes'
+  sources:
+  - id: torrey
+    locator: Resurrection of Christ, The
+    point: Foretold by Himself
+- at: 20:20-23
+  theme: suffering-for-christ
+  grade: supporting
+  quotes:
+  - Are you able to drink the cup that I am about to drink
+  - You will indeed drink my cup
+  why: Jesus tells the two brothers they will drink his cup; that the cup is suffering is not explained, and the
+    exchange is about seats of honor.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: 20:25-28
+  theme: servanthood
+  grade: central
+  quotes:
+  - whoever desires to become great among you shall be your servant. Whoever desires to be first among you shall
+    be your bondservant, even as the Son of Man came not to be served, but to serve, and to give his life as a ransom
+    for many.
+  why: 'Jesus tells the disciples that the great one among them is the one who serves, and gives himself as the
+    pattern: he came to serve and to give his life.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: the twelve, when ten of them were indignant with the two brothers (20:24)
+  reach: spoken of life "among you", his disciples, with Christ himself as the example
+  consulted:
+    barnes: 'agrees: Jesus points them to his own example'
+  search: greatness through serving
+  safe: 'no'
+  unsafe_for: &id002
+    abuse: tells people to be servants and bondservants of others; someone under another's control could hear it
+      as an order to stay there
+  sources:
+  - id: torrey
+    locator: Example of Christ, The
+    point: Ministering to others.
+  - id: torrey
+    locator: Ambition
+    point: Christ condemns
+- at: 20:25-28
+  theme: leadership
+  grade: direct
+  quotes:
+  - You know that the rulers of the nations lord it over them, and their great ones exercise authority over them.
+    It shall not be so among you; but whoever desires to become great among you shall be your servant.
+  why: Jesus sets rulers who lord it over their people against his own disciples, among whom whoever would be great
+    must be a servant.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: the twelve, when ten of them were indignant with the two brothers
+  reach: spoken of life "among you", his disciples; 1 Peter 5:3 forbids elders to lord it over the flock
+  search: servant leadership
+  question: direction.leading
+  safe: 'no'
+  unsafe_for: *id002
+  label:
+  - church-polity
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '20:26'
+    sentence: '[2.] What is the will of Christ concerning his apostles and ministers, in this matter.'
+- at: 20:25-28
+  theme: humble-exaltation
+  grade: supporting
+  quotes:
+  - whoever desires to become great among you shall be your servant
+  why: Jesus says the way to be great among his disciples is to serve; humility itself, and God lifting up the lowly,
+    are not stated.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: the twelve
+  reach: spoken of life "among you", his disciples
+  because: not-the-main-subject
+- at: 20:25-28
+  theme: discipleship
+  grade: supporting
+  quotes:
+  - even as the Son of Man came not to be served, but to serve
+  why: Jesus makes his own serving the pattern for his disciples; the point is serving one another, not the call
+    to follow.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: the twelve
+  reach: spoken of life "among you", his disciples
+  because: not-the-main-subject
+- at: '20:28'
+  theme: the-cross
+  grade: central
+  quotes:
+  - the Son of Man came not to be served, but to serve, and to give his life as a ransom for many
+  why: 'Jesus says why he came: to serve, and to give his life as a ransom for many.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  consulted:
+    clarke: 'agrees: he laid down his life as a ransom for the children of men'
+  search: christ died for us
+  question: god.jesus
+  safe: 'yes'
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Atonement, The
+    point: Redemption by
+- at: '20:28'
+  theme: redeemer
+  grade: direct
+  quotes:
+  - the Son of Man came not to be served, but to serve, and to give his life as a ransom for many
+  why: Jesus says he came to give his life as a ransom for many.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  consulted:
+    barnes: a ransom is the price paid for the redemption of captives
+  search: i have found a ransom
+  safe: 'yes'
+  sources:
+  - id: torrey
+    locator: Redemption
+    point: Is by Christ
+- at: '20:28'
+  theme: servant-of-the-lord
+  grade: supporting
+  quotes:
+  - the Son of Man came not to be served, but to serve, and to give his life as a ransom for many
+  why: Jesus says he came to serve and give his life for many, words close to Isaiah 53:11-12; he does not name
+    the servant here.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 20:29-34
+  theme: mercy
+  grade: central
+  quotes:
+  - Lord, have mercy on us, you son of David!
+  - Jesus, being moved with compassion, touched their eyes; and immediately their eyes received their sight, and
+    they followed him.
+  why: Two blind men, told to be quiet, cry all the more for mercy, and Jesus stops, is moved with compassion, and
+    gives them their sight.
+  speakers:
+  - bystander
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  search: mercy and compassion
+  safe: 'yes'
+  not_for:
+  - why has god not healed me
+  sources:
+  - id: clarke
+    locator: '20:34'
+    sentence: The tender pity of Christ met the earnest cry of the blind men, and their immediate cure was the result.
+- at: 20:29-34
+  theme: prayer-for-healing
+  grade: direct
+  quotes:
+  - What do you want me to do for you?
+  - Lord, that our eyes may be opened.
+  - Jesus, being moved with compassion, touched their eyes; and immediately their eyes received their sight, and
+    they followed him.
+  why: Two blind men ask Jesus to open their eyes, and out of compassion he touches them and they see.
+  speakers:
+  - christ
+  - bystander
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  search: healing for the sick
+  question: body.sickness
+  safe: 'yes'
+  not_for:
+  - why has god not healed me
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+  sources:
+  - id: clarke
+    locator: '20:34'
+    sentence: The tender pity of Christ met the earnest cry of the blind men, and their immediate cure was the result.
+- at: 20:29-34
+  theme: signs-and-wonders
+  grade: supporting
+  quotes:
+  - Jesus, being moved with compassion, touched their eyes; and immediately their eyes received their sight
+  why: Jesus gives two blind men their sight at a touch; the account shows his compassion and does not call the
+    healing a sign.
+  speakers:
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 20:29-34
+  theme: prayer
+  grade: supporting
+  quotes:
+  - they cried out even more, “Lord, have mercy on us, you son of David!”
+  why: The blind men keep crying out to Jesus though the crowd rebukes them, and he answers; the text does not draw
+    a lesson on prayer from it.
+  speakers:
+  - narrator
+  - bystander
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  because: capped
+not_about:
+  assurance-of-salvation: Nothing is said of knowing that one is saved
+  baptism: Jesus' baptism here is a figure for what awaits him, not the rite
+  bondservants-and-masters: Hired laborers, and 'bondservant' as a picture of greatness; slavery itself is not taught
+  friendship: '''Friend'' is only how the master addresses a laborer'
+  guidance: No one asks for or receives direction
+  jesus-the-only-way: '''On the way'' is the road to Jerusalem'
+  knowing-god: '''You know'' is said of how rulers behave, not of God'
+  nations-and-peoples: The nations' rulers are a bad example; the nations themselves are not the subject
+  serious-illness-and-dying: Jesus foretells his own execution, not illness or a believer's death
+  surrender-to-god: The two brothers ask for honor; yielding to God is not spoken of
+words_only:
+- courage
+- creation
+- day-of-the-lord
+- deliverance
+- do-not-lose-heart
+- hope-in-despair
+- obedience-to-the-word
+- refuge-in-trouble
+- sharing-your-faith
+torrey_no:
+  Servants @1: how day laborers waited for hire is a detail of the parable
+  Servants @2: hire by the day is a detail of the parable
+  Servants @28: Christ serving is servanthood; slavery is not taught here
+  Call of God, The @16: the saying on calling is not in the oldest manuscripts here
+  Ambition @21: the request for rank; the answer on serving is in 20:25-28
+  Selfishness @21: the request for rank; the answer on serving is in 20:25-28
+  Jews, The @21: she asks for her sons' seats; Israel's restoration is not mentioned
+  Prophecies Respecting Christ @28: the verse cites no prophecy as fulfilled
+proposals:
+- 'Speaker: the text does not state the two blind men''s faith, so they are ''bystander'' though they are two and
+  cry ''son of David''; the lists have no better value.'
+- 'Name: the list''s ''blind bartimaeus'' (Mark 10:46-52) has its parallel here, but Matthew tells of two men and
+  names neither.'

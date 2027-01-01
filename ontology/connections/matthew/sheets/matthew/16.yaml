@@ -1,0 +1,390 @@
+book: Matthew
+chapter: 16
+units:
+  - [1, 4, "Pharisees and Sadducees demand a sign and get only Jonah's"]
+  - [5, 12, "Beware the yeast, that is, the teaching, of the Pharisees and Sadducees"]
+  - [13, 17, "Who Jesus is: Peter's confession, given him by the Father"]
+  - [18, 20, "Christ will build his assembly; the keys; tell no one yet"]
+  - [21, 23, "Jesus tells of his death and rising and rebukes Peter"]
+  - [24, 26, "Deny yourself, take up the cross, lose your life for him"]
+  - [27, 28, "The Son of Man will come and repay everyone"]
+records:
+  - at: 16:1-4
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["The Pharisees and Sadducees came, and testing him, asked him to show them a sign from heaven.", "An evil and adulterous generation seeks after a sign, and there will be no sign given to it, except the sign of the prophet Jonah."]
+    why: Pharisees and Sadducees, testing Jesus, ask for a sign from heaven, and he refuses them any sign but the sign of the prophet Jonah.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "16:1", sentence: "But this will not serve, they must have a sign of their own choosing; they despised those signs which relieved the necessity of the sick and sorrowful, and insisted upon some sign which gratify the curiosity of the proud."}
+    search: signs and wonders
+    safe: no
+    unsafe_for: {spiritual-despair: "someone begging God for a sign hears that only an evil generation asks for one"}
+  - at: 16:1-4
+    theme: temptation
+    grade: supporting
+    quotes: ["The Pharisees and Sadducees came, and testing him, asked him to show them a sign from heaven."]
+    why: His opponents ask Jesus for a sign in order to test him; the testing is the setting for his answer about signs.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:5-12
+    theme: false-prophets
+    grade: central
+    quotes: ["But beware of the yeast of the Pharisees and Sadducees.", "Then they understood that he didn’t tell them to beware of the yeast of bread, but of the teaching of the Pharisees and Sadducees."]
+    why: Jesus warns his disciples to beware of the yeast of the Pharisees and Sadducees, and they come to see that he means their teaching, not bread.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: command
+    to: the disciples, who thought he was speaking of the bread they had forgotten
+    reach: Said of the teaching of those two parties; a reader learns to beware of false teaching, and no person or movement today is named
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "16:6", sentence: "They concealed the real tendency of their doctrines, they instilled them secretly into the mind, and they pervaded all the faculties, like leaven."}
+      - {id: clarke, locator: "16:11", sentence: "They now perceived that he warned them against the superstition of the Pharisees, which produced hypocrisy, pride, envy, etc., and the false doctrine of the Sadducees, which denied the existence of a spiritual world, the immortality of the soul, the resurrection of the body, and the providence of God."}
+    search: false teachers
+    safe: yes
+  - at: 16:8-10
+    theme: gods-provision
+    grade: supporting
+    quotes: ["Don’t you yet perceive or remember the five loaves for the five thousand, and how many baskets you took up, or the seven loaves for the four thousand, and how many baskets you took up?"]
+    why: Jesus reminds disciples who fret over having no bread how much was left when he fed the crowds; he does it to show that he was not speaking of bread.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:8-10
+    theme: faith
+    grade: supporting
+    quotes: ["Why do you reason among yourselves, you of little faith, because you have brought no bread?"]
+    why: Jesus calls the disciples people of little faith for reasoning about bread; he does not go on to say what faith is.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 16:8-10
+    theme: remembrance-and-memorials
+    grade: supporting
+    quotes: ["Don’t you yet perceive or remember the five loaves for the five thousand, and how many baskets you took up"]
+    why: Jesus asks whether the disciples do not remember the loaves and the baskets; remembering serves his correction of their misunderstanding.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:13-17
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["But who do you say that I am?", "Simon Peter answered, “You are the Christ, the Son of the living God.”", "Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven."]
+    why: Asked who Jesus is, Peter answers that he is the Christ, the Son of the living God, and Jesus says that his Father in heaven revealed it to him.
+    speakers: [christ, faithful-person]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "16:16", sentence: "If he be the Son of the living God, he is of the same nature with him: and though his divine nature was now veiled with the cloud of flesh, yet there were those who looked through it, and saw his glory, the glory as of the Only-Begotten of the Father, full of grace and truth."}
+    consulted: {barnes: "says this title was understood as implying divinity, citing John 10:29-36"}
+    search: is jesus god
+    safe: yes
+    question: god.jesus
+  - at: 16:15-17
+    theme: blessing
+    grade: direct
+    quotes: ["Simon Peter answered, “You are the Christ, the Son of the living God.” Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven."]
+    why: Jesus calls Simon blessed because the Father in heaven has revealed to him that Jesus is the Christ, the Son of the living God.
+    speakers: [faithful-person, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Blessed, The", point: "Who know Christ"}
+      - {id: barnes, locator: "16:17", sentence: "That is, happy, honoured, evincing a proper spirit, and entitled to the approbation of God."}
+    search: what does it mean to be blessed
+    safe: yes
+  - at: 16:15-17
+    theme: faith
+    grade: supporting
+    quotes: ["You are the Christ, the Son of the living God."]
+    why: Peter confesses who Jesus is, and Jesus calls him blessed; the words faith and believe are not used here, so the reader supplies them.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:15-17
+    theme: knowing-god
+    grade: supporting
+    quotes: ["flesh and blood has not revealed this to you, but my Father who is in heaven."]
+    why: Jesus says that the Father made known to Simon who Jesus is; it is about recognising Christ and does not go on to what knowing God means.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:18
+    theme: victory-in-christ
+    grade: direct
+    quotes: ["I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it."]
+    why: Christ promises that he himself will build his assembly and that the gates of Hades will not prevail against it.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: Peter, after his confession, about the assembly Christ will build
+    reach: The promise is made of the whole assembly, and a believer shares it as one of them; it is not a promise that one person or one congregation will never suffer loss
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "16:18", sentence: "The church may be foiled in particular encounters, but in the main battle it shall come off more than a conqueror."}
+    consulted: {barnes: "says the plots of the church's enemies shall not be able to overcome it"}
+    search: victory in jesus
+    safe: yes
+    question: church.what-the-church-is
+  - at: 16:18
+    theme: hell
+    grade: supporting
+    quotes: ["the gates of Hades will not prevail against it."]
+    why: Hades is named as a power that will not prevail against Christ's assembly; nothing is said of what it is or who goes there.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: Peter, about the assembly Christ will build
+    reach: The promise is about the assembly standing, and teaches nothing about hell's nature
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 16:19
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["I will give to you the keys of the Kingdom of Heaven"]
+    why: Jesus promises Peter the keys of the Kingdom of Heaven, with binding and releasing; the verse is about the charge given him and not about the Kingdom's coming.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: Peter; the binding and releasing is said to the disciples in 18:18
+    reach: Christians differ on who holds this charge today, and this record does not decide it
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 16:21
+    theme: the-cross
+    grade: direct
+    quotes: ["Jesus began to show his disciples that he must go to Jerusalem and suffer many things from the elders, chief priests, and scribes, and be killed, and the third day be raised up."]
+    why: Jesus begins to show his disciples that he must suffer many things and be killed in Jerusalem, and be raised the third day; what his death is for is not said here.
+    speakers: [narrator]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "16:21", sentence: "The matter was settled in the determinate counsel and foreknowledge, in pursuance of his own voluntary susception and undertaking for our salvation; his sufferings were no surprise to him, did not come upon him as a snare, but he had a distinct and certain foresight of them, which greatly magnifies his love, John xviii. 4 ."}
+    search: the cross
+    safe: yes
+  - at: 16:21
+    theme: resurrection
+    grade: direct
+    quotes: ["Jesus began to show his disciples that he must go to Jerusalem and suffer many things from the elders, chief priests, and scribes, and be killed, and the third day be raised up."]
+    why: Before it happens Jesus tells his disciples that he must be killed and on the third day be raised up.
+    speakers: [narrator]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "16:21", sentence: "His rising again the third day proved him to be the Son of God, notwithstanding his sufferings; and therefore he mentions that, to keep up their faith."}
+    search: the resurrection of jesus
+    safe: yes
+  - at: 16:21-23
+    theme: temptation
+    grade: supporting
+    quotes: ["Get behind me, Satan! You are a stumbling block to me"]
+    why: Peter's wish to spare Jesus his death is called a stumbling block and answered as from Satan; the verses do not call it a temptation or teach how one is met.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:21-23
+    theme: resisting-the-devil
+    grade: supporting
+    quotes: ["Get behind me, Satan! You are a stumbling block to me"]
+    why: Jesus turns away at once the voice that would keep him from the cross; the words are said to Peter, and no one is told here to resist the devil.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:21-23
+    theme: thought-life
+    grade: supporting
+    quotes: ["you are not setting your mind on the things of God, but on the things of men."]
+    why: Jesus tells Peter that his mind is set on the things of men and not of God; it gives the reason for the rebuke.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 16:24-25
+    theme: suffering-for-christ
+    grade: direct
+    quotes: ["Then Jesus said to his disciples, “If anyone desires to come after me, let him deny himself, take up his cross, and follow me. For whoever desires to save his life will lose it, and whoever will lose his life for my sake will find it."]
+    why: Jesus tells his disciples that whoever comes after him must take up his own cross, and that whoever loses his life for Jesus' sake will find it.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: his disciples, just after he told them that he must suffer and be killed
+    reach: Jesus says "anyone" and "whoever"; the loss he speaks of is for his sake, and is not a call to seek death or to stay with someone who does harm
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Martyrdom", point: "Should be prepared for."}
+      - {id: mhc, locator: "16:24", sentence: "Christ, having shown his disciples that he must suffer, and that he was ready and willing to suffer, here shows them that they must suffer too, and must be ready and willing."}
+    search: suffering for christ
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "\"whoever will lose his life ... will find it\" can be heard as leave to die", abuse: "\"deny himself, take up his cross\" has been used to keep people under harm"}
+  - at: 16:26
+    theme: love-not-the-world
+    grade: direct
+    quotes: ["For what will it profit a man if he gains the whole world and forfeits his life? Or what will a man give in exchange for his life?"]
+    why: Jesus asks what it profits a man to gain the whole world and forfeit his life, and what he could give to have it back.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "16:26", sentence: "If a man makes the present world--in its various forms of riches, honors, pleasures, and such like--the object of supreme pursuit, be it that he gains the world; yet along with it he forfeits his own soul."}
+    search: do not love the world
+    safe: yes
+  - at: 16:26
+    theme: money-and-possessions
+    grade: supporting
+    quotes: ["For what will it profit a man if he gains the whole world and forfeits his life?"]
+    why: Gaining the whole world would take in its riches, and is said to be no profit at the cost of a man's life; riches themselves are not named.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:27
+    theme: second-coming
+    grade: central
+    quotes: ["For the Son of Man will come in the glory of his Father with his angels, and then he will give to everyone according to his deeds."]
+    why: Jesus says that the Son of Man will come in the glory of his Father with his angels, and will then give to everyone according to his deeds.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Second Coming of Christ, The", point: "Accompanied by Angels.", other_points: ["In the glory of his Father."]}
+      - {id: barnes, locator: "16:27", sentence: "That is, the Lord Jesus Christ shall return to judge the world."}
+    consulted: {clarke: "takes it instead of the spread of the kingdom after Pentecost"}
+    search: jesus is coming back
+    safe: no
+    unsafe_for: {spiritual-despair: "someone crushed by guilt hears only that they will be repaid for what they have done"}
+  - at: 16:27
+    theme: divine-judgment
+    grade: direct
+    quotes: ["For the Son of Man will come in the glory of his Father with his angels, and then he will give to everyone according to his deeds."]
+    why: When the Son of Man comes he will give to everyone according to his deeds.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Punishment of the Wicked, The", point: "According to their deeds.", other_points: ["Future, shall be awarded by Christ"]}
+      - {id: barnes, locator: "16:27", sentence: "That is, the Lord Jesus Christ shall return to judge the world."}
+    search: the day of judgment
+    safe: no
+    unsafe_for: {spiritual-despair: "someone crushed by guilt hears only that they will be repaid for what they have done"}
+    question: death.judgment-and-hell
+  - at: 16:27
+    theme: heavenly-reward
+    grade: direct
+    quotes: ["For the Son of Man will come in the glory of his Father with his angels, and then he will give to everyone according to his deeds."]
+    why: What each one receives according to his deeds is given when the Son of Man comes; the verse speaks of everyone, and not only of believers.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Reward of Saints, The", point: "Shall be given at the second coming of Christ"}
+      - {id: barnes, locator: "16:27", sentence: "Even though now it should be attended with contempt and suffering, yet then he will reward his followers for all their shame and sorrows, and receive them to his kingdom."}
+    search: eternal reward
+    safe: no
+    unsafe_for: {spiritual-despair: "someone crushed by guilt hears only that they will be repaid for what they have done"}
+  - at: 16:27
+    theme: angels
+    grade: supporting
+    quotes: ["For the Son of Man will come in the glory of his Father with his angels"]
+    why: The angels are the Son of Man's own and come with him; nothing more is said of them.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:27
+    theme: glory-of-god
+    grade: supporting
+    quotes: ["the Son of Man will come in the glory of his Father with his angels"]
+    why: The Son of Man will come in his Father's glory; the glory tells how he comes, and his coming is the point.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:27
+    theme: supremacy-of-christ
+    grade: supporting
+    quotes: ["the Son of Man will come in the glory of his Father with his angels, and then he will give to everyone according to his deeds."]
+    why: The Son of Man comes with angels that are his and repays everyone; that this sets him over all is gathered from it, not stated.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: 16:28
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["there are some standing here who will in no way taste of death until they see the Son of Man coming in his Kingdom."]
+    why: Jesus says that some of those standing there will see the Son of Man coming in his Kingdom before they die; he does not say what sight he means.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  faith-and-works: Peter's confession; nothing on faith shown by works
+  gathering-together: Christ builds his assembly; not believers meeting together
+  guidance: "\"Far be it from you, Lord\" is Peter's protest, not God's direction"
+  hunger-for-god: "\"Taste of death\" shares a word only"
+  serious-illness-and-dying: "\"Taste of death\" dates what some will see; no care for the dying"
+  sharing-your-faith: Jesus tells them to tell no one yet
+words_only: [assurance-of-salvation, backsliding, day-of-the-lord, do-not-lose-heart, god-sees-my-suffering, hope-in-despair, i-am-sayings, jesus-the-only-way, salvation, seeking-god, testing]
+link_enough:
+  discipleship: 16:24 is given by the card to surrender-to-god; the rest is the hand link
+  surrender-to-god: 16:25-26 is given by the card to discipleship; 16:24 is the hand link
+torrey_no:
+  "Hypocrites @3": they misread the times and demand a sign; no show of piety here
+  "Jews, The @6": names two parties; nothing on God's plan for Israel
+  "Reproof @9": Jesus corrects slow disciples; nothing taught on taking correction
+  "Reproof @11": Jesus corrects slow disciples; nothing taught on taking correction
+  "Human Nature of Christ, The @13": Son of Man is a title here; becoming flesh is not stated
+  "Miracles @17": no miracle in this verse
+  "Church, The @18": what the rock is stays disputed; the promise is recorded under victory
+  "Discipline of the Church @19": the card leaves binding and loosing unclaimed
+  "Offence @23": Peter hinders Jesus; no disputable matter
+  "Jews, The @26": nothing on strangers or on Israel here
+  "Jews, The @27": nothing on strangers or on Israel here
+  "Example of Christ, The @24": the verse is surrender-to-god's hand link
+proposals:
+  - "16:18 has no theme of its own on the list: a theme for the church Christ builds and keeps would hold it better than victory-in-christ."
+  - "second-coming, 16:28: left out of the record, because Christians read it of the transfiguration, the resurrection, Pentecost or the fall of Jerusalem."
+  - "16:2-3 from \"When it is evening\" is not in the oldest copies; the two records at 16:1-4 rest on 16:1 and 16:4."

@@ -1,0 +1,357 @@
+book: Matthew
+chapter: 6
+units:
+  - [1, 4, "Give in secret, not to be seen by people"]
+  - [5, 8, "Pray to the Father in secret, without empty repetition"]
+  - [9, 15, "The prayer Christ teaches, and his word on forgiving others"]
+  - [16, 18, "Fast for the Father, not for show"]
+  - [19, 21, "Treasure in heaven, not on earth; the heart follows the treasure"]
+  - [22, 24, "The sound eye, and the two masters, God and Mammon"]
+  - [25, 34, "Do not be anxious: the Father feeds and clothes; seek his Kingdom first"]
+records:
+  - at: 6:1-4
+    theme: generosity
+    grade: direct
+    quotes: ["Be careful that you don’t do your charitable giving before men, to be seen by them", "But when you do merciful deeds, don’t let your left hand know what your right hand does, so that your merciful deeds may be in secret"]
+    why: Christ teaches his disciples to give in secret, not to be seen by people; the oldest manuscripts have "righteousness" for "charitable giving" in 6:1, and 6:2-4 surely speaks of giving.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his disciples, set against the hypocrites in the synagogues and streets
+    reach: 2 Corinthians 9:7 also asks believers to give from the heart
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Liberality, point: "Without ostentation."}
+      - {id: barnes, locator: "6:1", sentence: "Our Lord does not forbid us to give alms before men always, but only forbids our doing it to be seen of them , for the purpose of ostentation, and to seek their praise."}
+    search: generosity
+    safe: yes
+    label: [tithing, not-cited-for-a-side]
+  - at: 6:1-4
+    theme: heavenly-reward
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["or else you have no reward from your Father who is in heaven"]
+    why: The Father's reward is the motive for giving in secret; what it is, or when it comes, is not said.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his disciples
+    reach: 2 Corinthians 9:7 also asks believers to give from the heart
+    polarity: supports
+  - at: 6:5-8
+    theme: prayer
+    grade: central
+    quotes: ["But you, when you pray, enter into your inner room, and having shut your door, pray to your Father who is in secret", "In praying, don’t use vain repetitions as the Gentiles do", "for your Father knows what things you need before you ask him"]
+    why: Christ teaches how to pray, in secret to the Father and without vain repetitions, because the Father knows what his disciples need before they ask.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his disciples, set against the hypocrites and the Gentiles
+    reach: Philippians 4:6 tells believers to bring their requests to God
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prayer, point: "Vain repetitions in, forbidden", other_points: ["Ostentation in, forbidden"]}
+      - {id: barnes, locator: "6:6", sentence: "The Saviour had all the difficulties which we can have, but yet he lived in the practice of secret prayer."}
+      - {id: jfb, locator: "6:6", sentence: "It is the retiring character of true prayer which is here taught."}
+    search: how to pray
+    safe: yes
+  - at: 6:9-10
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["Our Father in heaven, may your name be kept holy. Let your Kingdom come."]
+    why: Christ teaches his disciples to ask the Father that his Kingdom come.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "6:10", sentence: "But it is still to come, and this petition, \"Thy kingdom come,\" must not cease to ascend so long as one subject of it remains to be brought in."}
+    search: kingdom
+    safe: yes
+    names: [lords prayer]
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 6:9-10
+    theme: surrender-to-god
+    grade: direct
+    quotes: ["Our Father in heaven, may your name be kept holy. Let your Kingdom come. Let your will be done on earth as it is in heaven."]
+    why: Christ teaches his disciples to ask that the Father's will be done on earth as it is in heaven.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Resignation, point: "Submission to the will of God."}
+      - {id: barnes, locator: "6:10", sentence: "To pray, then, that his will may be done on earth as in heaven, is to pray that his law , his revealed will , may be obeyed and loved."}
+    search: surrender to god
+    safe: yes
+    names: [lords prayer]
+  - at: 6:9-13
+    theme: asking-in-gods-will
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Let your will be done on earth as it is in heaven."]
+    why: The prayer asks first that the Father's will be done; it does not say that other requests are heard because they fit his will.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 6:9
+    theme: adoption-as-gods-children
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Our Father in heaven, may your name be kept holy."]
+    why: The disciples are taught to call God their Father; how they became his children is not said.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 6:12-15
+    theme: forgiveness-of-sins
+    grade: direct
+    quotes: ["Forgive us our debts, as we also forgive our debtors.", "For if you forgive men their trespasses, your heavenly Father will also forgive you. But if you don’t forgive men their trespasses, neither will your Father forgive your trespasses."]
+    why: Christ teaches his disciples to ask the Father's forgiveness, and ties it to their forgiving others.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Pardon, point: "For yourselves."}
+      - {id: barnes, locator: "6:12", sentence: "Debts here, therefore, mean sins , or offences against God-- offences which none but God can forgive."}
+      - {id: jfb, locator: "6:12", sentence: "After what has been said on Mt 5:7 , it will not be thought that our Lord here teaches that our exercise of forgiveness towards our offending fellow men absolutely precedes and is the proper ground of God's forgiveness of us."}
+    search: forgiveness of sins
+    safe: no
+    unsafe_for: {abuse: "tells a harmed person who cannot yet forgive that God will not forgive her", spiritual-despair: "a guilty person looking for pardon meets the threat of none"}
+  - at: 6:13
+    theme: temptation
+    grade: direct
+    quotes: ["Bring us not into temptation, but deliver us from the evil one."]
+    why: Christ teaches his disciples to ask the Father not to bring them into temptation but to deliver them from the evil one.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Temptation, point: "Pray to be kept from."}
+      - {id: barnes, locator: "6:13", sentence: "Do not suffer us, or permit us, to be tempted to sin."}
+    search: how to resist temptation
+    safe: yes
+    not_for: ["where does temptation come from"]
+    names: [lords prayer]
+  - at: 6:13
+    theme: deliverance
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["but deliver us from the evil one"]
+    why: The disciples ask to be delivered from the evil one; it is a request, and no rescue is told or promised.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 6:13
+    theme: resisting-the-devil
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["but deliver us from the evil one"]
+    why: The prayer names the evil one and asks the Father for deliverance from him; it gives no command to resist.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 6:13
+    theme: glory-of-god
+    grade: supporting
+    because: capped
+    quotes: ["For yours is the Kingdom, the power, and the glory forever."]
+    why: The closing praise gives God the glory forever, but the oldest manuscripts of Matthew lack these words.
+    speakers: [christ]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+  - at: 6:16-18
+    theme: empty-worship
+    grade: central
+    quotes: ["Moreover when you fast, don’t be like the hypocrites, with sad faces. For they disfigure their faces that they may be seen by men to be fasting."]
+    why: Christ warns against fasting so that people will see it, and says that those who do have received their reward.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his disciples, set against the hypocrites
+    reach: Christ gives one warning for giving, prayer and fasting alike in 6:1-18
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "6:16", sentence: "We are here cautioned against hypocrisy in fasting, as before in almsgiving, and in prayer."}
+      - {id: jfb, locator: "6:16", sentence: "They went about with a slovenly appearance, and ashes sprinkled on their head. that they may appear unto men to fast-- It was not the deed, but reputation for the deed which they sought; and with this view those hypocrites multiplied their fasts."}
+    search: religious hypocrisy
+    safe: yes
+  - at: 6:16-18
+    theme: god-looks-at-the-heart
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["and your Father, who sees in secret, will reward you"]
+    why: The Father sees what is done in secret; that he weighs the heart is a step further than the verses go.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his disciples
+    reach: Christ gives one warning for giving, prayer and fasting alike in 6:1-18
+    polarity: supports
+  - at: 6:19-21
+    theme: heavenly-reward
+    grade: direct
+    quotes: ["Don’t lay up treasures for yourselves on the earth", "but lay up for yourselves treasures in heaven, where neither moth nor rust consume, and where thieves don’t break through and steal"]
+    why: Christ tells his disciples to lay up treasures in heaven, which nothing can consume or steal, and not treasures on the earth.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his disciples
+    reach: Colossians 3:1-2 tells believers to set their mind on the things above
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "6:20", sentence: "To have treasure in heaven is to possess evidence that its purity and joys will be ours."}
+    consulted: {clarke: "speaks of laying up by acts of charity, which these verses do not say"}
+    search: rewards in heaven
+    safe: yes
+  - at: 6:24
+    theme: loving-god
+    grade: direct
+    quotes: ["No one can serve two masters, for either he will hate the one and love the other, or else he will be devoted to one and despise the other. You can’t serve both God and Mammon."]
+    why: Christ says that no one can be devoted to two masters, and that his hearers cannot serve both God and Mammon.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Devotedness to God, point: "Unreserved."}
+      - {id: clarke, locator: "6:24", sentence: "We serve that only which we love supremely."}
+    search: divided heart
+    safe: yes
+  - at: 6:24
+    theme: idolatry
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["You can’t serve both God and Mammon."]
+    why: Mammon is set beside God as a master; Christ does not call it an idol or speak of worshiping it.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+  - at: 6:25-34
+    theme: peace-of-god
+    grade: central
+    quotes: ["Therefore I tell you, don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear.", "your heavenly Father knows that you need all these things", "Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself."]
+    why: Christ tells his disciples three times not to be anxious about food, clothing or tomorrow, because their heavenly Father feeds the birds and knows what they need.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his disciples
+    reach: Philippians 4:6-7 and 1 Peter 5:7 say the same to believers
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Care, Overmuch", point: "About earthly things, forbidden", other_points: ["God’s providential goodness should keep us from", "Uselessness of"]}
+      - {id: barnes, locator: "6:25", sentence: "The general design of this paragraph, which closes the chapter, is to warn his disciples against avarice and anxiety about the supply of their wants."}
+    search: do not be anxious
+    question: emotions.fear-and-worry
+    safe: yes
+    names: [lilies of the field]
+  - at: 6:25-34
+    theme: trust-in-god
+    grade: direct
+    quotes: ["But if God so clothes the grass of the field, which today exists and tomorrow is thrown into the oven, won’t he much more clothe you, you of little faith?", "for your heavenly Father knows that you need all these things"]
+    why: Christ sets his disciples' anxiety and little faith against what the Father does for birds and grass and knows of their needs.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Care, Overmuch", point: "God’s providential goodness should keep us from", other_points: ["About earthly things, forbidden", "Uselessness of"]}
+      - {id: barnes, locator: "6:26", sentence: "Put confidence, then, in that Universal Parent that feeds all the fowls of the air, and fear not that he will also supply your wants."}
+    search: trust
+    safe: yes
+    names: [lilies of the field]
+  - at: 6:28-30
+    theme: gods-provision
+    grade: central
+    quotes: ["Why are you anxious about clothing? Consider the lilies of the field, how they grow.", "But if God so clothes the grass of the field, which today exists and tomorrow is thrown into the oven, won’t he much more clothe you, you of little faith?"]
+    why: Christ points to the lilies and the grass, which God clothes, and says that he will much more clothe the disciples.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Gifts of God, The", point: "Food and raiment."}
+      - {id: barnes, locator: "6:28", sentence: "When he thus clothes a lily--a fair flower, soon to perish--will he be unmindful of his children?"}
+    search: god will provide
+    safe: yes
+    names: [lilies of the field]
+  - at: 6:26
+    theme: identity-in-christ
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["Your heavenly Father feeds them. Aren’t you of much more value than they?"]
+    why: The disciples' greater worth than the birds is the reason the Father will feed them, a step in the teaching on anxiety.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+  - at: 6:30
+    theme: faith
+    grade: supporting
+    because: not-the-main-subject
+    quotes: ["won’t he much more clothe you, you of little faith?"]
+    why: Christ calls the anxious disciples people of little faith in passing; what faith is or how it grows is not taught.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+not_about:
+  gods-love: love here is a servant's for his master, or the hypocrites' for being seen
+  holiness: God's name is to be kept holy; the disciples' own holiness is not spoken of
+  justification-by-faith: "seeking God's righteousness is commanded; being declared righteous is not spoken of"
+  light-and-darkness: light in a person's eye and body, not Christ the light
+  mercy: merciful deeds here are gifts to the needy, and the point is secrecy
+  mortality: "adding to one's lifespan shows that worry is useless; death is not the subject"
+  salvation: the name here is the Father's, kept holy; how to be saved is not said
+  sin: "the prayer asks deliverance from the evil one; sin and its wages are not explained"
+  the-lords-anointed: Solomon's clothing is compared with lilies; no anointed one is spared
+excluded:
+  seeking-god: "the card gives 6:33 to putting-god-first"
+  the-name-of-god: "the card keeps 6:9 inside prayer's span"
+  gods-holy-name: "the card keeps 6:9 inside prayer's span"
+link_enough:
+  contentment: "6:12 asks forgiveness of debts to God, not relief from money owed"
+  forgiving-others: "6:12 is a petition for pardon; 6:14-15 draws out its word on forgiving"
+  putting-god-first: "the card gives 6:24 to contentment"
+words_only: [backsliding, christ-the-cornerstone, courage, do-not-lose-heart, god-sees-my-suffering, guidance, i-am-sayings, knowing-god, lords-supper, obedience-to-the-word, second-coming, spiritual-growth, thought-life]
+torrey_no:
+  "Works, Good @1": the subject is giving without show, held by generosity and empty-worship
+  "Adoption @1": giving in secret is the subject; being God's child is not
+  "Adoption @6": praying in secret is the subject; being God's child is not
+  "Heathen, The @7": the Gentiles' way of praying is a contrast, not a word about the nations
+  "Vanity @7": empty words in prayer, not the emptiness of life
+  "Wisdom of God, The @8": the Father knows needs; he is not said to search the heart
+  "Angels @10": heaven is named, and angels are not
+  "Sin @13": the evil one is named, and sin is not explained
+  "Adoption @14": forgiving others is the subject; being God's child is not
+  "Adoption @18": fasting in secret is the subject; being God's child is not
+  "Missionaries, All Christians Should Be As @19": where to keep treasure; telling the gospel is not spoken of
+  "Missionaries, All Christians Should Be As @20": where to keep treasure; telling the gospel is not spoken of
+  "Pilgrims and Strangers @19": treasure in heaven is commanded; living as a stranger is not spoken of
+  "Riches @19": the card leaves the Matthew 6 money sayings to contentment
+  "Riches @20": the card leaves the Matthew 6 money sayings to contentment
+  "Repentance @19": where to keep treasure; turning from sin is not spoken of
+  "Blindness, Spiritual @23": darkness in a person is a picture; a hardened heart is not named
+  "Decision @24": undivided service is held by loving-god; the card keeps it from putting-god-first
+  "Life, Natural @25": life is more than food; death and the breath of life are not taught
+  "Pilgrims and Strangers @25": anxiety is the subject; living as a stranger is not spoken of
+  "Gifts of God, The @25": "6:25 forbids anxiety; what God gives is said in the verses after"
+  "Righteousness @25": anxiety is the subject; an upright life is not
+  "Adoption @25": anxiety is the subject; the Father is named as the one who provides
+  "Kings @29": Solomon's glory is only a measure for the lilies
+  "Prayer @33": seeking the Kingdom first is commanded; prayer is not named
+  "Righteousness Imputed @33": being declared righteous is not spoken of
+  "Seeking God @33": the card gives this verse to putting-god-first
+  "Providence of God, The @34": tomorrow's trouble is named; provision is said in 6:26-33
+proposals:
+  - "For the brief's list of manuscript differences: the oldest copies lack \"openly\" in 6:4 and 6:6, and have \"righteousness\" for \"charitable giving\" in 6:1. No record here rests on them."
+  - "gods-holy-name carries the wording \"hallowed be your name\" and its card shuts out 6:9, where those words stand; by the rules the petition would be direct."
+  - "money-and-possessions: its card leaves 6:19-21 and 6:24 to contentment, so a search on the danger of riches does not meet them."

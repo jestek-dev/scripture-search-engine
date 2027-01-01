@@ -1,0 +1,308 @@
+book: Matthew
+chapter: 14
+units:
+  - [1, 2, "Herod hears of Jesus and guesses he is John risen from the dead"]
+  - [3, 12, "How Herod jailed and beheaded John, for a promise made with an oath"]
+  - [13, 14, "Jesus withdraws, the crowds follow, and he has compassion and heals"]
+  - [15, 21, "Five loaves and two fish feed about five thousand men, besides women and children"]
+  - [22, 23, "Jesus sends everyone off and prays alone on the mountain"]
+  - [24, 27, "Jesus comes walking on the sea: It is I, don't be afraid"]
+  - [28, 31, "Peter walks, fears, sinks, cries out, and Jesus takes hold of him"]
+  - [32, 33, "The wind ceases and those in the boat worship him as Son of God"]
+  - [34, 36, "At Gennesaret the sick touch the fringe of his garment and are made whole"]
+records:
+  - at: 14:3-12
+    theme: persecuted-for-gods-word
+    grade: direct
+    quotes: ["For Herod had arrested John, bound him, and put him in prison for the sake of Herodias, his brother Philip’s wife.", "It is not lawful for you to have her.", "he sent and beheaded John in the prison"]
+    why: Herod arrests John because he told him his marriage to his brother's wife was not lawful, and at last has him beheaded in prison; the crowd counted John a prophet.
+    speakers: [narrator, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "14:3", sentence: "They were living, therefore, in adultery; and John in faithfulness, though at the risk of his life, had reproved them for their crimes."}
+      - {id: clarke, locator: "14:11", sentence: "A preacher of the Gospel has most to fear from this quarter: - the first of this profession lost his life for the sake of truth and chastity; and others, especially those who have any thing to do with men in power who are profligates, may learn what they are to expect in return for a faithful discharge of their duty."}
+    search: persecuted for speaking gods word
+    safe: no
+    unsafe_for: {illness-and-loss: "someone grieving a violent death meets a beheading told in detail"}
+  - at: 14:3-5
+    theme: courage
+    grade: supporting
+    quotes: ["For John said to him, “It is not lawful for you to have her.”"]
+    why: John tells the ruler to his face that his marriage is unlawful, and is imprisoned; the text reports it to explain the arrest and does not itself hold it up as courage.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:3-11
+    theme: justice-and-oppression
+    grade: supporting
+    quotes: ["he commanded it to be given, and he sent and beheaded John in the prison."]
+    why: A ruler puts a prophet to death to keep face before his guests; an instance of a ruler's injustice, with no teaching on justice drawn from it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 14:6-10
+    theme: oaths-and-vows
+    grade: direct
+    quotes: ["the daughter of Herodias danced among them and pleased Herod. Therefore he promised with an oath to give her whatever she should ask.", "Give me here on a platter the head of John the Baptizer.", "The king was grieved, but for the sake of his oaths and of those who sat at the table with him, he commanded it to be given"]
+    why: Herod swears to give whatever is asked, and for the sake of his oaths and his guests orders John's death; twice the narrator ties the killing to the oath.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "14:7", sentence: "An oath like this it was not lawful to make, and it should have been broken."}
+      - {id: mhc, locator: "14:7", sentence: "Note, Promissory oaths are ensnaring things, and, when made rashly, are the products of inward corruption, and the occasion of many temptations."}
+    search: oaths in the bible
+    safe: no
+    unsafe_for: {illness-and-loss: "someone grieving a violent death meets a beheading ordered at a party"}
+  - at: 14:12
+    theme: death-and-burial
+    grade: supporting
+    quotes: ["His disciples came, took the body, and buried it."]
+    why: John's disciples take his body and bury it; the burial closes the account of his death and nothing more is said of it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:14
+    theme: mercy
+    grade: central
+    quotes: ["Jesus went out, and he saw a great multitude. He had compassion on them and healed their sick."]
+    why: Jesus sees a great crowd, has compassion on them, and heals their sick.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Compassion and Sympathy of Christ, The", point: "Diseased."}
+      - {id: mhc, locator: "14:14", sentence: "He did not only pity them, but he helped them; many of them were sick, and he, in compassion to them, healed them; for he came into the world to be the great Healer."}
+    search: mercy and compassion
+    safe: yes
+    not_for: ["why has god not healed me"]
+  - at: 14:14
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["Jesus went out, and he saw a great multitude. He had compassion on them and healed their sick."]
+    why: Jesus heals the sick of the crowd out of compassion; the verse tells what he did then and promises no cure to anyone now.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "14:14", sentence: "He did not only pity them, but he helped them; many of them were sick, and he, in compassion to them, healed them; for he came into the world to be the great Healer."}
+    search: verses about healing
+    safe: yes
+    not_for: ["why has god not healed me"]
+  - at: 14:15-21
+    theme: gods-provision
+    grade: central
+    quotes: ["But Jesus said to them, “They don’t need to go away. You give them something to eat.”", "We only have here five loaves and two fish.", "he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples; and the disciples gave to the multitudes.", "They all ate and were filled."]
+    why: With evening come and only five loaves and two fish at hand, Jesus feeds the whole crowd in a deserted place until all are filled and twelve baskets are left.
+    speakers: [faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:16", sentence: "These followed Christ but for a trial, in a present fit of zeal, and yet Christ took this care of them; much more will he provide for those who follow him fully."}
+    search: when resources run out
+    safe: yes
+    not_for: ["why does god let people starve"]
+  - at: 14:15-21
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["But Jesus said to them, “They don’t need to go away. You give them something to eat.”", "he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples; and the disciples gave to the multitudes. They all ate and were filled.", "Those who ate were about five thousand men, in addition to women and children."]
+    why: Jesus feeds about five thousand men, besides women and children, from five loaves and two fish; Matthew does not say here what the crowd made of it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "The multitude fed"}
+      - {id: barnes, locator: "14:21", sentence: "To feed so many was an act of great benevolence, and a stupendous miracle."}
+    search: miracles of jesus
+    safe: yes
+    not_for: ["why does god let people starve"]
+  - at: 14:19
+    theme: thanksgiving
+    grade: supporting
+    quotes: ["looking up to heaven, he blessed, broke and gave the loaves to the disciples"]
+    why: Before he breaks the bread Jesus looks up to heaven and blesses; it is one step in the feeding.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:22-23
+    theme: prayer
+    grade: direct
+    quotes: ["Immediately Jesus made the disciples get into the boat", "After he had sent the multitudes away, he went up into the mountain by himself to pray. When evening had come, he was there alone."]
+    why: Jesus sends the disciples and the crowds away and goes up the mountain by himself to pray, and is there alone when evening comes.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prayer, Private", point: "Christ was constant in"}
+      - {id: mhc, locator: "14:23", sentence: "Christ has herein set before us an example of secret prayer, and the performance of it secretly, according to the rule he gave, ch. vi. 6 ."}
+    search: pray in secret
+    safe: yes
+  - at: 14:22-33
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["In the fourth watch of the night, Jesus came to them, walking on the sea.", "When they got up into the boat, the wind ceased.", "Those who were in the boat came and worshiped him, saying, “You are truly the Son of God!”"]
+    why: Jesus walks on the sea and the wind ceases when he is in the boat, and those who see it worship him and confess him the Son of God.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "His walking on the sea", other_points: ["Peter walking on the sea", "Tempest stilled"]}
+      - {id: barnes, locator: "14:32", sentence: "John adds, Jn 6:21 that the ship was immediately at the land whither they went;--another proof, amidst this collection of wonders, that the Son of God was with them."}
+    search: miracles of jesus
+    safe: no
+    unsafe_for: {spiritual-despair: "a doubter reads \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+  - at: 14:24-27
+    theme: fear-not
+    grade: central
+    quotes: ["But the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary.", "But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”"]
+    why: To disciples distressed by the waves and crying out in fear at the sight of him on the sea, Jesus at once tells them to cheer up and not be afraid, because it is he.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: command
+    to: the disciples in the boat at night, frightened as Jesus came to them on the sea
+    reach: Said to them in that storm; a reader hears who Christ is to his frightened disciples, not a promise that every storm will stop
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "14:27", sentence: "It is I; be not afraid - Nothing but this voice of Christ could, in such circumstances, have given courage and comfort to his disciples: those who are grievously tossed with difficulties and temptations require a similar manifestation of his power and goodness."}
+    search: do not be afraid
+    safe: yes
+  - at: 14:28-31
+    theme: doubt
+    grade: direct
+    quotes: ["Peter stepped down from the boat and walked on the waters to come to Jesus. But when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying, “Lord, save me!” Immediately Jesus stretched out his hand, took hold of him, and said to him, “You of little faith, why did you doubt?”"]
+    why: Peter sees the wind, fears and begins to sink; Jesus first takes hold of him at once, and then asks him why he doubted.
+    speakers: [narrator, faithful-person, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:31", sentence: "Could we but believe more, we should doubt less."}
+    search: doubt
+    safe: no
+    unsafe_for: {spiritual-despair: "a doubter hears \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+  - at: 14:28-31
+    theme: deliverance
+    grade: direct
+    quotes: ["Peter stepped down from the boat and walked on the waters to come to Jesus.", "beginning to sink, he cried out, saying, “Lord, save me!” Immediately Jesus stretched out his hand, took hold of him"]
+    why: Peter, sinking, cries to the Lord to save him, and Jesus at once stretches out his hand and takes hold of him.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "14:31", sentence: "Jesus stretched forth his hand - Every moment we stand in need of Christ: while we stand - we are upheld by his power only; and when we are falling, or have fallen, we can be saved only by his mercy."}
+    search: god will rescue you
+    safe: no
+    unsafe_for: {spiritual-despair: "a doubter hears \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+  - at: 14:28-31
+    theme: faith
+    grade: supporting
+    quotes: ["You of little faith, why did you doubt?"]
+    why: Jesus names Peter's faith as little when he doubted on the water; the verses show faith failing and do not say what faith is or how it grows.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 14:30-31
+    theme: prayer
+    grade: supporting
+    quotes: ["beginning to sink, he cried out, saying, “Lord, save me!”"]
+    why: Peter's cry to the Lord as he sinks is three words long and is answered at once; the account is told for the rescue, not to teach prayer.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 14:25-33
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["In the fourth watch of the night, Jesus came to them, walking on the sea.", "When they got up into the boat, the wind ceased. Those who were in the boat came and worshiped him, saying, “You are truly the Son of God!”"]
+    why: Jesus comes walking on the sea, and when the wind ceases those in the boat worship him and call him truly the Son of God, and the text lets both the worship and the words stand.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "14:33", sentence: "It was a confirmation of their faith in Christ, and abundantly convinced them that the fulness of the Godhead dwelt in him; for none but the world's Creator could multiply the loaves, none but its Governor could tread upon the waters of the sea; they therefore yield to the evidence, and make confession of their faith;"}
+    consulted: {barnes: "They honoured him as the Son of God; he does not argue the deity here", clarke: "thinks sailors or passengers spoke, and that the phrase means a Divine person"}
+    search: is jesus god
+    safe: no
+    unsafe_for: {spiritual-despair: "a doubter reads \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+    question: god.jesus
+  - at: 14:25-33
+    theme: worship
+    grade: direct
+    quotes: ["In the fourth watch of the night, Jesus came to them, walking on the sea.", "Those who were in the boat came and worshiped him, saying, “You are truly the Son of God!”"]
+    why: After Jesus has come to them on the sea and the wind has ceased, those in the boat worship him, saying that he is truly the Son of God.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "14:32", sentence: "They came, therefore, and worshipped him, acknowledging him to be the Son of God."}
+    search: worship
+    safe: no
+    unsafe_for: {spiritual-despair: "a doubter reads \"You of little faith, why did you doubt?\" as a scolding", illness-and-loss: "someone whose loved one drowned reads of a man saved from the water"}
+  - at: 14:34-36
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["brought to him all who were sick; and they begged him that they might just touch the fringe of his garment. As many as touched it were made whole."]
+    why: The people of Gennesaret bring their sick to Jesus and beg to touch the fringe of his garment, and as many as touched it were made whole.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: capped
+  - at: 14:34-36
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["they begged him that they might just touch the fringe of his garment. As many as touched it were made whole."]
+    why: Word of Jesus brings all the sick of the region to him, and as many as touch the fringe of his garment are made whole.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: capped
+not_about:
+  abiding-in-christ: The leftover pieces that remained are bread, not remaining in Christ
+  blessing: "\"He blessed\" is thanks over the bread, not God's blessing on people"
+  discipleship: The crowd follows on foot to where he is; no call or cost
+  do-not-lose-heart: "\"Give them something to eat\" shares only the word give"
+  grief-and-loss: Herod is grieved over his oath; Jesus' withdrawal is not called grief
+  guidance: Peter asks to come on the water; nothing on God's direction for a life
+  resurrection: Herod's mistaken guess that John has risen, not the resurrection of Jesus
+  serious-illness-and-dying: Herod's wish to kill John, not a believer facing death
+  the-cross: "\"Crossed over\" the lake; nothing of Christ's death"
+  walking-in-the-light: Walking on water, not a way of living
+  work-and-diligence: Powers at work in Jesus, not human labour
+words_only: [adoption-as-gods-children, backsliding, faith-and-works, family-reconciliation, fear-of-the-lord, freedom-from-bondage, god-reigns, obedience-to-the-word, salvation, servant-of-the-lord, surrender-to-god]
+torrey_no:
+  "Amusements and Pleasures, Worldly @6": a birthday dance leads to a murder; no teaching on the world or on vanity
+  "Miracles of Christ, The @14": taken under mercy and healing; the verse is told for his compassion
+proposals:
+  - "14:34-36, prayer-for-healing and signs-and-wonders: direct by the path, lowered because Jesus is not named between 14:32 and 14:36 (section 12, point 1)."
+  - "doubt, 14:28-31: the card rules out rebuke-adjacent rows in a doubter's results. Jesus takes hold of Peter before he asks the question, so the record is kept, with safe no; a critic may prefer excluded."
+  - "persecuted-for-gods-word, 14:3-12: the card's register is the Old Testament; John is a prophet killed for what he said and no other theme holds his death."

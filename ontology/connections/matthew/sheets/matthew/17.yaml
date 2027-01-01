@@ -1,0 +1,298 @@
+book: Matthew
+chapter: 17
+units:
+  - [1, 5, "Jesus is changed before them and the Father names him his Son"]
+  - [6, 8, "The disciples fall in fear; Jesus touches them: don't be afraid"]
+  - [9, 13, "Tell no one yet; Elijah has come already in John"]
+  - [14, 18, "Jesus frees a suffering boy whom the disciples could not cure"]
+  - [19, 21, "Why they failed: unbelief, and faith like a mustard seed"]
+  - [22, 23, "Jesus again foretells his death and his rising"]
+  - [24, 27, "The temple tax: the children are exempt, yet Jesus has it given"]
+records:
+  - at: 17:1-5
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["Jesus took with him Peter, James, and John his brother, and brought them up into a high mountain by themselves. He was changed before them. His face shone like the sun, and his garments became as white as the light.", "Behold, a voice came out of the cloud, saying, “This is my beloved Son, in whom I am well pleased. Listen to him.”"]
+    why: On the mountain the face of Jesus shines like the sun, and a voice from the cloud calls him my beloved Son and tells the disciples to listen to him.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "17:2", sentence: "Was transfigured - That fullness of the Godhead, which dwelt bodily in Christ, now shone forth through the human nature, and manifested to his disciples not only that Divinity which Peter had before confessed, Mat 16:16 , but also the glorious resurrection body, in which they should exist in the presence of God to eternity."}
+      - {id: barnes, locator: "17:5", sentence: "After this, it was impossible for them to doubt that he was truly the Son of God."}
+    search: is jesus god
+    safe: yes
+    question: god.jesus
+  - at: 17:1-5
+    theme: glory-of-god
+    grade: supporting
+    quotes: ["He was changed before them. His face shone like the sun, and his garments became as white as the light."]
+    why: Jesus is seen shining and a bright cloud covers them; Matthew does not use the word glory here, as 2 Peter 1:17 does of this event.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:1-5
+    theme: supremacy-of-christ
+    grade: supporting
+    quotes: ["This is my beloved Son, in whom I am well pleased. Listen to him."]
+    why: With Moses and Elijah present, the voice singles out Jesus as the one to hear; that he stands above all things is gathered from the scene, not stated.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:1-5
+    theme: honor-the-son
+    grade: supporting
+    quotes: ["This is my beloved Son, in whom I am well pleased. Listen to him."]
+    why: The Father declares his pleasure in his Son and commands the disciples to listen to him; worship or prayer given to Jesus is not spoken of.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:1-8
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["He was changed before them. His face shone like the sun, and his garments became as white as the light."]
+    why: The change in Jesus is a wonder shown to three disciples; the account is told for who he is, and not as a sign given to others.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 17:5
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["This is my beloved Son, in whom I am well pleased. Listen to him."]
+    why: The voice commands the disciples to listen to the Son; that listening includes doing what he says is for the reader to add.
+    speakers: [god]
+    treated: affirmed
+    mode: command
+    to: Peter, James and John on the mountain
+    reach: Hebrews 1:1-2 says that God has spoken to us by his Son
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:5-8
+    theme: fear-not
+    grade: direct
+    quotes: ["When the disciples heard it, they fell on their faces, and were very afraid. Jesus came and touched them and said, “Get up, and don’t be afraid.”"]
+    why: When the disciples hear the voice from the cloud and fall on their faces, very afraid, Jesus comes, touches them, and tells them to get up and not be afraid.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: command
+    to: Peter, James and John, terrified by the voice from the cloud
+    reach: Spoken to their fear at God's voice; a reader sees how Jesus meets frightened disciples, and is not promised an end to every danger
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "17:7", sentence: "Note, It is Christ by his word, and the power of his grace going along with it, that raises up good men from their dejections, and silences their fears; and none but Christ can do it."}
+    search: do not be afraid
+    safe: yes
+  - at: 17:9
+    theme: resurrection
+    grade: supporting
+    quotes: ["Don’t tell anyone what you saw, until the Son of Man has risen from the dead."]
+    why: Jesus sets the time for telling what they saw by his rising from the dead; the command to keep silent is the point.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: Peter, James and John, coming down from the mountain
+    reach: The silence ended when Jesus rose; it does not bind a reader
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:10-13
+    theme: the-cross
+    grade: supporting
+    quotes: ["Even so the Son of Man will also suffer by them."]
+    why: Speaking of what was done to John, Jesus adds that the Son of Man will suffer by them too; the answer is about Elijah and John.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 17:10-13
+    theme: persecuted-for-gods-word
+    grade: supporting
+    quotes: ["Elijah has come already, and they didn’t recognize him, but did to him whatever they wanted to."]
+    why: Jesus says that they did to John whatever they wanted; why John suffered is told in 14:3-12 and not here.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:14-18
+    theme: deliverance-from-demons
+    grade: central
+    quotes: ["Lord, have mercy on my son, for he is epileptic and suffers grievously; for he often falls into the fire, and often into the water.", "Jesus rebuked the demon, and it went out of him, and the boy was cured from that hour."]
+    why: A father brings his suffering son, whom the disciples could not cure, and Jesus rebukes the demon, and it goes out of the boy.
+    speakers: [bystander, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Devils cast out"}
+      - {id: mhc, locator: "17:18", sentence: "Jesus rebuked the devil, as one having authority, who could back with force his word of command."}
+    search: casting out demons
+    safe: no
+    unsafe_for: {illness-and-loss: "ties a boy's epilepsy to a demon, read by someone with epilepsy or a sick child"}
+  - at: 17:14-18
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["Lord, have mercy on my son, for he is epileptic and suffers grievously", "the boy was cured from that hour."]
+    why: A father kneels to Jesus and asks mercy for his son, who suffers grievously, and the boy is cured from that hour.
+    speakers: [bystander, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "17:14", sentence: "We have here the miraculous cure of a child that was lunatic and vexed with a devil."}
+    search: healing for the sick
+    safe: no
+    unsafe_for: {illness-and-loss: "ties a boy's epilepsy to a demon, read by someone with epilepsy or a sick child"}
+  - at: 17:14-18
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["Jesus rebuked the demon, and it went out of him, and the boy was cured from that hour."]
+    why: Jesus cures the boy at a word; Matthew does not say here what the crowd saw in it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 17:14-18
+    theme: mercy
+    grade: supporting
+    quotes: ["Lord, have mercy on my son, for he is epileptic and suffers grievously"]
+    why: The father asks Jesus to have mercy on his son, and the boy is cured; the account is told for the cure and the disciples' failure.
+    speakers: [bystander]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:14-18
+    theme: parenting
+    grade: supporting
+    quotes: ["Lord, have mercy on my son, for he is epileptic and suffers grievously"]
+    why: A father kneels to ask Jesus for help for his child; nothing is taught about raising children.
+    speakers: [bystander]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:19-21
+    theme: prayer
+    grade: supporting
+    quotes: ["But this kind doesn’t go out except by prayer and fasting."]
+    why: Jesus tells the disciples that this kind goes out only by prayer; the oldest copies lack 17:21, and Mark 9:29 is the sure place for it.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: capped
+  - at: 17:19-21
+    theme: fasting
+    grade: supporting
+    quotes: ["But this kind doesn’t go out except by prayer and fasting."]
+    why: Fasting is joined to prayer here, but the oldest copies lack 17:21, and some of them lack the word fasting at Mark 9:29 as well, so no sure parallel stands behind it.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: capped
+  - at: 17:22-23
+    theme: the-cross
+    grade: direct
+    quotes: ["The Son of Man is about to be delivered up into the hands of men, and they will kill him, and the third day he will be raised up."]
+    why: Jesus tells his disciples a second time that he will be delivered up and killed, and on the third day raised; he does not say here what his death is for.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "17:23", sentence: "Still, when he spoke of his death, he gave a hint of his resurrection, the joy set before him, in the prospect of which he endured the cross, and despised the shame."}
+    search: the cross
+    safe: yes
+  - at: 17:22-23
+    theme: resurrection
+    grade: direct
+    quotes: ["The Son of Man is about to be delivered up into the hands of men, and they will kill him, and the third day he will be raised up."]
+    why: Jesus tells his disciples beforehand that men will kill him and that on the third day he will be raised up.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "17:23", sentence: "This was an encouragement, not only to him, but to his disciples; for if he rise the third day, his absence from them will not be long, and his return to them will be glorious."}
+    search: the resurrection of jesus
+    safe: yes
+  - at: 17:24-27
+    theme: governing-authorities
+    grade: supporting
+    quotes: ["Therefore the children are exempt. But, lest we cause them to stumble, go to the sea"]
+    why: Jesus has the didrachma given though he says the children are exempt; he likens it to what kings take, and lays down no rule on paying rulers.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [war-and-peace, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 17:24-27
+    theme: disputable-matters
+    grade: supporting
+    quotes: ["Therefore the children are exempt. But, lest we cause them to stumble, go to the sea, cast a hook, and take up the first fish that comes up."]
+    why: Though exempt, Jesus has the didrachma given so as not to cause the collectors to stumble; they are not weaker believers, and no matter of conscience between believers is in view.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [sabbath, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 17:24-27
+    theme: harmony-with-others
+    grade: supporting
+    quotes: ["But, lest we cause them to stumble, go to the sea, cast a hook"]
+    why: Jesus does not insist on his exemption but has the money given, lest he cause the collectors to stumble; it is the reason for one act, not a teaching on peace.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 17:24-27
+    theme: gods-provision
+    grade: supporting
+    quotes: ["When you have opened its mouth, you will find a stater coin. Take that, and give it to them for me and you."]
+    why: Jesus tells Peter where he will find the coin for both of them; the account is told for the tax and the exemption.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  faith-and-works: Faith that moves a mountain; nothing on faith shown by works
+  guidance: "\"If you want\" is Peter's offer of tents"
+  kindness: "\"This kind\" means a sort of demon"
+  restoration: Elijah restoring all things is his mission, not a soul renewed
+  sharing-your-faith: Jesus tells them to tell no one yet
+  suffering-for-christ: The suffering is Christ's own and an ill boy's, not a believer's for Christ
+  surrender-to-god: "Peter's \"Lord\" offers tents; no surrender"
+excluded:
+  faith: its card gives 17:20 to the mustard-seed theme
+words_only: [day-of-the-lord, deliverance, discipleship, do-not-lose-heart, family-reconciliation, god-reigns, hope-in-despair, hospitality, peace-of-god, the-house-of-god, thought-life, wrestling-with-god]
+torrey_no:
+  "Faith @20": the card for faith gives 17:20 to the mustard-seed theme
+  "Love to Christ @5": the Father's love for the Son, not our love for God
+  "Reproof @17": Jesus grieves over unbelief; nothing on taking correction
+  "Reproof @20": Jesus tells them why they failed; nothing on taking correction
+  "Miracles @20": a saying on faith; no miracle is done in it
+  "Miracles of Christ, The @27": the coin is foretold; the text does not tell the finding
+proposals:
+  - "mustard-seed faith, 17:19-20: the oldest copies read \"little faith\" where the WEB has \"unbelief\"; and it must never answer why has god not healed me."
+  - "messianic-prophecy, 17:10-13: Jesus says the promised Elijah (Malachi 4:5) has come in John; the card holds prophecies of Christ himself, so no record."

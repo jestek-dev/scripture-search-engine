@@ -1,0 +1,937 @@
+book: Matthew
+chapter: 12
+units:
+- - 1
+  - 8
+  - Hungry disciples pluck grain; the Son of Man is Lord of the Sabbath
+- - 9
+  - 14
+  - 'A withered hand restored: doing good is lawful on the Sabbath; the plot begins'
+- - 15
+  - 21
+  - Jesus withdraws, heals and keeps quiet, as Isaiah said of God's servant
+- - 22
+  - 30
+  - Accused of working by Beelzebul, Jesus says it is by the Spirit of God
+- - 31
+  - 37
+  - Every sin forgiven but one; words show the heart and are judged
+- - 38
+  - 42
+  - A sign demanded; only Jonah's sign given; Nineveh and the Queen will condemn
+- - 43
+  - 45
+  - 'The unclean spirit returns with seven worse: so this generation'
+- - 46
+  - 50
+  - 'Who Jesus'' mother and brothers are: those who do the Father''s will'
+records:
+- at: 12:1-8
+  theme: sabbath-rest
+  grade: central
+  quotes:
+  - Or have you not read in the law that on the Sabbath day the priests in the temple profane the Sabbath and are
+    guiltless?
+  - For the Son of Man is Lord of the Sabbath.
+  why: When the Pharisees say his hungry disciples break the Sabbath, Jesus answers from David, the priests and
+    the prophet, and says the Son of Man is Lord of the Sabbath.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Sabbath, The
+    point: Necessary wants may be supplied
+    other_points:
+    - Works connected with religious service lawful on
+  consulted:
+    jfb: says he owns and interprets the day and does not abolish it
+  search: lord of the sabbath
+  safe: 'yes'
+  label:
+  - sabbath
+  - not-cited-for-a-side
+- at: 12:1-8
+  theme: mercy
+  grade: direct
+  quotes:
+  - But if you had known what this means, ‘I desire mercy, and not sacrifice,’ you wouldn’t have condemned the guiltless.
+  why: Jesus tells the Pharisees that if they had known what God means by desiring mercy and not sacrifice, they
+    would not have condemned his guiltless disciples.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: mhc
+    locator: '12:7'
+    sentence: Now that which our Lord Jesus here lays down is, that the works of necessity and mercy are lawful
+      on the sabbath day, which the Jews in many instances were taught to make a scruple of.
+  consulted:
+    jfb: names Hosea 6:6 as the words quoted
+  label: &id001
+  - sabbath
+  - not-cited-for-a-side
+  search: i desire mercy not sacrifice
+  safe: 'yes'
+- at: 12:1-8
+  theme: judging-others
+  grade: supporting
+  quotes:
+  - you wouldn’t have condemned the guiltless
+  why: Jesus faults the Pharisees for condemning men who had done no wrong; it is said in settling a question about
+    the Sabbath.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+  label: *id001
+- at: 12:3-6
+  theme: the-house-of-god
+  grade: supporting
+  quotes:
+  - how he entered into God’s house and ate the show bread
+  - one greater than the temple is here
+  why: God's house and the temple are named to make a point about the Sabbath, and Jesus says one greater than the
+    temple is here.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+  label: *id001
+- at: 12:6-8
+  theme: deity-of-christ
+  grade: supporting
+  quotes:
+  - one greater than the temple is here
+  - For the Son of Man is Lord of the Sabbath.
+  why: Jesus claims to be greater than the temple and Lord of the Sabbath; that this makes him God is drawn from
+    the claim, not said in it.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+  label: *id001
+- at: 12:9-13
+  theme: sabbath-rest
+  grade: central
+  quotes:
+  - Of how much more value then is a man than a sheep! Therefore it is lawful to do good on the Sabbath day.
+  why: Asked whether healing is lawful on the Sabbath, Jesus says a man is worth far more than the sheep they would
+    lift out, so doing good that day is lawful.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Sabbath, The
+    point: Works of mercy lawful on
+  consulted:
+    barnes: says the healing showed his claim over the Sabbath to be sound
+  search: sabbath
+  safe: 'yes'
+  not_for:
+  - why has god not healed me
+  label:
+  - sabbath
+  - not-cited-for-a-side
+- at: 12:9-13
+  theme: signs-and-wonders
+  grade: direct
+  quotes:
+  - Then he told the man, “Stretch out your hand.” He stretched it out; and it was restored whole, just like the
+    other.
+  why: Jesus tells a man with a withered hand to stretch it out, and it is restored whole, just like the other.
+  speakers:
+  - narrator
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Miracles of Christ, The
+    point: Withered hand restored
+  consulted:
+    barnes: says Jesus healed him by his own power
+  search: miracles of jesus
+  safe: 'yes'
+  not_for:
+  - why has god not healed me
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+- at: 12:9-15
+  theme: prayer-for-healing
+  grade: supporting
+  quotes:
+  - it was restored whole, just like the other
+  why: Jesus heals the man and then the crowds who follow; no one is shown praying for it, and the dispute is about
+    the Sabbath.
+  speakers:
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  because: not-the-main-subject
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+- at: 12:11-12
+  theme: image-of-god
+  grade: supporting
+  quotes:
+  - Of how much more value then is a man than a sheep!
+  why: Jesus says a man is worth much more than a sheep; it is a step in his answer, and God's image is not spoken
+    of.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+  label: *id001
+- at: 12:14-15
+  theme: suffering-for-christ
+  grade: supporting
+  quotes:
+  - But the Pharisees went out and conspired against him, how they might destroy him.
+  why: The Pharisees plot to destroy Jesus and he withdraws; the plot is against Christ, and his followers' suffering
+    is not yet in view.
+  speakers:
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:14-15
+  theme: opposition-to-gods-work
+  grade: supporting
+  quotes:
+  - But the Pharisees went out and conspired against him, how they might destroy him.
+  why: The Pharisees conspire against Jesus after a healing; it is the turn in the account and not a teaching on
+    facing opposition.
+  speakers:
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:15-21
+  theme: messianic-prophecy
+  grade: central
+  quotes:
+  - Jesus, perceiving that, withdrew from there.
+  - that it might be fulfilled which was spoken through Isaiah the prophet, saying, “Behold, my servant whom I have
+    chosen, my beloved in whom my soul is well pleased.
+  why: Matthew says that what Jesus did here, healing and charging people not to make him known, fulfilled what
+    was spoken through Isaiah about God's chosen servant.
+  speakers:
+  - narrator
+  - god
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Prophecies Respecting Christ
+    point: Fulfilled.
+  consulted:
+    clarke: says this title is given to the Lord in several prophecies
+  search: prophecies about jesus
+  safe: 'no'
+  unsafe_for:
+    illness-and-loss: It says he healed them all, which could wound someone who followed him and is still sick.
+  question: god.jesus
+- at: 12:15-19
+  theme: harmony-with-others
+  grade: supporting
+  quotes:
+  - He will not strive, nor shout, neither will anyone hear his voice in the streets.
+  why: Jesus withdraws from those who plot against him, and the prophet's servant does not strive; it describes
+    him and is not laid on others as a rule.
+  speakers:
+  - god
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:17-21
+  theme: servant-of-the-lord
+  grade: central
+  quotes:
+  - that it might be fulfilled which was spoken through Isaiah the prophet
+  - Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him.
+    He will proclaim justice to the nations.
+  - He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory.
+  why: Matthew quotes Isaiah's words about the servant God has chosen, who does not break a bruised reed, and says
+    they are fulfilled in Jesus (12:15-16).
+  speakers:
+  - narrator
+  - god
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  sources:
+  - id: barnes
+    locator: '12:18'
+    sentence: That is, the Messiah, the Lord Jesus, called a servant, from his taking the form of a servant, or
+      his being born in a humble condition, Php 2:7 and from his obeying or serving God.
+  consulted:
+    mhc: says our Saviour was God's Servant in the work of redemption
+  search: servant of the lord
+  safe: 'yes'
+- at: '12:18'
+  theme: trinity
+  grade: supporting
+  quotes:
+  - Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him.
+  why: God speaks of his beloved servant and of his Spirit put on him, which Matthew reads of Jesus; the three are
+    named together in describing the servant.
+  speakers: &id002
+  - god
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:18-21
+  theme: near-to-the-brokenhearted
+  grade: direct
+  quotes:
+  - Behold, my servant whom I have chosen
+  - He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory.
+  why: God's servant will not break a bruised reed or quench a smoking flax; Matthew says this is true of Jesus
+    (12:15-17).
+  speakers: *id002
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Compassion and Sympathy of Christ, The
+    point: Weak in faith.
+  - id: jfb
+    locator: '12:20'
+    sentence: And whereas one rough touch will break a bruised reed, and quench the flickering, smoking flax, His
+      it should be, with matchless tenderness, love, and skill, to lift up the meek, to strengthen the weak hands
+      and confirm the feeble knees, to comfort all that mourn, to say to them that are of a fearful heart, Be strong,
+      fear not.
+  search: crushed spirit
+  safe: 'yes'
+- at: 12:18-21
+  theme: mercy
+  grade: supporting
+  quotes:
+  - He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory.
+  why: The servant's way with what is bruised and nearly out is gentle; the picture shows mercy, though the words
+    do not name it.
+  speakers: *id002
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:18-21
+  theme: hope-in-god
+  grade: direct
+  quotes:
+  - Behold, my servant whom I have chosen
+  - In his name, the nations will hope.
+  why: Of his chosen servant God says that the nations will hope in his name; Matthew reads this of Jesus.
+  speakers: *id002
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  sources:
+  - id: clarke
+    locator: '12:21'
+    sentence: Jesus Christ is the sole hope and trust of mankind; to trust and hope in his name, Jesus, is to expect
+      salvation and all things necessary from him alone, to despise, comparatively, all earthly promises, to esteem,
+      love, and desire heavenly things only, and to bear with patience and tranquillity all the losses and evils
+      of this life, upon the prospect and hope of that felicity which he has purchased for us.
+  search: hope
+  safe: 'yes'
+- at: 12:18-21
+  theme: nations-and-peoples
+  grade: direct
+  quotes:
+  - Behold, my servant whom I have chosen
+  - He will proclaim justice to the nations.
+  - In his name, the nations will hope.
+  why: God says his chosen servant will proclaim justice to the nations, and that the nations will hope in his name.
+  speakers: *id002
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  sources:
+  - id: barnes
+    locator: '12:21'
+    sentence: The meaning is, that the gospel should be preached to the Gentiles, and that they should receive it.
+  search: all nations
+  safe: 'yes'
+- at: 12:22-28
+  theme: signs-and-wonders
+  grade: direct
+  quotes:
+  - Then one possessed by a demon, blind and mute, was brought to him; and he healed him, so that the blind and
+    mute man both spoke and saw.
+  - Knowing their thoughts, Jesus said to them,
+  - But if I by the Spirit of God cast out demons, then God’s Kingdom has come upon you.
+  why: Jesus heals a man who was blind and mute, and says that if he casts out demons by the Spirit of God, then
+    God's Kingdom has come upon them.
+  speakers:
+  - narrator
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Miracles
+    point: By the power of the Holy Spirit.
+  consulted:
+    jfb: says his enemies could not deny the miracle itself
+  search: miracles of jesus
+  safe: 'no'
+  unsafe_for:
+    illness-and-loss: It ties a blind and mute man's condition to a demon, which could frighten or blame someone
+      who is ill or disabled.
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+- at: 12:22-29
+  theme: deliverance-from-demons
+  grade: central
+  quotes:
+  - Then one possessed by a demon, blind and mute, was brought to him; and he healed him, so that the blind and
+    mute man both spoke and saw.
+  - Knowing their thoughts, Jesus said to them,
+  - But if I by the Spirit of God cast out demons, then God’s Kingdom has come upon you.
+  why: 'Jesus heals a man possessed by a demon, and answers the charge that he does it by Beelzebul: he casts demons
+    out by the Spirit of God.'
+  speakers:
+  - narrator
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: mhc
+    locator: '12:22'
+    sentence: Christ's glorious conquest of Satan, in the gracious cure of one who, by the divine permission, was
+      under his power, and in his possession, v. 22 .
+  search: casting out demons
+  safe: 'no'
+  unsafe_for:
+    illness-and-loss: It ties a blind and mute man's condition to a demon, which could frighten or blame someone
+      who is ill or disabled.
+    acute-anxiety: A frightened person may fear that a demon is in them.
+- at: 12:24-28
+  theme: slander-and-false-accusation
+  grade: direct
+  quotes:
+  - This man does not cast out demons except by Beelzebul, the prince of the demons.
+  - If Satan casts out Satan, he is divided against himself. How then will his kingdom stand?
+  why: The Pharisees say Jesus casts out demons by the prince of demons, and he answers the charge by showing that
+    it defeats itself.
+  speakers:
+  - opponent
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Reviling and Reproaching
+    point: Pharisees.
+  consulted:
+    jfb: says they held out against his claims by ascribing his miracles to Satan
+  search: false accusation
+  safe: 'yes'
+- at: 12:24-28
+  theme: holy-spirit
+  grade: direct
+  quotes:
+  - But if I by the Spirit of God cast out demons, then God’s Kingdom has come upon you.
+  why: Against the charge that he works by Beelzebul, Jesus says it is by the Spirit of God that he casts out demons.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Power of the Holy Spirit, The
+    point: Christ wrought his miracles by
+    other_points:
+    - Is the power of God
+  consulted:
+    jfb: says the Spirit is the living personal Agent in his works
+  label:
+  - continuation-or-cessation-of-gifts
+  - not-cited-for-a-side
+  search: power of the holy spirit
+  safe: 'yes'
+  question: god.holy-spirit
+- at: 12:24-28
+  theme: kingdom-of-heaven
+  grade: direct
+  quotes:
+  - But if I by the Spirit of God cast out demons, then God’s Kingdom has come upon you.
+  why: Jesus says that his casting out demons by the Spirit of God means God's Kingdom has come upon those who hear
+    him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: barnes
+    locator: '12:28'
+    sentence: If God expels Satan from his dominion over men, then his reign has come.
+  search: kingdom
+  safe: 'yes'
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+- at: 12:24-29
+  theme: satan
+  grade: direct
+  quotes:
+  - If Satan casts out Satan, he is divided against himself. How then will his kingdom stand?
+  - Or how can one enter into the house of the strong man and plunder his goods, unless he first bind the strong
+    man?
+  why: The Pharisees name Beelzebul as prince of the demons; Jesus answers by speaking of Satan, who has a kingdom
+    that could not stand if divided against itself.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Titles and Names of the Devil
+    point: Beelzebub
+    other_points:
+    - Prince of the devils
+  consulted:
+    clarke: says Christ's power is opposed to Satan's influence
+  search: satan in the bible
+  safe: 'yes'
+  question: god.satan-and-demons
+- at: 12:25-26
+  theme: unity-of-the-church
+  grade: supporting
+  quotes:
+  - every city or house divided against itself will not stand
+  why: Jesus says a divided house will not stand in order to show that Satan does not cast out Satan; the church
+    is not spoken of.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:28-29
+  theme: resisting-the-devil
+  grade: supporting
+  quotes:
+  - unless he first bind the strong man
+  why: Christ pictures a strong man bound before his house is plundered; it shows his own power over Satan, and
+    no one is told to resist.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:28-29
+  theme: victory-in-christ
+  grade: supporting
+  quotes:
+  - unless he first bind the strong man? Then he will plunder his house
+  why: Christ pictures himself binding the strong man and taking his goods; that his people share the victory is
+    not said here.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: '12:30'
+  theme: discipleship
+  grade: supporting
+  quotes:
+  - He who is not with me is against me, and he who doesn’t gather with me, scatters.
+  why: Jesus leaves no neutral place beside him; he says it to his accusers about the conflict with Satan, and not
+    as a call to follow.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:31-32
+  theme: forgiveness-of-sins
+  grade: direct
+  quotes:
+  - Therefore I tell you, every sin and blasphemy will be forgiven men, but the blasphemy against the Spirit will
+    not be forgiven men.
+  why: Jesus says every sin and blasphemy will be forgiven men, and names one exception, blasphemy against the Spirit,
+    to men who called the Spirit's work Beelzebul's (12:24).
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  to: the Pharisees who said he cast out demons by Beelzebul
+  reach: The words speak of 'every sin' and of 'whoever speaks', so the promise and its one exception are general
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Pardon
+    point: Blasphemers against the Holy Spirit.
+  - id: jfb
+    locator: '12:31'
+    sentence: Well, says our Lord, all sin--whether in its ordinary or its more aggravated forms--shall find forgiveness
+      with God.
+  consulted:
+    clarke: tells troubled readers that no one who believes in Christ's mission can commit this sin
+  search: forgiveness of sins
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: Someone who dreads that they have committed the unpardonable sin may read their own doom
+      here.
+    acute-anxiety: It can feed tormenting fear over a thought or a word already spoken.
+- at: 12:31-32
+  theme: holy-spirit
+  grade: supporting
+  quotes:
+  - whoever speaks against the Holy Spirit, it will not be forgiven him
+  why: Jesus sets speaking against the Holy Spirit apart from every other sin; the words are about that sin more
+    than about who the Spirit is.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  because: not-the-main-subject
+  label:
+  - continuation-or-cessation-of-gifts
+  - not-cited-for-a-side
+- at: 12:33-35
+  theme: sin
+  grade: supporting
+  quotes:
+  - the evil man out of his evil treasure brings out evil things
+  why: Jesus says evil things come out of an evil treasure within, as bad fruit from a bad tree; his point is what
+    their words show.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  because: not-the-main-subject
+- at: 12:33-37
+  theme: taming-the-tongue
+  grade: central
+  quotes:
+  - For out of the abundance of the heart, the mouth speaks.
+  - every idle word that men speak, they will give account of it in the day of judgment
+  - For by your words you will be justified, and by your words you will be condemned.
+  why: Jesus says the mouth speaks out of the abundance of the heart, and that people will give account of every
+    idle word in the day of judgment.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  sources:
+  - id: torrey
+    locator: Slander
+    point: Men shall give account for
+  - id: barnes
+    locator: '12:37'
+    sentence: That is, words shall be the indication of the true principles of the heart; by words the heart shall
+      be known, as the tree is by its fruit.
+  search: careless words
+  safe: 'no'
+  unsafe_for:
+    acute-anxiety: Someone who already goes over every word in dread could take each careless one as a sentence
+      passed on them.
+- at: 12:36-37
+  theme: divine-judgment
+  grade: direct
+  quotes:
+  - I tell you that every idle word that men speak, they will give account of it in the day of judgment.
+  - For by your words you will be justified, and by your words you will be condemned.
+  why: Jesus says people will give account of every idle word in the day of judgment, and will be justified or condemned
+    by their words.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  sources:
+  - id: torrey
+    locator: Judgment, The
+    point: Words.
+  consulted:
+    barnes: says words are not the only thing judged, but an important part
+  search: the day of judgment
+  safe: 'no'
+  unsafe_for:
+    acute-anxiety: Someone who already goes over every word in dread could take each careless one as a sentence
+      passed on them.
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+- at: 12:38-40
+  theme: signs-and-wonders
+  grade: direct
+  quotes:
+  - An evil and adulterous generation seeks after a sign, but no sign will be given to it but the sign of Jonah
+    the prophet.
+  - so will the Son of Man be three days and three nights in the heart of the earth
+  why: 'Asked for a sign, Jesus says an evil generation seeks one and will be given only the sign of Jonah: the
+    Son of Man three days in the heart of the earth.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  sources:
+  - id: barnes
+    locator: '12:39'
+    sentence: He would give one that ought to be as satisfactory evidence to them that he was from God, as the miraculous
+      preservation of Jonah was to the Ninevites that he was divinely commissioned .
+  search: signs and wonders
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: Someone begging God for a sign that he is there may hear themselves called evil for asking.
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+- at: 12:39-40
+  theme: resurrection
+  grade: supporting
+  quotes:
+  - so will the Son of Man be three days and three nights in the heart of the earth
+  why: Jesus likens his three days in the earth to Jonah's in the fish; the words speak of his burial, and his rising
+    is left to be understood.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: '12:41'
+  theme: repentance
+  grade: direct
+  quotes:
+  - The men of Nineveh will stand up in the judgment with this generation and will condemn it, for they repented
+    at the preaching of Jonah; and behold, someone greater than Jonah is here.
+  why: Jesus says the men of Nineveh will condemn this generation, for they repented at Jonah's preaching, and someone
+    greater than Jonah is here.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  sources:
+  - id: torrey
+    locator: Repentance
+    point: Nineveh.
+  consulted:
+    jfb: says the Ninevites were heathens and yet repented at a man's preaching
+  search: repentance
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: Someone who fears they have answered God too late may hear themselves condemned with this
+      generation.
+  label:
+  - baptism-and-salvation
+  - not-cited-for-a-side
+- at: 12:41-42
+  theme: divine-judgment
+  grade: direct
+  quotes:
+  - The men of Nineveh will stand up in the judgment with this generation and will condemn it, for they repented
+    at the preaching of Jonah
+  - The Queen of the South will rise up in the judgment with this generation and will condemn it
+  why: Jesus says the men of Nineveh and the Queen of the South will rise in the judgment and condemn this generation,
+    though someone greater than Jonah and Solomon is here.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  sources:
+  - id: barnes
+    locator: '12:41'
+    sentence: That is, their conduct, in repenting at Jonah's prediction, shall condemn this generation.
+  search: gods judgment
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: Someone who fears they have answered God too late may hear themselves condemned with this
+      generation.
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+- at: 12:41-42
+  theme: supremacy-of-christ
+  grade: supporting
+  quotes:
+  - someone greater than Jonah is here
+  - someone greater than Solomon is here
+  why: Jesus says someone greater than Jonah and Solomon is here; it serves to show the guilt of those who do not
+    listen.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:43-45
+  theme: deliverance-from-demons
+  grade: supporting
+  quotes:
+  - When an unclean spirit has gone out of a man, he passes through waterless places seeking rest, and doesn’t find
+    it.
+  why: Jesus tells of an unclean spirit that leaves and comes back with seven worse, and applies it to this evil
+    generation.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: warns
+  because: not-the-main-subject
+- at: 12:46-50
+  theme: obedience-to-the-word
+  grade: direct
+  quotes:
+  - For whoever does the will of my Father who is in heaven, he is my brother, and sister, and mother.
+  why: Jesus says that whoever does the will of his Father in heaven is his brother, sister and mother.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: mhc
+    locator: '12:50'
+    sentence: They are such as do the will of his Father; not only hear it, and know it, and talk of it, but do
+      it; for doing the will of God is the best preparative for discipleship ( John vii. 17 ), and the best proof
+      of it ( ch. vii. 21 ); that denominates us his disciples indeed.
+  search: obedience
+  safe: 'yes'
+- at: 12:46-50
+  theme: family-and-honoring-parents
+  grade: central
+  quotes:
+  - Who is my mother? Who are my brothers?
+  - For whoever does the will of my Father who is in heaven, he is my brother, and sister, and mother.
+  why: Told that his mother and brothers are outside, Jesus stretches out his hand toward his disciples and calls
+    whoever does his Father's will his brother, sister and mother.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: jfb
+    locator: '12:50'
+    sentence: 'For whosoever shall do the will of my Father which is in heaven, the same is my brother, and sister,
+      and mother-- that is, "There stand here the members of a family transcending and surviving this of earth:
+      Filial subjection to the will of My Father in heaven is the indissoluble bond of union between Me and all
+      its members; and whosoever enters this hallowed circle becomes to Me brother, and sister, and mother!"'
+  consulted:
+    mhc: says natural affection is not put off and parents are not to be disrespected
+  search: the family of god
+  safe: 'yes'
+- at: 12:46-50
+  theme: discipleship
+  grade: supporting
+  quotes:
+  - He stretched out his hand toward his disciples, and said, “Behold, my mother and my brothers!
+  why: Jesus points to his disciples as his family; the point is who belongs to him, more than how to follow.
+  speakers:
+  - narrator
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  because: not-the-main-subject
+- at: 12:46-50
+  theme: adoption-as-gods-children
+  grade: supporting
+  quotes:
+  - he is my brother, and sister, and mother
+  why: Jesus calls those who do his Father's will his own family; he does not speak of adoption or call them children
+    of God here.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+not_about:
+  false-prophets: The tree and fruit show a speaker's heart here; no prophet is being tested
+  gods-holy-name: The blasphemy is against the Spirit; God's name among the nations is not in view
+  guidance: '''Lord of the Sabbath'' claims authority; no direction for a life is given'
+  holiness: '''Holy'' stands only in the Spirit''s name; no call to be holy'
+  rest-for-the-weary: The rest sought in verse 43 is an unclean spirit's; the reed is not weariness
+  wisdom-from-god: Solomon's wisdom is named only to show that someone greater is here
+excluded:
+  empowered-by-the-spirit: Its card bars New Testament passages; the Spirit on the servant is holy-spirit's
+link_enough: {}
+words_only:
+- antichrist
+- assurance-of-salvation
+- day-of-the-lord
+- do-not-lose-heart
+- giving-an-answer
+- god-relents
+- god-sees-my-suffering
+- gods-provision
+- hope-in-despair
+- knowing-god
+- lords-supper
+- loving-god
+- putting-god-first
+- relapse-and-restoration
+- restoration
+- revival-and-reformation
+- salvation
+- seeking-god
+- servanthood
+- sharing-your-faith
+- studying-the-word
+- surrender-to-god
+- the-name-of-god
+- unanswered-prayer
+- zion-city-of-god
+torrey_no:
+  Prayer, Public @9: Jesus enters a synagogue; no prayer or gathering is spoken of
+  Flattery @14: The Pharisees plot his death here; they flatter no one
+  Blasphemy @31: Blasphemy against the Spirit, not God acting for his name's sake
+  Blasphemy @32: Blasphemy against the Spirit, not God acting for his name's sake
+  Heart, Character of the Renewed @35: Says what a good man brings out, not how a heart is made new
+  Prophets @39: Jonah is named as a sign, not as persecuted or as a watchman
+  Titles and Names of the Devil @43: One unclean spirit in a comparison, not Satan himself
+proposals:
+- 'Caution: 12:43-45 (''the last state of that man becomes worse than the first'') must not be shown for relapse
+  or a lost sobriety; Jesus applies it to that generation.'
+- 'Caution: 12:37 (''by your words you will be justified'') is no text on justification by faith; it says words
+  will count as evidence in the judgment.'
+- '12:15-21: messianic-prophecy''s card gives Isaiah 42 to servant-of-the-lord. I graded Matthew''s own statement
+  that it was fulfilled in Jesus under both; if the card''s reason binds Matthew too, the first is excluded.'

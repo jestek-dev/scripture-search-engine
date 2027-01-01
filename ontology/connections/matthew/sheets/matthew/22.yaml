@@ -1,0 +1,285 @@
+book: Matthew
+chapter: 22
+units:
+  - [1, 14, "The King's wedding feast: the invited refuse, others fill the hall, one is cast out"]
+  - [15, 22, "A trap about Caesar's tax: give Caesar what is his, and God what is his"]
+  - [23, 33, "Sadducees mock the resurrection; Jesus answers from Scripture that God is God of the living"]
+  - [34, 40, "The greatest commandment, love God, and the second, love your neighbor"]
+  - [41, 46, "Jesus asks how the Christ is David's son if David calls him Lord"]
+records:
+  - at: 22:1-14
+    theme: kingdom-of-heaven
+    grade: central
+    quotes: ["“The Kingdom of Heaven is like a certain king, who made a wedding feast for his son", "and sent out his servants to call those who were invited to the wedding feast, but they would not come", "as many as you may find, invite to the wedding feast"]
+    why: Jesus likens the Kingdom of Heaven to a king whose invited guests refuse his son's wedding feast, so that his servants gather all they find, both bad and good.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "22:2", sentence: "Gospel preparations are here represented by a feast which a king made at the marriage of his son; such is the kingdom of heaven, such the provision made for precious souls, in and by the new covenant."}
+    search: parables of the kingdom
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: [wedding feast]
+    safe: no
+    unsafe_for: {spiritual-despair: "A guest is bound and thrown into the outer darkness; someone sure they are unfit for God may see themselves in him."}
+  - at: 22:1-14
+    theme: divine-judgment
+    grade: direct
+    quotes: ["the rest grabbed his servants, treated them shamefully, and killed them", "When the king heard that, he was angry, and sent his armies, destroyed those murderers, and burned their city.", "throw him into the outer darkness"]
+    why: In the parable the king destroys those who killed his servants, and has the guest without wedding clothing thrown into the outer darkness.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "22:13", sentence: "This, without doubt, refers to the future punishment of the hypocrite, Mt 23:23-33, 24:51 ."}
+    search: gods judgment
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: [wedding feast]
+    safe: no
+    unsafe_for: {spiritual-despair: "Shows a guest bound and cast out; a person who fears God has rejected them may hear a verdict."}
+  - at: 22:1-14
+    theme: election-and-predestination
+    grade: direct
+    quotes: ["‘The wedding is ready, but those who were invited weren’t worthy.", "For many are called, but few chosen.”"]
+    why: Jesus closes the parable of the guests who refused, and the one cast out, with the saying that many are called but few chosen.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "22:14", sentence: "It is also true, that many who are in the church may prove to be without the wedding garment, and show at last that they were not the chosen of God."}
+    search: election
+    label: [election, not-cited-for-a-side]
+    names: [wedding feast]
+    safe: no
+    unsafe_for: {spiritual-despair: "\"Few chosen\" can convince someone in despair that they are not among them."}
+  - at: 22:1-14
+    theme: salvation
+    grade: supporting
+    quotes: ["as many as you may find, invite to the wedding feast"]
+    why: The king's invitation goes out to all who can be found, bad and good; how a person is saved is gathered from the picture, not stated.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 22:15-18
+    theme: honesty
+    grade: supporting
+    quotes: ["they might entrap him in his talk", "“Teacher, we know that you are honest, and teach the way of God in truth"]
+    why: Men sent to trap Jesus praise him as honest and true; he perceives their wickedness, and the account goes on to the tax question.
+    speakers: [narrator, opponent]
+    treated: doubtful
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 22:15-22
+    theme: favoritism
+    grade: supporting
+    quotes: ["for you aren’t partial to anyone"]
+    why: Those who come to trap Jesus say he is not partial to anyone; the words are flattery and the account is about the tax.
+    speakers: [opponent]
+    treated: doubtful
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:23-33
+    theme: resurrection-of-the-dead
+    grade: central
+    quotes: ["Sadducees (those who say that there is no resurrection) came to him", "But Jesus answered them, “You are mistaken, not knowing the Scriptures, nor the power of God.", "But concerning the resurrection of the dead, haven’t you read that which was spoken to you by God", "God is not the God of the dead, but of the living.”"]
+    why: Jesus tells Sadducees who deny the resurrection that they are mistaken, and answers from God's words about Abraham, Isaac and Jacob that God is God of the living.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Resurrection, The", point: "Assumed and proved by our Lord", other_points: ["Denied by the Sadducees", "God.", "Be as the angels."]}
+      - {id: mhc, locator: "22:29", sentence: "They know not the scriptures, which decidedly affirm that there shall be a resurrection and a future state."}
+    search: resurrection of the dead
+    label: [nature-of-hell, not-cited-for-a-side]
+    not_for: ["will i be married to my husband in heaven"]
+    safe: no
+    unsafe_for: {illness-and-loss: "\"They neither marry\" can grieve someone newly widowed who longs to be a husband or wife again there."}
+  - at: 22:23-33
+    theme: kinsman-redeemer
+    grade: supporting
+    quotes: ["‘If a man dies, having no children, his brother shall marry his wife and raise up offspring for his brother.’"]
+    why: The Sadducees cite Moses' command that a brother marry a childless man's widow, only to build a question against the resurrection.
+    speakers: [opponent]
+    treated: doubtful
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:29-30
+    theme: angels
+    grade: supporting
+    quotes: ["they neither marry nor are given in marriage, but are like God’s angels in heaven"]
+    why: Jesus says that in the resurrection people are like God's angels in heaven, who do not marry; he is teaching about the resurrection.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:29-32
+    theme: studying-the-word
+    grade: direct
+    quotes: ["But Jesus answered them, “You are mistaken, not knowing the Scriptures, nor the power of God.", "haven’t you read that which was spoken to you by God"]
+    why: Jesus says the Sadducees are mistaken because they do not know the Scriptures or God's power, and asks whether they have not read what God spoke to them.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Scriptures, The", point: "Ignorance of, a source of error"}
+      - {id: mhc, locator: "22:29", sentence: "Note, Ignorance of the scripture is the rise of abundance of mischief."}
+    search: study scripture
+    not_for: ["will i be married to my husband in heaven"]
+    safe: no
+    unsafe_for: {illness-and-loss: "The range says that in the resurrection they neither marry, which can grieve someone newly widowed."}
+  - at: 22:29-32
+    theme: trustworthiness-of-scripture
+    grade: supporting
+    quotes: ["haven’t you read that which was spoken to you by God"]
+    why: Jesus calls what is read in the Scriptures something spoken by God, and rests his answer on it; his subject is the resurrection.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:29-32
+    theme: knowing-god
+    grade: supporting
+    quotes: ["“You are mistaken, not knowing the Scriptures, nor the power of God."]
+    why: Jesus says the Sadducees do not know God's power; he speaks of that ignorance to answer them about the resurrection.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 22:34-40
+    theme: loving-others
+    grade: central
+    quotes: ["“Teacher, which is the greatest commandment in the law?”", "A second likewise is this, ‘You shall love your neighbor as yourself.’", "The whole law and the prophets depend on these two commandments.”"]
+    why: Asked for the greatest commandment, Jesus puts beside love for God a second like it, to love your neighbor as yourself, and says the law and prophets depend on both.
+    speakers: [bystander, christ]
+    treated: affirmed
+    mode: command
+    to: a lawyer of the Pharisees who tested him with a question
+    reach: Romans 13:9 and Galatians 5:14 give the same command to believers
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Love to Man, point: "Is the second great commandment"}
+      - {id: clarke, locator: "22:40", sentence: "True religion begins and ends in love to God and man."}
+    search: love your neighbor
+    label: [war-and-peace, not-cited-for-a-side]
+    names: [greatest commandment]
+    safe: yes
+  - at: 22:34-40
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["The whole law and the prophets depend on these two commandments.”"]
+    why: Jesus sums up what the law and the prophets require in two commandments; he does not speak here of hearing and then doing.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:36-38
+    theme: thought-life
+    grade: supporting
+    quotes: ["‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’"]
+    why: The love God commands takes in all the mind; guarding one's thoughts is not the subject.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: a lawyer of the Pharisees who tested him with a question
+    reach: Jesus calls it the first and great commandment of the law
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:41-46
+    theme: messianic-prophecy
+    grade: central
+    quotes: ["“What do you think of the Christ? Whose son is he?”", "“How then does David in the Spirit call him Lord, saying,", "‘The Lord said to my Lord, sit on my right hand, until I make your enemies a footstool for your feet’?"]
+    why: Jesus asks whose son the Christ is, and cites the psalm in which David, in the Spirit, calls him Lord.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "22:44", sentence: "But that which this verse is quoted for is, that David calls the Messiah his Lord; the Lord, Jehovah, said unto my Lord."}
+    search: messianic prophecy
+    safe: yes
+  - at: 22:41-46
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["“If then David calls him Lord, how is he his son?”"]
+    why: David calls the Christ Lord, and Jesus asks how he can then be David's son; the question is left unanswered and his deity must be gathered.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:41-46
+    theme: davidic-covenant
+    grade: supporting
+    quotes: ["“What do you think of the Christ? Whose son is he?” They said to him, “Of David.”"]
+    why: The Pharisees answer that the Christ is David's son; God's promise to David is not itself spoken of.
+    label: [covenant-continuity, not-cited-for-a-side]
+    speakers: [christ, opponent]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:41-46
+    theme: ascension
+    grade: supporting
+    quotes: ["sit on my right hand, until I make your enemies a footstool for your feet"]
+    why: The psalm Jesus cites has David's Lord seated at God's right hand; Jesus being taken up is not told here.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 22:41-46
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["“How then does David in the Spirit call him Lord"]
+    why: Jesus says David spoke the psalm in the Spirit; his question is about the Christ.
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  contentment: The tax money is shown to answer a question about Caesar, not about contentment
+  friendship: The king calls a guest "Friend" as he rebukes him; friendship is not the subject
+  godly-marriage: A feast as a picture, and a riddle about seven husbands; not how spouses live
+  gods-love: Love is commanded toward God and neighbor; God's love for us is not spoken of
+  guidance: Nobody asks or receives God's direction for life
+  power-of-gods-word: God's own power to raise the dead is meant, not his word's
+  rest-for-the-weary: "\"The rest\" means the other guests"
+  resurrection: The dead being raised in general, not Jesus' own rising
+  surrender-to-god: The words meet by chance; the verse commands love for God
+  truth: Flatterers say he teaches God's way in truth; what truth is goes unsaid
+link_enough: {}
+words_only: [adoption-as-gods-children, appointed-feasts, assurance-of-salvation, creation, day-of-the-lord, discipleship, do-not-lose-heart, empowered-by-the-spirit, false-prophets, god-reigns, god-sees-my-suffering, holy-spirit-the-comforter, image-of-god, jesus-the-only-way, justification-by-faith, light-and-darkness, no-other-god, peace-of-god, prayer, sabbath-rest, servant-of-the-lord, sharing-your-faith, taming-the-tongue, testing, the-cross, wrestling-with-god, zion-city-of-god]
+torrey_no:
+  "Marriage @2": the wedding feast pictures the Kingdom; marriage is not taught
+  "Marriage @3": the wedding feast pictures the Kingdom; marriage is not taught
+  "Marriage @12": the clothing belongs to the picture; marriage is not taught
+  "Marriage @24": a law cited to build a riddle against the resurrection, not teaching for spouses
+  "Call of God, The @3": an invitation refused; what a life is for is not the subject
+  "Prudence @15": Jesus answers the trap wisely; wisdom as God's gift is not spoken of
+  "Hypocrites @18": the hypocrisy is a flattering trap, not worship done for show
+  "Temptation @18": they test him to trap him; being tempted to sin is not the subject
+  "Widows @24": the widow is part of the Sadducees' riddle; care for her is not spoken of
+  "Commandments, the Ten @35": the card takes only passages that give or name the Ten as a whole
+  "Human Nature of Christ, The @42": David's son is said; that the Word became flesh is not
+proposals:
+  - "22:30 answers a question people ask, 'will we be married in heaven'. No theme holds it; the question death.talking-about-heaven could, with care for the newly widowed (Luke 20:34-36 is the fuller parallel)."
+  - "22:31-32 alone would be safe to show a grieving person and still state the resurrection; the whole answer, 22:23-33, was kept because the question travels with its answer."
+  - "22:7 and the city burned: commentators read it of Jerusalem's fall. The text does not say so, and no record here claims it."

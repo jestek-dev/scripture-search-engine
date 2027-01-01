@@ -1,0 +1,394 @@
+book: Matthew
+chapter: 15
+units:
+  - [1, 6, "Tradition set above God's command to honor father and mother"]
+  - [7, 9, "Isaiah's word on lips that honor God while the heart is far away"]
+  - [10, 11, "What comes out of the mouth defiles, not what goes in"]
+  - [12, 14, "The offended Pharisees are blind guides of the blind"]
+  - [15, 20, "Jesus explains: evil comes out of the heart and defiles"]
+  - [21, 28, "A Canaanite mother keeps asking, and Jesus praises her faith"]
+  - [29, 31, "Many are healed at his feet, and the crowd glorifies the God of Israel"]
+  - [32, 39, "Out of compassion Jesus feeds four thousand men and their families"]
+records:
+  - at: 15:3-6
+    theme: family-and-honoring-parents
+    grade: direct
+    quotes: ["For God commanded, ‘Honor your father and your mother,’", "But you say, ‘Whoever may tell his father or his mother, “Whatever help you might otherwise have gotten from me is a gift devoted to God,” he shall not honor his father or mother.’ You have made the commandment of God void because of your tradition."]
+    why: Jesus upholds God's command to honor father and mother against a tradition that let a gift devoted to God take the place of help owed to them.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: Pharisees and scribes from Jerusalem who let a vow excuse withholding help from parents
+    reach: Jesus calls it God's own commandment; Ephesians 6:2-3 repeats it to believers. He quotes the penalty against neglectful teachers, not as a threat to a child
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Children", point: "Sometimes devoted their property to avoid supporting parents"}
+      - {id: mhc, locator: "15:4", sentence: "Our Saviour here supposes it to mean the duty of children's maintaining their parents, and ministering to their wants, if there be occasion, and being every way serviceable to their comfort."}
+    search: honoring your father and mother
+    safe: no
+    unsafe_for: {abuse: "presses honor, with a death penalty for evil words, on someone harmed by a parent"}
+    question: family.honouring-parents
+  - at: 15:3-6
+    theme: caring-for-aging-parents
+    grade: supporting
+    quotes: ["Whatever help you might otherwise have gotten from me is a gift devoted to God"]
+    why: Jesus rebukes a rule that let people withhold help from father and mother; the verses do not say the parents are old or dying.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    to: Pharisees and scribes who let a vow excuse withholding help from parents
+    reach: The help owed to parents can include care in old age, which the reader must supply
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:3-6
+    theme: obedience-to-the-word
+    grade: direct
+    quotes: ["Why do you also disobey the commandment of God because of your tradition?", "You have made the commandment of God void because of your tradition."]
+    why: Jesus charges the Pharisees and scribes with disobeying God's commandment and making it void for the sake of their own tradition.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: clarke, locator: "15:3", sentence: "Why do ye - transgress the commandment - Ye accuse my disciples of transgressing the traditions of the elders - I accuse you of transgressing the commands of God, and that too in favor of your own tradition; thus preferring the inventions of men to the positive precepts of God."}
+    search: obedience
+    safe: no
+    unsafe_for: {abuse: "the command quoted is to honor parents, with a death penalty, read by someone harmed by a parent"}
+  - at: 15:7-9
+    theme: empty-worship
+    grade: central
+    quotes: ["You hypocrites! Well did Isaiah prophesy of you, saying, ‘These people draw near to me with their mouth, and honor me with their lips; but their heart is far from me. And they worship me in vain, teaching as doctrine rules made by men.’”"]
+    why: "Jesus applies Isaiah 29:13 to lips that honor God while the heart is far away, worshiping in vain; the oldest copies lack \"draw near to me with their mouth\" here, but Isaiah 29:13 has it."
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Hypocrites", point: "Using but lip-worship.", other_points: ["Worship of, not acceptable to God"]}
+      - {id: barnes, locator: "15:9", sentence: "That is, their attempts to worship are vain, or are not real worship--they are mere forms."}
+    search: vain worship
+    safe: no
+    unsafe_for: {spiritual-despair: "a believer who feels nothing in worship hears that their heart is far from God and their worship is in vain"}
+  - at: 15:7-9
+    theme: worship
+    grade: supporting
+    quotes: ["And they worship me in vain, teaching as doctrine rules made by men."]
+    why: Jesus says with Isaiah what worship is in vain; he describes worship refused, and does not here say what true worship is.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 15:7-9
+    theme: god-looks-at-the-heart
+    grade: supporting
+    quotes: ["and honor me with their lips; but their heart is far from me."]
+    why: God speaks of where the heart is while the lips honor him; the point of the saying is their empty worship.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 15:10-20
+    theme: clean-and-unclean
+    grade: central
+    quotes: ["That which enters into the mouth doesn’t defile the man; but that which proceeds out of the mouth, this defiles the man.", "These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man."]
+    why: Jesus teaches the crowd and then his disciples that food entering the mouth and unwashed hands do not defile a person, but what comes out of the heart does.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [covenant-continuity, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "15:11", sentence: "It is not the kind or quality of our food, nor the condition of our hands, that affects the soul with any moral pollution or defilement."}
+      - {id: barnes, locator: "15:11", sentence: "Christ replies, that what they should eat could not render them sinners."}
+    search: clean and unclean
+    safe: no
+    unsafe_for: {acute-anxiety: "someone tormented by unwanted thoughts hears that evil thoughts from the heart defile them"}
+  - at: 15:12-14
+    theme: false-prophets
+    grade: direct
+    quotes: ["Do you know that the Pharisees were offended when they heard this saying?", "Leave them alone. They are blind guides of the blind. If the blind guide the blind, both will fall into a pit."]
+    why: Jesus tells his disciples to leave the offended Pharisees alone, because they are blind guides and those they lead will fall with them.
+    speakers: [faithful-person, christ]
+    treated: affirmed
+    mode: teaching
+    to: the disciples, about the Pharisees who were offended at his saying
+    reach: Said of those Pharisees; the picture of the blind leading the blind states the danger of any such guide, and names no one today
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: jfb, locator: "15:14", sentence: "And if the blind lead the blind, both shall fall into the ditch-- Striking expression of the ruinous effects of erroneous teaching!"}
+    search: false teachers
+    safe: yes
+  - at: 15:12-14
+    theme: leadership
+    grade: supporting
+    quotes: ["They are blind guides of the blind. If the blind guide the blind, both will fall into a pit."]
+    why: Jesus calls the Pharisees blind guides who bring themselves and those they guide into a pit; he says nothing of what a good leader is.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [church-polity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 15:18-20
+    theme: sin
+    grade: central
+    quotes: ["But the things which proceed out of the mouth come out of the heart, and they defile the man. For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies. These are the things which defile the man"]
+    why: Jesus says where evil comes from and what it does; murders, adulteries, thefts and the rest come out of the heart, and they defile the person.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Sin", point: "Coming from the heart."}
+      - {id: torrey, locator: "Fall of Man, The", point: "Evil in heart."}
+    consulted: {clarke: "says the seeds of all sin are found in the unregenerate heart"}
+    search: what is sin
+    safe: no
+    unsafe_for: {acute-anxiety: "someone tormented by unwanted thoughts hears that evil thoughts from the heart defile them"}
+    question: god.sin
+  - at: 15:18-20
+    theme: taming-the-tongue
+    grade: supporting
+    quotes: ["But the things which proceed out of the mouth come out of the heart, and they defile the man."]
+    why: What comes out of the mouth comes from the heart and defiles; the list that follows is of murders and thefts as well as false testimony, so the point is the heart, not speech alone.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 15:18-20
+    theme: thought-life
+    grade: supporting
+    quotes: ["For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies."]
+    why: Evil thoughts stand first among the things that come out of the heart; nothing is said of how to guard or direct one's thoughts.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 15:21-28
+    theme: faith
+    grade: central
+    quotes: ["But she said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.” Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."]
+    why: A Canaanite mother keeps asking Jesus for her daughter through his silence and his hard answers, and he calls her faith great and grants what she asked.
+    speakers: [faithful-person, christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "15:28", sentence: "O woman, great is thy faith - The hinderances thrown in this woman's way only tended to increase her faith."}
+      - {id: barnes, locator: "15:23", sentence: "This was done to test her faith, and that there might be exhibited to the apostles an example of the effect of persevering supplication."}
+    search: faith
+    safe: no
+    unsafe_for: {illness-and-loss: "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon", abuse: "a pleading foreign woman is met with silence and a word about dogs"}
+  - at: 15:21-28
+    theme: prayer
+    grade: direct
+    quotes: ["Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!", "But she came and worshiped him, saying, “Lord, help me.”", "Be it done to you even as you desire."]
+    why: A mother pleads with Jesus for her daughter, is not answered at first, asks again, and receives what she asked.
+    speakers: [faithful-person, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Prayer, Intercessory", point: "Children."}
+      - {id: mhc, locator: "15:22", sentence: "Note, It is the duty of parents to pray for their children, and to be earnest in prayer for them, especially for their souls;"}
+    search: intercession
+    safe: no
+    unsafe_for: {illness-and-loss: "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon", abuse: "a pleading foreign woman is met with silence and a word about dogs"}
+  - at: 15:21-28
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!", "Be it done to you even as you desire.” And her daughter was healed from that hour."]
+    why: A mother begs Jesus to have mercy because her daughter is severely possessed by a demon, and the daughter is healed from that hour.
+    speakers: [faithful-person, christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "15:22", sentence: "It was the distress and trouble of her family, that now brought her to Christ; she came to him, not for teaching, but for healing; yet, because she came in faith, he did not reject her."}
+    search: healing for the sick
+    safe: no
+    unsafe_for: {illness-and-loss: "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon", abuse: "a pleading foreign woman is met with silence and a word about dogs"}
+  - at: 15:21-28
+    theme: deliverance-from-demons
+    grade: direct
+    quotes: ["My daughter is severely possessed by a demon!", "Be it done to you even as you desire.” And her daughter was healed from that hour."]
+    why: A daughter severely possessed by a demon is healed from the hour Jesus answers her mother, though he is not with the girl.
+    speakers: [faithful-person, christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Devils cast out"}
+    consulted: {mhc: "calls it the famous story of Christ's casting the devil out of her daughter"}
+    search: demon possession
+    safe: no
+    unsafe_for: {illness-and-loss: "a healing follows great faith, read by a parent whose child was not healed; and the illness is laid to a demon", abuse: "a pleading foreign woman is met with silence and a word about dogs"}
+  - at: 15:21-28
+    theme: mercy
+    grade: supporting
+    quotes: ["Have mercy on me, Lord, you son of David!"]
+    why: The woman begs Jesus for mercy and is given what she asks; what he names and praises is her faith.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:21-28
+    theme: unanswered-prayer
+    grade: supporting
+    quotes: ["But he answered her not a word."]
+    why: Jesus is silent when the woman first cries to him, and later answers her; the silence is a step toward the answer.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:21-28
+    theme: gentile-inclusion
+    grade: supporting
+    quotes: ["I wasn’t sent to anyone but the lost sheep of the house of Israel."]
+    why: Jesus says he was sent to the lost sheep of Israel, and yet grants a Canaanite woman's request; the welcome of the nations is shown in one person and not stated.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 15:25-28
+    theme: humble-exaltation
+    grade: supporting
+    quotes: ["Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table."]
+    why: The woman does not dispute the low place but asks from it; Jesus praises her faith and does not speak of humility.
+    speakers: [faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 15:29-31
+    theme: signs-and-wonders
+    grade: central
+    quotes: ["Jesus departed from there and came near to the sea of Galilee; and he went up on the mountain and sat there. Great multitudes came to him, having with them the lame, blind, mute, maimed, and many others, and they put them down at his feet. He healed them, so that the multitude wondered when they saw the mute speaking, the injured healed, the lame walking, and the blind seeing—and they glorified the God of Israel."]
+    why: Jesus heals the lame, blind, mute and maimed laid at his feet, and the crowd that sees it wonders and glorifies the God of Israel.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Many and divers diseases healed"}
+      - {id: mhc, locator: "15:31", sentence: "Miracles, which are the matter of our wonder, must be the matter of our praise; and mercies, which are the matter of our rejoicing, must be the matter of our thanksgiving."}
+    search: miracles of jesus
+    safe: no
+    unsafe_for: {illness-and-loss: "shows everyone brought to Jesus healed, to someone disabled or ill who was not"}
+  - at: 15:29-31
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["Jesus departed from there and came near to the sea of Galilee; and he went up on the mountain and sat there. Great multitudes came to him, having with them the lame, blind, mute, maimed, and many others, and they put them down at his feet. He healed them"]
+    why: Crowds lay the lame, blind, mute and maimed at the feet of Jesus and he heals them; the verses report it and promise nothing for today.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "15:30", sentence: "Such was the power of Christ, that he healed all sorts of diseases; those that came to him, brought their sick relations and friends along with them, and cast them down at Jesus' feet, v. 30 ."}
+    search: verses about healing
+    safe: no
+    unsafe_for: {illness-and-loss: "shows everyone brought to Jesus healed, to someone disabled or ill who was not"}
+  - at: 15:29-31
+    theme: praise
+    grade: direct
+    quotes: ["He healed them, so that the multitude wondered when they saw the mute speaking, the injured healed, the lame walking, and the blind seeing—and they glorified the God of Israel."]
+    why: When Jesus has healed those brought to him and the crowd sees the mute speaking, the lame walking and the blind seeing, they glorify the God of Israel.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Glorifying God", point: "The Multitude.", other_points: ["Wondrous works."]}
+      - {id: barnes, locator: "15:29", sentence: "To glorify, here means to praise, to acknowledge his power and goodness."}
+    search: praise the lord
+    safe: no
+    unsafe_for: {illness-and-loss: "shows everyone brought to Jesus healed, to someone disabled or ill who was not"}
+  - at: 15:32-38
+    theme: mercy
+    grade: direct
+    quotes: ["Jesus summoned his disciples and said, “I have compassion on the multitude, because they have continued with me now three days and have nothing to eat. I don’t want to send them away fasting, or they might faint on the way.", "They all ate and were filled."]
+    why: Jesus says he has compassion on the crowd, who have been with him three days and have nothing to eat, and he feeds them rather than send them away hungry.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "15:32", sentence: "His pity of their wants sets his power on work for their supply."}
+    search: mercy and compassion
+    safe: yes
+    not_for: ["why does god let people starve"]
+  - at: 15:32-38
+    theme: gods-provision
+    grade: central
+    quotes: ["Jesus summoned his disciples and said, “I have compassion on the multitude, because they have continued with me now three days and have nothing to eat.", "he took the seven loaves and the fish. He gave thanks and broke them, and gave to the disciples, and the disciples to the multitudes. They all ate and were filled."]
+    why: With seven loaves and a few small fish Jesus feeds a hungry crowd in a deserted place until all are filled and seven baskets are left.
+    speakers: [christ, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "15:32", sentence: "His pity of their wants sets his power on work for their supply."}
+      - {id: clarke, locator: "15:38", sentence: "Four thousand - Let the poor learn from these miracles to trust in God for support."}
+    search: when resources run out
+    safe: yes
+    not_for: ["why does god let people starve"]
+  - at: 15:32-38
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["Jesus said to them, “How many loaves do you have?” They said, “Seven, and a few small fish.”", "he took the seven loaves and the fish. He gave thanks and broke them, and gave to the disciples, and the disciples to the multitudes. They all ate and were filled.", "Those who ate were four thousand men, in addition to women and children."]
+    why: Jesus feeds four thousand men, besides women and children, from seven loaves and a few small fish; the text gives no word of how the crowd took it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "The multitude fed"}
+    consulted: {mhc: "says it is no less a miracle than the feeding of the five thousand"}
+    search: miracles of jesus
+    safe: yes
+    not_for: ["why does god let people starve"]
+  - at: 15:36
+    theme: thanksgiving
+    grade: supporting
+    quotes: ["He gave thanks and broke them, and gave to the disciples"]
+    why: Jesus gives thanks over the loaves and the fish before he breaks them; it is one step in the feeding.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  fasting: The crowd has gone without food; it is not a fast kept to God
+  grace-not-earned: "\"A gift devoted to God\" is a vow used as an excuse, not God's gift"
+  guidance: Blind guides are false teachers, not God guiding a person
+  jesus-the-only-way: "\"On the way\" is the road home"
+  serious-illness-and-dying: The death named is a penalty in the law
+  spiritual-gifts: A gift vowed to the temple, not a gift of the Spirit
+words_only: [adoption-as-gods-children, ascension, assurance-of-salvation, backsliding, creation, deity-of-christ, do-not-lose-heart, honor-the-son, hope-in-despair, knowing-god, near-to-the-brokenhearted, power-of-gods-word, presence-of-god, refuge-in-trouble, servanthood, sharing-your-faith, studying-the-word, surrender-to-god, the-house-of-god, walking-in-the-light]
+torrey_no:
+  "Hypocrites @1": the charge in 15:3 is disobedience for tradition's sake; worship comes at 15:7-9
+  "Reproof @7": Jesus rebukes opponents; nothing on taking correction or on church discipline
+  "Jews, The @7": a verdict on these hearers, no teaching on God's plan for Israel
+  "Heart, Character of the Unrenewed @8": a far-off heart in worship, recorded under empty worship
+  "Offence @11": what defiles is not a disputable matter here
+  "Offence @12": the Pharisees take offence; no weaker brother is in view
+  "Blindness, Spiritual @14": blind teachers, not a hardened heart
+  "Blasphemy @19": one word in a list
+  "Jews, The @24": the scope of his sending, not Israel's future; noted under gentile inclusion
+proposals:
+  - "honor-the-son, 15:25: the woman worships him and he lets it stand, but the word may mean only kneeling before him; no record."
+  - "15:3-9 has no theme for human tradition set above God's word; obedience-to-the-word and empty-worship each hold part of it."

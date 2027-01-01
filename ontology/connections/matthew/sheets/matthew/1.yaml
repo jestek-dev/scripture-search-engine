@@ -1,0 +1,209 @@
+book: Matthew
+chapter: 1
+units:
+  - [1, 17, "The family line of Jesus Christ, from Abraham through David and the exile"]
+  - [18, 21, "Mary is with child by the Holy Spirit; an angel tells Joseph to take her and name him Jesus"]
+  - [22, 23, "This fulfils the word about the virgin's son, Immanuel, God with us"]
+  - [24, 25, "Joseph does as the angel commanded and names the child Jesus"]
+records:
+  - at: 1:1-17
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["The book of the genealogy of Jesus Christ, the son of David, the son of Abraham."]
+    why: Matthew sets out the descent of Jesus, called Christ, from Abraham and David; the promises made to those two men are not quoted here.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: [{name: "genealogy of jesus", proposed: true}]
+    because: not-the-main-subject
+  - at: 1:1-17
+    theme: incarnation
+    grade: supporting
+    quotes: ["Jacob became the father of Joseph, the husband of Mary, from whom was born Jesus, who is called Christ."]
+    why: The list gives Jesus a human family and a birth from Mary; it does not itself say that God became man.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:18-25
+    theme: virgin-birth
+    grade: central
+    quotes: ["After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.", "Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself; and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus."]
+    why: Matthew says Mary was with child by the Holy Spirit before she and Joseph came together, and that they did not come together until her son was born.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Human Nature of Christ, The", point: "Conception in the Virgin’s womb.", other_points: ["Birth."]}
+      - {id: barnes, locator: "1:25", sentence: "The doctrine of the virginity of Mary before the birth of Jesus is a doctrine of the Scriptures, and very important to be believed."}
+    search: virgin birth
+    safe: yes
+    names: [{name: "birth of jesus", proposed: true}]
+  - at: 1:18-23
+    theme: incarnation
+    grade: direct
+    quotes: ["don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit. She shall give birth to a son. You shall name him Jesus", "They shall call his name Immanuel,” which is, being interpreted, “God with us.”"]
+    why: The child conceived in Mary by the Holy Spirit and born as her son is the one Matthew calls Immanuel, which he explains as God with us.
+    speakers: [angel, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Human Nature of Christ, The", point: "Conception in the Virgin’s womb."}
+      - {id: mhc, locator: "1:23", sentence: "By the light of nature, we see God as a God above us; by the light of the law, we see him as a God against us; but by the light of the gospel, we see him as Immanuel, God with us, in our own nature, and (which is more) in our interest."}
+    search: god became man
+    safe: yes
+  - at: 1:21-23
+    theme: deity-of-christ
+    grade: direct
+    quotes: ["You shall name him Jesus, for it is he who shall save his people from their sins.", "They shall call his name Immanuel,” which is, being interpreted, “God with us.”"]
+    why: Matthew applies to Jesus the name Immanuel and translates it for his readers, God with us.
+    speakers: [angel, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Christ is God, point: "As Emmanuel"}
+      - {id: barnes, locator: "1:22", sentence: "And though the mere use of such a name would not prove that he had a Divine nature, yet, as Matthew uses it , and meant evidently to apply it, it does prove that Jesus was more than a man; that he was God as well as man."}
+    search: is jesus god
+    safe: yes
+    question: god.jesus
+  - at: 1:21-23
+    theme: messianic-prophecy
+    grade: central
+    quotes: ["You shall name him Jesus", "Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,”"]
+    why: Matthew says the birth of Jesus happened so that the Lord's word through the prophet, which stands at Isaiah 7:14, might be fulfilled.
+    speakers: [angel, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+      - {id: mhc, locator: "1:22", sentence: "Nor is it improper to say that the prophecy which foretold that he should be called Immanuel was fulfilled, in the design and intention of it, when he was called Jesus; for if he had not been Immanuel—God with us, he could not have been Jesus—a Saviour; and herein consists the salvation he wrought out, in the bringing of God and man together; this was what he designed, to bring God to be with us, which is our great happiness, and to bring us to be with God, which is our great duty."}
+    search: prophecies about jesus
+    safe: yes
+  - at: 1:21-23
+    theme: presence-of-god
+    grade: central
+    quotes: ["You shall name him Jesus", "They shall call his name Immanuel,” which is, being interpreted, “God with us.”"]
+    why: The prophet's name for the child is Immanuel, and Matthew stops to translate it, God with us.
+    speakers: [angel, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "1:23", sentence: "Immanuel signifies God with us; a mysterious name, but very precious;"}
+    search: immanuel god with us
+    safe: yes
+  - at: 1:22-23
+    theme: gods-faithfulness
+    grade: supporting
+    quotes: ["Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet"]
+    why: What the Lord spoke through the prophet has come about; Matthew states the fulfilment and leaves God's faithfulness for the reader to conclude.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:21
+    theme: salvation
+    grade: central
+    quotes: ["You shall name him Jesus, for it is he who shall save his people from their sins."]
+    why: The angel gives the reason for the name Jesus, that he shall save his people from their sins.
+    speakers: [angel]
+    treated: affirmed
+    mode: promise
+    to: Joseph, about the child Mary would bear
+    reach: The promise is for "his people"; Titus 2:14 says Christ gave himself to redeem and purify a people for himself.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Salvation, point: "Sin."}
+      - {id: barnes, locator: "1:21", sentence: "The design of Jesus was, therefore, to save from sin;"}
+    search: jesus saves
+    safe: yes
+    label: [perseverance, not-cited-for-a-side]
+    question: god.jesus
+  - at: 1:21
+    theme: forgiveness-of-sins
+    grade: supporting
+    quotes: ["it is he who shall save his people from their sins"]
+    why: Jesus is to save his people from their sins; the angel says save, and does not speak of forgiving.
+    speakers: [angel]
+    treated: affirmed
+    mode: promise
+    to: Joseph, about the child Mary would bear
+    reach: The promise is for "his people"; Titus 2:14 says Christ gave himself to redeem and purify a people for himself.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:20-21
+    theme: angels
+    grade: direct
+    quotes: ["behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary as your wife"]
+    why: An angel of the Lord appears to Joseph in a dream, tells him where the child comes from and what to name him.
+    speakers: [narrator, angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Angels, point: "The conception of Christ."}
+    consulted: {barnes: "agrees that angels are sent to minister; adds a general note on angels"}
+    search: the angel of the lord
+    safe: yes
+  - at: 1:20
+    theme: fear-not
+    grade: supporting
+    quotes: ["Joseph, son of David, don’t be afraid to take to yourself Mary as your wife"]
+    why: The angel tells Joseph not to be afraid to take Mary as his wife; the words answer his one decision, not fear in general.
+    speakers: [angel]
+    treated: affirmed
+    mode: command
+    to: Joseph, who was thinking of putting Mary away
+    reach: It is spoken to Joseph about his marriage; no general command is drawn from it here.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:20-21
+    theme: guidance
+    grade: supporting
+    quotes: ["But when he thought about these things, behold, an angel of the Lord appeared to him in a dream"]
+    why: While Joseph is thinking what to do, the angel tells him to take Mary; the message itself is about the child.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 1:18-20
+    theme: holy-spirit
+    grade: supporting
+    quotes: ["that which is conceived in her is of the Holy Spirit"]
+    why: The child in Mary is of the Holy Spirit; the verses are about where the child comes from, not about who the Spirit is.
+    speakers: [angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 1:24-25
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["Joseph arose from his sleep, and did as the angel of the Lord commanded him"]
+    why: Joseph wakes and does what the angel commanded; Matthew reports the act and draws no lesson from it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: capped
+not_about:
+  godly-marriage: Betrothal and a planned separation are reported; nothing is taught about husbands and wives
+  holiness: Only the name Holy Spirit; no call to be holy
+  the-name-of-god: The names given are the child's, Jesus and Immanuel, not God's revealed name
+link_enough:
+  dreams-and-visions: Verses 21-24 give the message and its outcome; verse 20 has the dream
+words_only: [assurance-of-salvation, do-not-lose-heart, empowered-by-the-spirit, family-reconciliation, god-reigns, knowing-god, surrender-to-god, trinity]
+torrey_no:
+  "Marriage @18": states when they were betrothed, and teaches nothing about marriage
+  "Marriage @19": Joseph's planned course, not teaching on marriage or divorce
+  "Titles and Names of Christ @21": the name Jesus, not an I am saying or first and last
+  "Titles and Names of Christ @23": the name Immanuel, not an I am saying or first and last

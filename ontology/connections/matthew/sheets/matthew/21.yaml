@@ -1,0 +1,422 @@
+book: Matthew
+chapter: 21
+units:
+  - [1, 7, "Jesus sends for the donkey and rides it, as the prophet said Zion's humble King would"]
+  - [8, 11, "The multitudes spread branches and shout Hosanna; the city asks who this is"]
+  - [12, 13, "Jesus drives the traders out of the temple: a house of prayer made a den of robbers"]
+  - [14, 17, "He heals the lame and blind, and defends the children's praise before angry priests"]
+  - [18, 22, "The fig tree withers at his word; he teaches the disciples faith and believing prayer"]
+  - [23, 27, "The leaders question his authority; he asks about John's baptism, and they will not answer"]
+  - [28, 32, "Two sons: the one who refused and then went did his father's will"]
+  - [33, 46, "The tenants kill the owner's son; the rejected stone, and the Kingdom taken from the leaders"]
+records:
+  - at: 21:1-7
+    theme: messianic-prophecy
+    grade: central
+    quotes: ["then Jesus sent two disciples", "that it might be fulfilled which was spoken through the prophet", "“Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.”"]
+    why: Matthew says Jesus sent for the donkey and its colt so that the prophet's word about Zion's King coming humbly on a donkey might be fulfilled.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+      - {id: mhc, locator: "21:4", sentence: "Mention is made in the prophecy of a colt, the foal of an ass; and therefore Christ sent for the colt with the ass, that the scripture might be fulfilled."}
+    search: prophecies about jesus
+    safe: yes
+    names: [triumphal entry]
+  - at: 21:1-7
+    theme: humble-exaltation
+    grade: supporting
+    quotes: ["behold, your King comes to you, humble, and riding on a donkey"]
+    why: The King who comes to Zion is called humble and rides a donkey; that God lifts up the humble is not said here.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:1-7
+    theme: god-reigns
+    grade: supporting
+    quotes: ["behold, your King comes to you, humble"]
+    why: The prophet's word calls the one who comes to Zion her King; the verses tell of his coming, not of God's reign over all.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:8-11
+    theme: praise
+    grade: direct
+    quotes: ["The multitudes who went in front of him, and those who followed, kept shouting, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!”", "“This is the prophet, Jesus, from Nazareth of Galilee.”"]
+    why: The multitudes going before and behind Jesus keep shouting Hosanna to the son of David and bless the one who comes in the Lord's name.
+    speakers: [crowd]
+    treated: affirmed
+    mode: prayer-or-praise
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "21:9", sentence: "Secondly, The coming of Christ in the name of the Lord, is worthy of all acceptation; and we all ought to say, Blessed is he that cometh; to praise him, and be pleased in him."}
+    search: shout for joy
+    safe: yes
+    names: [triumphal entry]
+  - at: 21:12-13
+    theme: the-house-of-god
+    grade: direct
+    quotes: ["Jesus entered into the temple of God and drove out all of those who sold and bought in the temple", "‘My house shall be called a house of prayer,’ but you have made it a den of robbers!"]
+    why: Jesus drives the traders out of the temple and says from Scripture what God's house is to be called, a house of prayer, and what they have made it.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "21:13", sentence: "He shows, from a scripture prophecy, what the temple should be, and was designed to be;"}
+    search: the temple in the bible
+    safe: yes
+    names: [cleansing of the temple]
+  - at: 21:12-13
+    theme: prayer
+    grade: supporting
+    quotes: ["‘My house shall be called a house of prayer,’"]
+    why: Jesus quotes Scripture calling God's house a house of prayer; the account is about the abuse of the temple, and teaches nothing further of praying.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:12-13
+    theme: empty-worship
+    grade: supporting
+    quotes: ["but you have made it a den of robbers!"]
+    why: Jesus condemns those who made the house of prayer a den of robbers; worship done for show is not what he names.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 21:12-14
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["Jesus entered into the temple of God", "The lame and the blind came to him in the temple, and he healed them."]
+    why: Lame and blind people came to Jesus in the temple, and he healed them.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "21:14", sentence: "Christ's healing was a real answer to that question, Who is this ?"}
+    search: verses about healing
+    label: [healing-promised-now, not-cited-for-a-side]
+    not_for: ["why has god not healed me"]
+    safe: no
+    unsafe_for: {illness-and-loss: "Read alone, all who came were healed; someone still sick or disabled may ask why not them."}
+  - at: 21:12-16
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["Jesus entered into the temple of God", "The lame and the blind came to him in the temple, and he healed them.", "the chief priests and the scribes saw the wonderful things that he did"]
+    why: Jesus heals the lame and the blind in the temple; the chief priests and scribes see the wonderful things he did and are indignant.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "21:15", sentence: "They were inwardly vexed at the wonderful things that he did; they could not deny them to be true miracles, and therefore were cut to the heart with indignation at them, as Acts iv. 16 ; v. 33 ."}
+    search: miracles of jesus
+    label: [healing-promised-now, not-cited-for-a-side]
+    not_for: ["why has god not healed me"]
+    safe: no
+    unsafe_for: {illness-and-loss: "Read alone, all who came were healed; someone still sick or disabled may ask why not them."}
+  - at: 21:15-16
+    theme: praise
+    grade: central
+    quotes: ["the children who were crying in the temple and saying, “Hosanna to the son of David!”", "Jesus said to them, “Yes. Did you never read, ‘Out of the mouth of children and nursing babies, you have perfected praise’?”"]
+    why: Children cry Hosanna to the son of David in the temple, and Jesus answers the indignant leaders with the Scripture that God has perfected praise from children's mouths.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Praise, point: "Children."}
+      - {id: barnes, locator: "21:15", sentence: "The point of the quotation was to prove that children might offer praise to God."}
+    search: praise
+    safe: yes
+  - at: 21:15-16
+    theme: honor-the-son
+    grade: supporting
+    quotes: ["“Hosanna to the son of David!”", "‘Out of the mouth of children and nursing babies, you have perfected praise’?”"]
+    why: Jesus accepts the children's Hosanna and answers with a psalm about praise; that he is to be honored as the Father is must be gathered from it.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:15-16
+    theme: youth
+    grade: supporting
+    quotes: ["‘Out of the mouth of children and nursing babies, you have perfected praise’?”"]
+    why: Jesus defends children who praise him in the temple against leaders who object; he speaks about the young, not to them.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:18-22
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["Seeing a fig tree by the road, he came to it and found nothing on it but leaves.", "“Let there be no fruit from you forever!” Immediately the fig tree withered away.", "Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt"]
+    why: At Jesus' word a fig tree with nothing but leaves withers at once; the disciples marvel and ask how, and he answers about faith.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Fig tree blighted"}
+      - {id: mhc, locator: "21:19", sentence: "The miracle had its significance, as well as others of his miracles."}
+    search: miracles of jesus
+    label: [healing-promised-now, not-cited-for-a-side]
+    names: [cursing of the fig tree]
+    safe: no
+    unsafe_for: {illness-and-loss: "\"No fruit from you forever\" can wound the childless; \"whatever you ask, believing\" can blame the sick or bereaved."}
+  - at: 21:20-22
+    theme: faith
+    grade: direct
+    quotes: ["Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done."]
+    why: Jesus tells the marvelling disciples that with faith, and without doubting, they would do what was done to the fig tree and even move a mountain.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples, who asked how the fig tree withered
+    reach: Mark 11:23 has "whoever"; 1 John 5:14 sets asking under God's will, so it is no guarantee of every outcome
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Faith, point: "All difficulties overcome by", other_points: ["Necessary in prayer."]}
+      - {id: barnes, locator: "21:21", sentence: "He told them that any difficulty could be removed by faith."}
+    search: how to have more faith
+    not_for: ["is my faith too weak"]
+    names: [cursing of the fig tree]
+    safe: no
+    unsafe_for: {illness-and-loss: "Can say that a sickness or a death came from too little faith.", spiritual-despair: "Someone full of doubt hears that doubting is why nothing happens."}
+  - at: 21:20-22
+    theme: prayer
+    grade: direct
+    quotes: ["All things, whatever you ask in prayer, believing, you will receive.”"]
+    why: Jesus tells his disciples that what they ask in prayer, believing, they will receive.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples, who asked how the fig tree withered
+    reach: 1 John 5:14 gives believers this confidence when they ask "according to his will"; it is no claim-it guarantee
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prayer, point: "In faith."}
+    consulted: {barnes: "calls it a special promise to the apostles for working miracles, which narrows it"}
+    search: ask and it will be given to you
+    not_for: ["why didn't god answer my prayer"]
+    names: [cursing of the fig tree]
+    safe: no
+    unsafe_for: {illness-and-loss: "Tells someone whose prayer for a sick or dying person was not granted that they did not believe enough.", financial-ruin: "Can be heard as a guarantee of money to those who believe."}
+  - at: 21:23-27
+    theme: witness-testimony
+    grade: supporting
+    quotes: ["The baptism of John, where was it from? From heaven or from men?”"]
+    why: Jesus answers a question about his authority by asking where John's baptism came from; what John testified of him is not stated.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:23-27
+    theme: baptism
+    grade: supporting
+    quotes: ["The baptism of John, where was it from? From heaven or from men?”"]
+    why: Jesus asks the leaders whether John's baptism was from heaven or from men, and they will not say; the matter at issue is authority.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 21:28-32
+    theme: repentance
+    grade: central
+    quotes: ["He answered, ‘I will not,’ but afterward he changed his mind, and went.", "the tax collectors and the prostitutes are entering into God’s Kingdom before you", "but the tax collectors and the prostitutes believed him. When you saw it, you didn’t even repent afterward, that you might believe him."]
+    why: A son who refused his father changed his mind and went; Jesus likens him to tax collectors and prostitutes who believed John, and reproves leaders who did not repent.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "The Repentant Son.", other_points: ["Averse to.", "Faith."]}
+      - {id: mhc, locator: "21:29", sentence: "Note, There are many who in the beginning are wicked and wilful, and very unpromising, who afterward repent and mend, and come to something."}
+    search: repentance
+    question: god.repentance-and-forgiveness
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    names: [parable of the two sons]
+    safe: yes
+  - at: 21:28-32
+    theme: obedience-to-the-word
+    grade: direct
+    quotes: ["‘I will not,’ but afterward he changed his mind, and went", "He answered, ‘I’m going, sir,’ but he didn’t go.", "Which of the two did the will of his father?”"]
+    why: One son says no and then goes, the other says yes and does not go; Jesus asks which of them did his father's will, and they answer, the first.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "21:28", sentence: "The gospel call to work in the vineyard, requires present obedience;"}
+    search: hearing and doing
+    names: [parable of the two sons]
+    safe: yes
+  - at: 21:28-32
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["“Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you."]
+    why: Jesus tells the chief priests and elders that tax collectors and prostitutes, who believed John, are entering God's Kingdom before them.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "21:31", sentence: "Now they yield to the voice of truth when they hear it, and enter into the kingdom, embracing the salvation brought to them in the Gospel."}
+    search: enter the kingdom
+    label: [millennial-views, not-cited-for-a-side]
+    names: [parable of the two sons]
+    safe: yes
+  - at: 21:28-32
+    theme: salvation
+    grade: supporting
+    quotes: ["the tax collectors and the prostitutes are entering into God’s Kingdom before you"]
+    why: People known as sinners are entering God's Kingdom, having believed John; the parable is about doing the father's will, not how one is saved.
+    label: [perseverance, not-cited-for-a-side]
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:33-42
+    theme: christ-the-cornerstone
+    grade: central
+    quotes: ["There was a man who was a master of a household who planted a vineyard", "But afterward he sent to them his son", "So they took him and threw him out of the vineyard, then killed him.", "‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes’?"]
+    why: After telling of tenants who killed the owner's son, Jesus quotes the psalm of the rejected stone made head of the corner; Acts 4:11 says the stone is Jesus.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "21:42", sentence: "The stone which the builders rejected, &c.-- A bright Messianic prophecy, which reappears in various forms ( Is 28:16 , &c.), and was made glorious use of by Peter before the Sanhedrim ( Ac 4:11 )."}
+      - {id: mhc, locator: "21:42", sentence: "The builders' rejecting of the stone is the same with the husbandmen's abusing of the son that was sent to them."}
+    search: the stone the builders rejected
+    names: [wicked tenants]
+    safe: yes
+  - at: 21:33-42
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["But afterward he sent to them his son", "Jesus said to them, “Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner."]
+    why: Jesus sets a psalm about a stone the builders rejected beside his parable of the son the tenants killed; Acts 4:11 reads that stone of him.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+      - {id: mhc, locator: "21:42", sentence: "That scripture, the Stone which the builders refused is become the headstone of the corner, illustrates the preceding parable, especially that part of it which refers to Christ."}
+    search: old testament prophecies about christ
+    names: [wicked tenants]
+    safe: yes
+  - at: 21:33-39
+    theme: persecuted-for-gods-word
+    grade: supporting
+    quotes: ["The farmers took his servants, beat one, killed another, and stoned another."]
+    why: In the parable the owner's servants are beaten, killed and stoned; that they stand for the prophets is gathered, not stated here.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:33-39
+    theme: the-cross
+    grade: supporting
+    quotes: ["So they took him and threw him out of the vineyard, then killed him."]
+    why: The parable pictures the owner's son thrown out and killed by the tenants; it does not say what that death does for sinners.
+    label: [healing-promised-now, not-cited-for-a-side]
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: supports
+    because: not-the-main-subject
+  - at: 21:33-41
+    theme: stewardship
+    grade: supporting
+    quotes: ["who will give him the fruit in its season"]
+    why: The tenants hold a vineyard that is not theirs and owe its fruit; the parable is told for their violence and what follows it.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    because: not-the-main-subject
+  - at: 21:33-46
+    theme: divine-judgment
+    grade: direct
+    quotes: ["But afterward he sent to them his son", "So they took him and threw him out of the vineyard, then killed him.", "When therefore the lord of the vineyard comes, what will he do to those farmers?”", "They told him, “He will miserably destroy those miserable men", "Therefore I tell you, God’s Kingdom will be taken away from you"]
+    why: The leaders say the owner will destroy the tenants who killed his son; Jesus tells them God's Kingdom will be taken from them, and they perceive he means them.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "21:40", sentence: "The design of asking them this question was that they might condemn themselves, and admit the justice of the punishment that was soon coming upon them."}
+    search: gods judgment
+    label: [israel-and-the-church, not-cited-for-a-side]
+    names: [wicked tenants]
+    safe: no
+    unsafe_for: {spiritual-despair: "Words of rejection said to those leaders can be heard by one frightened person as God's verdict on them."}
+  - at: 21:33-46
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["God’s Kingdom will be taken away from you and will be given to a nation producing its fruit", "When the chief priests and the Pharisees heard his parables, they perceived that he spoke about them."]
+    why: Jesus ends the parable of the tenants by telling the leaders that God's Kingdom will be taken from them and given to a nation producing its fruit.
+    speakers: [christ]
+    treated: affirmed
+    mode: parable
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "21:33", sentence: "The kingdom of God upon earth is here compared to a vineyard, furnished with all things requisite to an advantageous management and improvement of it."}
+    search: parables of the kingdom
+    label: [israel-and-the-church, not-cited-for-a-side]
+    names: [wicked tenants]
+    safe: no
+    unsafe_for: {spiritual-despair: "\"Taken away from you\", said to the leaders, can be heard by one frightened person as said to them."}
+not_about:
+  benediction: The crowd's shout of welcome, not a blessing spoken over God's people
+  blessing: The crowd blesses the one who comes; God's blessing of people is not spoken of
+  contentment: Money changers' tables are overturned; nothing is said of being content
+  deity-of-christ: The words only meet by chance in verse 12; no claim of deity is stated
+  faith-and-works: Faith here is for asking and doing wonders, not faith shown by works
+  fear-not: The leaders fear the multitude; nobody is told not to fear
+  gathering-together: The owner builds a tower; believers meeting together is not in view
+  guidance: No one asks or receives direction from God
+  nations-and-peoples: A nation that bears fruit receives the Kingdom; the origin of nations is not told
+  sharing-your-faith: The children cry praise in the temple; no one tells others the gospel
+  surrender-to-god: The words meet by chance in verse 42; nobody yields himself to God
+  the-name-of-god: A phrase in the crowd's shout; the name itself is not spoken of
+  those-who-never-heard: The leaders had read the Scriptures; those without them are not in view
+  work-and-diligence: The vineyard work is the picture; obeying the father is the point
+  zion-city-of-god: "\"Daughter of Zion\" only names whom the King comes to"
+excluded:
+  doubt: The card keeps sayings that demand undoubting faith from a doubter's results
+words_only: [adoption-as-gods-children, ascension, assurance-of-salvation, backsliding, bondservants-and-masters, creation, discipleship, do-not-lose-heart, false-prophets, fear-of-the-lord, generosity, gods-provision, inheritance, jesus-the-only-way, knowing-god, mortality, peace-of-god, putting-god-first, revival-and-reformation, seeking-god, servant-of-the-lord, thought-life, unanswered-prayer]
+torrey_no:
+  "Prayer, Answers To @11": verse 11 only names Jesus the prophet; asking is taught in 21:22
+  "Prophecies Respecting Christ @12": Matthew quotes no prophecy of Christ for the driving out of the traders
+  "Titles and Names of Christ @5": King is no I-am saying, nor the first and the last
+  "Reproof @13": Jesus rebukes the traders; no one is shown receiving correction, nor a church discipline
+  "Missionaries, All Christians Should Be As @15": the children praise; they are not sent to tell others
+  "Missionaries, All Christians Should Be As @16": the verse is about praise, not about witness to others
+  "Human Nature of Christ, The @18": he was hungry, a passing detail; becoming flesh is not stated
+  "Prudence @24": his counter-question is shrewd, but wisdom as God's gift is not spoken of
+  "Persecution @33": servants sent before the son, not people suffering for Christ
+  "Jews, The @37": spoken of these leaders; Israel's future and restoration are not taught here
+  "Christ, the Head of the Church @42": head of the corner is the cornerstone; headship over all is not stated
+proposals:
+  - "21:12-13 is likely to be searched as 'righteous anger' or 'jesus flips tables'. The text does not say he was angry, so it is not written under human-anger; a name 'jesus flips the tables' for cleansing of the temple would serve the search."
+  - "21:42 is likely to be searched beside Acts 4:11 and 1 Peter 2:7; 21:44 is missing from some old copies, and no record here rests on it (sure parallel: Luke 20:18)."
+  - "21:41: Matthew gives the words on the tenants' end to the leaders; Jesus affirms them in 21:43 (Mark 12:9 gives them to Jesus). The desk allows only Christ as speaker in a parable, so the record on divine judgment could not name them."

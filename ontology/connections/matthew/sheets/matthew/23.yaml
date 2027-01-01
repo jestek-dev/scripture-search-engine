@@ -1,0 +1,490 @@
+book: Matthew
+chapter: 23
+units:
+  - [1, 7, "Do what the scribes teach, not what they do; their works are done to be seen"]
+  - [8, 12, "No titles among brothers: the greatest serves, and the humble will be exalted"]
+  - [13, 15, "Woes: widows' houses devoured, the Kingdom shut against people, a proselyte made worse"]
+  - [16, 22, "Woe to blind guides who sort oaths into binding and empty ones"]
+  - [23, 24, "Woe for tithing herbs while leaving justice, mercy and faith undone"]
+  - [25, 28, "Woes for a clean outside and a foul inside: the cup and the whitened tombs"]
+  - [29, 36, "Woe to those who honor dead prophets and will kill the living; judgment on this generation"]
+  - [37, 39, "Jesus laments over Jerusalem, whose children he would have gathered, and they would not"]
+records:
+  - at: 23:1-7
+    theme: empty-worship
+    grade: central
+    quotes: ["“The scribes and the Pharisees sit on Moses’ seat.", "don’t do their works; for they say, and don’t do", "But they do all their works to be seen by men."]
+    why: Jesus says the scribes and Pharisees say and do not do, and that they do all their works to be seen by men.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the multitudes and his disciples
+    reach: Matthew 6:1 gives his disciples the same warning against doing their giving before men to be seen by them
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Hypocrites, point: "Ostentatious.", other_points: ["Professing but not practising.", "Loving pre-eminence."]}
+      - {id: jfb, locator: "23:5", sentence: "But all their works they do for to be seen of men-- Whatever good they do, or zeal they show, has but one motive--human applause. they make broad their phylacteries-- strips of parchment with Scripture-texts on them, worn on the forehead, arm, and side, in time of prayer. and enlarge the borders of their garments-- fringes of their upper garments ( Nu 15:37-40 )."}
+    search: religious hypocrisy
+    names: [woes to the pharisees]
+    safe: no
+    unsafe_for: {abuse: "\"Whatever they tell you to observe, observe and do\" can send someone hurt by a controlling religious leader back under him."}
+  - at: 23:1-12
+    theme: leadership
+    grade: direct
+    quotes: ["“The scribes and the Pharisees sit on Moses’ seat.", "don’t do their works; for they say, and don’t do", "But he who is greatest among you will be your servant."]
+    why: Jesus sets teachers who lay heavy burdens on others and love the best seats against his own followers, among whom the greatest will be a servant.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the multitudes and his disciples
+    reach: 1 Peter 5:3 gives the elders of the churches a like charge, not to lord it over those entrusted to them
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "23:3", sentence: "It is not the duty of men to imitate their teachers unless their lives are pure; but they are rather to obey the law of God than to frame their lives by the example of evil men."}
+    search: servant leadership
+    label: [church-polity, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {abuse: "\"Whatever they tell you to observe, observe and do\" can send someone hurt by a controlling religious leader back under him."}
+  - at: 23:8-10
+    theme: discipleship
+    grade: supporting
+    quotes: ["for one is your teacher, the Christ, and all of you are brothers"]
+    why: The disciples have one teacher and master, the Christ; the verses are about refusing titles, not the call to follow.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the multitudes and his disciples
+    reach: said to all who have the Christ as teacher
+    polarity: supports
+    because: not-the-main-subject
+  - at: 23:8-10
+    theme: adoption-as-gods-children
+    grade: supporting
+    quotes: ["for one is your Father, he who is in heaven"]
+    why: Jesus tells his hearers they have one Father, who is in heaven, as the reason to call no man on earth father; adoption is not explained.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the multitudes and his disciples
+    reach: Matthew 6:9 teaches his disciples to call God their Father in heaven
+    polarity: supports
+    because: not-the-main-subject
+  - at: 23:8-12
+    theme: unity-of-the-church
+    grade: supporting
+    quotes: ["for one is your teacher, the Christ, and all of you are brothers"]
+    why: All who have the Christ as teacher are brothers, so none is to take the title; oneness of the church is not taken further.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the multitudes and his disciples
+    reach: said to all who have the Christ as teacher
+    polarity: supports
+    because: not-the-main-subject
+  - at: 23:8-11
+    theme: servanthood
+    grade: direct
+    quotes: ["But you are not to be called ‘Rabbi’, for one is your teacher, the Christ, and all of you are brothers.", "But he who is greatest among you will be your servant."]
+    why: Jesus forbids his hearers the titles of honor, since they are brothers under one teacher, and says the greatest among them will be their servant.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the multitudes and his disciples
+    reach: Mark 9:35 and 10:43-44 give the same rule to anyone among his disciples who wants to be first
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Ambition, point: "Christ condemns"}
+      - {id: jfb, locator: "23:11", sentence: "But he that is greatest among you shall be your servant-- This plainly means, \"shall show that he is so by becoming your servant\"; as in Mt 20:27 , compared with Mr 10:44 ."}
+    search: greatness through serving
+    safe: yes
+  - at: 23:11-12
+    theme: humble-exaltation
+    grade: central
+    quotes: ["But he who is greatest among you will be your servant.", "Whoever exalts himself will be humbled, and whoever humbles himself will be exalted."]
+    why: Jesus says that the greatest will be a servant, that whoever exalts himself will be humbled, and that whoever humbles himself will be exalted.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Meekness, point: "Are exalted."}
+      - {id: barnes, locator: "23:11", sentence: "God will exalt or honour him that is humble, and that seeks a lowly place among men."}
+    search: humble yourselves
+    question: character.pride-and-humility
+    safe: yes
+  - at: 23:13-14
+    theme: empty-worship
+    grade: direct
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites! For you devour widows’ houses, and as a pretense you make long prayers. Therefore you will receive greater condemnation."]
+    why: Jesus condemns scribes and Pharisees who devour widows' houses and make long prayers as a pretense; the oldest copies of Matthew lack these words, which are sure at Mark 12:40.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Hypocrites, point: "Devouring widows’ houses.", other_points: ["Woe to"]}
+      - {id: jfb, locator: "23:14", sentence: "Woe unto you, scribes and Pharisees, hypocrites! for ye devour widows' houses, &c.-- Taking advantage of the helpless condition and confiding character of \"widows,\" they contrived to obtain possession of their property, while by their \"long prayers\" they made them believe they were raised far above \"filthy lucre.\""}
+    search: hypocrites in the bible
+    names: [woes to the pharisees]
+    safe: yes
+  - at: 23:13
+    theme: justice-and-oppression
+    grade: direct
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites! For you devour widows’ houses", "Therefore you will receive greater condemnation."]
+    why: Jesus says those who devour widows' houses will receive greater condemnation; the oldest copies of Matthew lack these words, which are sure at Mark 12:40 and Luke 20:47.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "23:13", sentence: "There is a woe in the Old Testament to those that made widows their prey ( Isa. x. 1, 2 ); and Christ here seconded it with his woe."}
+    search: corrupt leaders
+    names: [woes to the pharisees]
+    safe: yes
+  - at: 23:13
+    theme: care-for-widows
+    grade: supporting
+    quotes: ["For you devour widows’ houses, and as a pretense you make long prayers."]
+    why: Jesus condemns those who devour widows' houses; God's care for widows is gathered from it, and the oldest copies lack the words, sure at Mark 12:40.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 23:13-14
+    theme: prayer
+    grade: supporting
+    quotes: ["as a pretense you make long prayers"]
+    why: Long prayers made as a pretense are condemned with the greed they cover; the oldest copies of Matthew lack the words, which are sure at Mark 12:40.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 23:14
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["“But woe to you, scribes and Pharisees, hypocrites! Because you shut up the Kingdom of Heaven against men; for you don’t enter in yourselves, neither do you allow those who are entering in to enter."]
+    why: Jesus says the scribes and Pharisees shut the Kingdom of Heaven against people, not entering themselves nor letting those enter who are entering.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: mhc, locator: "23:14", sentence: "They shut up the kingdom of heaven against men, that is, they did all they could to keep people from believing in Christ, and so entering into his kingdom."}
+    search: enter the kingdom
+    label: [millennial-views, not-cited-for-a-side]
+    names: [woes to the pharisees]
+    safe: yes
+  - at: 23:15
+    theme: hell
+    grade: supporting
+    quotes: ["you make him twice as much a son of Gehenna as yourselves"]
+    why: Jesus calls the scribes' convert twice as much a son of Gehenna as they are; the woe is about what their zeal makes of him.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 23:16-22
+    theme: oaths-and-vows
+    grade: central
+    quotes: ["‘Whoever swears by the temple, it is nothing; but whoever swears by the gold of the temple, he is obligated.’", "He who swears by the temple, swears by it and by him who has been living in it.", "He who swears by heaven, swears by the throne of God and by him who sits on it."]
+    why: Jesus rebukes guides who call some oaths nothing and others binding, and says that to swear by the temple or by heaven is to swear by God.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Swearing, Profane", point: "Woe denounced against", other_points: ["Of all kinds is desecration of God’s name and is forbidden"]}
+      - {id: barnes, locator: "23:22", sentence: "Jesus says, here, that all who swear at all, do in fact swear by God, or the oath is good for nothing."}
+    search: oaths in the bible
+    question: speech.promises-and-oaths
+    names: [woes to the pharisees]
+    safe: yes
+  - at: 23:16-22
+    theme: the-house-of-god
+    grade: supporting
+    quotes: ["He who swears by the temple, swears by it and by him who has been living in it."]
+    why: Jesus speaks of the temple as the place of one who has been living in it; he says so to show what an oath by it means.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 23:23-24
+    theme: empty-worship
+    grade: central
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites! For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith."]
+    why: Jesus condemns scribes and Pharisees who tithe their herbs exactly and leave undone the weightier matters of the law, justice, mercy and faith.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Hypocrites, point: "Exact in minor, but neglecting important duties."}
+      - {id: clarke, locator: "23:23", sentence: "These ought ye to have done, etc. - Our Lord did not object to their paying tithe even of common pot-herbs - this did not affect the spirit of religion; but while they did this and such like, to the utter neglect of justice, mercy, and faith, they showed that they had no religion, and knew nothing of its nature."}
+    search: religious hypocrisy
+    label: [tithing, not-cited-for-a-side]
+    names: [woes to the pharisees]
+    safe: yes
+  - at: 23:23-24
+    theme: mercy
+    grade: direct
+    quotes: ["For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone."]
+    why: Jesus names mercy, with justice and faith, among the weightier matters of the law that the scribes and Pharisees ought to have done.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Mercy, point: "Hypocrites devoid of"}
+      - {id: mhc, locator: "23:23", sentence: "Judgment and mercy toward men, and faith toward God, are the weightier matters of the law, the good things which the Lord our God requires ( Mic. vi. 8 ); to do justly, and love mercy, and humble ourselves by faith to walk with God."}
+    search: be merciful
+    label: [tithing, not-cited-for-a-side]
+    safe: yes
+  - at: 23:23-24
+    theme: justice-and-oppression
+    grade: direct
+    quotes: ["For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone."]
+    why: Jesus names justice, with mercy and faith, among the weightier matters of the law that the scribes and Pharisees ought to have done.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "23:23", sentence: "Judgment and mercy toward men, and faith toward God, are the weightier matters of the law, the good things which the Lord our God requires ( Mic. vi. 8 ); to do justly, and love mercy, and humble ourselves by faith to walk with God."}
+    search: what does the bible say about justice
+    label: [tithing, not-cited-for-a-side]
+    safe: yes
+  - at: 23:23-24
+    theme: faith
+    grade: supporting
+    quotes: ["the weightier matters of the law: justice, mercy, and faith"]
+    why: Faith is named with justice and mercy among the weightier matters left undone; what faith is or how it comes is not said.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [tithing, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 23:25-28
+    theme: empty-worship
+    grade: central
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites! For you clean the outside of the cup and of the platter, but within they are full of extortion and unrighteousness.", "Even so you also outwardly appear righteous to men, but inwardly you are full of hypocrisy and iniquity."]
+    why: Jesus likens scribes and Pharisees who appear righteous to men to a cup washed only outside and to whitened tombs, for inwardly they are full of hypocrisy and iniquity.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Hypocrites, point: "Illustrated", other_points: ["Wilfully blind."]}
+      - {id: barnes, locator: "23:27", sentence: "Their outward conduct appeared well; but their hearts were full of hypocrisy, envy, pride, lust, and malice--fitly represented by the corruption within a whited tomb."}
+    search: hypocrites in the bible
+    names: [woes to the pharisees]
+    safe: yes
+  - at: 23:25-28
+    theme: god-looks-at-the-heart
+    grade: direct
+    quotes: ["first clean the inside of the cup and of the platter, that its outside may become clean also", "Even so you also outwardly appear righteous to men, but inwardly you are full of hypocrisy and iniquity."]
+    why: Jesus tells the Pharisee to clean the inside first, and sets what the scribes and Pharisees outwardly appear to men against what they are inwardly.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "23:25", sentence: "A man may appear clean without, who is unclean within; but outward purity will not avail in the sight of God, where inward holiness is wanting."}
+    search: man looks at the outward appearance
+    names: [woes to the pharisees]
+    safe: yes
+  - at: 23:25-28
+    theme: holiness
+    grade: supporting
+    quotes: ["first clean the inside of the cup and of the platter, that its outside may become clean also"]
+    why: The Pharisee is told to clean the inside first; the woes expose hypocrisy and do not set out the call to be holy.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 23:29-33
+    theme: self-deception
+    grade: supporting
+    quotes: ["‘If we had lived in the days of our fathers, we wouldn’t have been partakers with them in the blood of the prophets.’"]
+    why: The scribes and Pharisees say they would not have shared their fathers' guilt, and Jesus says they testify against themselves; that they deceive themselves is gathered.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    because: not-the-main-subject
+  - at: 23:29-33
+    theme: hell
+    grade: direct
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites!", "how will you escape the judgment of Gehenna?"]
+    why: Jesus asks scribes and Pharisees who testify that they are children of those who killed the prophets how they will escape the judgment of Gehenna.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Death, Eternal", point: "Damnation of hell."}
+      - {id: barnes, locator: "23:33", sentence: "This refers, beyond all question, to future punishment."}
+    search: gehenna
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: [woes to the pharisees]
+    safe: no
+    unsafe_for: {spiritual-despair: "A person who fears they are damned hears \"how will you escape\" as said to them.", suicide-and-self-harm: "Someone suicidal, or bereaved by suicide, should not meet a threat of Gehenna."}
+  - at: 23:29-36
+    theme: divine-judgment
+    grade: central
+    quotes: ["“Woe to you, scribes and Pharisees, hypocrites!", "how will you escape the judgment of Gehenna?", "that on you may come all the righteous blood shed on the earth, from the blood of righteous Abel to the blood of Zachariah", "Most certainly I tell you, all these things will come upon this generation."]
+    why: Jesus asks scribes and Pharisees how they will escape the judgment of Gehenna, and says that on them, this generation, may come all the righteous blood shed on the earth.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    sources:
+      - {id: torrey, locator: "Punishment of the Wicked, The", point: "Persecuting.", other_points: ["Damnation of hell."]}
+      - {id: barnes, locator: "23:35", sentence: "That is, all the judgments due for shedding that blood."}
+    search: gods judgment
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: [woes to the pharisees]
+    safe: no
+    unsafe_for: {spiritual-despair: "A threat to those leaders and that generation can be heard by one frightened person as God's verdict.", suicide-and-self-harm: "Someone suicidal, or bereaved by suicide, should not meet a threat of Gehenna.", abuse: "Guilt falling for blood shed by others can sound like blame for what a family did."}
+  - at: 23:29-36
+    theme: persecuted-for-gods-word
+    grade: direct
+    quotes: ["you are children of those who killed the prophets", "I send to you prophets, wise men, and scribes. Some of them you will kill and crucify; and some of them you will scourge in your synagogues and persecute from city to city"]
+    why: Jesus speaks of fathers who killed the prophets, and says that those he sends will likewise be killed, scourged and persecuted from city to city.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophets, point: "Often put them to death.", other_points: ["God avenged all injuries done to"]}
+      - {id: barnes, locator: "23:29", sentence: "That is, ye build sepulchres or tombs over the prophets that have been slain."}
+    search: persecuted prophets
+    names: [woes to the pharisees]
+    safe: no
+    unsafe_for: {spiritual-despair: "The range also holds the threat of Gehenna and of blood coming on that generation.", suicide-and-self-harm: "The range holds a threat of Gehenna, which someone suicidal should not meet."}
+  - at: 23:34-36
+    theme: suffering-for-christ
+    grade: supporting
+    quotes: ["Some of them you will kill and crucify; and some of them you will scourge in your synagogues and persecute from city to city"]
+    why: Jesus says those he sends will be killed and persecuted; the words are spoken to warn the persecutors, not to teach sufferers.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    because: not-the-main-subject
+  - at: 23:37-39
+    theme: gods-love
+    grade: direct
+    quotes: ["“Jerusalem, Jerusalem, who kills the prophets and stones those who are sent to her! How often I would have gathered your children together, even as a hen gathers her chicks under her wings, and you would not!"]
+    why: Jesus cries over Jerusalem, which kills the prophets, that he would often have gathered her children as a hen gathers her chicks under her wings, and they would not.
+    speakers: [christ]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: mhc, locator: "23:37", sentence: "Christ's gathering of souls, comes from his love, Jer. xxxi. 3 ."}
+    search: unfailing love
+    label: [election, not-cited-for-a-side]
+    safe: no
+    unsafe_for: {spiritual-despair: "\"You would not\" and \"your house is left to you desolate\", said to Jerusalem, can be heard as a door closed on one person."}
+  - at: 23:37-39
+    theme: lament
+    grade: supporting
+    quotes: ["“Jerusalem, Jerusalem, who kills the prophets and stones those who are sent to her!"]
+    why: Jesus cries out over Jerusalem and what she refused; lament as a practice or a form of prayer is not taught.
+    speakers: [christ]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 23:37-39
+    theme: slow-to-anger
+    grade: supporting
+    quotes: ["How often I would have gathered your children together"]
+    why: Jesus says he would have gathered Jerusalem's children often; patience must be gathered from the word "often".
+    speakers: [christ]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 23:37-39
+    theme: gods-protection
+    grade: supporting
+    quotes: ["even as a hen gathers her chicks under her wings, and you would not!"]
+    why: The hen's wings picture the gathering Jerusalem refused; the words lament a refusal and are no promise of keeping.
+    speakers: [christ]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    label: [election, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 23:37-39
+    theme: second-coming
+    grade: supporting
+    quotes: ["you will not see me from now on, until you say, ‘Blessed is he who comes in the name of the Lord!’”"]
+    why: Jesus tells Jerusalem she will not see him until she says "Blessed is he who comes"; his return is gathered, not described.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: laments
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 23:37-39
+    theme: restoration-of-israel
+    grade: supporting
+    quotes: ["until you say, ‘Blessed is he who comes in the name of the Lord!’”"]
+    why: Jesus says Jerusalem will not see him until she blesses the one who comes; whether and how she is restored is not said.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: laments
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  backsliding: The leaders leave justice undone; nobody is described drifting from faith
+  blessing: A welcome quoted from a psalm, not God's blessing given to people
+  forgiveness-of-sins: The word is condemnation, and no pardon is offered here
+  gathering-together: They build tombs, and Jesus would gather Jerusalem; believers' meetings are not in view
+  guidance: Nobody asks or receives God's direction
+  sharing-your-faith: Scribes make converts worse than themselves; the gospel is not being told
+  spiritual-gifts: The gift is an offering on the altar
+  the-name-of-god: A phrase in the psalm's welcome; the name itself is not spoken of
+  victory-in-christ: The words meet by chance; "greater" compares the temple with its gold
+  work-and-diligence: Their works are deeds done for show, not labor
+  worship: The words meet by chance; exalting oneself is the subject
+words_only: [appointed-feasts, bondservants-and-masters, deity-of-christ, faith-and-works, family-reconciliation, god-sees-my-suffering, grace-not-earned, honor-the-son, loving-god, loving-others, resurrection, salvation, servant-of-the-lord, surrender-to-god, the-cross, witness-testimony, wrestling-with-god, zion-city-of-god]
+torrey_no:
+  "Magistrates @2": teachers of Moses' law are meant, not the civil rulers
+  "Magistrates @3": teachers of Moses' law are meant, not the civil rulers
+  "Call of God, The @3": nothing here tells what a life is for
+  "Titles and Names of Saints @8": brothers under one teacher; a person's worth in Christ is not the point
+  "Reproof @13": Jesus rebukes them; no one receives correction, and no church discipline is given
+  "Condemnation @14": in this text verse 14 is the Kingdom shut; condemnation stands in 23:13
+  "Widows @14": in this text the widows stand in 23:13, recorded there
+  "Hypocrites @15": a convert made worse, not worship for show
+  "Missionaries, All Christians Should Be As @15": a convert made worse; no one is told to share the gospel
+  "Zeal @15": they travel far for a convert; zeal for God is not said
+  "Blindness, Spiritual @16": blind guides are rebuked; a hardened heart is not spoken of
+  "Hypocrites @17": blindness about oaths, not worship done for show
+  "Blindness, Spiritual @19": blind guides are rebuked; a hardened heart is not spoken of
+  "Hypocrites @19": blindness about oaths, not worship done for show
+  "Blindness, Spiritual @24": blind guides are rebuked; a hardened heart is not spoken of
+  "Blindness, Spiritual @26": the Pharisee is called blind; a hardened heart is not spoken of
+  "Prophecy @34": Jesus sends prophets; how to test them or trust Scripture is not said
+  "Righteousness @35": righteous blood is shed; a life of integrity is not described
+  "Sins, National @35": judgment is announced; no revival or relenting is spoken of
+  "Sins, National @36": judgment is announced; no revival or relenting is spoken of
+  "Sins, National @37": Jerusalem refuses; no revival or relenting is spoken of
+proposals:
+  - "23:13 and 23:14 stand in the other order in most Bibles: here 23:13 is the widows' houses, which the oldest copies lack (sure at Mark 12:40, Luke 20:47), and 23:14 the Kingdom shut. Torrey and the commentators count the other way, and the brief's '23:14 in some printings' is this 23:13."
+  - "23:1-4, leaders who bind heavy burdens and will not lift a finger: no theme holds harm done by religious leaders. shepherds-and-the-flock or refuge-and-justice-for-the-oppressed is nearest; the verses are not safe alone because of 23:3."
+  - "23:9 'Call no man on the earth your father' should not lead a search on fathers or honouring parents: it is about titles, and Jesus upholds honouring father and mother at Matthew 15:4."
+  - "Woes to the scribes and Pharisees, above all 23:31-39, are said to those leaders and that generation; no record here may be used of Jewish people, and the existing guard stops at 23:36, short of 23:37-39."

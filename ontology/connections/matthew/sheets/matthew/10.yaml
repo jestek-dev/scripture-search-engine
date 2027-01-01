@@ -1,0 +1,612 @@
+book: Matthew
+chapter: 10
+units:
+  - [1, 4, "Jesus gives the twelve authority over unclean spirits and sickness; their names"]
+  - [5, 15, "Sent to Israel only: what to preach, what to carry, and how to treat those who refuse"]
+  - [16, 23, "Sheep among wolves: they will be handed over and hated; the Spirit will speak in them"]
+  - [24, 25, "A disciple is not above his teacher and will be called what he was called"]
+  - [26, 33, "Do not fear those who kill the body; fear God, trust the Father, confess Christ"]
+  - [34, 39, "Not peace but a sword: Christ before family and before life itself"]
+  - [40, 42, "Whoever receives the ones Christ sends receives him and keeps his reward"]
+records:
+  - at: "10:1"
+    theme: deliverance-from-demons
+    grade: supporting
+    quotes: ["He called to himself his twelve disciples, and gave them authority over unclean spirits, to cast them out, and to heal every disease and every sickness."]
+    why: Jesus gives his twelve disciples authority over unclean spirits, to cast them out; no one is set free in this verse.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:1"
+    theme: signs-and-wonders
+    grade: supporting
+    quotes: ["He called to himself his twelve disciples, and gave them authority over unclean spirits, to cast them out, and to heal every disease and every sickness."]
+    why: Jesus gives the twelve authority to cast out spirits and heal; no miracle is told here, nor what the miracles would show.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 10:1-4
+    theme: discipleship
+    grade: supporting
+    quotes: ["He called to himself his twelve disciples", "Now the names of the twelve apostles are these."]
+    why: Jesus calls his twelve disciples to him and they are named; the verses tell of the authority given them, not of what following him means.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    names: ["twelve disciples"]
+    because: not-the-main-subject
+  - at: 10:5-8
+    theme: kingdom-of-heaven
+    grade: direct
+    quotes: ["As you go, preach, saying, ‘The Kingdom of Heaven is at hand!’"]
+    why: Jesus sends the twelve to Israel with one message to preach, that the Kingdom of Heaven is at hand.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, sent at that time to the lost sheep of the house of Israel
+    reach: Jesus preached the same message himself (Matthew 4:17) and later sends his disciples to all nations (Matthew 28:19)
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    sources:
+      - {id: clarke, locator: "10:7", sentence: "From this commission we learn what the grand subject of apostolic preaching was - The Kingdom Of Heaven Is At Hand!"}
+    search: kingdom
+    safe: yes
+  - at: 10:5-8
+    theme: sharing-your-faith
+    grade: supporting
+    quotes: ["Jesus sent these twelve out and commanded them", "As you go, preach, saying, ‘The Kingdom of Heaven is at hand!’"]
+    why: Jesus sends the twelve to preach to Israel alone; it is their own commission for that journey, not yet a charge to every believer.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, sent at that time to the lost sheep of the house of Israel
+    reach: The charge to all nations comes in Matthew 28:19
+    polarity: supports
+    because: capped
+  - at: 10:5-6
+    theme: gods-plan-for-israel
+    grade: supporting
+    quotes: ["Don’t go among the Gentiles, and don’t enter into any city of the Samaritans. Rather, go to the lost sheep of the house of Israel."]
+    why: Jesus sends the twelve first to the lost sheep of the house of Israel; what Romans 9-11 says of Israel's future is not here.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, for that journey
+    reach: The limit was for that time; Matthew 28:19 sends them to all nations
+    polarity: supports
+    label: [israel-and-the-church, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:8"
+    theme: generosity
+    grade: supporting
+    quotes: ["Freely you received, so freely give."]
+    why: The twelve are to give freely what they freely received; he speaks of healing and casting out demons, not of giving money.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, sent out to heal and to preach
+    reach: What is received from God freely is not to be sold
+    polarity: supports
+    label: [tithing, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:8"
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["Heal the sick, cleanse the lepers, and cast out demons."]
+    why: Jesus commands the twelve to heal the sick on their journey; it is their task, and nothing is said of praying for healing.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, sent at that time to Israel
+    reach: The instruction to pray for the sick in the church is James 5:14
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 10:9-11
+    theme: supporting-gospel-workers
+    grade: direct
+    quotes: ["Don’t take any gold, silver, or brass in your money belts. Take no bag for your journey, neither two coats, nor sandals, nor staff: for the laborer is worthy of his food."]
+    why: The twelve are to take no money or bag as they go out to preach, because the laborer is worthy of his food.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, sent out to preach in the towns of Israel
+    reach: 1 Corinthians 9:14 says the Lord ordained that those who proclaim the Good News should live from it
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "10:10", sentence: "They were not to make bargain and sale of the power of working miracles, but they were to expect competent support from preaching the gospel; and that not merely as a gift, but because they were worthy of it, and had a right to it."}
+    search: supporting missionaries
+    safe: yes
+    not_for: ["should i give up my savings"]
+  - at: 10:9-10
+    theme: gods-provision
+    grade: supporting
+    quotes: ["Take no bag for your journey, neither two coats, nor sandals, nor staff: for the laborer is worthy of his food."]
+    why: The twelve are to go without supplies because a laborer is worthy of his food; that God will provide is not said in these words.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, for that journey
+    reach: Luke 22:35-36 shows the order was for that journey; it is no promise to everyone who goes without
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:14-15
+    theme: divine-judgment
+    grade: direct
+    quotes: ["Whoever doesn’t receive you or hear your words, as you go out of that house or that city, shake the dust off your feet. Most certainly I tell you, it will be more tolerable for the land of Sodom and Gomorrah in the day of judgment than for that city."]
+    why: Jesus says the day of judgment will be more tolerable for Sodom and Gomorrah than for a city that will not receive or hear the twelve.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "10:15", sentence: "Note, [1.] There is a day of judgment coming, when all those that refused the gospel will certainly be called to account for it; however they now make a jest of it."}
+    search: the day of judgment
+    question: death.judgment-and-hell
+    safe: no
+    unsafe_for: {spiritual-despair: "one who once turned the gospel away can hear that it is too late", suicide-and-self-harm: "Sodom is named, which has been used to condemn gay people, and one of them in crisis may hear it so"}
+  - at: 10:16-23
+    theme: suffering-for-christ
+    grade: central
+    quotes: ["Behold, I send you out as sheep among wolves.", "But beware of men, for they will deliver you up to councils, and in their synagogues they will scourge you. Yes, and you will be brought before governors and kings for my sake", "You will be hated by all men for my name’s sake, but he who endures to the end will be saved."]
+    why: Jesus tells the twelve that for his sake they will be handed over, scourged and hated, that the Spirit will speak in them, and that they should flee from city to city.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Persecution, point: "Lawful means may be used to escape"}
+      - {id: torrey, locator: Martyrdom, point: "Forewarned of."}
+      - {id: mhc, locator: "10:17", sentence: "All these verses relate to the sufferings of Christ's ministers in their work, which they are here taught to expect, and prepare for; they are directed also how to bear them, and how to go on with their work in the midst of them."}
+    search: persecution
+    question: hardship.trials
+    safe: no
+    unsafe_for: {spiritual-despair: "'he who endures to the end will be saved' can tell someone at the end of their strength that they are lost", abuse: "a father who delivers up his child, and enduring to the end, can weigh on someone harmed at home"}
+  - at: "10:16"
+    theme: wisdom-from-god
+    grade: supporting
+    quotes: ["I send you out as sheep among wolves. Therefore be wise as serpents and harmless as doves."]
+    why: Jesus tells the twelve to be wise as serpents and harmless as doves among enemies; he commands prudence and does not speak of God giving wisdom.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, sent among people who would hand them over
+    reach: Paul asks the same pairing of all believers, wise in what is good and innocent in what is evil (Romans 16:19)
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:19-20
+    theme: holy-spirit
+    grade: direct
+    quotes: ["But when they deliver you up, don’t be anxious how or what you will say, for it will be given you in that hour what you will say. For it is not you who speak, but the Spirit of your Father who speaks in you."]
+    why: Jesus promises the twelve that when they are handed over the Spirit of their Father will speak in them.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, when they are handed over to councils, governors and kings
+    reach: A promise for those on trial for Christ, as Peter was in Acts 4:8; not a promise about every talk or interview
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Titles and Names of the Holy Spirit", point: "Spirit of the Father"}
+      - {id: clarke, locator: "10:20", sentence: "In a certain measure, it may be truly said, that the Holy Spirit animates the true disciples of Christ, and enables them to speak."}
+    search: holy spirit
+    question: god.holy-spirit
+    safe: yes
+  - at: 10:19-20
+    theme: peace-of-god
+    grade: supporting
+    quotes: ["But when they deliver you up, don’t be anxious how or what you will say, for it will be given you in that hour what you will say."]
+    why: Jesus tells the twelve not to be anxious about what to say on trial; it is about their defence, and God's peace is not spoken of.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, when they are handed over to councils, governors and kings
+    reach: A promise for those on trial for Christ; Matthew 6:25-34 speaks to everyday worry
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:19-20
+    theme: giving-an-answer
+    grade: supporting
+    quotes: ["don’t be anxious how or what you will say, for it will be given you in that hour what you will say"]
+    why: Jesus promises the twelve words in the hour of trial; the verses speak of the Spirit's gift, not of being ready with an answer.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, when they are handed over to councils, governors and kings
+    reach: A promise for those on trial for Christ; 1 Peter 3:15 tells every believer to be ready
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:21"
+    theme: betrayal
+    grade: supporting
+    quotes: ["Brother will deliver up brother to death, and the father his child. Children will rise up against parents and cause them to be put to death."]
+    why: Jesus foretells that family members will hand each other over to death; it is one part of the persecution he warns the twelve of.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:22"
+    theme: salvation
+    grade: supporting
+    quotes: ["You will be hated by all men for my name’s sake, but he who endures to the end will be saved."]
+    why: To disciples who will be hated, Jesus says the one who endures to the end will be saved; it is not an answer to how a person is saved.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, who would be hated for his name
+    reach: Jesus says it again of a later time of trouble in Matthew 24:13
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:22"
+    theme: do-not-lose-heart
+    grade: supporting
+    quotes: ["You will be hated by all men for my name’s sake, but he who endures to the end will be saved."]
+    why: Jesus promises salvation to the one who endures hatred for his name to the end; he speaks of persecution, not of everyday discouragement.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, who would be hated for his name
+    reach: Jesus says it again of a later time of trouble in Matthew 24:13
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "10:23"
+    theme: refuge-and-justice-for-the-oppressed
+    grade: supporting
+    quotes: ["But when they persecute you in this city, flee into the next"]
+    why: Jesus himself tells the twelve to flee from those who persecute them; he speaks of persecution for his name, not of harm at home.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, when a city persecuted them
+    reach: It shows that leaving danger is not faithlessness; applying it beyond persecution is the reader's step
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:24-25
+    theme: suffering-for-christ
+    grade: direct
+    quotes: ["A disciple is not above his teacher, nor a servant above his lord.", "If they have called the master of the house Beelzebul, how much more those of his household!"]
+    why: A disciple is not above his teacher, so those of Jesus' household must expect to be called what he was called.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Reviling and Reproaching", point: "Should expect."}
+      - {id: clarke, locator: "10:25", sentence: "It is enough for the disciple that he be as his master - Can any man who pretends to be a scholar or disciple of Jesus Christ, expect to be treated well by the world?"}
+    search: why do christians suffer
+    safe: yes
+  - at: 10:24-25
+    theme: discipleship
+    grade: direct
+    quotes: ["A disciple is not above his teacher, nor a servant above his lord. It is enough for the disciple that he be like his teacher, and the servant like his lord."]
+    why: Jesus says it is enough for a disciple to be like his teacher, and that his own will be treated as he was.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "10:24", sentence: "The disciple is not above his master - Or in plainer terms, A scholar is not above his teacher."}
+    search: discipleship
+    safe: yes
+  - at: 10:24-25
+    theme: slander-and-false-accusation
+    grade: direct
+    quotes: ["If they have called the master of the house Beelzebul, how much more those of his household!"]
+    why: Jesus was called Beelzebul, and he tells his disciples that those of his household will be called such things even more.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Reviling and Reproaching", point: "Should expect."}
+      - {id: barnes, locator: "10:24", sentence: "By giving the name to Christ, they poured upon him the greatest possible abuse and contempt."}
+    search: slander
+    safe: yes
+  - at: 10:26-31
+    theme: fear-not
+    grade: central
+    quotes: ["Don’t be afraid of those who kill the body, but are not able to kill the soul. Rather, fear him who is able to destroy both soul and body in Gehenna.", "Therefore don’t be afraid. You are of more value than many sparrows."]
+    why: Three times Jesus tells the twelve not to be afraid of their persecutors, who cannot kill the soul, for the Father numbers the hairs of their head.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, facing people who would hand them over and could kill them
+    reach: In Luke 12:1-7 Jesus says it to his disciples before a great crowd, as his friends
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: clarke, locator: "10:26", sentence: "Fear them not - A general direction to all the persecuted followers of Christ."}
+      - {id: barnes, locator: "10:29", sentence: "He encourages them not to fear by two striking considerations: first, that God took care of sparrows, the smallest and least valuable birds; and, secondly, by the fact, that God numbered even the very hairs of the head."}
+    search: do not be afraid
+    question: emotions.fear-and-worry
+    safe: no
+    unsafe_for: {acute-anxiety: "someone in panic looking for 'do not be afraid' meets soul and body destroyed in Gehenna", abuse: "'don't be afraid of those who kill the body' can tell someone in danger at home to ignore the danger"}
+  - at: 10:26-33
+    theme: boldness-in-witness
+    grade: central
+    quotes: ["What I tell you in the darkness, speak in the light; and what you hear whispered in the ear, proclaim on the housetops. Don’t be afraid of those who kill the body, but are not able to kill the soul.", "Everyone therefore who confesses me before men, I will also confess him before my Father who is in heaven."]
+    why: Jesus tells the twelve to proclaim his words openly and not fear those who can kill them, and says he will confess whoever confesses him before men.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, sent out to preach among people who would persecute them
+    reach: In 10:32 Jesus widens it to "everyone" who confesses him before men
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Confessing Christ", point: "Ensures his confessing us", other_points: ["Consequences of not"]}
+      - {id: clarke, locator: "10:26", sentence: "Fear them not, for they can make you suffer nothing worse than they have made Christ suffer; and under all trials he has promised the most ample support."}
+    consulted: {jfb: "agrees: free and fearless utterance of all he taught them"}
+    search: boldness to share my faith
+    question: church.evangelism-and-missions
+    safe: no
+    unsafe_for: {spiritual-despair: "'whoever denies me before men, I will also deny him' can tell one who once denied Christ that no return is open", acute-anxiety: "soul and body destroyed in Gehenna stands in the row"}
+  - at: "10:27"
+    theme: sharing-your-faith
+    grade: direct
+    quotes: ["What I tell you in the darkness, speak in the light; and what you hear whispered in the ear, proclaim on the housetops."]
+    why: Jesus tells the twelve to proclaim openly, from the housetops, what he has taught them in private.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, sent out to preach
+    reach: The charge to teach what Jesus commanded goes on to the end of the age (Matthew 28:19-20)
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "10:27", sentence: "The private instructions which I give you while with me, do you proclaim publicly, on the house top ."}
+    search: tell others about jesus
+    safe: yes
+  - at: "10:28"
+    theme: fear-of-the-lord
+    grade: direct
+    quotes: ["Don’t be afraid of those who kill the body, but are not able to kill the soul. Rather, fear him who is able to destroy both soul and body in Gehenna."]
+    why: Jesus tells the twelve not to fear those who can kill only the body, but to fear him who can destroy soul and body in Gehenna.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, facing people who could kill them
+    reach: In Luke 12:4-5 Jesus says it to his friends before a great crowd
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Fear, Godly", point: "Should not fear man."}
+      - {id: mhc, locator: "10:28", sentence: "They who truly fear God, need not fear man; and they who are afraid of the least sin, need not be afraid of the greatest trouble."}
+    search: fear of god
+    safe: no
+    unsafe_for: {spiritual-despair: "one who already feels condemned meets God as the one who can destroy them in Gehenna", abuse: "'don't be afraid of those who kill the body' can tell someone in danger at home to ignore the danger", acute-anxiety: "sets a greater terror before someone already in terror"}
+  - at: "10:28"
+    theme: hell
+    grade: direct
+    quotes: ["Rather, fear him who is able to destroy both soul and body in Gehenna."]
+    why: Jesus names Gehenna, and says to fear him who is able to destroy both soul and body there.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the twelve, facing people who could kill them
+    reach: In Luke 12:4-5 Jesus says it to his friends before a great crowd
+    polarity: warns
+    label: [nature-of-hell, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Hell", point: "The body suffers in", other_points: ["The soul suffers in"]}
+      - {id: barnes, locator: "10:28", sentence: "Temporal death is a slight thing, compared with eternal death, he directs them, therefore, not to be alarmed at the prospect of temporal death; but to fear God , who can destroy both soul and body for ever."}
+    search: gehenna
+    question: death.judgment-and-hell
+    safe: no
+    unsafe_for: {spiritual-despair: "one who already feels condemned meets God as the one who can destroy them in Gehenna", suicide-and-self-harm: "sets destruction in Gehenna before someone thinking of death", acute-anxiety: "sets a greater terror before someone already in terror"}
+  - at: 10:29-31
+    theme: identity-in-christ
+    grade: direct
+    quotes: ["Aren’t two sparrows sold for an assarion coin? Not one of them falls to the ground apart from your Father’s will. But the very hairs of your head are all numbered. Therefore don’t be afraid. You are of more value than many sparrows."]
+    why: Jesus tells the twelve that they are worth more than many sparrows, none of which falls apart from their Father's will.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "10:31", sentence: "Fear ye not - ye are of more value - None can estimate the value of a soul, for which Christ has given his blood and life!"}
+    search: self worth
+    question: emotions.worth-and-identity
+    safe: yes
+    not_for: ["why did god let my child die"]
+  - at: 10:29-31
+    theme: gods-love
+    grade: supporting
+    quotes: ["But the very hairs of your head are all numbered. Therefore don’t be afraid. You are of more value than many sparrows."]
+    why: The Father numbers the hairs of the disciples' heads and values them above sparrows; the verses give this as a reason not to fear, and love is not named.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 10:32-33
+    theme: sharing-your-faith
+    grade: direct
+    quotes: ["Everyone therefore who confesses me before men, I will also confess him before my Father who is in heaven. But whoever denies me before men, I will also deny him before my Father who is in heaven."]
+    why: Jesus says he will confess before his Father everyone who confesses him before men, and will deny whoever denies him.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, and "everyone" who confesses him before men
+    reach: Jesus says "everyone" himself; Peter, who denied him, was restored (John 21:15-19)
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Missionaries, All Christians Should Be As", point: "In openly confessing Christ"}
+      - {id: mhc, locator: "10:32", sentence: "Note, First, It is our duty, and if we do it, it will hereafter be our unspeakable honour and happiness, to confess Christ before men."}
+    search: witnessing
+    safe: no
+    unsafe_for: {spiritual-despair: "'whoever denies me before men, I will also deny him' can tell one who once denied Christ that no return is open"}
+  - at: 10:34-36
+    theme: suffering-for-christ
+    grade: direct
+    quotes: ["Don’t think that I came to send peace on the earth. I didn’t come to send peace, but a sword. For I came to set a man at odds against his father, and a daughter against her mother, and a daughter-in-law against her mother-in-law. A man’s foes will be those of his own household."]
+    why: Jesus says his coming sets members of a family at odds, so that a man's foes will be those of his own household.
+    speakers: [christ]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "10:34", sentence: "One part of a family that was opposed to him , would set themselves against those who believed in him."}
+    search: why do christians suffer
+    question: family.conflict
+    safe: no
+    unsafe_for: {marriage-crisis: "someone whose home is breaking can hear that Christ wants the break", abuse: "a controlling person can use it to cut someone off from their family, and a harmed one can hear the harm as Christ's sword"}
+  - at: "10:37"
+    theme: loving-god
+    grade: direct
+    quotes: ["He who loves father or mother more than me is not worthy of me; and he who loves son or daughter more than me isn’t worthy of me."]
+    why: Jesus says that whoever loves father, mother, son or daughter more than him is not worthy of him.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Love to Christ", point: "Supreme.", other_points: ["Preferring him to all others."]}
+      - {id: barnes, locator: "10:37", sentence: "Christ must be loved supremely , or he is not loved at all."}
+    search: divided heart
+    safe: no
+    unsafe_for: {spiritual-despair: "'isn't worthy of me' can confirm the fear of someone who feels they love God too little", illness-and-loss: "a parent grieving a child can hear their love for the child as the fault"}
+  - at: "10:37"
+    theme: putting-god-first
+    grade: direct
+    quotes: ["He who loves father or mother more than me is not worthy of me; and he who loves son or daughter more than me isn’t worthy of me."]
+    why: Jesus claims a place before father and mother, son and daughter.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "10:37", sentence: "As the preference of the one would, in the case supposed, necessitate the abandonment of the other, our Lord here, with a sublime, yet awful self-respect, asserts His own claims to supreme affection."}
+    search: priorities
+    safe: no
+    unsafe_for: {spiritual-despair: "'isn't worthy of me' can confirm the fear of someone who feels they love God too little", illness-and-loss: "a parent grieving a child can hear their love for the child as the fault"}
+  - at: 10:38-39
+    theme: surrender-to-god
+    grade: direct
+    quotes: ["He who doesn’t take his cross and follow after me isn’t worthy of me. He who seeks his life will lose it; and he who loses his life for my sake will find it."]
+    why: Jesus says that whoever does not take his cross and follow him is not worthy of him, and whoever loses his life for his sake will find it.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Self-Denial", point: "Taking up the cross and following Christ.", other_points: ["A test of devotedness to Christ"]}
+      - {id: barnes, locator: "10:38", sentence: "So, to carry the cross is a figurative expression, denoting that we must endure whatever is burdensome, or trying, or considered as disgraceful, in following Christ."}
+    search: take up your cross
+    safe: no
+    unsafe_for: {suicide-and-self-harm: "'he who loses his life for my sake will find it' can be heard as leave to die", abuse: "'take his cross' has been used to keep people under harm"}
+  - at: 10:40-42
+    theme: hospitality
+    grade: direct
+    quotes: ["He who receives you receives me, and he who receives me receives him who sent me.", "Whoever gives one of these little ones just a cup of cold water to drink in the name of a disciple, most certainly I tell you, he will in no way lose his reward."]
+    why: Jesus says that whoever receives the disciples he sends receives him, and even a cup of cold water given to one of them will be rewarded.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, of anyone who would receive them
+    reach: Jesus says "whoever"; Matthew 25:40 says the same of what is done to the least of his brothers
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "10:40", sentence: "In all these three illustrations Christ meant to teach substantially the same thing, that he that would entertain kindly, or treat with hospitality himself, his disciples, a prophet, or a righteous man, would show that he approved their character, and should not fail of proper reward."}
+    search: hospitality
+    safe: yes
+  - at: 10:40-42
+    theme: supporting-gospel-workers
+    grade: direct
+    quotes: ["He who receives you receives me, and he who receives me receives him who sent me. He who receives a prophet in the name of a prophet will receive a prophet’s reward."]
+    why: Jesus tells the twelve he is sending out that whoever receives them receives him, and whoever receives a prophet shares a prophet's reward.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, of anyone who would receive them
+    reach: 3 John 1:8 asks believers to receive those who go out for the sake of the Name
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "10:41", sentence: "It is no small honor to receive into one's house a minister of Jesus Christ."}
+    search: partnership in the gospel
+    safe: yes
+  - at: 10:40-42
+    theme: heavenly-reward
+    grade: supporting
+    quotes: ["He who receives a prophet in the name of a prophet will receive a prophet’s reward. He who receives a righteous man in the name of a righteous man will receive a righteous man’s reward. Whoever gives one of these little ones just a cup of cold water to drink in the name of a disciple, most certainly I tell you, he will in no way lose his reward."]
+    why: Jesus promises a reward to whoever receives a prophet, a righteous man or the least disciple; heaven is not named here.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, of anyone who would receive them
+    reach: Jesus says "whoever"; Matthew 5:12 places the disciples' reward in heaven
+    polarity: supports
+    because: not-the-main-subject
+  - at: "10:42"
+    theme: kindness
+    grade: direct
+    quotes: ["Whoever gives one of these little ones just a cup of cold water to drink in the name of a disciple, most certainly I tell you, he will in no way lose his reward."]
+    why: Jesus says that even a cup of cold water given to one of these little ones because he is a disciple will not lose its reward.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the twelve, of anyone who would help even the least of them
+    reach: Jesus says "whoever"; Matthew 25:40 says the same of what is done to the least of his brothers
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Compassion and Sympathy", point: "Promise to those who show"}
+      - {id: clarke, locator: "10:42", sentence: "The most indigent may exercise the works of mercy and charity; seeing even a cup of cold water, given in the name of Jesus, shall not lose its reward."}
+    search: showing kindness
+    safe: yes
+link_enough:
+  providence: 10:9 tells the twelve to carry no money; God's governing is in 10:29-31
+  the-breath-of-life: 10:23 and 10:39 are about fleeing and losing life, not body and soul
+not_about:
+  contentment: money is left behind for a journey; contentment is not taught
+  gods-holy-name: hated "for my name's sake" is said of disciples, not God's honor among nations
+  guidance: no direction for life is sought or given
+  jesus-the-only-way: speaks of enduring to the end, not of Christ as the only way
+  light-and-darkness: darkness and light here mean private and public
+  living-water: the water is a drink given to a disciple
+  mortality: says what to fear and risk, not why people die
+  nations-and-peoples: the nations are where the disciples will testify on trial
+  parenting: children against parents under persecution, not raising them
+  serious-illness-and-dying: death here is martyrdom, not illness
+  servant-of-the-lord: a servant and his lord in a proverb, not Isaiah's servant
+  the-cross: the cross here is the disciple's, not Christ's atoning death
+  the-house-of-god: a household picture for Jesus and his disciples, not God's dwelling
+words_only: [abiding-in-christ, assurance-of-salvation, day-of-the-lord, deliverance, empowered-by-the-spirit, family-reconciliation, god-reigns, harmony-with-others, holiness, hope-in-despair, knowing-god, peace-among-nations, pregnancy-and-child-loss, repentance, seeking-god, the-name-of-god, walking-by-the-spirit]
+torrey_no:
+  "Emblems of the Holy Spirit, The @16": the doves picture harmless disciples, not the Spirit
+  "Missionary Work By Ministers @16": the verse warns of enemies; it does not speak of sharing the gospel
+  "Ministers @27": the command to proclaim is taken under boldness and sharing your faith
+  "Anger of God, The @28": God's power to destroy is taken under hell and the fear of the Lord
+  "Martyrdom @28": not fearing those who kill is taken under fear-not and boldness
+  "Ministers @28": not fearing those who kill is taken under fear-not and boldness
+  "Gospel, The @37": Christ above family; the gospel message is not spoken of
+  "Love to Christ @38": taking the cross is taken under surrender; love is named in 10:37
+  "Life, Natural @39": losing life for Christ, not why people die or what the soul is
+  "Christ, the Head of the Church @1": sending the twelve, not Christ's rank over all
+  "Devil, The @1": authority over unclean spirits; Satan is not named
+  "Power of Christ, The @1": authority given to the twelve, not Christ's rank over all
+  "Christ, the Head of the Church @7": what the twelve are to preach, not Christ's rank over all
+  "Alliance and Society With the Enemies of God @16": disciples sent among enemies, not joined to them
+  "Courts of Justice @17": courts as places of persecution, not teaching on justice
+  "Riches @22": riches are not mentioned
+  "Life, Natural @23": fleeing a city; nothing on mortality or the soul
+  "Blasphemy @25": an insult to Jesus and his own, not God's name kept holy
+  "Wisdom of God, The @29": the Father's care of sparrows, not design or the heart searched
+  "Wisdom of God, The @30": the Father's care of his own, not design or the heart searched
+  "Warfare of Saints @35": enmity in a family over Christ, not war with the devil
+  "Warfare of Saints @36": enmity in a family over Christ, not war with the devil
+proposals:
+  - "10:23 (flee into the next city) is Christ's own word that leaving danger is not faithlessness; a person might weigh it for refuge-and-justice-for-the-oppressed, where it stands at supporting"
+  - "10:29-31 is the part of 10:26-31 that could be shown to a frightened person without 10:28; fear-not is graded on the whole argument and is not safe"
+  - "10:34 (not peace, but a sword) must not be offered under warfare: the sword is division in a family over Christ"
+  - "10:5-6 must not be offered under gentile-inclusion or favoritism without Matthew 28:19: the limit was for that journey"
+  - "division in a family over Christ (10:21, 10:34-37) has no theme of its own; family-reconciliation is its opposite"

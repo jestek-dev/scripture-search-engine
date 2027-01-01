@@ -1,0 +1,324 @@
+book: Matthew
+chapter: 2
+units:
+  - [1, 2, "Wise men come from the east to worship the one born King of the Jews"]
+  - [3, 8, "Herod is troubled; the scribes name Bethlehem; he sends the wise men on"]
+  - [9, 12, "The star leads them to the child; they rejoice, worship and give gifts"]
+  - [13, 15, "Warned in a dream, Joseph flees to Egypt with the child and his mother"]
+  - [16, 18, "Herod kills the boys of Bethlehem; Rachel weeps for her children"]
+  - [19, 23, "Herod dead, the family returns and settles in Nazareth"]
+records:
+  - at: 2:1-6
+    theme: messianic-prophecy
+    grade: central
+    quotes: ["Now when Jesus was born in Bethlehem of Judea", "he asked them where the Christ would be born. They said to him, “In Bethlehem of Judea, for this is written through the prophet", "out of you shall come a governor who shall shepherd my people, Israel."]
+    why: Jesus is born in Bethlehem, and the chief priests and scribes answer from the prophet, in words found at Micah 5:2, that the Christ would be born there.
+    speakers: [narrator, crowd]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+    consulted: {jfb: "agrees; calls it a testimony from the highest tribunal to Micah 5:2"}
+    search: prophecies about jesus
+    safe: yes
+  - at: 2:13-15
+    theme: messianic-prophecy
+    grade: central
+    quotes: ["an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt", "that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”"]
+    why: Matthew says the child's stay in Egypt fulfils the Lord's word through the prophet; in Hosea 11:1 that word speaks of Israel, and he reads it of Jesus.
+    speakers: [narrator, angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+      - {id: barnes, locator: "2:15", sentence: "It might be said to be fulfilled in his calling Jesus from Egypt, because the words in Hosea aptly expressed this also."}
+    search: old testament prophecies about christ
+    safe: no
+    unsafe_for: {illness-and-loss: "a parent whose child died may ask why this child alone was warned in time"}
+    names: ["flight to egypt"]
+  - at: 2:16-18
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["Then that which was spoken by Jeremiah the prophet was fulfilled"]
+    why: Matthew says Jeremiah's words were fulfilled when Herod killed the boys; they speak of the mothers' weeping, not of the Christ.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:19-23
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["an angel of the Lord appeared in a dream to Joseph in Egypt", "He arose and took the young child and his mother, and came into the land of Israel.", "lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets that he will be called a Nazarene."]
+    why: Matthew says that living in Nazareth fulfilled what was spoken through the prophets; he names no one prophet and quotes no one verse.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "2:23", sentence: "When Matthew says, therefore, that the prophecies were fulfilled, it means, that the predictions of the prophets that he should be of humble life, and rejected, were fully accomplished in his being an inhabitant of Nazareth, and despised as such ."}
+    search: prophecies about jesus
+    safe: yes
+  - at: 2:1-11
+    theme: honor-the-son
+    grade: direct
+    quotes: ["Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.", "They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him."]
+    why: Wise men from the east come to worship the one born King of the Jews, and when they find the child with Mary they fall down and worship him.
+    speakers: [crowd, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:11", sentence: "We have here the wise men's humble attendance upon this new-born King of the Jews, and the honours they paid him."}
+    consulted: {barnes: "reads it as homage to a king, not as to God", jfb: "reads it as a lofty spiritual homage"}
+    search: jesus received worship
+    safe: yes
+    names: ["wise men"]
+  - at: 2:1-11
+    theme: worship
+    grade: supporting
+    quotes: ["they fell down and worshiped him. Opening their treasures, they offered to him gifts"]
+    why: The wise men bow down to the child and offer gifts; Matthew reports what they did and does not teach from it how to worship.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: capped
+  - at: 2:1-2
+    theme: god-reigns
+    grade: supporting
+    quotes: ["Where is he who is born King of the Jews?"]
+    why: The wise men call the child the one born King of the Jews; they say nothing of God reigning over all.
+    speakers: [crowd]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:1-2
+    theme: seeking-god
+    grade: supporting
+    quotes: ["Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him."]
+    why: The wise men travel and ask where the newborn King is; they seek a child to worship, and the text does not call it seeking God.
+    speakers: [crowd]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:4-6
+    theme: shepherds-and-the-flock
+    grade: supporting
+    quotes: ["for out of you shall come a governor who shall shepherd my people, Israel"]
+    why: The governor from Bethlehem shall shepherd God's people Israel; the answer is about where the Christ is born, not about his shepherding.
+    speakers: [crowd]
+    treated: affirmed
+    mode: prophecy
+    polarity: supports
+    label: [church-polity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 2:9-11
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["When they saw the star, they rejoiced with exceedingly great joy."]
+    why: The wise men rejoice at seeing the star that leads to the child; it is a step on the way to their worship.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:13-15
+    theme: gods-protection
+    grade: direct
+    quotes: ["an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.”"]
+    why: The Lord's angel warns Joseph that Herod will seek to destroy the child and sends the family to Egypt; they stay there until Herod's death.
+    speakers: [narrator, angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:13", sentence: "God, who made Moab a shelter to his outcasts, makes Egypt a refuge for his Son."}
+    search: divine protection
+    safe: no
+    unsafe_for: {illness-and-loss: "a parent whose child died may ask why this child alone was warned in time"}
+    not_for: ["why did god let my child die"]
+    names: ["flight to egypt"]
+  - at: 2:13-15
+    theme: refuge-and-justice-for-the-oppressed
+    grade: supporting
+    quotes: ["Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him."]
+    why: The Lord's angel tells Joseph to flee with the child from a ruler who means to kill him; that others in danger may flee is for the reader to conclude.
+    speakers: [angel]
+    treated: affirmed
+    mode: command
+    to: Joseph, for the child and his mother
+    reach: Spoken to Joseph; Christ later tells his disciples to flee when persecuted, Matthew 10:23.
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:13-15
+    theme: sojourners-and-strangers
+    grade: supporting
+    quotes: ["He arose and took the young child and his mother by night and departed into Egypt"]
+    why: The family lives in Egypt until Herod's death; Matthew says nothing of what it was to be strangers there.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:13-15
+    theme: angels
+    grade: direct
+    quotes: ["behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt"]
+    why: An angel of the Lord appears to Joseph in a dream, warns him of Herod and tells him where to go.
+    speakers: [narrator, angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Angels, point: "Communicate the will of God and Christ"}
+    consulted: {mhc: "agrees that God tells Joseph the danger by an angel"}
+    search: the angel of the lord
+    safe: no
+    unsafe_for: {illness-and-loss: "a parent whose child died may ask why this child alone was warned in time"}
+  - at: 2:19-21
+    theme: angels
+    grade: direct
+    quotes: ["behold, an angel of the Lord appeared in a dream to Joseph in Egypt, saying, “Arise and take the young child and his mother, and go into the land of Israel"]
+    why: An angel of the Lord appears to Joseph in Egypt and sends him back to the land of Israel because those who sought the child's life are dead.
+    speakers: [narrator, angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Angels, point: "Communicate the will of God and Christ"}
+    consulted: {mhc: "agrees that the orders were sent by an angel"}
+    search: angels in the bible
+    safe: yes
+  - at: 2:13-15
+    theme: dreams-and-visions
+    grade: direct
+    quotes: ["an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt"]
+    why: In a dream the Lord's angel tells Joseph plainly of the danger and where to go, and Joseph gets up and goes.
+    speakers: [narrator, angel]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "2:13", sentence: "Joseph knew neither the danger the child was in, nor how to escape it; but God by an angel, tells him both in a dream, as before he directed him in like manner what to do, ch. i. 20 ."}
+    search: god speaking through dreams
+    safe: no
+    unsafe_for: {illness-and-loss: "a parent whose child died may ask why this child alone was warned in time"}
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 2:19-23
+    theme: dreams-and-visions
+    grade: supporting
+    quotes: ["Being warned in a dream, he withdrew into the region of Galilee"]
+    why: Two more dreams bring Joseph back from Egypt and turn him to Galilee; the account is told for how the child came to live in Nazareth.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 2:19-23
+    theme: guidance
+    grade: supporting
+    quotes: ["Arise and take the young child and his mother, and go into the land of Israel", "Being warned in a dream, he withdrew into the region of Galilee"]
+    why: Joseph is told when to go back and is turned aside to Galilee; this is direction for the child's safety, not a promise to everyone who asks.
+    speakers: [angel, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 2:13-14
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["He arose and took the young child and his mother by night and departed into Egypt"]
+    why: Told by the angel to go, Joseph gets up and leaves by night; Matthew reports it and draws no lesson.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: capped
+  - at: 2:16-18
+    theme: grief-and-loss
+    grade: direct
+    quotes: ["sent out and killed all the male children who were in Bethlehem", "A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more."]
+    why: After Herod kills the boys of Bethlehem, Matthew lets Jeremiah's words speak, Rachel weeping for her children and refusing comfort because they are no more.
+    speakers: [narrator]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: barnes, locator: "2:17", sentence: "The language and the image aptly and beautifully expressed the sorrows of the mothers in Bethlehem, when Herod slew their infant children."}
+    search: my child died
+    safe: no
+    unsafe_for: {illness-and-loss: "small children are killed and no comfort is given to their mothers", suicide-and-self-harm: "grief is left without comfort or hope in these verses"}
+    names: ["slaughter of the innocents"]
+  - at: 2:16-18
+    theme: pregnancy-and-child-loss
+    grade: direct
+    quotes: ["killed all the male children who were in Bethlehem", "Rachel weeping for her children; she wouldn’t be comforted, because they are no more."]
+    why: Boys of two years old and under are killed, and Jeremiah's Rachel weeps for her children, and will not be comforted, because they are no more.
+    speakers: [narrator]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    sources:
+      - {id: clarke, locator: "2:18", sentence: "As if he had said, Bethlehem at this time resembled Rama; for as Rachel might be said to weep over her children, which were slaughtered or gone into captivity; so in Bethlehem, the mothers lamented bitterly their children, because they were slain."}
+    search: lost my child
+    safe: no
+    unsafe_for: {illness-and-loss: "a mother who lost a baby meets murdered children and no comfort", suicide-and-self-harm: "grief is left without comfort or hope in these verses"}
+    label: ["held:abortion", not-cited-for-a-side]
+  - at: 2:16-18
+    theme: lament
+    grade: supporting
+    quotes: ["lamentation, weeping and great mourning, Rachel weeping for her children"]
+    why: Jeremiah's picture of Rachel's weeping is quoted over the dead boys; no one here brings the complaint to God.
+    speakers: [narrator]
+    treated: affirmed
+    mode: lament
+    polarity: laments
+    because: not-the-main-subject
+  - at: 2:16
+    theme: human-anger
+    grade: supporting
+    quotes: ["Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children"]
+    why: Herod, exceedingly angry, has the boys of Bethlehem killed; his rage explains the killing, and nothing is taught about anger.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 2:16-18
+    theme: justice-and-oppression
+    grade: supporting
+    quotes: ["Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children"]
+    why: A king kills children out of anger; Matthew records the deed and the weeping, and says nothing here of justice.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: laments
+    because: not-the-main-subject
+not_about:
+  comforting-others: Rachel refuses comfort; no one is shown or told how to comfort
+  fear-not: Joseph is afraid of Archelaus; no one tells him not to fear
+  god-of-all-comfort: The one word of comfort here is that Rachel would not have it
+  hope-in-despair: Herod sought the child's life; no one here wants to die
+  salvation: The child is born in Bethlehem; being born again is not meant
+  serious-illness-and-dying: Herod's death is a date, not comfort for the dying
+  spiritual-gifts: Gold, frankincense and myrrh, not gifts of the Spirit
+words_only: [jesus-the-only-way, repentance, second-coming, sharing-your-faith, surrender-to-god, the-house-of-god]
+torrey_no:
+  "Human Nature of Christ, The @2": says he is born King, not that God became man or of a virgin
+  "Titles and Names of Christ @2": the title King of the Jews, not an I am saying
+  "Titles and Names of Christ @6": the title governor, not an I am saying
+  "Titles and Names of Christ @23": the name Nazarene, not an I am saying
+  "Deceit @8": Herod's pretence is a step in the story; nothing is taught about truth
+  "Kings @11": gifts to a newborn King, nothing on duties to rulers
+  "Obedience to God @12": one clause on their road home, with no lesson drawn
+  "Persecution @13": a child carried from Herod, not believers suffering for Christ
+proposals:
+  - "refuge-and-justice-for-the-oppressed at 2:13-15: God's own angel tells a family to flee a violent man. Supporting by the rules, since the lesson is the reader's, but it is of real worth to someone afraid at home."
+  - "why-god-allows-suffering must not be given 2:16-18: the text says what was fulfilled and gives no reason for the children's deaths."
+  - "Jeremiah 31:15-17 carries the comfort that follows Rachel's weeping; a grief search needs that range rather than Matthew 2:18."

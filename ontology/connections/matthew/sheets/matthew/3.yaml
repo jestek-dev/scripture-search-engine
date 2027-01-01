@@ -1,0 +1,371 @@
+book: Matthew
+chapter: 3
+units:
+  - [1, 6, "John preaches repentance in the wilderness; crowds confess their sins and are baptized"]
+  - [7, 10, "John warns the Pharisees and Sadducees: bear fruit, do not lean on Abraham"]
+  - [11, 12, "One mightier is coming, who baptizes in the Holy Spirit and separates wheat from chaff"]
+  - [13, 15, "Jesus comes to be baptized, and John gives way"]
+  - [16, 17, "The Spirit comes down on Jesus and the voice from heaven calls him beloved Son"]
+records:
+  - at: 3:1-2
+    theme: repentance
+    grade: central
+    quotes: ["John the Baptizer came, preaching in the wilderness of Judea, saying, “Repent, for the Kingdom of Heaven is at hand!”"]
+    why: John's preaching is summed up in one command, repent, and one reason, that the Kingdom of Heaven is at hand.
+    speakers: [narrator, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the people who came out to John in the wilderness of Judea
+    reach: Jesus preaches the same words in Matthew 4:17, and Acts 17:30 says God commands all people everywhere to repent.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Repentance, point: "By John the Baptist."}
+      - {id: mhc, locator: "3:2", sentence: "John Baptist's business was to call men to repent of their sins;"}
+    search: repentance
+    safe: yes
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    names: ["john the baptist"]
+  - at: 3:1-2
+    theme: kingdom-of-heaven
+    grade: central
+    quotes: ["John the Baptizer came, preaching in the wilderness of Judea, saying, “Repent, for the Kingdom of Heaven is at hand!”"]
+    why: John announces that the Kingdom of Heaven is at hand, and calls for repentance because of it.
+    speakers: [narrator, prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: the people who came out to John in the wilderness of Judea
+    reach: Jesus takes up the same announcement in Matthew 4:17 and sends the twelve out with it in Matthew 10:7.
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "3:2", sentence: "In this sense it is meant that the time when Christ should reign , or set up his kingdom, or begin his dominion on earth, under the Christian economy, was about to commence."}
+    search: kingdom of heaven meaning
+    safe: yes
+    label: [millennial-views, not-cited-for-a-side]
+  - at: 3:1-3
+    theme: witness-testimony
+    grade: direct
+    quotes: ["John the Baptizer came, preaching in the wilderness of Judea", "For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!”"]
+    why: Matthew says John is the voice Isaiah spoke of, crying in the wilderness to make the way of the Lord ready.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "3:3", sentence: "As applied to John, it means, that he was sent to remove obstructions, and to prepare the people for the coming of the Messiah; like a herald going before an army on the march, to make preparations for their coming."}
+    search: voice of one crying in the wilderness
+    safe: yes
+    names: ["john the baptist"]
+  - at: 3:1-3
+    theme: messianic-prophecy
+    grade: direct
+    quotes: ["John the Baptizer came, preaching in the wilderness of Judea", "For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready!"]
+    why: Matthew says Isaiah spoke of John, who makes the Lord's way ready; the words, at Isaiah 40:3, are cited of the forerunner rather than of Christ himself.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Prophecies Respecting Christ, point: "Fulfilled."}
+    consulted: {jfb: "agrees; calls John the predicted forerunner"}
+    search: old testament prophecies about christ
+    safe: yes
+  - at: 3:1-3
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["make the way of the Lord ready! Make his paths straight!"]
+    why: Isaiah's words about the way of the Lord are used of John's work before Jesus comes; the reader must join the two to call Jesus Lord.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:1-6
+    theme: baptism
+    grade: direct
+    quotes: ["John the Baptizer came, preaching in the wilderness of Judea", "Then people from Jerusalem, all of Judea, and all the region around the Jordan went out to him. They were baptized by him in the Jordan, confessing their sins."]
+    why: People come out to John from the whole region, and he baptizes them in the Jordan as they confess their sins.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Baptism, point: "As administered by John", other_points: ["Confession of sin necessary to"]}
+    consulted: {barnes: "agrees it signified cleansing from sins; argues about mode, not followed here"}
+    search: baptism
+    safe: yes
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+  - at: 3:5-6
+    theme: forgiveness-of-sins
+    grade: supporting
+    quotes: ["They were baptized by him in the Jordan, confessing their sins."]
+    why: The crowds confess their sins as they are baptized; Matthew does not say here that they are forgiven.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:7-10
+    theme: repentance
+    grade: direct
+    quotes: ["Therefore produce fruit worthy of repentance!", "every tree that doesn’t produce good fruit is cut down, and cast into the fire."]
+    why: John tells the Pharisees and Sadducees to produce fruit worthy of repentance, and warns what happens to a tree without good fruit.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: Pharisees and Sadducees coming for John's baptism
+    reach: Acts 26:20 has Paul calling Jews and Gentiles alike to do works worthy of repentance.
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Repentance, point: "Should be evidenced by fruits"}
+      - {id: barnes, locator: "3:8", sentence: "Meet for repentance , Fit for repentance; appropriate to it--the proper expression of repentance."}
+    search: turn from sin
+    safe: no
+    unsafe_for: {spiritual-despair: "someone who fears God has cast them off hears offspring of vipers and the fire"}
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 3:7-10
+    theme: good-works
+    grade: supporting
+    quotes: ["Therefore produce fruit worthy of repentance!"]
+    why: The good fruit John asks for is the fruit of repentance; his point is to warn people who come without it.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: Pharisees and Sadducees coming for John's baptism
+    reach: Acts 26:20 has Paul calling Jews and Gentiles alike to do works worthy of repentance.
+    polarity: warns
+    because: not-the-main-subject
+  - at: 3:7-9
+    theme: self-deception
+    grade: direct
+    quotes: ["Don’t think to yourselves, ‘We have Abraham for our father,’ for I tell you that God is able to raise up children to Abraham from these stones."]
+    why: John forbids his hearers to tell themselves, We have Abraham for our father, and calls them to produce fruit worthy of repentance.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: command
+    to: Pharisees and Sadducees coming for John's baptism
+    reach: Romans 2:28-29 likewise says that outward standing is not what counts with God.
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Self-Delusion, point: "Privileges entitle us to heaven."}
+    consulted: {barnes: "agrees they counted descent from Abraham as sufficient righteousness"}
+    search: self deception
+    safe: no
+    unsafe_for: {spiritual-despair: "someone unsure of God's welcome hears offspring of vipers and wrath to come"}
+  - at: 3:7-12
+    theme: divine-judgment
+    grade: central
+    quotes: ["who warned you to flee from the wrath to come?", "Even now the ax lies at the root of the trees. Therefore every tree that doesn’t produce good fruit is cut down, and cast into the fire.", "he who comes after me is mightier than I", "He will gather his wheat into the barn, but the chaff he will burn up with unquenchable fire."]
+    why: John warns of the wrath to come, the ax already at the root of the trees, and one who will gather his wheat and burn the chaff.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    sources:
+      - {id: barnes, locator: "3:10", sentence: "This is a beautiful and very striking figure of speech, and a very direct threatening of future wrath."}
+    search: gods judgment
+    safe: no
+    unsafe_for: {spiritual-despair: "someone sure God has rejected them will see themselves in the chaff", suicide-and-self-harm: "wrath and fire meet a person who already thinks they deserve to die", illness-and-loss: "a mourner may fear this for someone who has died"}
+    label: [nature-of-hell, not-cited-for-a-side]
+    names: ["john the baptist"]
+  - at: 3:7-12
+    theme: hell
+    grade: direct
+    quotes: ["who warned you to flee from the wrath to come?", "he who comes after me is mightier than I", "He will gather his wheat into the barn, but the chaff he will burn up with unquenchable fire."]
+    why: John speaks of the wrath to come, and says the one coming after him will gather his wheat and burn the chaff with unquenchable fire.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: prophecy
+    polarity: warns
+    sources:
+      - {id: torrey, locator: Hell, point: "Unquenchable fire."}
+    consulted: {barnes: "agrees, and takes a side on how long it lasts, not followed here"}
+    search: unquenchable fire
+    safe: no
+    unsafe_for: {spiritual-despair: "someone sure God has rejected them will see themselves in the chaff", suicide-and-self-harm: "fire meets a person who already thinks they deserve to die", illness-and-loss: "a mourner may fear this for someone who has died"}
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 3:11
+    theme: holy-spirit
+    grade: direct
+    quotes: ["I indeed baptize you in water for repentance, but he who comes after me is mightier than I, whose sandals I am not worthy to carry. He will baptize you in the Holy Spirit."]
+    why: John baptizes in water; the mightier one who comes after him will baptize in the Holy Spirit.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: promise
+    to: those who heard John at the Jordan
+    reach: In Acts 1:5 the risen Christ repeats it to his apostles, and in Acts 11:16-17 Peter sees it in Gentile believers.
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Baptism With the Holy Spirit, point: "Christ administered"}
+      - {id: barnes, locator: "3:11", sentence: "To be baptized with the Holy Ghost means, that the Messiah would send upon the world a far more powerful and mighty influence than had attended the preaching of John. Many more would be converted."}
+    search: baptized in the holy spirit
+    safe: yes
+    label: [continuation-or-cessation-of-gifts, not-cited-for-a-side]
+  - at: 3:11
+    theme: baptism
+    grade: direct
+    quotes: ["I indeed baptize you in water for repentance, but he who comes after me is mightier than I", "He will baptize you in the Holy Spirit."]
+    why: John says what his own baptism is, in water for repentance, and sets beside it the coming one's baptism in the Holy Spirit.
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Baptism, point: "Emblematic of the influences of the Holy Spirit", other_points: ["As administered by John"]}
+    consulted: {jfb: "agrees that the coming one alone baptizes with the Spirit"}
+    search: baptism
+    safe: yes
+    label: [baptism-and-salvation, not-cited-for-a-side]
+  - at: 3:11-14
+    theme: witness-testimony
+    grade: direct
+    quotes: ["he who comes after me is mightier than I, whose sandals I am not worthy to carry.", "Then Jesus came from Galilee to the Jordan to John, to be baptized by him. But John would have hindered him, saying, “I need to be baptized by you, and you come to me?”"]
+    why: John says the one coming after him is mightier than he is, and when Jesus comes John says he himself needs to be baptized by him.
+    speakers: [prophet-or-apostle-teaching, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "3:14", sentence: "But it were a pity if, in the glory of this testimony to Christ, we should miss the beautiful spirit in which it was borne--\"Lord, must I baptize Thee?"}
+    search: testimony of john the baptist
+    safe: no
+    unsafe_for: {spiritual-despair: "verse 12, the chaff and unquenchable fire, stands in the middle of the row"}
+    label: [nature-of-hell, not-cited-for-a-side]
+  - at: 3:11-14
+    theme: humble-exaltation
+    grade: supporting
+    quotes: ["whose sandals I am not worthy to carry", "I need to be baptized by you, and you come to me?"]
+    why: John puts himself below Jesus; the words tell who Jesus is, and nothing is said of God lifting up the humble.
+    label: [nature-of-hell, not-cited-for-a-side]
+    speakers: [prophet-or-apostle-teaching]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:13-17
+    theme: baptism
+    grade: central
+    quotes: ["Then Jesus came from Galilee to the Jordan to John, to be baptized by him.", "Allow it now, for this is the fitting way for us to fulfill all righteousness.", "Jesus, when he was baptized, went up directly from the water"]
+    why: Jesus comes to John to be baptized, answers John's protest that this is fitting to fulfill all righteousness, and is baptized.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Baptism, point: "Sanctioned by Christ’s submission to it"}
+    consulted: {barnes: "agrees that Jesus gave John's baptism the sanction of his example"}
+    search: baptism
+    safe: yes
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    names: ["baptism of jesus"]
+  - at: 3:13-15
+    theme: obedience-to-the-word
+    grade: supporting
+    quotes: ["Allow it now, for this is the fitting way for us to fulfill all righteousness."]
+    why: Jesus gives fulfilling all righteousness as his reason to be baptized; the verses do not speak of hearing a word and doing it.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 3:16-17
+    theme: holy-spirit
+    grade: direct
+    quotes: ["Jesus, when he was baptized, went up directly from the water", "He saw the Spirit of God descending as a dove, and coming on him."]
+    why: As Jesus comes from his baptism the Spirit of God descends as a dove and comes on him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Emblems of the Holy Spirit, The", point: "A dove"}
+    consulted: {barnes: "agrees; takes it as a sign that Jesus was set apart as Messiah"}
+    search: holy spirit
+    safe: yes
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+  - at: 3:16-17
+    theme: trinity
+    grade: direct
+    quotes: ["Jesus, when he was baptized, went up directly from the water", "He saw the Spirit of God descending as a dove, and coming on him. Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”"]
+    why: Jesus stands newly baptized, the Spirit of God comes on him, and the voice from heaven calls him my beloved Son, all in one scene.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "3:17", sentence: "The baptism of Jesus has usually been considered a striking manifestation of the doctrine of the Trinity, or the doctrine that there are Three Persons in the Divine Nature."}
+    search: father son and holy spirit
+    safe: yes
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+  - at: 3:16-17
+    theme: witness-testimony
+    grade: direct
+    quotes: ["Jesus, when he was baptized, went up directly from the water", "Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”"]
+    why: At Jesus' baptism the voice from heaven says who he is, my beloved Son, with whom I am well pleased.
+    speakers: [narrator, god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "3:17", sentence: "It was a public declaration that Jesus was the Messiah."}
+    search: testify about jesus
+    safe: yes
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+  - at: 3:16-17
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["This is my beloved Son, with whom I am well pleased."]
+    why: The voice from heaven calls Jesus my beloved Son; what Son means for his being God is taught elsewhere, as in John 5:18.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 3:16-17
+    theme: supremacy-of-christ
+    grade: supporting
+    quotes: ["This is my beloved Son, with whom I am well pleased."]
+    why: God owns Jesus as his beloved Son; the words speak of God's delight in him, not of his rank over all things.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 3:16-17
+    theme: messianic-prophecy
+    grade: supporting
+    quotes: ["He saw the Spirit of God descending as a dove, and coming on him."]
+    why: The Spirit comes on Jesus, as Isaiah 11:2 and 42:1 say of the one God chooses; Matthew cites no prophecy here.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 3:16-17
+    theme: servant-of-the-lord
+    grade: supporting
+    quotes: ["This is my beloved Son, with whom I am well pleased."]
+    why: The Spirit on Jesus and God's pleasure in him recall the servant of Isaiah 42:1; the voice says Son, and the servant is not named.
+    speakers: [god]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    because: not-the-main-subject
+not_about:
+  adoption-as-gods-children: Children raised up to Abraham, not people adopted by God
+  guidance: The way of the Lord made ready, not direction for a life
+  holiness: Only the name Holy Spirit; no call to be holy
+  jesus-the-only-way: The fitting way is about being baptized, not the way to God
+words_only: [empowered-by-the-spirit, running-from-god, satan, sharing-your-faith, surrender-to-god, unanswered-prayer]
+torrey_no:
+  "Prophets @4": John's rough clothing and food, not persecution or a watchman's charge
+  "Sabbath, The @4": John's clothing; the Sabbath is not in view
+  "Reproof @7": John's rebuke is given; nothing is said about receiving one well
+  "Jews, The @9": a warning to those who came, not God's plan for Israel
+  "Righteousness @15": Christ's fulfilling of righteousness, not a person's integrity
+proposals:
+  - "3:9 has been used to scorn Jewish people. John speaks to religious leaders who came to him, and is a Jew calling Jews to repent; a row should never be presented as a word against a people."
+  - "The WEB at 3:11 ends at Holy Spirit; other Bibles add and with fire, which is sure at Luke 3:16. No record here rests on it."

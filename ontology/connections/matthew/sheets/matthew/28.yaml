@@ -1,0 +1,272 @@
+book: Matthew
+chapter: 28
+units:
+  - [1, 7, "An angel rolls away the stone and tells two women that Jesus has risen"]
+  - [8, 10, "The women meet the risen Jesus, worship him, and are sent to tell his brothers"]
+  - [11, 15, "The guards are paid to say that the disciples stole the body"]
+  - [16, 20, "In Galilee the risen Jesus claims all authority, sends the eleven to all nations and promises to be with them"]
+records:
+  - at: 28:1-10
+    theme: resurrection
+    grade: central
+    quotes: ["for I know that you seek Jesus, who has been crucified. He is not here, for he has risen, just like he said.", "behold, Jesus met them, saying, “Rejoice!” They came and took hold of his feet, and worshiped him."]
+    why: The angel shows the women the empty place and says that Jesus has risen, and then Jesus himself meets them and they take hold of his feet.
+    speakers: [angel, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Resurrection of Christ, The", point: "The women.", other_points: ["Angels."]}
+      - {id: mhc, locator: "28:6", sentence: "For the proof of Christ's resurrection, we have here the testimony of the angel, and of Christ himself, concerning his resurrection."}
+    search: he is risen
+    question: god.jesus
+    safe: yes
+    names: ["resurrection of jesus"]
+  - at: 28:2-4
+    theme: angels
+    grade: direct
+    quotes: ["Behold, there was a great earthquake, for an angel of the Lord descended from the sky and came and rolled away the stone from the door and sat on it."]
+    why: An angel of the Lord comes down from the sky, rolls away the stone and sits on it, and the guards shake with fear of him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Angels, point: "Execute the purposes of God"}
+      - {id: clarke, locator: "28:2", sentence: "The angel of the Lord descended from heaven - Matthew is very particular in this, to show that the word angel is not to be taken in the sense of an ordinary messenger, who might have come from Joseph of Arimathea, or from any other; but in the sense of an extraordinary messenger, who descended from God, out of heaven, for this very purpose."}
+    search: the angel of the lord
+    question: god.angels
+    safe: yes
+  - at: 28:5-10
+    theme: fear-not
+    grade: direct
+    quotes: ["The angel answered the women, “Don’t be afraid, for I know that you seek Jesus, who has been crucified. He is not here, for he has risen, just like he said.", "Then Jesus said to them, “Don’t be afraid."]
+    why: First the angel and then the risen Jesus tell the women not to be afraid; the angel gives the reason, that Jesus has risen.
+    speakers: [angel, christ]
+    treated: affirmed
+    mode: command
+    to: Mary Magdalene and the other Mary at the tomb
+    reach: The reason given, that Jesus has risen, is the good news preached to all, 1 Corinthians 15:3-4
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "28:10", sentence: "He was the same Jesus with whom they had been before his death; and they had no reason now to fear him."}
+    search: do not be afraid
+    safe: yes
+  - at: 28:8-9
+    theme: joy-in-the-lord
+    grade: supporting
+    quotes: ["They departed quickly from the tomb with fear and great joy"]
+    why: The women run from the tomb with fear and great joy at the news; joy tells how they went, and "Rejoice!" is Jesus' greeting.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 28:9
+    theme: worship
+    grade: direct
+    quotes: ["behold, Jesus met them, saying, “Rejoice!” They came and took hold of his feet, and worshiped him."]
+    why: When the risen Jesus meets the women they take hold of his feet and worship him.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "28:9", sentence: "In this place the word worship seems to denote the homage due to the Messiah risen from the dead; regarded by them now in a proper light, and entitled to the honour which was due to God, agreeably to Jn 5:23 ."}
+    search: worship
+    safe: yes
+  - at: 28:10
+    theme: relapse-and-restoration
+    grade: supporting
+    quotes: ["Go tell my brothers that they should go into Galilee, and there they will see me."]
+    why: Jesus calls the disciples, who had fled at 26:56, "my brothers" and promises to meet them; their failure is not mentioned here.
+    speakers: [christ]
+    treated: affirmed
+    mode: promise
+    to: the disciples, through the women at the tomb
+    reach: The New Testament says he is not ashamed to call those he sanctifies brothers, Hebrews 2:11
+    polarity: supports
+    because: not-the-main-subject
+  - at: 28:11-15
+    theme: resurrection
+    grade: supporting
+    quotes: ["some of the guards came into the city and told the chief priests all the things that had happened"]
+    why: The guards report what happened at the tomb and are paid to say the body was stolen; the rising is not stated in these verses.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: objects
+    because: not-the-main-subject
+  - at: 28:11-15
+    theme: opposition-to-gods-work
+    grade: supporting
+    quotes: ["they gave a large amount of silver to the soldiers, saying, “Say that his disciples came by night and stole him away while we slept."]
+    why: The chief priests and elders pay the soldiers to spread the false story that the disciples stole the body of Jesus.
+    speakers: [narrator, opponent]
+    treated: corrected
+    mode: narrative
+    polarity: warns
+    because: capped
+  - at: 28:11-15
+    theme: slander-and-false-accusation
+    grade: supporting
+    quotes: ["Say that his disciples came by night and stole him away while we slept."]
+    why: The soldiers are told to accuse the disciples falsely of stealing the body; how to bear false accusation is not in view.
+    speakers: [opponent]
+    treated: corrected
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 28:11-15
+    theme: honesty
+    grade: supporting
+    quotes: ["So they took the money and did as they were told."]
+    why: Soldiers take money to tell a false story; the lie is told to explain a report, not to teach truthfulness.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: warns
+    because: not-the-main-subject
+  - at: 28:16-17
+    theme: resurrection
+    grade: supporting
+    quotes: ["When they saw him, they bowed down to him; but some doubted."]
+    why: The eleven see Jesus in Galilee as he had promised; these verses do not themselves say that he has risen.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 28:16-17
+    theme: worship
+    grade: supporting
+    quotes: ["When they saw him, they bowed down to him; but some doubted."]
+    why: The eleven bow down when they see Jesus; it is a step towards the words he speaks to them.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 28:16-20
+    theme: doubt
+    grade: supporting
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    quotes: ["When they saw him, they bowed down to him; but some doubted.", "Jesus came to them and spoke to them"]
+    why: Some doubt when they see Jesus, and he comes near and speaks to them all; the text says no more about the doubt.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 28:18
+    theme: supremacy-of-christ
+    grade: direct
+    quotes: ["Jesus came to them and spoke to them, saying, “All authority has been given to me in heaven and on earth."]
+    why: The risen Jesus says that all authority in heaven and on earth has been given to him.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Power of Christ, The", point: "Unlimited."}
+      - {id: mhc, locator: "28:18", sentence: "Christ is the sole universal Monarch, he is Lord of all, Acts x. 36 ."}
+    search: is christ supreme over all
+    question: god.jesus
+    safe: yes
+  - at: 28:18-20
+    theme: sharing-your-faith
+    grade: central
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    quotes: ["Jesus came to them and spoke to them, saying, “All authority has been given to me in heaven and on earth. Go and make disciples of all nations"]
+    why: With all authority given to him, Jesus sends his disciples to make disciples of all nations, baptizing and teaching them.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: command
+    to: the eleven disciples on the mountain in Galilee
+    reach: The task is all nations and the promise runs to the end of the age, beyond the eleven's own lives
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Missionary Work By Ministers, point: "Commanded"}
+      - {id: barnes, locator: "28:19", sentence: "Jesus broke down the partition wall, and commissioned his disciples to go everywhere, and bring the world to the knowledge of himself."}
+    search: evangelism
+    question: church.evangelism-and-missions
+    safe: yes
+    names: ["great commission"]
+  - at: 28:18-20
+    theme: presence-of-god
+    grade: direct
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    quotes: ["Jesus came to them and spoke to them", "Behold, I am with you always, even to the end of the age."]
+    why: Jesus promises the disciples he sends out that he is with them always, to the end of the age.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: promise
+    to: the eleven disciples, as Jesus sends them to all nations
+    reach: The promise runs to the end of the age, beyond the eleven's own lives
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "28:20", sentence: "It may, therefore, be considered as a gracious promise to aid, strengthen, guide, and defend all his disciples, but more especially his ministers, to the end of time."}
+      - {id: mhc, locator: "28:20", sentence: "Always, pasas tas hemeras — all days, every day."}
+    search: the presence of god
+    safe: yes
+  - at: 28:18-20
+    theme: obedience-to-the-word
+    grade: direct
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    quotes: ["Go and make disciples of all nations", "teaching them to observe all things that I commanded you"]
+    why: Part of making disciples is teaching them to observe everything that Jesus commanded.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the eleven disciples on the mountain in Galilee
+    reach: What is to be observed is taught to the disciples made from all nations
+    polarity: supports
+    sources:
+      - {id: mhc, locator: "28:20", sentence: "To observe all things, that he has commanded, without exception; all the moral duties, and all the instituted ordinances."}
+    search: keep my commandments
+    safe: yes
+  - at: 28:18-20
+    theme: deity-of-christ
+    grade: supporting
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    quotes: ["All authority has been given to me in heaven and on earth.", "Behold, I am with you always, even to the end of the age."]
+    why: Jesus claims all authority and promises to be with his disciples always; that he is God is drawn from this, not said here.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 28:19
+    theme: holy-spirit
+    grade: supporting
+    label: [baptism-mode-or-subjects, not-cited-for-a-side]
+    quotes: ["in the name of the Father and of the Son and of the Holy Spirit"]
+    why: The Holy Spirit is named with the Father and the Son in baptism; nothing more is said of who he is or what he does.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: the eleven disciples on the mountain in Galilee
+    reach: The church still baptizes in this name
+    polarity: supports
+    because: not-the-main-subject
+not_about:
+  contentment: The money is a bribe; contentment is not in view
+  forgiveness-of-sins: “White as snow” describes the angel's clothing
+  guidance: The women are told where to go; direction for a life is not taught
+  holiness: “Holy” is only in the name of the Holy Spirit
+  peace-of-god: The leaders promise soldiers freedom from worry over a lie
+  sabbath-rest: The Sabbath only dates the morning
+excluded:
+  discipleship: The card says Matthew 28:19-20 is not taken again for this theme
+link_enough:
+  baptism: "28:20 speaks of teaching; the command to baptize is in the linked verse"
+  honor-the-son: "28:20 promises Jesus' presence; honour given to him is in the linked verses"
+words_only: [ascension, assurance-of-salvation, day-of-the-lord, do-not-lose-heart, empowered-by-the-spirit, family-reconciliation, fear-of-the-lord, knowing-god, salvation, seeking-god, surrender-to-god, the-name-of-god]
+torrey_no:
+  "Angels @5": the card leaves the angel's words at 28:5-6 to resurrection
+  "Ministers @16": the eleven gather; nothing is said of leading or keeping a flock
+  "Ministers @19": a sending to the nations, not teaching on leaders or their support
+  "Christ, the Head of the Church @19": "he sends the eleven; his authority is stated at 28:18"
+  "Baptism @20": this verse speaks of teaching, not baptizing
+proposals:
+  - "The name list has no entry for the guards' false report (28:11-15); a searcher may ask who stole the body of Jesus"

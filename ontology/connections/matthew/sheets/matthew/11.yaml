@@ -1,0 +1,629 @@
+book: Matthew
+chapter: 11
+units:
+- - 1
+  - 1
+  - Jesus finishes directing the twelve and goes on to teach and preach
+- - 2
+  - 6
+  - John asks from prison if Jesus is the one; Jesus answers by his works
+- - 7
+  - 15
+  - 'Jesus tells the crowds who John is: a prophet and more, the messenger, Elijah'
+- - 16
+  - 19
+  - This generation finds fault with John and with the Son of Man alike
+- - 20
+  - 24
+  - Woe to the cities that saw the mighty works and did not repent
+- - 25
+  - 27
+  - The Son thanks the Father, and says who knows and reveals him
+- - 28
+  - 30
+  - 'Come to me, all who labor: rest, a gentle master, an easy yoke'
+records:
+- at: '11:1'
+  theme: sharing-your-faith
+  grade: supporting
+  quotes:
+  - he departed from there to teach and preach in their cities
+  why: Jesus himself goes out to teach and preach once he has directed the twelve; the verse reports it in passing.
+  speakers:
+  - narrator
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:2-6
+  theme: signs-and-wonders
+  grade: central
+  quotes:
+  - Are you he who comes, or should we look for another?
+  - 'Go and tell John the things which you hear and see: the blind receive their sight, the lame walk, the lepers
+    are cleansed, the deaf hear, the dead are raised up'
+  why: 'John asks whether Jesus is the one who comes, and Jesus answers by pointing to what is heard and seen: the
+    blind see, the lame walk, the dead are raised.'
+  speakers:
+  - faithful-person
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Miracles
+    point: Jesus was proved to be the Messiah by
+    other_points:
+    - The Messiah was expected to perform
+  - id: barnes
+    locator: '11:4'
+    sentence: Jesus, therefore, performed the works which none but the Messiah could do; and John might easily infer
+      that he was the Christ.
+  search: miracles of jesus
+  safe: 'yes'
+  not_for:
+  - why has god not healed me
+  question: god.jesus
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+- at: 11:2-6
+  theme: doubt
+  grade: direct
+  quotes:
+  - Are you he who comes, or should we look for another?
+  - Go and tell John the things which you hear and see
+  - Blessed is he who finds no occasion for stumbling in me
+  why: From prison John asks whether Jesus is the one who comes or another is to be looked for; Jesus answers with
+    what is heard and seen, and a blessing.
+  speakers:
+  - faithful-person
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  sources:
+  - id: clarke
+    locator: '11:3'
+    sentence: It is very probable that John now began, through the length of his confinement, to entertain doubts,
+      relative to his kingdom, which perplexed and harassed his mind; and he took the most reasonable way to get
+      rid of them at once, viz. by applying to Christ himself.
+  consulted:
+    mhc: also allows that John's own faith was shaken by his circumstances
+  search: doubt
+  safe: 'yes'
+  question: walk.faith-and-doubt
+- at: 11:2-6
+  theme: messianic-prophecy
+  grade: supporting
+  quotes:
+  - Are you he who comes, or should we look for another?
+  - the poor have good news preached to them
+  why: Jesus answers the question about the one who comes with works that recall Isaiah 35:5-6 and 61:1, but he
+    does not name the prophet here.
+  speakers:
+  - faithful-person
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:2-6
+  theme: giving-an-answer
+  grade: supporting
+  quotes:
+  - Go and tell John the things which you hear and see
+  why: Jesus meets an honest question with evidence; it is his own answer about himself, not a charge to believers
+    on how to answer.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: narrative
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:4-5
+  theme: good-news-for-the-poor
+  grade: direct
+  quotes:
+  - the poor have good news preached to them
+  why: 'Jesus closes the list of what John''s messengers hear and see with this: the poor have good news preached
+    to them.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Gospel, The
+    point: The poor.
+  consulted:
+    clarke: explains the good news as Christ come to save sinners
+  search: good news to the poor
+  safe: 'yes'
+- at: '11:6'
+  theme: blessing
+  grade: direct
+  quotes:
+  - Blessed is he who finds no occasion for stumbling in me
+  why: Jesus calls blessed the one who finds no occasion for stumbling in him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  to: John, through the disciples he sent from prison
+  reach: 'The saying is worded for anyone: ''he who finds no occasion for stumbling in me'''
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Blessed, The
+    point: Who are not offended at Christ
+  - id: barnes
+    locator: '11:6'
+    sentence: Happy is he who can, notwithstanding that poverty and obscurity, see the evidence that I am the Messiah,
+      and follow me.
+  search: what does it mean to be blessed
+  safe: 'yes'
+- at: 11:9-11
+  theme: witness-testimony
+  grade: supporting
+  quotes:
+  - For this is he, of whom it is written, ‘Behold, I send my messenger before your face, who will prepare your
+    way before you.’
+  why: Jesus names John as the messenger sent to prepare the way; here Christ testifies about John, rather than
+    John about Christ.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+  names:
+  - john the baptist
+- at: '11:10'
+  theme: messianic-prophecy
+  grade: supporting
+  quotes:
+  - For this is he, of whom it is written, ‘Behold, I send my messenger before your face, who will prepare your
+    way before you.’
+  why: Jesus says John is the messenger of whom it is written; the written words are about the forerunner who prepares
+    the way.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:11-12
+  theme: kingdom-of-heaven
+  grade: direct
+  quotes:
+  - yet he who is least in the Kingdom of Heaven is greater than he
+  - From the days of John the Baptizer until now, the Kingdom of Heaven suffers violence, and the violent take it
+    by force.
+  why: Jesus says the least in the Kingdom is greater than John the Baptizer, and that since John's days the Kingdom
+    suffers violence and the violent take it by force.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: barnes
+    locator: '11:12'
+    sentence: Since the kingdom of heaven , or the gospel , has been preached, there has been a rush to it.
+  consulted:
+    clarke: takes verse 12 of earnest people pressing in; the text leaves the sense open
+  search: kingdom of heaven meaning
+  safe: 'yes'
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+- at: 11:18-19
+  theme: slander-and-false-accusation
+  grade: direct
+  quotes:
+  - For John came neither eating nor drinking, and they say, ‘He has a demon.’
+  - The Son of Man came eating and drinking, and they say, ‘Behold, a gluttonous man and a drunkard, a friend of
+    tax collectors and sinners!’ But wisdom is justified by her children.
+  why: 'Jesus reports what this generation says: that John has a demon, and that he himself is a glutton and a drunkard;
+    he answers that wisdom is justified by her children.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Slander
+    point: Jews.
+  - id: mhc
+    locator: '11:19'
+    sentence: 'As for Jesus Christ, they imputed his free and obliging conversation to the more vicious habit of
+      luxury and flesh-pleasing: Behold a gluttonous man and a wine-bibber.'
+  label:
+  - alcohol
+  - not-cited-for-a-side
+  search: when people lie about you
+  safe: 'yes'
+  not_for:
+  - can an alcoholic have one drink
+- at: 11:20-24
+  theme: divine-judgment
+  grade: central
+  quotes:
+  - Then he began to denounce the cities in which most of his mighty works had been done, because they didn’t repent.
+  - But I tell you, it will be more tolerable for Tyre and Sidon on the day of judgment than for you.
+  why: Jesus denounces the cities that saw most of his mighty works and did not repent, and says the day of judgment
+    will be more tolerable for Tyre, Sidon and Sodom.
+  speakers:
+  - narrator
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  sources:
+  - id: torrey
+    locator: Judgment, The
+    point: Neglected advantages increase condemnation at
+  consulted:
+    jfb: takes it of a judgment still future, of people and not of buildings
+  search: the day of judgment
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: Someone who fears they heard much and answered too late may hear their own sentence in these
+      woes.
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+- at: 11:20-24
+  theme: repentance
+  grade: direct
+  quotes:
+  - Then he began to denounce the cities in which most of his mighty works had been done, because they didn’t repent.
+  - they would have repented long ago in sackcloth and ashes
+  why: Jesus denounces the cities because they did not repent, and says Tyre and Sidon would have repented long
+    ago had they seen the same works.
+  speakers:
+  - narrator
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  sources:
+  - id: torrey
+    locator: Repentance
+    point: Condemned for neglecting.
+    other_points:
+    - Danger of neglecting
+  consulted:
+    mhc: says their sin was that they would not repent
+  search: repentance
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: Someone who fears they heard much and answered too late may hear their own sentence in these
+      woes.
+  label:
+  - baptism-and-salvation
+  - not-cited-for-a-side
+- at: 11:20-24
+  theme: signs-and-wonders
+  grade: supporting
+  quotes:
+  - For if the mighty works had been done in Tyre and Sidon which were done in you, they would have repented long
+    ago
+  why: The mighty works should have led the cities to repent and did not; the passage speaks of them to show why
+    the cities are judged.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  because: not-the-main-subject
+  label:
+  - healing-promised-now
+  - not-cited-for-a-side
+- at: 11:23-24
+  theme: hell
+  grade: supporting
+  quotes:
+  - You, Capernaum, who are exalted to heaven, you will go down to Hades.
+  why: Jesus tells Capernaum it will go down to Hades; the word is spoken of a city's fall, and the point is its
+    judgment.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  because: not-the-main-subject
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+- at: 11:25-26
+  theme: thanksgiving
+  grade: direct
+  quotes:
+  - I thank you, Father, Lord of heaven and earth, that you hid these things from the wise and understanding, and
+    revealed them to infants.
+  - Yes, Father, for so it was well-pleasing in your sight.
+  why: Jesus thanks the Father because he hid these things from the wise and revealed them to infants.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prayer-or-praise
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Thanksgiving
+    point: Christ set an example of
+  consulted:
+    mhc: says Christ returns thanks for the favour shown to the babes
+  search: give thanks
+  safe: 'yes'
+  not_for:
+  - is god hiding from me
+- at: 11:25-26
+  theme: prayer
+  grade: supporting
+  quotes:
+  - I thank you, Father, Lord of heaven and earth
+  why: Jesus speaks to his Father in thanks; the words are a prayer, but they are not given as teaching on how to
+    pray.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prayer-or-praise
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:25-26
+  theme: god-reigns
+  grade: supporting
+  quotes:
+  - I thank you, Father, Lord of heaven and earth
+  why: Jesus calls his Father Lord of heaven and earth; the title opens his thanks and is not the point of it.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prayer-or-praise
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:25-26
+  theme: humble-exaltation
+  grade: supporting
+  quotes:
+  - you hid these things from the wise and understanding, and revealed them to infants
+  why: The Father reveals to infants what he hid from the wise; the text speaks of revealing, and does not say he
+    lifts up the humble.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prayer-or-praise
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:25-26
+  theme: wisdom-from-god
+  grade: supporting
+  quotes:
+  - you hid these things from the wise and understanding, and revealed them to infants
+  why: What the wise do not see, the Father reveals to infants; understanding comes here as his gift, though no
+    one is told to ask for wisdom.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prayer-or-praise
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:25-27
+  theme: election-and-predestination
+  grade: supporting
+  quotes:
+  - he to whom the Son desires to reveal him
+  why: The Father hid and revealed as was well-pleasing to him, and the Son reveals the Father to whom he desires;
+    the words choose and predestine are not used.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+  label:
+  - election
+  - not-cited-for-a-side
+- at: '11:27'
+  theme: deity-of-christ
+  grade: supporting
+  quotes:
+  - No one knows the Son, except the Father; neither does anyone know the Father, except the Son
+  why: The Father and the Son know each other as no one else does; that this makes the Son equal with God is drawn
+    from the words, not said in them.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: '11:27'
+  theme: supremacy-of-christ
+  grade: supporting
+  quotes:
+  - All things have been delivered to me by my Father.
+  why: Jesus says all things have been delivered to him by his Father; the verse uses this to lead into who knows
+    and reveals the Father.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:27-28
+  theme: knowing-god
+  grade: central
+  quotes:
+  - No one knows the Son, except the Father; neither does anyone know the Father, except the Son and he to whom
+    the Son desires to reveal him.
+  - Come to me, all you who labor and are heavily burdened
+  why: Jesus says no one knows the Father except the Son and those to whom the Son desires to reveal him, and at
+    once calls all who labor to come to him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: barnes
+    locator: '11:27'
+    sentence: That is, no one man or angel clearly comprehends the character of the infinite God, but the Son--the
+      Lord Jesus--and he to whom he makes him known.
+  search: what does it mean to know god
+  safe: 'yes'
+  question: god.who-god-is
+- at: 11:27-28
+  theme: jesus-the-only-way
+  grade: direct
+  quotes:
+  - neither does anyone know the Father, except the Son and he to whom the Son desires to reveal him
+  - Come to me, all you who labor and are heavily burdened, and I will give you rest.
+  why: Jesus says the Father is known only by the Son and those to whom the Son reveals him, and in the next breath
+    calls all who labor to come to him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: mhc
+    locator: '11:27'
+    sentence: We are obliged to Christ for all the revelation we have of God the Father's will and love, ever since
+      Adam sinned; there is no comfortable intercourse between a holy God and sinful man, but in and by a Mediator,
+      John xiv. 6 .
+  search: the only way to heaven
+  safe: 'yes'
+  not_for:
+  - my mother died without believing
+- at: 11:28-30
+  theme: discipleship
+  grade: direct
+  quotes:
+  - Come to me, all you who labor and are heavily burdened, and I will give you rest.
+  - Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your
+    souls.
+  why: 'Jesus calls the burdened to come to him, take his yoke and learn from him, and says why: he is gentle and
+    humble in heart.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  to: all who labor and are heavily burdened
+  reach: Jesus words the call to 'all you who labor', so it comes to any reader
+  polarity: supports
+  sources:
+  - id: clarke
+    locator: '11:30'
+    sentence: Christ's yoke means, the obligation to receive him as the Messiah, to believe his doctrine, and to
+      be in all things conformed to his Word and to his Spirit.
+  consulted:
+    mhc: says Christ has opened a school and invites us to be his scholars
+  search: follow jesus
+  safe: 'yes'
+- at: 11:28-30
+  theme: surrender-to-god
+  grade: supporting
+  quotes:
+  - Take my yoke upon you and learn from me
+  why: To take Christ's yoke is to come under him; the yoke is a picture, and the rest he gives is the point.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  to: all who labor and are heavily burdened
+  reach: Jesus words the call to 'all you who labor'
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:28-30
+  theme: god-of-all-comfort
+  grade: supporting
+  quotes:
+  - Come to me, all you who labor and are heavily burdened, and I will give you rest.
+  why: Christ offers the heavily burdened rest in himself; the word is rest, and comfort in affliction is close
+    beside it.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  to: all who labor and are heavily burdened
+  reach: Jesus words the call to 'all you who labor'
+  polarity: supports
+  because: not-the-main-subject
+- at: 11:28-30
+  theme: salvation
+  grade: supporting
+  quotes:
+  - Come to me, all you who labor and are heavily burdened, and I will give you rest.
+  why: Christ calls all the burdened to come to him and find rest for their souls; being saved is not what the words
+    speak of.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  to: all who labor and are heavily burdened
+  reach: Jesus words the call to 'all you who labor'
+  polarity: supports
+  because: not-the-main-subject
+  label:
+  - perseverance
+  - not-cited-for-a-side
+- at: '11:29'
+  theme: humble-exaltation
+  grade: supporting
+  quotes:
+  - for I am gentle and humble in heart
+  why: Jesus says he is gentle and humble in heart; it is the reason to learn from him, and nothing is said of being
+    lifted up.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+not_about:
+  abiding-in-christ: '''Remained until today'' is said of Sodom''s survival'
+  faith-and-works: The cities' lack of repentance is judged; faith is never named
+  friendship: '''Friend of sinners'' is an insult thrown at Jesus, not teaching on friendship'
+  guidance: '''Well-pleasing in your sight'' is the Father''s own purpose, not direction for a life'
+  lament: The children's mourning is a market game in a comparison, not a lament to God
+  parenting: The children picture a generation nobody can please; raising children is not in view
+  resurrection: The dead raised in verse 5 are others; Jesus' own rising is not spoken of
+  suffering-for-christ: John's prison is only where he heard; his suffering is not spoken of
+  victory-in-christ: '''Greater'' compares John with the least in the Kingdom; no victory is spoken of'
+  work-and-diligence: The works are Christ's miracles, not daily labor
+  worship: Flute and dance belong to a children's game, not to worship
+words_only:
+- assurance-of-salvation
+- comforting-others
+- conscience
+- day-of-the-lord
+- deliverance
+- generosity
+- god-looks-at-the-heart
+- good-works
+- obedience-to-the-word
+- sabbath-rest
+- walking-in-the-light
+- wrestling-with-god
+torrey_no:
+  Jews, The @3: John asks for one who comes; nothing is said of Israel's future
+  Offence @6: Stumbling at Christ himself, not a matter of conscience between believers
+  Children @16: Children at play are a picture of a hard-to-please generation
+  Children @17: The same picture; nothing is taught about children or to them
+  Music @17: Flute and dance in a children's game, not praise to God
+  Gluttony @19: A false charge against Jesus, not teaching on eating or self-control
+  Reproof @20: Christ judges whole cities; no church or friend is correcting a believer
+  Sins, National @21: No city here turns back, and no judgment is withdrawn
+  Faith @22: The verse speaks of judgment; faith is neither named nor commanded
+  Gifts of God, The @28: The gift is rest, which the hand-linked theme already holds
+proposals:
+- 'A name to add: ''Elijah who is to come'' at 11:13-14 (with Malachi 4:5), where Jesus says John is Elijah; no
+  theme holds it.'
+- 11:12 is read two ways (earnest people press in, or violent people attack); the desk lists no dispute there. The
+  record quotes the words and takes neither reading.

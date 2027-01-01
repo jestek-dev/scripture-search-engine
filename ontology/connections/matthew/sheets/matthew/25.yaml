@@ -1,0 +1,669 @@
+book: Matthew
+chapter: 25
+units:
+- - 1
+  - 13
+  - Ten virgins wait for the bridegroom; the ready go in and the door is shut
+- - 14
+  - 30
+  - Servants trusted with talents; two are faithful, one hides his and is thrown out
+- - 31
+  - 33
+  - The Son of Man sits on his throne and separates all the nations
+- - 34
+  - 40
+  - The King welcomes those who cared for the least of his brothers
+- - 41
+  - 46
+  - The King sends away those who did not; eternal punishment and eternal life
+records:
+- at: 25:1-13
+  theme: second-coming
+  grade: central
+  quotes:
+  - Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.
+  - the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut
+  - Watch therefore, for you don’t know the day nor the hour
+  why: Christ pictures a bridegroom who comes late and finds only some ready; the oldest copies of 25:13 lack "in which the Son of Man is coming", which 24:44 says.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Second Coming of Christ, The
+    point: Illustrated
+  - id: barnes
+    locator: '25:10'
+    sentence: This part of the parable doubtless represents the entrance of those who are ready, or prepared, into the kingdom of God, when the Son of man shall come.
+  search: the second coming
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: a shut door and "I don’t know you" can sound like God's final word to someone who already feels shut out
+    acute-anxiety: it feeds a dread of not being ready in time
+  names:
+  - ten virgins
+- at: 25:1-13
+  theme: kingdom-of-heaven
+  grade: central
+  quotes:
+  - Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.
+  - the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut
+  - Watch therefore, for you don’t know the day nor the hour
+  why: 'Christ says the Kingdom of Heaven will be like ten virgins waiting for a bridegroom: the ready go in with him, and the door is shut.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '25:1'
+    sentence: The administration of Christ's government, towards the ready and the unready in the great day, may be illustrated by this similitude; or the kingdom is put for the subjects of the kingdom.
+  search: parables of the kingdom
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: a shut door and "I don’t know you" can sound like God's final word to someone who already feels shut out
+    acute-anxiety: it feeds a dread of not being ready in time
+- at: 25:8-12
+  theme: self-deception
+  grade: supporting
+  quotes:
+  - Afterward the other virgins also came, saying, ‘Lord, Lord, open to us.’ But he answered, ‘Most certainly I tell you, I don’t know you.’
+  why: The foolish virgins come late, ask to be let in and are refused; that they had deceived themselves is not said.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: warns
+  because: not-the-main-subject
+- at: 25:14-30
+  theme: stewardship
+  grade: central
+  quotes:
+  - For it is like a man going into another country, who called his own servants and entrusted his goods to them.
+  - Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.
+  - You wicked and slothful servant.
+  why: A lord entrusts his goods to his servants, praises the two who put them to work, and condemns the one who hid his talent.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Faithfulness
+    point: Blessedness of, illustrated
+  - id: barnes
+    locator: '25:19'
+    sentence: By the return of the lord of those servants to reckon with them, is denoted the return of Christ to call men to an account for the manner in which they have improved their talents.
+  search: parable of the talents
+  safe: 'no'
+  unsafe_for:
+    financial-ruin: someone who has lost everything reads that what little he has will be taken away
+    spiritual-despair: the servant who was afraid is thrown out, and a fearful person may see himself in him
+    acute-anxiety: fear itself seems to be what is punished
+  names:
+  - parable of the talents
+  not_for:
+  - how to get rich
+- at: 25:14-30
+  theme: work-and-diligence
+  grade: direct
+  quotes:
+  - Immediately he who received the five talents went and traded with them, and made another five talents.
+  - he who received the one talent went away and dug in the earth and hid his lord’s money
+  - You wicked and slothful servant.
+  why: Two servants trade at once with what their lord gave them; the one who hid his talent is called wicked and slothful.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Idleness and Sloth
+    point: Illustrated
+  - id: mhc
+    locator: '25:14'
+    sentence: That showed the necessity of habitual preparation, this of actual diligence in our present work and service.
+  search: diligence
+  safe: 'no'
+  unsafe_for:
+    financial-ruin: someone who has lost everything reads that what little he has will be taken away
+    spiritual-despair: the servant who was afraid is thrown out, and a fearful person may see himself in him
+    acute-anxiety: fear itself seems to be what is punished
+- at: 25:14-30
+  theme: kingdom-of-heaven
+  grade: supporting
+  quotes:
+  - For it is like a man going into another country, who called his own servants and entrusted his goods to them.
+  why: The parable follows the Kingdom parable of 25:1-13 and begins "it is like"; its own subject is what servants do with what they were given.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 25:14-30
+  theme: second-coming
+  grade: supporting
+  quotes:
+  - Now after a long time the lord of those servants came, and settled accounts with them.
+  why: The lord returns after a long time and settles accounts; the parable is about the servants' faithfulness, and does not explain who the lord is.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 25:13-23
+  theme: heavenly-reward
+  grade: direct
+  quotes:
+  - Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming.
+  - For it is like a man going into another country, who called his own servants and entrusted his goods to them.
+  - Now after a long time the lord of those servants came, and settled accounts with them.
+  - Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.
+  why: Christ pictures his coming (25:13's last words are late; 24:44 is sure) as a lord who returns, praises each faithful servant and welcomes him into his joy.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Reward of Saints, The
+    point: Entering into the joy of the Lord.
+  - id: barnes
+    locator: '25:21'
+    sentence: Applied to Christians, it means that they who rightly improve their talents shall, at the return of Christ, be promoted to great honours in heaven, and be partakers of the joys of their Lord in the world of glory.
+  search: eternal reward
+  safe: 'yes'
+  not_for:
+  - how to get rich
+- at: 25:19-23
+  theme: joy-in-the-lord
+  grade: supporting
+  quotes:
+  - Enter into the joy of your lord.
+  why: The faithful servants are invited into their lord's joy; the joy is the close of a reward and is not described further.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  because: not-the-main-subject
+- at: 25:24-30
+  theme: hell
+  grade: direct
+  quotes:
+  - Throw out the unprofitable servant into the outer darkness, where there will be weeping and gnashing of teeth.
+  why: The parable ends with the servant who hid his talent thrown into the outer darkness, where there will be weeping and gnashing of teeth.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: warns
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Death, Eternal
+    point: Outer darkness.
+  consulted:
+    barnes: Takes the servant as condemned and cast away; draws lessons on using talents.
+  search: outer darkness
+  safe: 'no'
+  unsafe_for:
+    financial-ruin: someone who has lost everything reads that what little he has will be taken away
+    spiritual-despair: the servant who was afraid is thrown out, and a fearful person may see himself in him
+    acute-anxiety: fear itself seems to be what is punished
+- at: 25:31-32
+  theme: second-coming
+  grade: direct
+  quotes:
+  - when the Son of Man comes in his glory, and all the holy angels with him, then he will sit on the throne of his glory
+  - Before him all the nations will be gathered, and he will separate them one from another, as a shepherd separates the sheep from the goats.
+  why: Christ says the Son of Man will come in his glory with all the holy angels, sit on his throne, and gather all the nations.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Second Coming of Christ, The
+    point: Accompanied by Angels.
+    other_points:
+    - Himself.
+    - In his own glory.
+  consulted:
+    barnes: 'Agrees: the last judgment, not the fall of Jerusalem.'
+  search: the return of christ
+  safe: 'yes'
+- at: 25:31-46
+  theme: divine-judgment
+  grade: central
+  quotes:
+  - when the Son of Man comes in his glory, and all the holy angels with him, then he will sit on the throne of his glory
+  - Before him all the nations will be gathered, and he will separate them one from another, as a shepherd separates the sheep from the goats.
+  - Then he will say also to those on the left hand, ‘Depart from me, you cursed, into the eternal fire
+  - These will go away into eternal punishment, but the righteous into eternal life.
+  why: Christ describes the Son of Man on his throne, separating the people of all nations and sending them to eternal punishment or eternal life.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Judgment, The
+    point: Shall take place at the coming of Christ
+    other_points:
+    - All nations.
+    - Christ will acknowledge saints at
+    - The wicked shall be condemned in
+    - Final punishment of the wicked will succeed
+  - id: mhc
+    locator: '25:31'
+    sentence: That there is a judgment to come, in which every man shall be sentenced to a state of everlasting happiness, or misery, in the world of recompence or retribution, according to what he did in this world of trial and probation, which is to be judged of by the rule of the everlasting gospel.
+  search: the day of judgment
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: '"Depart from me, you cursed" can be heard as spoken to the one reading'
+    illness-and-loss: someone mourning a person who did not believe meets eternal punishment first
+    acute-anxiety: it feeds a fear of not having done enough
+  names:
+  - sheep and the goats
+  question: death.judgment-and-hell
+- at: 25:31-33
+  theme: supremacy-of-christ
+  grade: supporting
+  quotes:
+  - he will sit on the throne of his glory
+  - Before him all the nations will be gathered
+  why: The Son of Man sits on his throne as judge of all the nations; his rank over all creation is not the point stated.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: 25:31-34
+  theme: god-reigns
+  grade: supporting
+  quotes:
+  - he will sit on the throne of his glory
+  - Then the King will tell those on his right hand
+  why: The Son of Man sits on a throne and is called the King; the scene is told for his judgment of the nations.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: '25:31'
+  theme: glory-of-god
+  grade: supporting
+  quotes:
+  - when the Son of Man comes in his glory, and all the holy angels with him, then he will sit on the throne of his glory
+  why: The Son of Man comes in his glory and sits on the throne of his glory; the glory describes his coming to judge.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: '25:31'
+  theme: angels
+  grade: supporting
+  quotes:
+  - all the holy angels with him
+  why: All the holy angels come with the Son of Man; they accompany him, and nothing more is said of them here.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: 25:31-33
+  theme: nations-and-peoples
+  grade: supporting
+  quotes:
+  - Before him all the nations will be gathered, and he will separate them one from another, as a shepherd separates the sheep from the goats.
+  why: All the nations are gathered before the Son of Man and people are separated; the point is judgment, not the nations' origin or calling.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  because: not-the-main-subject
+- at: 25:34-40
+  theme: loving-others
+  grade: direct
+  quotes:
+  - for I was hungry and you gave me food to eat. I was thirsty and you gave me drink. I was a stranger and you took me in. I was naked and you clothed me. I was sick and you visited me. I was in prison and you came to me.
+  - because you did it to one of the least of these my brothers, you did it to me
+  why: The King says that those who fed, clothed, welcomed and visited one of the least of his brothers did it to him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  label:
+  - war-and-peace
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Love to Man
+    point: Ministering to the wants of others.
+    other_points:
+    - Clothing the naked.
+    - Relieving strangers.
+  consulted:
+    jfb: Calls these deeds the practical showing of holy love to Christ.
+  search: love your neighbor
+  safe: 'yes'
+  names:
+  - name: the least of these
+    proposed: true
+- at: 25:34-40
+  theme: generosity
+  grade: direct
+  quotes:
+  - for I was hungry and you gave me food to eat. I was thirsty and you gave me drink. I was a stranger and you took me in. I was naked and you clothed me. I was sick and you visited me. I was in prison and you came to me.
+  - because you did it to one of the least of these my brothers, you did it to me
+  why: The King counts food, drink, clothing and welcome given to one of the least of his brothers as given to him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  label:
+  - tithing
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '25:40'
+    sentence: How great is the condescension and kindness of the Judge of the world, thus to reward our actions, and to consider what we have done to the poor as done to him!
+  search: generosity
+  safe: 'yes'
+  question: money.the-poor
+- at: 25:34-40
+  theme: good-works
+  grade: direct
+  quotes:
+  - Come, blessed of my Father, inherit the Kingdom prepared for you from the foundation of the world
+  - for I was hungry and you gave me food to eat. I was thirsty and you gave me drink. I was a stranger and you took me in. I was naked and you clothed me. I was sick and you visited me. I was in prison and you came to me.
+  - because you did it to one of the least of these my brothers, you did it to me
+  why: The King welcomes those his Father has blessed to a Kingdom they inherit, and names the food, clothing and care they gave as given to him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  sources:
+  - id: torrey
+    locator: Works, Good
+    point: In the judgment, will be an evidence of faith
+  - id: mhc
+    locator: '25:35'
+    sentence: The expressions are parabolical, designed to introduce and impress these great truths, that Christ has a mighty regard to works of charity, and is especially pleased with kindnesses done to his people for his sake.
+  search: good deeds
+  safe: 'yes'
+  not_for:
+  - how can i be saved
+- at: 25:34-40
+  theme: faith-and-works
+  grade: supporting
+  quotes:
+  - because you did it to one of the least of these my brothers, you did it to me
+  why: The King names what the righteous did for the least of his brothers; faith is not mentioned, so how the two belong together is unsaid.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 25:34-40
+  theme: heavenly-reward
+  grade: direct
+  quotes:
+  - Come, blessed of my Father, inherit the Kingdom prepared for you from the foundation of the world
+  why: At the judgment the King tells those on his right hand to inherit the Kingdom prepared for them from the foundation of the world.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: those on the King's right hand, who cared for the least of his brothers
+  reach: spoken of the righteous from all the nations (25:32, 46); the deeds named in 25:35-40 stay with it
+  sources:
+  - id: torrey
+    locator: Reward of Saints, The
+    point: A kingdom.
+  consulted:
+    barnes: 'Agrees: the rewards were always intended for them.'
+  search: rewards in heaven
+  safe: 'yes'
+- at: 25:34-40
+  theme: inheritance
+  grade: direct
+  quotes:
+  - Come, blessed of my Father, inherit the Kingdom prepared for you from the foundation of the world
+  why: The King tells those his Father has blessed to inherit the Kingdom prepared for them from the foundation of the world.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: those on the King's right hand, who cared for the least of his brothers
+  reach: spoken of the righteous from all the nations (25:32, 46); the deeds named in 25:35-40 stay with it
+  sources:
+  - id: barnes
+    locator: '25:34'
+    sentence: Receive as heirs the kingdom, or be received there as the sons of God.
+  search: inheritance in the bible
+  safe: 'yes'
+- at: 25:34-40
+  theme: kingdom-of-heaven
+  grade: direct
+  quotes:
+  - Come, blessed of my Father, inherit the Kingdom prepared for you from the foundation of the world
+  why: The King calls those his Father has blessed to inherit the Kingdom, prepared for them from the foundation of the world.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  to: those on the King's right hand, who cared for the least of his brothers
+  reach: spoken of the righteous from all the nations (25:32, 46); the deeds named in 25:35-40 stay with it
+  sources:
+  - id: torrey
+    locator: Christ, the King
+    point: Declared by himself
+  consulted:
+    barnes: 'Agrees: they receive the kingdom as heirs, appointed for them from the beginning.'
+  search: enter the kingdom
+  safe: 'yes'
+- at: 25:34-40
+  theme: blessing
+  grade: supporting
+  quotes:
+  - Come, blessed of my Father
+  why: The King addresses the righteous as blessed by his Father; the words open his invitation to the Kingdom and explain blessing no further.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 25:34-40
+  theme: comforting-others
+  grade: supporting
+  quotes:
+  - I was sick and you visited me. I was in prison and you came to me.
+  why: The King counts visits to the sick and to prisoners as made to him; words of comfort are not mentioned.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: not-the-main-subject
+- at: 25:41-46
+  theme: hell
+  grade: central
+  quotes:
+  - Then he will say also to those on the left hand, ‘Depart from me, you cursed, into the eternal fire which is prepared for the devil and his angels
+  - These will go away into eternal punishment, but the righteous into eternal life.
+  why: The King sends those on his left into the eternal fire prepared for the devil and his angels, and Christ calls it eternal punishment.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Hell
+    point: Everlasting fire.
+    other_points:
+    - Prepared for the devil, & c
+    - Everlasting punishment.
+  - id: barnes
+    locator: '25:41'
+    sentence: Christ will say to the one that the kingdom was prepared for them ; to the other, that the fire was not prepared for them , but for another race of beings.
+  search: hell
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: '"Depart from me, you cursed" can be heard as spoken to the one reading'
+    illness-and-loss: someone mourning a person who did not believe meets eternal punishment first
+    acute-anxiety: it feeds a fear of not having done enough
+  question: death.judgment-and-hell
+- at: 25:41-46
+  theme: sin
+  grade: supporting
+  quotes:
+  - Then he will say also to those on the left hand, ‘Depart from me, you cursed, into the eternal fire which is prepared for the devil and his angels
+  - because you didn’t do it to one of the least of these, you didn’t do it to me
+  why: Those who left the hungry, the stranger and the sick without help are sent away; the word sin is not used.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 25:41-46
+  theme: generosity
+  grade: supporting
+  quotes:
+  - because you didn’t do it to one of the least of these, you didn’t do it to me
+  why: The King condemns giving no food, drink, clothing or welcome to the least; this is mercy withheld, not the giver's heart.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: warns
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: '25:41'
+  theme: satan
+  grade: supporting
+  quotes:
+  - the eternal fire which is prepared for the devil and his angels
+  why: The eternal fire was prepared for the devil and his angels; this is said in passing, in a sentence on people.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: '25:46'
+  theme: salvation
+  grade: supporting
+  quotes:
+  - the righteous into eternal life
+  why: The righteous go into eternal life; the verse states the two ends and does not say how a person is saved.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: prophecy
+  polarity: supports
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  because: not-the-main-subject
+not_about:
+  assurance-of-salvation: The servant's claim to know his lord is no assurance of salvation
+  contentment: The money is a trust to be used; being content is not spoken of
+  deliverance: '"Delivered to me" means handed over, not rescued'
+  fear-not: The servant's fear is his excuse; no one is told not to fear
+  guidance: The lord goes on a journey; nothing on God directing a life
+  holiness: Only the angels are called holy; no call to be holy
+  knowing-god: The slothful servant's view of his lord, not knowledge of God
+  resisting-the-devil: The devil's end is named; no one is told to resist him
+  servant-of-the-lord: Servants in a parable, not Isaiah's servant
+  shepherds-and-the-flock: The shepherd pictures separating people, not caring for a flock
+  wrestling-with-god: '"A long time" passes before the lord returns; no one protests to God'
+words_only:
+- appointed-feasts
+- creation
+- day-of-the-lord
+- do-not-lose-heart
+- hope-in-despair
+- jesus-the-only-way
+torrey_no:
+  Marriage @1: Wedding customs are the setting, not teaching about marriage
+  Emblems of the Holy Spirit, The @3: The text does not say the oil is the Spirit
+  Emblems of the Holy Spirit, The @4: The text does not say the oil is the Spirit
+  Prudence @3: Foresight in a parable, not wisdom asked of God or given by him
+  Prudence @9: Foresight in a parable, not wisdom asked of God or given by him
+  Missionaries, All Christians Should Be As @14: Goods entrusted to servants; telling others of Christ is not mentioned
+  Missionaries, All Christians Should Be As @36: Care for the sick and prisoners, not telling the gospel
+  Gifts of God, The @15: A trust to be accounted for, not needs met or gifts enjoyed
+  Death, Eternal @31: The Son of Man takes his throne; no punishment is named yet
+  Titles and Names of Saints @34: The King's welcome; it does not teach a believer's worth in Christ
+  Love to Christ @40: Deeds to the least are counted as his; love for God is not named
+  Union With Christ @40: Christ counts deeds to his brothers as his; abiding in him is not taught
+  Union With Christ @45: Christ counts the neglect as his; abiding in him is not taught
+proposals:
+- 'A theme for watchfulness or readiness: it is the stated lesson of 25:1-13 ("Watch therefore").'
+- 'A theme for caring for the poor, the sick and prisoners: 25:31-46 is its chief text; generosity, loving-others and good-works each hold a part.'
+- '25:40: Christians differ on whether "these my brothers" are Christ''s followers in need or all the needy; the records keep his words and do not decide. The disputed list lacks it.'
+- '25:34-40 beside salvation by grace: the Kingdom is inherited and was prepared beforehand; no record says the deeds earned it. Keep the passage off "how can i be saved".'
+- 'Caution, 25:29: "to everyone who has will be given" is never a promise of money; no record quotes it.'
+- '25:31: "holy" before "angels" is missing from the oldest manuscripts ("holy angels" is sure at Mark 8:38); no grade rests on it.'

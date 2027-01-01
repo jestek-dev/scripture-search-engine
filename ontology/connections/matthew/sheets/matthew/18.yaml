@@ -1,0 +1,576 @@
+book: Matthew
+chapter: 18
+units:
+- - 1
+  - 5
+  - 'Who is greatest: the one who humbles himself like a child; receiving such a child receives Jesus'
+- - 6
+  - 9
+  - Woe to whoever makes a little one stumble; cut off what makes you stumble
+- - 10
+  - 14
+  - 'Despise no little one: the Father does not will that one strayed sheep perish'
+- - 15
+  - 20
+  - 'A brother who sins: go to him, take witnesses, tell the assembly; agreed prayer and Christ''s presence'
+- - 21
+  - 35
+  - Seventy times seven, and the forgiven servant who would not forgive
+records:
+- at: 18:1-4
+  theme: humble-exaltation
+  grade: central
+  quotes:
+  - Whoever therefore humbles himself as this little child is the greatest in the Kingdom of Heaven
+  why: Asked who is greatest in the Kingdom of Heaven, Jesus sets a little child among the disciples and says the
+    greatest is whoever humbles himself like that child.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  consulted:
+    barnes: 'agrees: the most distinguished Christian is the most humble'
+  search: humility
+  safe: 'yes'
+  sources:
+  - id: torrey
+    locator: Humility
+    point: Are greatest in Christ’s kingdom.
+- at: 18:1-4
+  theme: kingdom-of-heaven
+  grade: direct
+  quotes:
+  - unless you turn and become as little children, you will in no way enter into the Kingdom of Heaven
+  why: Jesus tells his disciples that without turning and becoming like little children they will not enter the
+    Kingdom of Heaven, and says who is greatest in it.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  search: enter the kingdom
+  safe: 'yes'
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  sources:
+  - id: clarke
+    locator: '18:4'
+    sentence: Whosoever therefore shall humble himself - So great is the disparity between the kingdom of Christ
+      and the kingdoms of this world, that there is no way of rising to honors in the former, but by humility of
+      mind, and continual self-abasement.
+- at: '18:3'
+  theme: repentance
+  grade: direct
+  quotes:
+  - unless you turn and become as little children, you will in no way enter into the Kingdom of Heaven
+  why: Jesus tells his own disciples that they must turn and become as little children, or they will not enter the
+    Kingdom of Heaven.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  consulted:
+    mhc: reads it of the conversion God's grace works
+  search: change your heart
+  safe: 'yes'
+  label:
+  - baptism-and-salvation
+  - not-cited-for-a-side
+  sources:
+  - id: torrey
+    locator: Conversion
+    point: Is necessary
+- at: 18:5-6
+  theme: refuge-and-justice-for-the-oppressed
+  grade: supporting
+  quotes:
+  - whoever causes one of these little ones who believe in me to stumble, it would be better for him if a huge millstone
+    were hung around his neck
+  why: Jesus counts a child received in his name as himself received, and speaks a terrible warning over anyone
+    who makes one of his little ones stumble; abuse itself is not named.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  because: not-the-main-subject
+- at: 18:6-7
+  theme: divine-judgment
+  grade: direct
+  quotes:
+  - whoever causes one of these little ones who believe in me to stumble, it would be better for him if a huge millstone
+    were hung around his neck and that he were sunk in the depths of the sea
+  - woe to that person through whom the occasion comes!
+  why: Jesus pronounces woe on the person who makes one of the little ones who believe in him stumble, and says
+    drowning would be better for him.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: warns
+  search: gods judgment on sin
+  safe: 'no'
+  unsafe_for:
+    suicide-and-self-harm: says drowning would be better for someone; a person sunk in guilt could hear it as counsel
+      to die
+  question: family.harm-to-children
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '18:6'
+    sentence: To injure, or to cause to sin, the feeblest Christian, will be regarded as a most serious offence,
+      and will be punished accordingly.
+- at: 18:7-9
+  theme: temptation
+  grade: direct
+  quotes:
+  - Woe to the world because of occasions of stumbling! For it must be that the occasions come, but woe to that
+    person through whom the occasion comes!
+  - If your hand or your foot causes you to stumble, cut it off and cast it from you
+  why: Jesus says occasions of stumbling must come, pronounces woe on the one who brings them, and in severe pictures
+    tells his hearers to be rid of whatever makes them stumble.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: warns
+  to: the disciples who asked who is greatest
+  reach: put as "if your hand ... causes you to stumble", to anyone who would enter into life
+  search: how to resist temptation
+  safe: 'no'
+  unsafe_for:
+    suicide-and-self-harm: speaks of cutting off a hand and plucking out an eye
+    spiritual-despair: threatens the Gehenna of fire to someone who keeps stumbling
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '18:7'
+    sentence: Offences , here, mean things that will produce sin; that will cause us to sin, or temptations to induce
+      others to sin.
+- at: 18:8-9
+  theme: sin
+  grade: supporting
+  quotes:
+  - rather than having two hands or two feet to be cast into the eternal fire
+  why: Jesus sets the loss of a hand or an eye against being cast into the eternal fire, which shows how grave stumbling
+    is; the verses are about cutting off its cause.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: warns
+  to: the disciples
+  reach: put as "if", to anyone who would enter into life
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: '18:11'
+  theme: salvation
+  grade: supporting
+  quotes:
+  - For the Son of Man came to save that which was lost
+  why: Jesus says he came to save the lost, though the oldest manuscripts lack this verse and the same saying is
+    sure at Luke 19:10.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  because: capped
+  label:
+  - perseverance
+  - not-cited-for-a-side
+- at: 18:12-14
+  theme: gods-love
+  grade: direct
+  quotes:
+  - If a man has one hundred sheep, and one of them goes astray, doesn’t he leave the ninety-nine, go to the mountains,
+    and seek that which has gone astray?
+  - Even so it is not the will of your Father who is in heaven that one of these little ones should perish
+  why: A man leaves ninety-nine sheep to seek the one that strayed and rejoices when he finds it; so, Jesus says,
+    the Father does not will that one of these little ones perish.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  search: god rejoices over you
+  safe: 'yes'
+  not_for:
+  - my child died
+  names:
+  - lost sheep
+  sources:
+  - id: barnes
+    locator: '18:12'
+    sentence: So God rejoices that man is restored, seeks his salvation, and wills that not one thus found should
+      perish.
+- at: 18:12-14
+  theme: shepherds-and-the-flock
+  grade: direct
+  quotes:
+  - If a man has one hundred sheep, and one of them goes astray, doesn’t he leave the ninety-nine, go to the mountains,
+    and seek that which has gone astray?
+  - Even so it is not the will of your Father who is in heaven that one of these little ones should perish
+  why: Jesus pictures the Father's will for each little one by a man with a hundred sheep who goes to the mountains
+    after the one that strayed.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  search: god as shepherd
+  safe: 'yes'
+  names:
+  - lost sheep
+  label:
+  - church-polity
+  - not-cited-for-a-side
+  sources:
+  - id: jfb
+    locator: '18:12'
+    sentence: Only the object there is to show what the good Shepherd will do, when even one of His sheep is lost,
+      to find it; here the object is to show, when found, how reluctant He is to lose it.
+- at: 18:12-14
+  theme: backsliding
+  grade: supporting
+  quotes:
+  - it is not the will of your Father who is in heaven that one of these little ones should perish
+  why: One sheep goes astray and is sought, and the Father does not will that one little one perish; the point is
+    his care, not falling away.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  label:
+  - perseverance
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: '18:15'
+  theme: forgiving-others
+  grade: direct
+  quotes:
+  - If your brother sins against you, go, show him his fault between you and him alone. If he listens to you, you
+    have gained back your brother.
+  why: 'Jesus tells a disciple whose brother has sinned against him to go to him privately, and names what is gained
+    if he listens: the brother himself.'
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: the disciples, of a brother who sins against one of them
+  reach: to believers wronged by a fellow believer; verses 16-17 give the steps if he will not listen
+  search: reconcile with your brother
+  question: relationships.conflict
+  safe: 'no'
+  unsafe_for:
+    abuse: sends the one who was wronged alone to the one who wronged them
+  label:
+  - church-polity
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '18:15'
+    sentence: Perhaps it may include the idea also, thou hast reconciled him--thou hast gained him as a Christian
+      brother.
+- at: 18:15-17
+  theme: harmony-with-others
+  grade: supporting
+  quotes:
+  - If he listens to you, you have gained back your brother
+  why: The steps begin in private and aim at gaining back the brother; they deal with a sin to be faced, not with
+    living at peace in general.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: command
+  polarity: supports
+  to: the disciples, of a brother who sins against one of them
+  reach: to believers and their assembly (18:17)
+  label:
+  - church-polity
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 18:15-20
+  theme: prayer
+  grade: direct
+  quotes:
+  - if two of you will agree on earth concerning anything that they will ask, it will be done for them by my Father
+    who is in heaven
+  why: Within his teaching on a brother who sins and the assembly's judgment, Jesus promises that what two disciples
+    agree to ask his Father will do.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: the disciples, as he taught them how the assembly deals with a sinning brother
+  reach: 18:20 rests it on two or three gathered in his name; not a guarantee of whatever two people want
+  consulted:
+    torrey: files 18:19 under promised answers to prayer
+    barnes: limits the promise to the affairs of the church
+  search: prayer
+  safe: 'no'
+  unsafe_for:
+    illness-and-loss: two agreed and prayed, and the one they prayed for died
+    abuse: the range sends the wronged person alone to the one who sinned
+  label:
+  - church-polity
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '18:19'
+    sentence: Many promises we have in scripture of a gracious answer to the prayers of faith, but this gives a
+      particular encouragement to the joint-prayer;
+- at: 18:15-20
+  theme: presence-of-god
+  grade: direct
+  quotes:
+  - For where two or three are gathered together in my name, there I am in the middle of them.
+  why: Jesus ends his teaching on the sinning brother and the assembly with a promise to be in the middle of two
+    or three gathered in his name.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: the disciples, as he taught them how the assembly deals with a sinning brother
+  reach: stated of any two or three gathered in his name
+  search: the presence of god
+  safe: 'no'
+  unsafe_for:
+    abuse: the range sends the wronged person alone to the one who sinned
+  not_for:
+  - i am all alone
+  label:
+  - church-polity
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '18:20'
+    sentence: He affirms that wherever two or three are assembled together in his name he is in the midst of them.
+- at: 18:15-20
+  theme: deity-of-christ
+  grade: supporting
+  quotes:
+  - For where two or three are gathered together in my name, there I am in the middle of them.
+  why: Jesus promises to be among any two or three gathered in his name; that only God can be so present is drawn
+    from the words, not stated.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: promise
+  polarity: supports
+  to: the disciples
+  reach: any two or three gathered in his name
+  label:
+  - church-polity
+  - not-cited-for-a-side
+  because: not-the-main-subject
+- at: 18:21-35
+  theme: forgiving-others
+  grade: central
+  quotes:
+  - Lord, how often shall my brother sin against me, and I forgive him? Until seven times?
+  - I don’t tell you until seven times, but, until seventy times seven
+  - Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?
+  - So my heavenly Father will also do to you, if you don’t each forgive your brother from your hearts for his misdeeds.
+  why: 'Jesus answers Peter with seventy times seven and a parable: a servant forgiven a vast debt will not forgive
+    a small one, and his lord hands him over.'
+  speakers:
+  - christ
+  - faithful-person
+  treated: affirmed
+  mode: teaching
+  polarity: supports
+  consulted:
+    barnes: 'agrees: one great truth, the duty of forgiving our brethren'
+  search: seventy times seven
+  question: relationships.forgiving-others
+  safe: 'no'
+  unsafe_for:
+    abuse: tells someone to go on forgiving the one who keeps sinning against them, under threat
+    spiritual-despair: warns that the Father will do the same to those who do not forgive from the heart
+    financial-ruin: a debtor is sold, seized by the throat and jailed
+  names:
+  - unforgiving servant
+  sources:
+  - id: torrey
+    locator: Forgiveness of Injuries
+    point: Illustrated
+    other_points:
+    - To be unlimited
+- at: 18:23-35
+  theme: mercy
+  grade: direct
+  quotes:
+  - The lord of that servant, being moved with compassion, released him and forgave him the debt
+  - You wicked servant! I forgave you all that debt because you begged me. Shouldn’t you also have had mercy on
+    your fellow servant, even as I had mercy on you?
+  why: In the parable a king, moved with compassion, forgives a servant's whole debt, and condemns him when he shows
+    a fellow servant no mercy.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  consulted:
+    clarke: reads 18:33 of mercy owed because mercy was received
+  search: be merciful
+  safe: 'no'
+  unsafe_for:
+    abuse: presses the wronged person to forgive, under threat
+    spiritual-despair: ends with the forgiven man handed to the tormentors
+    financial-ruin: a debtor is sold, seized by the throat and jailed
+  names:
+  - unforgiving servant
+  sources:
+  - id: torrey
+    locator: Mercy
+    point: Denunciations against those devoid of
+- at: 18:23-35
+  theme: kingdom-of-heaven
+  grade: direct
+  quotes:
+  - Therefore the Kingdom of Heaven is like a certain king who wanted to settle accounts with his servants
+  - The lord of that servant, being moved with compassion, released him and forgave him the debt
+  - Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?
+  why: Jesus likens the Kingdom of Heaven to a king who forgives a servant a huge debt and calls him to account
+    for refusing mercy to another.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  search: parables of the kingdom
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: ends with the forgiven man handed to the tormentors
+    abuse: presses the wronged person to forgive, under threat
+    financial-ruin: a debtor is sold, seized by the throat and jailed
+  names:
+  - unforgiving servant
+  label:
+  - millennial-views
+  - not-cited-for-a-side
+  sources:
+  - id: mhc
+    locator: '18:23'
+    sentence: The parable represents the kingdom of heaven, that is, the church, and the administration of the gospel
+      dispensation in it.
+- at: 18:23-35
+  theme: divine-judgment
+  grade: direct
+  quotes:
+  - ‘You wicked servant! I forgave you all that debt because you begged me.
+  - His lord was angry, and delivered him to the tormentors until he should pay all that was due to him. So my heavenly
+    Father will also do to you, if you don’t each forgive your brother from your hearts for his misdeeds.
+  why: The lord in the parable hands the unforgiving servant to the tormentors, and Jesus says his Father will do
+    so to those who do not forgive from their hearts.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: warns
+  search: gods judgment
+  safe: 'no'
+  unsafe_for:
+    spiritual-despair: tells someone who struggles to forgive that God will hand them over
+    abuse: threatens the wronged person who cannot forgive
+    financial-ruin: a debtor is sold, seized by the throat and jailed
+  names:
+  - unforgiving servant
+  label:
+  - nature-of-hell
+  - not-cited-for-a-side
+  sources:
+  - id: barnes
+    locator: '18:35'
+    sentence: God will take vengeance; and in due time we must suffer if we do not forgive others.
+- at: 18:23-35
+  theme: forgiveness-of-sins
+  grade: supporting
+  quotes:
+  - The lord of that servant, being moved with compassion, released him and forgave him the debt
+  why: The king's free release of a debt past paying pictures God's forgiveness, but the parable is told to press
+    forgiving others, and the release is withdrawn at its end.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  names:
+  - unforgiving servant
+  because: not-the-main-subject
+- at: 18:23-35
+  theme: patience
+  grade: supporting
+  quotes:
+  - Have patience with me, and I will repay you!
+  why: Both debtors beg for patience; the king gives more than that and the servant gives none, in a parable about
+    forgiving.
+  speakers:
+  - christ
+  treated: affirmed
+  mode: parable
+  polarity: supports
+  because: not-the-main-subject
+not_about:
+  contentment: The debts are in a parable about forgiving, not about money or being content
+  deliverance: The servant is delivered to tormentors, not rescued
+  guidance: The lord is a character in the parable; no one is guided
+  jesus-the-only-way: Tells who enters the Kingdom, not that Christ is the only way
+  servant-of-the-lord: The servants belong to a king in a parable, not Isaiah's servant
+  sharing-your-faith: The witnesses establish a brother's fault; nobody is told the gospel
+  slow-to-anger: The king pardons a debt and is later angry; slowness to anger is not shown
+link_enough:
+  church-discipline: The card rules out 18:18; the steps themselves are in 18:15-17
+  gathering-together: Verse 19 promises an answer to agreed prayer; the gathering is verse 20
+words_only:
+- antichrist
+- ascension
+- creation
+- god-reigns
+- hope-in-despair
+- obedience-to-the-word
+- peace-of-god
+- pregnancy-and-child-loss
+- relapse-and-restoration
+- second-coming
+- seeking-god
+- surrender-to-god
+- the-name-of-god
+- thought-life
+- witness-testimony
+torrey_no:
+  Children, Good @3: the child is a picture for the disciples; the young are not taught here
+  Children, Good @4: the child is a picture of humility, not of a good child's conduct
+  Backsliding @6: the verse judges the one who makes another stumble, not the one who falls away
+  Offence @6: making a believer stumble into ruin, not a dispute over doubtful things
+  Offence @7: woe on occasions of stumbling, not counsel on doubtful matters
+  Love of Christ, The @11: the verse is not in the oldest manuscripts; gods-love rests on 18:12-14
+  Love to Man @15: the verse says how to win back a brother; love is not spoken of
+  Discipline of the Church @18: binding and loosing, which the theme's card does not claim
+  Families @21: the brother is a fellow disciple, not a member of the household
+  Families @22: the brother is a fellow disciple, not a member of the household
+  Servants @25: the sale for debt is a detail of the parable; nothing is taught of slavery
+  Servants @30: the servants stand for people God forgives; slavery is only the setting
+  Servants @33: the servants stand for people God forgives; slavery is only the setting
+  Courts of Justice @34: the tormentors are part of the parable's warning, not teaching on courts
+proposals:
+- 'Speaker: the lists have no value for the disciples as a group or for Peter asking a question; faithful-person
+  is used for Peter at 18:21.'
+- 'Standing instruction on 18:20: reading it within 18:15-20 brings in ''go ... between you and him alone'', so
+  the promise of Christ''s presence is unsafe for abuse at that range; at 18:19-20 or 18:20 it would not be.'
+- '18:10 (''See that you don’t despise one of these little ones'') has no theme of its own beyond the angels link:
+  the worth of the least believer.'

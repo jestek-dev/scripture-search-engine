@@ -1,0 +1,460 @@
+book: Matthew
+chapter: 9
+units:
+  - [1, 8, "A paralyzed man is forgiven, and healed so that they may know the Son of Man can forgive"]
+  - [9, 13, "Jesus calls Matthew and eats with sinners: mercy, and not sacrifice"]
+  - [14, 17, "Why his disciples do not fast while the bridegroom is with them; new wine, fresh wineskins"]
+  - [18, 26, "A ruler's dead daughter is raised, and a woman twelve years ill is made well"]
+  - [27, 31, "Two blind men ask for mercy and receive their sight"]
+  - [32, 34, "A mute man is freed from a demon; the crowd marvels and the Pharisees accuse"]
+  - [35, 38, "Jesus has compassion on the harassed crowds and asks prayer for laborers"]
+records:
+  - at: 9:2-8
+    theme: forgiveness-of-sins
+    grade: central
+    quotes: ["Jesus, seeing their faith, said to the paralytic, “Son, cheer up! Your sins are forgiven you.”", "But that you may know that the Son of Man has authority on earth to forgive sins—” (then he said to the paralytic), “Get up, and take up your mat, and go to your house.”"]
+    why: Jesus tells a paralyzed man that his sins are forgiven, and heals him so that they may know the Son of Man has authority on earth to forgive sins.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Pardon, point: "The Paralytic."}
+      - {id: barnes, locator: "9:2", sentence: "The miracle was wrought in express attestation of the assertion that he had the power to forgive sins."}
+    search: forgiveness of sins
+    question: god.repentance-and-forgiveness
+    names: ["healing of the paralytic"]
+    safe: yes
+    not_for: ["why has god not healed me", "is my illness a punishment for my sins"]
+  - at: 9:2-8
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["But that you may know that the Son of Man has authority on earth to forgive sins—” (then he said to the paralytic), “Get up, and take up your mat, and go to your house.” He arose and departed to his house."]
+    why: Jesus says what this healing is for, that they may know the Son of Man has authority on earth to forgive sins, and the paralytic gets up.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "9:2", sentence: "As God would not work a miracle to confirm a falsehood, or to deceive men, the miracle was a solemn confirmation, on the part of God, that Jesus had the power to forgive sins."}
+    search: miracles of jesus
+    safe: yes
+    not_for: ["why has god not healed me"]
+  - at: 9:2-8
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["they brought to him a man who was paralyzed, lying on a bed", "He arose and departed to his house."]
+    why: A paralyzed man is brought to Jesus and goes home walking; Jesus gives the healing to show that he can forgive sins.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "9:2"
+    theme: faith
+    grade: supporting
+    quotes: ["Jesus, seeing their faith, said to the paralytic, “Son, cheer up! Your sins are forgiven you.”"]
+    why: Jesus sees the faith of those who brought the paralyzed man; the account is about his authority to forgive.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:2-8
+    theme: deity-of-christ
+    grade: supporting
+    quotes: ["the Son of Man has authority on earth to forgive sins"]
+    why: Jesus claims authority on earth to forgive sins when scribes think he blasphemes; that this is God's own right is for the reader to add.
+    speakers: [christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: "9:8"
+    theme: praise
+    grade: supporting
+    quotes: ["when the multitudes saw it, they marveled and glorified God, who had given such authority to men"]
+    why: The crowd glorifies God when the paralyzed man walks home; it is how the account closes, not what it is told for.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: "9:9"
+    theme: discipleship
+    grade: central
+    quotes: ["As Jesus passed by from there, he saw a man called Matthew sitting at the tax collection office. He said to him, “Follow me.” He got up and followed him."]
+    why: Jesus says "Follow me" to Matthew at his tax office, and Matthew gets up and follows him.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: clarke, locator: "9:9", sentence: "Follow me - That is, become my disciple."}
+    search: follow jesus
+    question: walk.obedience
+    safe: yes
+  - at: 9:10-13
+    theme: mercy
+    grade: central
+    quotes: ["many tax collectors and sinners came and sat down with Jesus and his disciples", "When Jesus heard it, he said to them, “Those who are healthy have no need for a physician, but those who are sick do. But you go and learn what this means: ‘I desire mercy, and not sacrifice,’ for I came not to call the righteous, but sinners"]
+    why: Asked why he eats with tax collectors and sinners, Jesus sends the Pharisees to learn what God means by "I desire mercy, and not sacrifice" (Hosea 6:6).
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:13", sentence: "You Pharisees are exceedingly tenacious of the external duties of religion; but God has declared that he prefers benevolence or mercy to those external duties."}
+    search: i desire mercy not sacrifice
+    safe: yes
+  - at: 9:10-13
+    theme: repentance
+    grade: direct
+    quotes: ["many tax collectors and sinners came and sat down with Jesus and his disciples", "I came not to call the righteous, but sinners to repentance"]
+    why: Jesus says he came to call sinners; the oldest manuscripts lack "to repentance" here, and Luke 5:32, his same saying, surely has it.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [baptism-and-salvation, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: Repentance, point: "Christ came to call sinners to"}
+      - {id: mhc, locator: "9:13", sentence: "Note, The gospel call is a call to repentance; a call to us to change our mind and to change our way."}
+    search: repentance
+    safe: yes
+  - at: 9:10-13
+    theme: salvation
+    grade: supporting
+    quotes: ["I came not to call the righteous, but sinners"]
+    why: Jesus says whom he came to call, sinners and not the righteous; he does not here say how a person is saved.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    label: [perseverance, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:10-13
+    theme: empty-worship
+    grade: supporting
+    quotes: ["But you go and learn what this means: ‘I desire mercy, and not sacrifice,’"]
+    why: Jesus answers the Pharisees with God's word that he desires mercy and not sacrifice; the point is mercy to sinners, not worship done for show.
+    speakers: [christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:14-15
+    theme: fasting
+    grade: central
+    quotes: ["Then John’s disciples came to him, saying, “Why do we and the Pharisees fast often, but your disciples don’t fast?”", "Jesus said to them, “Can the friends of the bridegroom mourn as long as the bridegroom is with them? But the days will come when the bridegroom will be taken away from them, and then they will fast."]
+    why: Jesus says his disciples cannot mourn while the bridegroom is with them, and will fast when he is taken away.
+    speakers: [narrator, bystander, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Fasting, point: "Disciples of John."}
+      - {id: barnes, locator: "9:14", sentence: "When I am taken away, it will then be proper that they should fast."}
+    search: fasting in the bible
+    safe: yes
+    not_for: ["is it a sin to eat", "anorexia"]
+  - at: 9:18-26
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["a ruler came and worshiped him, saying, “My daughter has just died, but come and lay your hand on her, and she will live.”", "When Jesus came into the ruler’s house", "But when the crowd was sent out, he entered in, took her by the hand, and the girl arose. The report of this went out into all that land."]
+    why: Jesus takes a ruler's dead daughter by the hand and she gets up, and on the way a woman ill for twelve years is made well.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "The dead raised to life", other_points: ["Issue of blood stopped"]}
+      - {id: clarke, locator: "9:26", sentence: "This is a proper miracle, and a full exemplification of the unlimited power of Christ."}
+    search: miracles of jesus
+    names: ["jairus daughter", "woman with the issue of blood"]
+    safe: no
+    unsafe_for: {illness-and-loss: "a dead daughter is given back; a parent whose child was not will ask why"}
+  - at: 9:18-26
+    theme: resurrection-of-the-dead
+    grade: supporting
+    quotes: ["My daughter has just died, but come and lay your hand on her, and she will live.", "took her by the hand, and the girl arose"]
+    why: Jesus raises one girl to this life; the passage does not speak of the resurrection promised to all the dead.
+    speakers: [faithful-person, narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [nature-of-hell, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:18-26
+    theme: grief-and-loss
+    grade: supporting
+    quotes: ["My daughter has just died", "Jesus got up and followed him, as did his disciples"]
+    why: A father whose daughter has just died comes to Jesus, who gets up and goes with him; the account is told for her raising.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: "9:18"
+    theme: worship
+    grade: supporting
+    quotes: ["a ruler came and worshiped him, saying, “My daughter has just died, but come and lay your hand on her, and she will live.”"]
+    why: The ruler worships Jesus as he comes to ask for his daughter; it is how he approaches, not what the account is about.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: "9:18"
+    theme: honor-the-son
+    grade: supporting
+    quotes: ["a ruler came and worshiped him"]
+    why: A ruler worships Jesus and is not corrected; the text does not say what he meant by it or make it the point.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:20-22
+    theme: faith
+    grade: central
+    quotes: ["a woman who had a discharge of blood for twelve years came behind him, and touched the fringe of his garment; for she said within herself, “If I just touch his garment, I will be made well.”", "But Jesus, turning around and seeing her, said, “Daughter, cheer up! Your faith has made you well.”"]
+    why: A woman ill for twelve years is sure that touching Jesus' garment will make her well, and he tells her that her faith has made her well.
+    speakers: [narrator, faithful-person, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:22", sentence: "It was the power of Jesus that cured her; but that power would not have been exerted but in connexion with faith."}
+    consulted: {clarke: "agrees that her faith was in Christ's power"}
+    search: what is faith
+    safe: no
+    unsafe_for: {illness-and-loss: "'Your faith has made you well' can tell one who is still sick that they believe too little"}
+  - at: 9:20-22
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["a woman who had a discharge of blood for twelve years came behind him, and touched the fringe of his garment", "But Jesus, turning around and seeing her, said, “Daughter, cheer up! Your faith has made you well.” And the woman was made well from that hour."]
+    why: A woman who has been ill for twelve years reaches for Jesus' garment to be made well, and is made well from that hour.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: barnes, locator: "9:22", sentence: "Her faith, her strong confidence in Jesus had been the means of her restoration."}
+    search: healing for the sick
+    question: body.sickness
+    safe: no
+    unsafe_for: {illness-and-loss: "'Your faith has made you well' can tell one who is still sick that they believe too little"}
+  - at: 9:27-31
+    theme: faith
+    grade: direct
+    quotes: ["Jesus said to them, “Do you believe that I am able to do this?” They told him, “Yes, Lord.” Then he touched their eyes, saying, “According to your faith be it done to you.” Then their eyes were opened."]
+    why: Jesus asks two blind men whether they believe he is able to do this, and opens their eyes according to their faith.
+    speakers: [narrator, christ, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: jfb, locator: "9:29", sentence: "Then touched he their eyes, saying, According to your faith be it unto you-- not, Receive a cure proportioned to your faith, but, Receive this cure as granted to your faith."}
+    search: what is faith
+    safe: no
+    unsafe_for: {illness-and-loss: "'According to your faith be it done to you' can tell the blind or sick that their faith is too small"}
+  - at: 9:27-31
+    theme: prayer-for-healing
+    grade: direct
+    quotes: ["As Jesus passed by from there, two blind men followed him, calling out and saying, “Have mercy on us, son of David!”", "Then he touched their eyes, saying, “According to your faith be it done to you.” Then their eyes were opened."]
+    why: Two blind men call to Jesus for mercy, and he touches their eyes and they are opened.
+    speakers: [narrator, faithful-person, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: mhc, locator: "9:27", sentence: "The giving of sight to two blind men, v. 27-31 ."}
+    search: verses about healing
+    safe: no
+    unsafe_for: {illness-and-loss: "'According to your faith be it done to you' can tell the blind or sick that their faith is too small"}
+  - at: 9:27-31
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["As Jesus passed by from there, two blind men followed him", "Then he touched their eyes, saying, “According to your faith be it done to you.” Then their eyes were opened.", "But they went out and spread abroad his fame in all that land."]
+    why: Jesus opens the eyes of two blind men, and though he commands them to tell no one they spread his fame in all that land.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "The blind restored to sight"}
+      - {id: mhc, locator: "9:27", sentence: "In these verses we have an account of two more miracles wrought together by our Saviour."}
+    search: miracles of jesus
+    safe: no
+    unsafe_for: {illness-and-loss: "'According to your faith be it done to you' can tell the blind or sick that their faith is too small"}
+  - at: 9:27-31
+    theme: mercy
+    grade: supporting
+    quotes: ["two blind men followed him, calling out and saying, “Have mercy on us, son of David!”"]
+    why: Two blind men cry to Jesus for mercy and he opens their eyes; the exchange that follows is about their faith.
+    speakers: [narrator, faithful-person]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    because: not-the-main-subject
+  - at: 9:32-34
+    theme: deliverance-from-demons
+    grade: central
+    quotes: ["a mute man who was demon possessed", "When the demon was cast out, the mute man spoke."]
+    why: A mute man possessed by a demon is brought to Jesus, and when the demon is cast out he speaks.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Devils cast out"}
+      - {id: mhc, locator: "9:33", sentence: "The healing of a dumb man, that was possessed with a devil."}
+    search: casting out demons
+    question: god.satan-and-demons
+    safe: no
+    unsafe_for: {illness-and-loss: "ties a man's muteness to a demon, and can make a disabled or ill person, or a parent, fear the same"}
+  - at: 9:32-34
+    theme: signs-and-wonders
+    grade: direct
+    quotes: ["a mute man who was demon possessed", "When the demon was cast out, the mute man spoke. The multitudes marveled, saying, “Nothing like this has ever been seen in Israel!”"]
+    why: When the demon is cast out the mute man speaks, and the multitudes say nothing like this has ever been seen in Israel.
+    speakers: [narrator, crowd]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    sources:
+      - {id: torrey, locator: "Miracles of Christ, The", point: "Devils cast out"}
+      - {id: clarke, locator: "9:33", sentence: "It was never so seen in Israel - The greatest of the prophets has never been able to do such miracles as these."}
+    search: miracles in the bible
+    safe: no
+    unsafe_for: {illness-and-loss: "ties a man's muteness to a demon, and can make a disabled or ill person, or a parent, fear the same"}
+  - at: "9:35"
+    theme: kingdom-of-heaven
+    grade: supporting
+    quotes: ["preaching the Good News of the Kingdom"]
+    why: Jesus goes about preaching the Good News of the Kingdom; the verse names it among the things he did and says no more of it.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [millennial-views, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: "9:35"
+    theme: prayer-for-healing
+    grade: supporting
+    quotes: ["healing every disease and every sickness among the people"]
+    why: Jesus heals every disease and sickness among the people as he goes; it is one of three things the summary lists.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [healing-promised-now, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:35-36
+    theme: mercy
+    grade: direct
+    quotes: ["Jesus went about all the cities and the villages", "But when he saw the multitudes, he was moved with compassion for them because they were harassed and scattered, like sheep without a shepherd."]
+    why: Jesus sees the multitudes harassed and scattered, like sheep without a shepherd, and is moved with compassion for them.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    sources:
+      - {id: torrey, locator: "Compassion and Sympathy of Christ, The", point: "Perishing sinners."}
+      - {id: jfb, locator: "9:36", sentence: "This moved the Redeemer's compassion."}
+    search: mercy and compassion
+    safe: no
+    unsafe_for: {illness-and-loss: "'healing every disease and every sickness' stands in the row and can make one who is still sick ask why they were left out"}
+  - at: "9:36"
+    theme: shepherds-and-the-flock
+    grade: supporting
+    quotes: ["they were harassed and scattered, like sheep without a shepherd"]
+    why: The crowds are likened to sheep without a shepherd; it gives the reason for Jesus' compassion, and no shepherd is described.
+    speakers: [narrator]
+    treated: affirmed
+    mode: narrative
+    polarity: supports
+    label: [church-polity, not-cited-for-a-side]
+    because: not-the-main-subject
+  - at: 9:35-38
+    theme: supporting-gospel-workers
+    grade: central
+    quotes: ["Jesus went about all the cities and the villages, teaching in their synagogues and preaching the Good News of the Kingdom", "Then he said to his disciples, “The harvest indeed is plentiful, but the laborers are few. Pray therefore that the Lord of the harvest will send out laborers into his harvest.”"]
+    why: As he preaches from town to town among harassed multitudes, Jesus tells his disciples that laborers are few, and to pray that the Lord of the harvest will send them out.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: command
+    to: his disciples, as he looked on the multitudes of Galilee
+    reach: The church still asks prayer for those who carry the word (2 Thessalonians 3:1)
+    polarity: supports
+    sources:
+      - {id: torrey, locator: Ministers, point: "Pray for the increase of", other_points: ["Necessity for"]}
+      - {id: barnes, locator: "9:37", sentence: "He directed them, therefore, to pray to the Lord of the harvest to send forth reapers."}
+    search: sending out missionaries
+    question: church.evangelism-and-missions
+    safe: no
+    unsafe_for: {illness-and-loss: "'healing every disease and every sickness' stands in the row and can make one who is still sick ask why they were left out"}
+  - at: 9:35-38
+    theme: sharing-your-faith
+    grade: direct
+    quotes: ["Jesus went about all the cities and the villages, teaching in their synagogues and preaching the Good News of the Kingdom", "The harvest indeed is plentiful, but the laborers are few. Pray therefore that the Lord of the harvest will send out laborers into his harvest."]
+    why: Jesus preaches the Good News in every town, and tells his disciples that the harvest is plentiful and the laborers few, and to pray for more.
+    speakers: [narrator, christ]
+    treated: affirmed
+    mode: teaching
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:37", sentence: "The world is full of wickedness, and God only can qualify those who shall go and preach the gospel to the dark nations of the earth."}
+    consulted: {jfb: "agrees; the harvest is souls to be gathered to Christ"}
+    search: evangelism
+    safe: no
+    unsafe_for: {illness-and-loss: "'healing every disease and every sickness' stands in the row and can make one who is still sick ask why they were left out"}
+  - at: 9:37-38
+    theme: prayer
+    grade: direct
+    quotes: ["The harvest indeed is plentiful, but the laborers are few. Pray therefore that the Lord of the harvest will send out laborers into his harvest."]
+    why: Jesus tells his disciples what to pray for, that the Lord of the harvest will send out laborers into his harvest.
+    speakers: [christ]
+    treated: affirmed
+    mode: command
+    to: his disciples, as he looked on the multitudes of Galilee
+    reach: The church still asks prayer for those who carry the word (2 Thessalonians 3:1)
+    polarity: supports
+    sources:
+      - {id: barnes, locator: "9:37", sentence: "He directed them, therefore, to pray to the Lord of the harvest to send forth reapers."}
+    search: intercession
+    question: walk.prayer
+    safe: yes
+not_about:
+  forgiving-others: Christ forgives here; no one is told to forgive another
+  friendship: the bridegroom's friends picture the disciples; nothing is taught of friendship
+  guidance: no one seeks or is given direction here
+  honesty: '"lying" here is a man on a bed'
+  surrender-to-god: the blind men's "Yes, Lord" answers whether he is able to heal
+  the-cross: Jesus crossed the lake; the word only looks alike
+  the-house-of-god: the houses here are ordinary homes
+  watchman-and-warning: laborers are prayed for; no one is charged to warn the wicked
+words_only: [assurance-of-salvation, creation, do-not-lose-heart, faith-and-works, god-sees-my-suffering, gods-unchanging-nature, knowing-god, new-creation, obedience-to-the-word, peace-of-god, restoration, thought-life, walking-in-the-light, wrestling-with-god, zion-city-of-god]
+torrey_no:
+  "Blasphemy @2": a charge scribes think against Jesus, not God's name kept holy
+  "Blasphemy @3": a charge scribes think against Jesus, not God's name kept holy
+  "Power of Christ, The @6": authority to forgive, not rank over all creation
+  "Humility of Christ, The @10": he sits with sinners as their physician; lowliness is not named
+  "Humility of Christ, The @11": he sits with sinners as their physician; lowliness is not named
+  "Titles and Names of Saints @15": a wedding picture for the disciples, not a believer's identity
+  "Life, Natural @18": one girl restored; nothing taught of mortality or the soul
+  "Music @23": flute players at a mourning house, not praise
+  "Scorning and Mocking @24": a crowd laughs at his word on the girl, not persecution for the gospel
+  "Life, Natural @25": one girl restored; nothing taught of mortality or the soul
+  "Titles and Names of Christ @27": Son of David is neither an I am saying nor First and Last
+proposals:
+  - "9:16-17 (new wine, fresh wineskins) has no theme of its own; a reader who types new wine in old wineskins needs the name on the list, 9:14-17"
+  - "9:18-26 must not be offered under pregnancy-and-child-loss: a dead daughter is given back"
