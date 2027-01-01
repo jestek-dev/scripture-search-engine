@@ -1121,3 +1121,14 @@ Both: PASS for everything built, no blocker, no major. Coverage 9, consistency 9
 
 **Both state the same thing about the whole: the build is UNVERIFIED while B4.1 is not built and B4.4(b) is unanswered, and for no other reason.** Sweep rounds used: 3 of 8.
 
+## Amendment B, after Jesse's answers of 2026-12-31, 22:30 Eastern
+
+**B4 round 3, commit 6e78d8f** (a912ae7a39e24d934, Opus; `b4-round3.md`): NOT PASS. Scores: plan 7, intent 10, correctness 9, security 10, evidence 7, system 10.
+**B4 round 4, commit 297d610** (same critic; `b4-round4.md`): **PASS.** Scores: plan 10, intent 10, correctness 9, security 10, evidence 10, system 10. B4-C3 open, minor, accepted for this release. B4-D1 closed by Jesse's yes.
+**Sweep round 4, commit 6e78d8f** (a57df177e339e7204, `sweep-b-coverage-round4.md`; af03250d9407fe37a, `sweep-b-regression-round4.md`): **both PASS for the whole build.** Coverage 9, consistency 9, result 9; regression 9, security 10. Sweep rounds used: 4 of 8.
+
+| ID | Sev | Finding | Outcome |
+|---|---|---|---|
+| B4-C8, SA-13 | major (B4), minor (sweep) | the filed label comparison, B4.2's proof, predated B4.1 and left out its 26 verse labels | refiled: torrey 26, other 0; equal byte for byte to the critic's own run |
+| B4-C9, SB-4 | minor | `HANDOFF.md`'s header and continuation prompt still called the three questions open | updated |
+| SA-12 | minor | the outside audit prompt did not name the three answers of 22:30 | updated |

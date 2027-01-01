@@ -1,8 +1,8 @@
 # P01 rev 5, amendment B: what the two outside audits change
 
-Status: BUILD UNVERIFIED (2026-12-31, 22:45 Eastern): B0 to B3 and B5 to B8 passed their
-critics and the final sweep passed everything built at bdd4bd0; B4.1 is built since and is with
-its critic and the sweep critics. Rev 2 APPROVED by Jesse, 2026-12-31, 22:30 Eastern, commit
+Status: BUILT, CHECKS PENDING (2026-12-31, 23:00 Eastern): every item passed its critic (B4 last,
+round 4 at 297d610) and the final sweep passed the whole build (round 4 at 6e78d8f). The release
+checks still open are in `HANDOFF.md`. Rev 2 APPROVED by Jesse, 2026-12-31, 22:30 Eastern, commit
 d1149e0 ("1. Yes / 2. Sure / 3. Yes, I can sign myself", to B4.1's test value, B4.4(b), and the
 wording of B7). Rev 1 APPROVED by Jesse, 2026-12-31, 12:23 Eastern ("Yes, approved"), commit
 ccac920 (asked 12:00 Eastern: "Approve these fixes to build?"). Building had begun at

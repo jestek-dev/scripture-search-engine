@@ -22,7 +22,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 | B1. Page gate compares the whole result | High | PASSED (round 3, 12a3fa0): B1-C6 (round 2's blocker: my fix for C5 left the CI regeneration step red on every run) fixed in 551ebcb and seen in CI run 53045244842 on both systems. Open RELEASE check: the cross-leg job, which first runs after the signatures |
 | B2. Lint on an approved page | High | PASSED (round 2, 6c83e93; round 3, 12a3fa0). The part of B2-C8 not taken is not held as a defect by the critic. One new minor in round 3, B2-C9 (the reading record could name itself as the reading), fixed after 12a3fa0 |
 | B3. Result limit | Normal | PASSED (round 1, b8e1d55; round 2, 6c83e93); one new minor (changelog wording) fixed |
-| B4. Labels | High | Round 3 (6e78d8f): NOT PASS for one stale proof file (B4-C8, major, evidence) and stale header lines here (B4-C9, minor); B4.1's code, labels and tests pass. Both fixed since; with the critic for its last look. B4-C3 open, accepted for this release |
+| B4. Labels | High | PASSED (round 4, 297d610). B4-C3 open, accepted for this release |
 | B5. Damaged release database refused | Low | PASSED (round 1, b8e1d55; rechecked round 2, 6c83e93, on a full database) |
 | B6. Signing page | High | PASSED (round 2, 6c83e93; round 3, 12a3fa0: no finding open) |
 | B7. Who signs this release | Low | PASSED (round 1; unchanged in round 2); Jesse approved the wording on 2026-12-31, 22:30 Eastern |
@@ -35,7 +35,7 @@ His approval covers the plan, clause 6.2c with the sentences for 6.3 and 6.4, th
 **Waiting on Jesse. Both decision cards are answered; the rest is asked in the closing report:**
 1. ~~A fourth test change (F1).~~ **Answered yes** on 2026-12-30, 10:02 Eastern, and made.
 2. ~~Torrey: record the file as lost and let the fetch report it instead of stopping on it.~~ **Answered yes** on 2026-12-31, 00:00 Eastern, and made.
-3. Who signs (release step 3).
+3. ~~Who signs (release step 3).~~ He does.
 4. E26: the label `Similar words` on two verses of `hopeless` that hold "hope will not be cut off" (Proverbs 23:17-18 and 24:13-14). They say the reverse. A label of their own needs his yes.
 5. S4: the pending fixture `assurance-forgiveness-query` now passes. Counting it as active changes a test's expectation, so it is his.
 6. ~~Isaiah 54:4-6 for `crisis-j1` and `crisis-j3`.~~ Overtaken by amendment B: P02's second freeze carries 54:4-6, and both pages show it in this release.
@@ -673,3 +673,12 @@ Branch tip at this entry: see the commit that adds it. Commits since the last en
 - **Waiting on Jesse (asked 2026-12-31 16:31 Eastern, unanswered at this entry):** (1) the Torrey test line (B4.1); (2) Titus 2:11-14 (B4.4(b)); (3) the wording of the signing note (B7). No signature and no merge while (2) or (3) is open; silence is not a yes. Then his release steps above, which begin with the outside reread.
 - **Next step:** the closing report to Jesse. On his answers: yes to (1): build B4.1 (four rows), regenerate the page snapshot, B4's critic a912ae7a39e24d934 round 3, the changed rows to both sweep critics, `b2-4-one-time-read.md` renewed. Yes to (2): record his words and time in the amendment's Status block and Must line; revision 2 becomes APPROVED. No to (2): the path in AMENDMENT-B.md, B4 point 4, then the sweep critics again. Yes to (3): remove the COPY DRAFT comment in `docs/governance/probe-baseline-review.md`. When B4 has passed: status `BUILT, CHECKS PENDING`.
 
+### 2026-12-31 23:00 Eastern: Jesse's last three answers built in; status BUILT, CHECKS PENDING
+
+- **Jesse, 22:30 Eastern, in the build thread:** "1. Yes / 2. Sure / 3. Yes, I can sign myself". 1: one existing test value changes for the Torrey wording (B4.1). 2: Titus 2:11-14 stays (B4.4(b)); amendment revision 2 is approved. 3: the note he signs under stands as worded, and he signs; its COPY DRAFT comment is removed.
+- **Commits:** 6e78d8f (B4.1 and the answers), 297d610 (the label comparison refiled, the one-time read renewed, this file's header); this entry's commit sets the status.
+- **B4.1 as built:** where a chosen passage is wider than Torrey's citation, the source line says `includes <cited verses>, named in Torrey's topical textbook under: <heading>`. Four rows changed (`good-samaritan`, `the-fall`, `i-keep-sinning`, `give-me-strength`: 4 row lines, 26 verse lines, 4 row digests); the five equal rows and everything else in the page snapshot are as they were. One expected value changed (the one he said yes to), one test added over the repository's own pages. That new test reads the committed snapshot and does not call the engine; the engine is held by the changed expectation and by `harm-register.test.ts`.
+- **Critics:** B4 round 3 NOT PASS (B4-C8, the filed label comparison was out of date; B4-C9, stale header lines here), round 4 PASS. Sweep round 4 on 6e78d8f: both PASS for the whole build; three record minors (SA-12, SA-13, SB-4), fixed. The regression critic compared both engines on the full database: 2,739 unregistered searches, 0 differences; on registered ones only those four pages' source lines. Both renewed B2.4's read; page snapshot sha256 is now 4d56788e....
+- **Suites, run here (cloud container) on 6e78d8f:** engine 199, client 10, kit 9, pipeline 561, eval 962 and the 1 known failure (waits for the signatures), workbench 826 and 1 skipped, sweep 169; type check exit 0; gauntlet REJECT for G2 and G8 only, G13 pass; lint and import check pass. Later commits change files under `plans/` only.
+- **CI:** run 53060738511 on d1149e0 ended in the expected shape on both systems. Run 53082893296 on 6e78d8f: Linux ended in the expected shape, both byte-for-byte snapshot steps green; Windows was still running and is cancelled by this entry's push. The run on this entry's commit is to be read on both systems before he signs.
+- **Next step:** release step 1, the outside reread (`OUTSIDE-AUDIT-PROMPT-amendment-b.md`), by Jesse. Its findings are settled here; then the baselines check and his signatures.
