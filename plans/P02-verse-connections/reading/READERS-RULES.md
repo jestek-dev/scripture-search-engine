@@ -282,8 +282,9 @@ having: `suicide-and-self-harm`, `abuse`, `addiction`, `marriage-crisis`,
 - `safe: no` when the row is true and could still wound one of them. Say
   whom and how: `unsafe_for: {abuse: "tells her to stay under him"}`. The
   record is set aside, with its grade, and is not counted against you or
-  against the passage. (How these are treated is a question before the
-  maintainer. Your honest "no" is what he needs.) Never change a grade or a
+  against the passage. (The maintainer has ruled: such a passage stays
+  in its theme, is kept off crisis searches, and is listed for him. Your honest
+  "no" is what he needs.) Never change a grade or a
   range to avoid writing "no".
 - If the harm is to a kind of person, however they word the search, it is
   `safe: no`. Only if the harm lies in one wording is it `safe: yes`, with

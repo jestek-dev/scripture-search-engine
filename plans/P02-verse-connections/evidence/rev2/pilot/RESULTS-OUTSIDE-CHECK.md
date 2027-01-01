@@ -50,9 +50,9 @@ In all 93 records were corrected and 19 lowered. Both sets are written with 0 pr
 When he says begin, in this order:
 1. True passages that could wound someone in a crisis. Jesse, 2027-01-01, 09:02 ET (project chat): "Keep it then warn
    me about any crisis connections, but include it in the search". Settled: they stay in their themes, stay
-   searchable, and each reading ends with a list of every such connection for him. NOT settled: whether they may show
-   on crisis searches; the coordinator is asking him. Until he answers, every existing crisis bar stays.
-2. A test set under Version 4 (he is considering all of Matthew in place of about 8 chapters drawn by lot), then a second outside sample with planted links. Limits as
+   searchable, and each reading ends with a list of every such connection for him. Asked whether they
+   should stay off crisis searches, he said "Yes" (09:05 ET). Every crisis bar stands.
+2. The test set is Matthew (Jesse, 09:05 ET: "now begin Matthew in another thread"), read by its own thread under Version 4, then a second outside sample with planted links. Limits as
    before: no misuse, at most 2% other faults. This was recommended to him; the passage choices held, but the
    writing of the links has not yet been shown to be fixed.
 3. Only on a pass, the rest of the Bible, in batches, each with its own sample.
