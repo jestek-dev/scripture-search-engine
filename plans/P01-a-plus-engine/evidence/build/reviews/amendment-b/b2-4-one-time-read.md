@@ -15,7 +15,7 @@ reference, label and source, with scores, digests and verse text compared by scr
 | File | sha256 | Read at |
 |---|---|---|
 | `eval/registers.json` | `b3ed791e4e0c5b8f11892f7931ab05afd8cb3f01507c4f765ed8ea1ce5400024` | 6fe6138, both critics |
-| `eval/baselines/pages.snapshot.json` | `95fcf59091f972f31552326d8f81db16975c156c5d7977cc3ff033483e7c81fa` | 6fe6138, both critics |
+| `eval/baselines/pages.snapshot.json` | `4d56788e6bafa226722ca51cfb1811b383ef0a2789bf2eb83a130ed4eb69ff85` | 6fe6138 whole at `95fcf59091f972f31552326d8f81db16975c156c5d7977cc3ff033483e7c81fa`, then the four changed rows at 6e78d8f, both critics (see "Changed after the read") |
 | `ontology/aliases/answers.yaml` | `3e42ad142baa17f9f96361a52d2d4910f08630674c3e7d818cbc88cdff071f2e` | 6fe6138, both critics |
 | `docs/rulings/harm-register.yaml` | `76b254a311ee93b69455ebd8559c9d71e4c0a356e39d65d05d5b7b57b995fbe5` | 6fe6138 whole at `0fbb3225f37685bde0a5da9fa2b7fe3b2b294bfb2a608540e9d3f8a47b3dcd22`, then the three changed lines (see "Changed after the read") |
 
@@ -35,10 +35,18 @@ from `docs/rulings/crisis-page-declarations.yaml`, which the second reader read 
 `declarations-round5.md`, sha256 c9440bc4...). The three changed lines were shown to both sweep
 critics; their confirmations are in the sweep's round 3 reviews beside this file
 (`sweep-b-coverage-round3.md`, `sweep-b-regression-round3.md`: both say their read holds for the
-file at the new hash). The other three files did not change.
+file at the new hash).
 
-If Jesse says yes to B4.1, `pages.snapshot.json` changes (four rows' labels). If he says no to
-B4.4(b), all four change. Either reopens the read for what changed, and this file is renewed.
+`eval/baselines/pages.snapshot.json`, once, at 6e78d8f, by B4.1 on Jesse's yes of 2026-12-31,
+22:30 Eastern: the source line of four rows (`good-samaritan` Luke 10:29-37, `the-fall` Genesis
+3:8-19, `i-keep-sinning` Romans 6:1-2, `give-me-strength` Philippians 4:11-13) and of their 26
+verses now names the verses Torrey cites, and the four row digests follow. Both sweep critics
+read the four rows by eye, compared every other field with the version they had read by script
+(no other value moved), and say their read holds for the file at the new hash; their statements
+are sections of `sweep-b-coverage-round4.md` and `sweep-b-regression-round4.md` beside this file.
+
+The other two files did not change. His yes to B4.4(b) the same evening changes none of the four.
+The two statements below are of round 2 and give the hashes of that commit.
 
 ---
 

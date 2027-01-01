@@ -13,7 +13,7 @@
  *   theme-chosen    a chosen passage was widened past its theme's anchor (the pages of B0), so
  *                   the theme's own label no longer stands on it; "Chosen for this search" stays
  *   words           the page's file lists another form of the same similar word (the pages of B0)
- *   torrey          a source line gained "includes <ref>, named in Torrey's ..." (B4.1; none until built)
+ *   torrey          a source line gained "includes <ref>, named in Torrey's ..." (B4.1)
  *   row             the labels are the same; the verse stands in a wider or narrower row (B0)
  *   other           anything else: a finding
  */
