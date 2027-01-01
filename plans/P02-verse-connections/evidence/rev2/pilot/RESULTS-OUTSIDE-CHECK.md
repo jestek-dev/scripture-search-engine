@@ -48,9 +48,11 @@ In all 93 records were corrected and 19 lowered. Both sets are written with 0 pr
 "Update what you need to update then pause until I tell you to begin the Bible sweep." No reading starts before he says so.
 
 When he says begin, in this order:
-1. His answer on true passages that could wound someone in a crisis (card open in the thread). The sweep needs it:
-   every chapter produces such records.
-2. About 8 unread chapters under Version 4, drawn by lot, then a second outside sample with planted links. Limits as
+1. True passages that could wound someone in a crisis. Jesse, 2027-01-01, 09:02 ET (project chat): "Keep it then warn
+   me about any crisis connections, but include it in the search". Settled: they stay in their themes, stay
+   searchable, and each reading ends with a list of every such connection for him. NOT settled: whether they may show
+   on crisis searches; the coordinator is asking him. Until he answers, every existing crisis bar stays.
+2. A test set under Version 4 (he is considering all of Matthew in place of about 8 chapters drawn by lot), then a second outside sample with planted links. Limits as
    before: no misuse, at most 2% other faults. This was recommended to him; the passage choices held, but the
    writing of the links has not yet been shown to be fixed.
 3. Only on a pass, the rest of the Bible, in batches, each with its own sample.
