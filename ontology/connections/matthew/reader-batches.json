@@ -1,0 +1,104 @@
+{
+ "note": "The register of the reading of Matthew (Jesse, 2027-01-01: \"Yes, now begin Matthew\"). All 28 chapters, READERS-RULES Version 4. Nothing here is admitted to any build.",
+ "batches": [
+  {
+   "id": "rb-matthew-a",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 1,
+     "to_chapter": 4
+    }
+   ]
+  },
+  {
+   "id": "rb-matthew-b",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 5,
+     "to_chapter": 7
+    }
+   ]
+  },
+  {
+   "id": "rb-matthew-c",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 8,
+     "to_chapter": 10
+    }
+   ]
+  },
+  {
+   "id": "rb-matthew-d",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 11,
+     "to_chapter": 13
+    }
+   ]
+  },
+  {
+   "id": "rb-matthew-e",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 14,
+     "to_chapter": 17
+    }
+   ]
+  },
+  {
+   "id": "rb-matthew-f",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 18,
+     "to_chapter": 20
+    }
+   ]
+  },
+  {
+   "id": "rb-matthew-g",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 21,
+     "to_chapter": 23
+    }
+   ]
+  },
+  {
+   "id": "rb-matthew-h",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 24,
+     "to_chapter": 25
+    }
+   ]
+  },
+  {
+   "id": "rb-matthew-i",
+   "check_batch": "pilot",
+   "spans": [
+    {
+     "book": "Matthew",
+     "from_chapter": 26,
+     "to_chapter": 28
+    }
+   ]
+  }
+ ]
+}
