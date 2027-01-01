@@ -1,6 +1,6 @@
 # Rules for the readers of the Bible reading
 
-Version 3, 2026-12-31. For the trial reading (P02 Item 8, sets A and H1) and its
+Version 4, 2027-01-01 (section 12 added after the outside check). For the trial reading (P02 Item 8, sets A and H1) and its
 retest. Section 2, step 3, and section 2a are new; section 10 says how two
 readings are settled.
 Written from P02 `DESIGN.md` Items 5 and 6a, and from what critics found
@@ -347,7 +347,7 @@ records:
     quotes: ["for everyone who exalts himself will be humbled"]
     why: Christ sets a man who trusts his own goodness beside one who asks mercy, and says which one God lifts up.
     # speakers, treated, mode and polarity stand on supporting records too
-    speakers: [christ]        # narrator god christ prophet-or-apostle-teaching faithful-person
+    speakers: [christ]        # narrator god christ angel prophet-or-apostle-teaching faithful-person crowd bystander
                               # opponent adversary, or a name the desk lists here
     treated: affirmed         # affirmed | corrected | doubtful | not-judged
     mode: parable             # teaching command promise prayer-or-praise lament wisdom-saying
@@ -533,3 +533,55 @@ do not settle anything; this is written so that everyone knows it.
    love, perhaps from a violent marriage, should meet first.
 4. **A reason that says "not named", "not mentioned" or "implied"** is a
    supporting grade, whatever letter stands before it.
+
+## 12. What the outside check found (added 2027-01-01, Version 4)
+
+Two outside models read 300 strong links. They found no misuse, and 37 lesser
+faults that stood (limit: 6). A second look at the other 124 strong links
+found 53 more. These rules mend the four kinds.
+
+**1. The shown words must carry the theme alone.** Read your `quotes` with
+the rest of the Bible covered. They fail if they hold:
+- "it", "them", "he" or "these things" without the noun (Mark 3:12, "warned
+  them": who?);
+- half a condition (Romans 10:9 without "and believe in your heart");
+- a purpose without the deed, or the deed without what it is for (Mark 2:10);
+- an answer without its question (Mark 14:62, "I am");
+- a parable's action without what it pictures (Matthew 13:44, 13:46);
+- a command without the clause that makes it about the theme (Ecclesiastes
+  9:10 for the use of time; 1 Timothy 2:2 without "prayers ... be made");
+- words cut so that they say the opposite (Matthew 7:3 without "Why do you").
+Quote more rather than less. If the noun lies outside your range, widen the
+range or lower the grade.
+
+**2. Name who says the shown words, not who speaks in the range.** Words of
+people the text calls neither believers nor opponents are `crowd` (Mark 1:27,
+7:37) or, for one person, `bystander` (the centurion, Mark 15:39).
+`faithful-person` is for someone whose faith the text states.
+
+**3. The reason and "said to" keep the text's own subject.** Do not swap it
+(the rich man fades, not his riches, James 1:10-11; the Kingdom is like the
+man who sowed, and the field is the world, Matthew 13:24, 38). Do not supply
+a motive or an outcome ("who trusted in what he had kept"; "the danger is
+over", when Matthew 2:22 says Joseph was still afraid).
+
+**4. Stated outright, or gathered? More worked cases for section 2a.**
+Supporting, because the reader must supply a step:
+- a question left unanswered ("Who then is this?", Mark 4:41; "how is he his
+  son?", Mark 12:37) for the deity of Christ;
+- an opponent's premise joined to Christ's claim (Mark 2:7 with 2:10);
+- a title on the lips of someone whose meaning the text does not give (the
+  centurion, Mark 15:39);
+- a later application: good works seen (Matthew 5:16) for sharing your faith;
+  a man outside the company (Mark 9:38-40) for church divisions; "became poor"
+  (2 Corinthians 8:9) for the incarnation; Ezekiel's scroll for delight in
+  the word.
+Direct, because the text says it: Mark 14:61-62 (question and "I am" shown
+together); 1 Peter 3:15 for sharing your faith; Romans 9:5 as the WEB prints
+it.
+
+**5. Where a claim rests on the translation's punctuation, the reason says
+so** (Romans 9:5).
+
+**6. Settling.** An outside reader's objection that a critic upholds, and a
+third reader's lower grade, lower a record as a second reader's does.

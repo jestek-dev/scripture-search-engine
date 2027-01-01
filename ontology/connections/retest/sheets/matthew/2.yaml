@@ -10,9 +10,9 @@ records:
   - at: 2:1-6
     theme: messianic-prophecy
     grade: central
-    quotes: ["for this is written through the prophet", "out of you shall come a governor"]
+    quotes: ["he asked them where the Christ would be born", "In Bethlehem of Judea, for this is written through the prophet,", "out of you shall come a governor who shall shepherd my people, Israel."]
     why: Asked where the Christ would be born, the chief priests and scribes answer Bethlehem from the prophet, and Matthew sets their answer beside the birth of Jesus there.
-    speakers: [narrator, prophet-or-apostle-teaching]
+    speakers: ["narrator", "crowd", "prophet-or-apostle-teaching"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -53,8 +53,8 @@ records:
   - at: 2:9-12
     theme: honor-the-son
     grade: direct
-    quotes: ["they fell down and worshiped him"]
-    why: The wise men fall down before the child Jesus and worship him, and Matthew tells it with approval.
+    quotes: ["They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him."]
+    why: "The wise men come into the house, fall down before the young child Jesus and worship him, and offer him gifts."
     speakers: [narrator]
     treated: affirmed
     mode: narrative
@@ -340,7 +340,7 @@ records:
     theme: angels
     grade: direct
     quotes: ["an angel of the Lord appeared in a dream to Joseph in Egypt"]
-    why: An angel of the Lord tells Joseph that the danger is over and that he is to take the child home.
+    why: "An angel of the Lord tells Joseph in a dream to take the child and his mother to the land of Israel, because those who sought the child's life are dead."
     speakers: [narrator]
     treated: affirmed
     mode: narrative
@@ -366,7 +366,7 @@ records:
   - at: 2:19-23
     theme: guidance
     grade: direct
-    quotes: ["Being warned in a dream, he withdrew into the region of Galilee"]
+    quotes: ["an angel of the Lord appeared in a dream to Joseph in Egypt", "Being warned in a dream, he withdrew into the region of Galilee"]
     speakers: [narrator]
     treated: affirmed
     mode: narrative

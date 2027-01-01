@@ -93,7 +93,7 @@ records:
   - at: 1:7-8
     theme: holy-spirit
     grade: direct
-    quotes: ["he will baptize you in the Holy Spirit"]
+    quotes: ["After me comes he who is mightier than I", "I baptized you in water, but he will baptize you in the Holy Spirit."]
     why: John says his own baptism is only in water, but the mightier one who comes after him will baptize in the Holy Spirit.
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
@@ -123,7 +123,7 @@ records:
   - at: 1:9-11
     theme: baptism
     grade: direct
-    quotes: ["was baptized by John in the Jordan"]
+    quotes: ["Jesus came from Nazareth of Galilee, and was baptized by John in the Jordan."]
     why: Jesus himself comes from Nazareth and is baptized by John, and there the Spirit descends and the Father speaks.
     speakers: ["narrator"]
     treated: affirmed
@@ -286,7 +286,7 @@ records:
     grade: direct
     quotes: ["For with authority he commands even the unclean spirits, and they obey him!"]
     why: The people already marvel at Jesus' teaching, and when an unclean spirit obeys his word they see the same authority in it.
-    speakers: ["narrator"]
+    speakers: ["crowd"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -299,7 +299,7 @@ records:
   - at: 1:29-31
     theme: prayer-for-healing
     grade: direct
-    quotes: ["He came and took her by the hand and raised her up."]
+    quotes: ["Simon’s wife’s mother lay sick with a fever, and immediately they told him about her", "He came and took her by the hand and raised her up. The fever left her immediately"]
     why: They tell Jesus that Simon's mother-in-law is sick, and he takes her hand and the fever leaves her.
     speakers: [narrator]
     treated: affirmed

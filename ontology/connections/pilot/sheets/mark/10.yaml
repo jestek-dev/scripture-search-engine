@@ -151,7 +151,7 @@ records:
     speakers: ["christ", "faithful-person"]
     treated: affirmed
     mode: narrative
-    to: a rich man who trusted in what he had kept, and the astonished disciples
+    to: "a rich man who said he had kept the commandments from his youth, and the astonished disciples"
     reach: The disciples ask "who can be saved?" of everyone, and Jesus answers for everyone; the command to sell all was this man's.
     polarity: supports
     sources:
@@ -320,7 +320,7 @@ records:
   - at: 10:45
     theme: the-cross
     grade: central
-    quotes: ["to give his life as a ransom for many"]
+    quotes: ["the Son of Man also came not to be served but to serve, and to give his life as a ransom for many"]
     why: Jesus says why he came, to serve and to give his own life as the price that sets many free.
     speakers: [christ]
     treated: affirmed
@@ -370,7 +370,7 @@ records:
   - at: 10:42-45
     theme: leadership
     grade: direct
-    quotes: ["their great ones exercise authority over them. But it shall not be so among you"]
+    quotes: ["their great ones exercise authority over them.", "But it shall not be so among you, but whoever wants to become great among you shall be your servant."]
     why: Jesus sets the way rulers lord it over people against the way those who lead among his disciples must serve.
     speakers: [christ]
     treated: affirmed
@@ -395,12 +395,12 @@ records:
     polarity: supports
   - at: 10:35-40
     theme: asking-in-gods-will
-    grade: direct
-    speakers: [christ, narrator]
+    grade: supporting
+    because: not-the-main-subject
+    speakers: ["faithful-person", "christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
-    was: not-the-main-subject
     why: "James and John ask Jesus to do whatever they ask; he says they do not know what they are asking, and that those places are not his to give."
     sources: [{"id": "mhc", "locator": "10:35", "sentence": "He hath said, Ask, and it shall be given you; and it is a commendable faith to ask for the great things he has promised; but it was a culpable presumption in these disciples to make such a boundless demand upon their Master;"}, {"id": "mhc", "locator": "10:35", "sentence": "We had much better leave it to him to do for us what he sees fit, and he will do more than we can desire, Eph. iii. 20 ."}]
     search: "ask amiss"

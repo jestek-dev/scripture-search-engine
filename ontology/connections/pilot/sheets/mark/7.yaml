@@ -233,7 +233,7 @@ records:
     grade: central
     quotes: ["Immediately his ears were opened, and the impediment of his tongue was released", "He makes even the deaf hear and the mute speak"]
     why: "Jesus takes a deaf man aside, opens his ears and frees his tongue, and the crowd says in astonishment that he has done all things well."
-    speakers: [narrator]
+    speakers: ["narrator", "crowd"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -258,7 +258,7 @@ records:
     sources: [{"id": "mhc", "locator": "7:32", "sentence": "They that brought this poor man to Christ, besought him that he would put his hand upon him, as the prophets did upon those whom they blessed in the name of the Lord."}, {"id": "barnes", "locator": "7:34", "sentence": "To lift up the eyes to heaven is an act imploring aid from God, and denotes an attitude of prayer, Ps 121:1,2, Mk 6:41, Jn 11:41 ."}]
     search: "healing for the sick"
     safe: yes
-    quotes: ["They begged him to lay his hand on him", "Looking up to heaven, he sighed"]
+    quotes: ["They brought to him one who was deaf and had an impediment in his speech. They begged him to lay his hand on him.", "Immediately his ears were opened, and the impediment of his tongue was released, and he spoke clearly."]
     not_for: ["why has god not healed me", "will god heal me", "my child is dying"]
 not_about:
   deity-of-christ: The word of God here is Moses' command, not a title of Jesus

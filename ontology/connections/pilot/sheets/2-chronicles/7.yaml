@@ -37,7 +37,7 @@ records:
   - at: 7:3
     theme: thanksgiving
     grade: direct
-    speakers: [faithful-person]
+    speakers: ["narrator", "faithful-person"]
     treated: affirmed
     mode: prayer-or-praise
     polarity: supports

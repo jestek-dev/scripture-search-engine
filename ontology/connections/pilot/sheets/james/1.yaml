@@ -99,12 +99,12 @@ records:
     theme: humble-exaltation
     grade: direct
     quotes: ["Let the brother in humble circumstances glory in his high position", "in that he is made humble"]
-    why: The lowly believer is told to glory in how high he now stands, and the rich one in being brought low, because riches pass like a flower.
+    why: "The lowly brother is told to glory in his high position, and the rich in being made humble, because like a flower in the grass he will pass away."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
-    to: poor and rich among the scattered believers
-    reach: said of any "brother", low or rich, in the church
+    to: "the brother in humble circumstances, and the rich"
+    reach: "Any believer of low standing, and anyone who is rich."
     polarity: supports
     sources:
       - {id: mhc, locator: "1:9", sentence: "Those of low degree may rejoice, if they are exalted to be rich in faith and heirs of the kingdom of God (as Dr. Whitby explains this place); and the rich may rejoice in humbling providences, as they produce a lowly and humble disposition of mind, which is highly valuable in the sight of God."}
@@ -113,7 +113,7 @@ records:
     theme: money-and-possessions
     grade: direct
     quotes: ["the rich man will also fade away in his pursuits"]
-    why: James tells the rich to glory in being humbled, since they and their pursuits wither like a flower in the scorching sun.
+    why: "James tells the rich to glory in being made humble, because the rich man will fade away in his pursuits, like a flower under the scorching sun."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
@@ -223,7 +223,7 @@ records:
     theme: new-creation
     grade: direct
     quotes: ["he gave birth to us by the word of truth", "first fruits of his creatures"]
-    why: God by his own will gave believers birth through the word of truth, to be a first portion of what he is making new.
+    why: "God by his own will gave believers birth through the word of truth, to be a kind of first fruits of his creatures."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
@@ -355,7 +355,7 @@ records:
   - at: 1:26
     theme: taming-the-tongue
     grade: direct
-    quotes: ["he doesn’t bridle his tongue"]
+    quotes: ["If anyone among you thinks himself to be religious while he doesn’t bridle his tongue, but deceives his heart, this man’s religion is worthless."]
     why: A person who thinks himself religious and leaves his tongue unbridled has a worthless religion.
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed

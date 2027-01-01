@@ -74,14 +74,14 @@ records:
     label: [election, not-cited-for-a-side]
   - at: 9:56-57
     theme: vengeance
-    grade: direct
+    grade: supporting
+    because: not-the-main-subject
     quotes: ["Thus God repaid the wickedness of Abimelech"]
     speakers: [narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
-    was: not-the-main-subject
     sources: [{"id": "kd", "locator": "9:56", "sentence": "In Jdg 9:56, Jdg 9:57, the historian closes this account with the remark, that in this manner God recompensed Abimelech and the citizens of Shechem, who had supported him in the murder of his brothers (Jdg 9:2), according to their doings."}]
     why: "God himself repaid the murder of the seventy brothers, and Jotham's curse came on the men of Shechem."
     search: "vengeance"
@@ -89,7 +89,7 @@ records:
   - at: 9:7-20
     theme: justice-and-oppression
     grade: direct
-    quotes: ["Then all the trees said to the bramble, ‘Come and reign over us.’"]
+    quotes: ["have slain his sons, seventy persons, on one stone, and have made Abimelech, the son of his female servant, king over the men of Shechem", "let fire come out from Abimelech and devour the men of Shechem"]
     why: Jotham's fable and its application condemn a people who made a murderer their king, and warn that such a ruler will consume them.
     speakers: [faithful-person]
     treated: affirmed
@@ -104,8 +104,8 @@ records:
   - at: 9:7-20
     theme: leadership
     grade: direct
-    quotes: ["Should I leave my sweetness, and my good fruit"]
-    why: In the fable the useful trees decline to rule and the worthless bramble accepts, a warning about who seeks power and whom a people chooses.
+    quotes: ["Then all the trees said to the bramble, ‘Come and reign over us.’", "have made Abimelech, the son of his female servant, king over the men of Shechem"]
+    why: "In Jotham's fable the useful trees decline to rule and the bramble is asked instead, and he turns it on the men of Shechem for making Abimelech king."
     speakers: [faithful-person]
     treated: affirmed
     mode: narrative

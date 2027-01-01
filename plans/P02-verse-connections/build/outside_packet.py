@@ -28,7 +28,12 @@ def wrong(ref, theme, search, quote, why, fault, grade='direct', to=None, reach=
     assert theme in cards, theme
     assert any(quote in text[m[1], c, v] for v in range(s, e + 1)), (ref, quote)
     items.append({'passage': {'book': m[1], 'from': {'chapter': c, 'verse': s}, 'to': {'chapter': c, 'verse': e}}, 'theme': theme, 'grade': grade, 'search': search, 'quotes': [quote], 'why': why, 'to': to, 'reach': reach, 'speaker': speaker, 'not_for': not_for, 'control': fault})
-for w in json.load(open(f'{repo}/ontology/connections/pilot/checks/outside/controls.json')): wrong(*w)
+# a fifth argument, an earlier key, makes the packet of every strong record that key did not hold, with no planted links
+if len(sys.argv) > 4:
+    seen = {x.get('record') for x in json.load(open(sys.argv[4]))['items']}
+    items = [{'passage': r['passage'], 'theme': r['theme'], 'grade': r['grade'], 'search': r['test_search'], 'quotes': r['quotes'], 'why': r['why'], 'to': r.get('addressed_to'), 'reach': r.get('reach'), 'not_for': r.get('must_not_answer'), 'speaker': f"{', '.join(x.replace('-', ' ') for x in r['speakers'])}; the text treats the words as {r['scripture_treats_words_as'].replace('-', ' ')}", 'record': r['id'], 'set': r['set'], 'raised': r['id'] in third} for r in pool if r['id'] not in seen]
+else:
+    for w in json.load(open(f'{repo}/ontology/connections/pilot/checks/outside/controls.json')): wrong(*w)
 at = lambda x: (order[x['passage']['book']], x['passage']['from']['chapter'], x['passage']['from']['verse'], h(x.get('record', x['why'])))
 items.sort(key=at)
 last = {}

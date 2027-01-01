@@ -86,10 +86,10 @@ records:
   - at: 3:11-12
     theme: deliverance-from-demons
     grade: direct
-    quotes: ["He sternly warned them that they should not make him known"]
+    quotes: ["The unclean spirits, whenever they saw him, fell down before him and cried, “You are the Son of God!”", "He sternly warned them that they should not make him known"]
     why: Unclean spirits fall down at the sight of Jesus and cry out who he is, and he sternly forbids them to make him known.
-    speakers: ["narrator"]
-    treated: affirmed
+    speakers: ["narrator", "unclean-spirit"]
+    treated: "doubtful"
     mode: narrative
     polarity: supports
     sources:
@@ -216,7 +216,7 @@ records:
   - at: 3:31-35
     theme: family-and-honoring-parents
     grade: central
-    quotes: ["Behold, my mother and my brothers!"]
+    quotes: ["Behold, my mother and my brothers!", "For whoever does the will of God is my brother, my sister, and mother."]
     why: With his mother and brothers waiting outside, Jesus looks at those sitting round him and calls whoever does God's will his family.
     speakers: ["christ"]
     treated: affirmed

@@ -173,6 +173,8 @@ export const FIXED_SPEAKERS = [
   'prophet-or-apostle-teaching',
   'faithful-person',
   'opponent',
+  'crowd', // people the text does not call believers or opponents, speaking together (Mark 1:27, 7:37)
+  'bystander', // one such person (the centurion, Mark 15:39): what he believed is not said
   'adversary',
 ] as const;
 export const TREATS = ['affirmed', 'corrected', 'doubtful', 'not-judged'] as const;
@@ -897,7 +899,9 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
         if (raisedByThird(mine)) {
           if (grade !== 'direct') err('grade', 'must be direct: a blind third reader settled it so (never central)');
         } else if (first && second) {
-          if (rank(grade) !== Math.max(rank(first), rank(second))) err('grade', `must be the lower of the two readers\u2019 grades (${first}, ${second})`);
+          // a third reader's grade, or an outside reader's upheld objection, lowers a record as a second reader's does
+          const all = [first, second, lowest('third-reader'), lowest('outside-family')].filter((g): g is string => g !== undefined);
+          if (rank(grade) !== Math.max(...all.map(rank))) err('grade', all.length === 2 ? `must be the lower of the two readers\u2019 grades (${first}, ${second})` : `must be the lowest of the readers\u2019 grades (${all.join(', ')})`);
         } else if (status === 'eligible') err('status', 'an eligible record has been graded by a first and a second reader');
         // The text can affirm an opponent's or a listed speaker's words (never the adversary's, never words it
         // corrects). That claim is not taken from the record or the review: speakers.yaml must itself mark a quoted

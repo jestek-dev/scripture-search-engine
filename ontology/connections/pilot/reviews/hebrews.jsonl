@@ -142,3 +142,4 @@
 {"record_id":"hebrews/6.19-6.20/ascension","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Jesus has entered within the veil for us, as forerunner and high priest","safe":"yes"}
 {"record_id":"hebrews/10.12-10.13/ascension","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Having offered himself, Christ sat down at God's right hand","safe":"yes"}
 {"record_id":"hebrews/10.19-10.23/assurance-of-salvation","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Boldness by Jesus' blood, full faith, and a faithful God who promised","safe":"yes"}
+{"record_id": "hebrews/6.19-6.20/ascension", "role": "third-reader", "model": "claude-opus-5-6", "grade": "supporting", "reason": "The passage is about hope as an anchor and says only that Jesus entered \"within the veil\"; that this is heaven comes from 9:24, and the shown \"where\" points to nothing."}

@@ -121,7 +121,7 @@ records:
     grade: direct
     quotes: ["Truly this man was the Son of God!"]
     why: Seeing how Jesus dies, the Roman centurion in charge says that this man truly was the Son of God.
-    speakers: [faithful-person]
+    speakers: ["bystander"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -133,7 +133,7 @@ records:
     theme: witness-testimony
     grade: direct
     quotes: ["Truly this man was the Son of God!"]
-    speakers: [faithful-person]
+    speakers: ["bystander"]
     treated: affirmed
     mode: narrative
     polarity: supports

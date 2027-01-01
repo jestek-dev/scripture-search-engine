@@ -39,8 +39,8 @@ records:
   - at: 11:2-16
     theme: men-and-women-in-the-church
     grade: central
-    quotes: ["every woman praying or prophesying with her head uncovered", "neither is the woman independent of the man, nor the man independent of the woman, in the Lord"]
-    why: Paul speaks of head and glory, of women and men praying and prophesying in the assembly and how each appears, and of neither being independent of the other in the Lord.
+    quotes: ["every woman praying or prophesying with her head uncovered dishonors her head", "neither is the woman independent of the man, nor the man independent of the woman, in the Lord"]
+    why: "Paul speaks of head and glory, of how men and women are to appear when they pray and prophesy, and of neither being independent of the other in the Lord."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
@@ -148,7 +148,7 @@ records:
     grade: central
     quotes: ["you proclaim the Lord’s death until he comes", "let a man examine himself", "when you come together to eat, wait for one another"]
     why: Paul sets the Lord's own words over a table that shamed the poor, and tells them to examine themselves, discern the body and wait for one another.
-    speakers: [prophet-or-apostle-teaching, christ]
+    speakers: ["prophet-or-apostle-teaching"]
     treated: affirmed
     mode: teaching
     polarity: supports

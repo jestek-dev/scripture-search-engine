@@ -14,13 +14,13 @@ records:
   - at: 9:1
     theme: kingdom-of-heaven
     grade: direct
-    quotes: ["until they see God’s Kingdom come with power"]
+    quotes: ["there are some standing here who will in no way taste death until they see God’s Kingdom come with power."]
     why: Jesus tells those standing with him that some of them will live to see God's Kingdom come with power; when and how is read in several ways.
     speakers: [christ]
     treated: affirmed
     mode: promise
     to: some of those standing with Jesus that day
-    reach: "It was kept for them; a reader learns that the Kingdom Jesus announced has come with power, and is promised no date."
+    reach: "It was kept for them; a reader learns that some who stood there were to see the Kingdom Jesus announced come with power, and is promised no date."
     polarity: supports
     sources:
       - {id: mhc, locator: "9:1", sentence: "A prediction of Christ's kingdom now near approaching, v. 1 ."}
@@ -100,7 +100,7 @@ records:
     mode: teaching
     polarity: supports
     was: not-the-main-subject
-    why: "Asked about Elijah, Jesus says it is also written of the Son of Man that he should suffer many things and be despised."
+    why: "Asked about Elijah, Jesus asks in turn how it is written of the Son of Man that he should suffer many things and be despised."
     sources: [{"id": "mhc", "locator": "9:12", "sentence": "\"It is indeed prophesied that Elias will come, and will restore all things, and set them to rights; and (though you will not understand it) it is also prophesied of the Son of man, that he must suffer many things, and be set at nought, must be a reproach of men, and despised of the people: and though the scribes do not tell you so, the scriptures do, and you have as much reason to expect that as the other, and should not make so strange of it; but as to Elias, I tell you he is come; and if you consider a little, you will understand whom I mean, it is one to whom they have done whatsoever they listed;"}]
     search: "prophecies about jesus"
     safe: yes
@@ -298,8 +298,8 @@ records:
   - at: 9:41
     theme: heavenly-reward
     grade: direct
-    quotes: ["he will in no way lose his reward"]
-    why: Jesus promises that even a cup of water given to someone because they are Christ's will not lose its reward.
+    quotes: ["whoever will give you a cup of water to drink in my name because you are Christ’s, most certainly I tell you, he will in no way lose his reward."]
+    why: "Jesus promises that whoever gives his disciples even a cup of water because they are Christ's will not lose his reward."
     speakers: [christ]
     treated: affirmed
     mode: promise

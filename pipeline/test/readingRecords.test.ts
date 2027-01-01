@@ -752,6 +752,10 @@ describe('reading records: eligibility and the batch result file', () => {
     }
     expect(fieldsOf([lukeCentral], lists(), { ...base, reviews: [{ ...reviews[0]!, role: 'a friend' }] })).toContain('review');
   });
+  it('an outside reader\u2019s upheld objection lowers the record as a second reader\u2019s grade does', () => {
+    const outside: Review[] = [...reviews, { ...reviews[1]!, role: 'outside-family', grade: 'supporting' }];
+    expect(errorsOf([lukeCentral], lists(), { ...base, reviews: outside }).join('\n')).toMatch(/lowest of the readers/);
+  });
   it('a reader who reviewed twice is taken at the lower grade', () => {
     const twice: Review[] = [...reviews, { ...reviews[1]!, grade: 'supporting' }];
     expect(errorsOf([lukeCentral], lists(), { ...base, reviews: twice }).join(' ')).toMatch(/lower of the two readers/);

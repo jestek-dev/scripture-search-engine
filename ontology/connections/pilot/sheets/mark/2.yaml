@@ -28,7 +28,7 @@ records:
     theme: deity-of-christ
     grade: direct
     quotes: ["the Son of Man has authority on earth to forgive sins"]
-    why: The scribes think that only God can forgive sins; Jesus does not correct that, but claims the authority for himself and shows it.
+    why: "The scribes think that only God can forgive sins; Jesus answers that the Son of Man has authority on earth to forgive sins, and heals the man to show it."
     speakers: ["christ"]
     treated: affirmed
     mode: narrative
@@ -40,9 +40,9 @@ records:
   - at: 2:3-12
     theme: signs-and-wonders
     grade: direct
-    quotes: ["But that you may know that the Son of Man has authority on earth to forgive sins"]
+    quotes: ["But that you may know that the Son of Man has authority on earth to forgive sins", "I tell you, arise, take up your mat, and go to your house.", "He arose, and immediately took up the mat and went out in front of them all"]
     why: Jesus says himself what this healing is for, that they may know he has authority to forgive; the crowd sees it and glorifies God.
-    speakers: ["christ"]
+    speakers: ["christ", "narrator"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -56,9 +56,9 @@ records:
   - at: 2:3-5
     theme: faith
     grade: direct
-    quotes: ["Jesus, seeing their faith, said to the paralytic"]
+    quotes: ["Jesus, seeing their faith, said to the paralytic, “Son, your sins are forgiven you.”"]
     why: Four people carry a man to Jesus and open the roof when the crowd blocks them, and Jesus sees in what they do their faith.
-    speakers: [narrator, christ]
+    speakers: ["narrator", "christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -168,7 +168,7 @@ records:
   - at: 2:18-22
     theme: fasting
     grade: central
-    quotes: ["As long as they have the bridegroom with them, they can’t fast.", "then they will fast in that day"]
+    quotes: ["As long as they have the bridegroom with them, they can’t fast.", "But the days will come when the bridegroom will be taken away from them, and then they will fast in that day."]
     why: Asked why his disciples do not fast, Jesus says it does not fit while the bridegroom is with them; when he is taken away, they will fast.
     speakers: ["christ"]
     treated: affirmed

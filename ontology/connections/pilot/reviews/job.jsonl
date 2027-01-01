@@ -204,3 +204,4 @@
 {"record_id":"job/8.13-8.15/trusting-in-man","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Misplaced confidence like a spider's web fits, but Bildad is corrected; capped"}
 {"record_id":"job/38.31-38.33/design-in-creation","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"Constellations and the laws of the heavens are God's ordering, not Job's","safe":"yes"}
 {"record_id":"job/40.15-40.24/creation","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"God says twice that he made behemoth, as he made Job","safe":"yes"}
+{"record_id": "job/42.7-42.9/suffering-of-the-righteous", "role": "outside-family", "model": "gpt; upheld by claude-opus-5-6", "grade": "supporting", "reason": "God rebukes what the friends said of him, but that suffering is no proof of guilt must be gathered from the earlier chapters, not from 42:7-9; the theme is right, and Job 2:3 states it outright."}

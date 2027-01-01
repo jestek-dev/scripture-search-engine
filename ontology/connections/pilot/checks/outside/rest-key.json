@@ -1,0 +1,771 @@
+{
+"seed": "P02 outside sample 2026-12-31",
+"pool": 414,
+"taken": {
+"Mark": 86,
+"Hebrews": 29,
+"1 Peter": 17,
+"1 Corinthians": 10,
+"Matthew": 30,
+"2 Corinthians": 6,
+"Isaiah": 10,
+"Romans": 15,
+"Psalms": 13,
+"Ecclesiastes": 8,
+"James": 26,
+"Judges": 3,
+"Ephesians": 12,
+"Job": 12,
+"1 Timothy": 5,
+"Ezekiel": 3,
+"Luke": 9,
+"2 Chronicles": 5,
+"Leviticus": 1
+},
+"items": [
+{
+"n": 1,
+"record": "judges/9.7-9.20/leadership",
+"set": "retest",
+"raised": false
+},
+{
+"n": 2,
+"record": "2-chronicles/7.1-7.3/the-house-of-god",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 3,
+"record": "2-chronicles/7.8-7.10/appointed-feasts",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 4,
+"record": "job/6.14-6.14/kindness",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 5,
+"record": "job/6.14-6.14/comforting-others",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 6,
+"record": "job/38.4-38.11/creation",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 7,
+"record": "job/40.15-40.24/creation",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 8,
+"record": "job/42.12-42.17/blessing",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 9,
+"record": "psalms/88.1-88.2/prayer",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 10,
+"record": "psalms/109.21-109.31/near-to-the-brokenhearted",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 11,
+"record": "psalms/109.28-109.31/refuge-and-justice-for-the-oppressed",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 12,
+"record": "psalms/124.8-124.8/trust-in-god",
+"set": "retest",
+"raised": false
+},
+{
+"n": 13,
+"record": "psalms/124.8-124.8/refuge-in-trouble",
+"set": "retest",
+"raised": false
+},
+{
+"n": 14,
+"record": "ecclesiastes/3.1-3.15/providence",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 15,
+"record": "ecclesiastes/6.1-6.2/vanity-of-life",
+"set": "retest",
+"raised": false
+},
+{
+"n": 16,
+"record": "ecclesiastes/6.7-6.9/contentment",
+"set": "retest",
+"raised": false
+},
+{
+"n": 17,
+"record": "isaiah/52.1-52.12/restoration-of-israel",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 18,
+"record": "isaiah/52.5-52.6/gods-holy-name",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 19,
+"record": "isaiah/52.7-52.7/sharing-your-faith",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 20,
+"record": "isaiah/53.11-53.11/justification-by-faith",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 21,
+"record": "ezekiel/2.3-2.5/hardness-of-heart",
+"set": "retest",
+"raised": false
+},
+{
+"n": 22,
+"record": "matthew/2.1-2.6/messianic-prophecy",
+"set": "retest",
+"raised": false
+},
+{
+"n": 23,
+"record": "matthew/2.9-2.12/honor-the-son",
+"set": "retest",
+"raised": false
+},
+{
+"n": 24,
+"record": "matthew/2.13-2.15/angels",
+"set": "retest",
+"raised": false
+},
+{
+"n": 25,
+"record": "matthew/2.13-2.15/dreams-and-visions",
+"set": "retest",
+"raised": false
+},
+{
+"n": 26,
+"record": "matthew/2.13-2.15/messianic-prophecy",
+"set": "retest",
+"raised": false
+},
+{
+"n": 27,
+"record": "matthew/2.19-2.23/guidance",
+"set": "retest",
+"raised": true
+},
+{
+"n": 28,
+"record": "matthew/2.19-2.23/dreams-and-visions",
+"set": "retest",
+"raised": false
+},
+{
+"n": 29,
+"record": "matthew/5.9-5.9/harmony-with-others",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 30,
+"record": "matthew/5.11-5.12/heavenly-reward",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 31,
+"record": "matthew/6.25-6.34/trust-in-god",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 32,
+"record": "matthew/7.3-7.5/self-deception",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 33,
+"record": "matthew/7.7-7.11/prayer",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 34,
+"record": "matthew/13.18-13.23/obedience-to-the-word",
+"set": "retest",
+"raised": false
+},
+{
+"n": 35,
+"record": "mark/1.4-1.5/repentance",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 36,
+"record": "mark/1.7-1.8/holy-spirit",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 37,
+"record": "mark/1.9-1.11/baptism",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 38,
+"record": "mark/1.32-1.34/prayer-for-healing",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 39,
+"record": "mark/1.40-1.42/mercy",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 40,
+"record": "mark/2.18-2.22/fasting",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 41,
+"record": "mark/3.22-3.27/satan",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 42,
+"record": "mark/4.18-4.19/love-not-the-world",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 43,
+"record": "mark/4.35-4.41/fear-not",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 44,
+"record": "mark/5.18-5.20/sharing-your-faith",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 45,
+"record": "mark/6.10-6.11/divine-judgment",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 46,
+"record": "mark/6.34-6.34/mercy",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 47,
+"record": "mark/6.45-6.52/signs-and-wonders",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 48,
+"record": "mark/7.1-7.23/clean-and-unclean",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 49,
+"record": "mark/7.5-7.8/empty-worship",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 50,
+"record": "mark/7.31-7.37/prayer-for-healing",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 51,
+"record": "mark/8.1-8.9/signs-and-wonders",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 52,
+"record": "mark/8.1-8.9/mercy",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 53,
+"record": "mark/8.11-8.13/signs-and-wonders",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 54,
+"record": "mark/8.27-8.30/witness-testimony",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 55,
+"record": "mark/8.34-8.38/discipleship",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 56,
+"record": "mark/9.1-9.1/kingdom-of-heaven",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 57,
+"record": "mark/9.11-9.13/messianic-prophecy",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 58,
+"record": "mark/9.41-9.41/heavenly-reward",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 59,
+"record": "mark/10.21-10.22/discipleship",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 60,
+"record": "mark/10.28-10.31/discipleship",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 61,
+"record": "mark/10.35-10.40/asking-in-gods-will",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 62,
+"record": "mark/10.42-10.45/leadership",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 63,
+"record": "mark/10.45-10.45/the-cross",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 64,
+"record": "mark/12.13-12.17/governing-authorities",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 65,
+"record": "mark/12.35-12.37/deity-of-christ",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 66,
+"record": "mark/12.41-12.44/generosity",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 67,
+"record": "mark/14.22-14.25/lords-supper",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 68,
+"record": "mark/14.61-14.62/witness-testimony",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 69,
+"record": "mark/16.1-16.7/resurrection",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 70,
+"record": "mark/16.9-16.14/resurrection",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 71,
+"record": "luke/15.3-15.7/gods-love",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 72,
+"record": "luke/15.8-15.10/gods-love",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 73,
+"record": "luke/15.18-15.24/mercy",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 74,
+"record": "luke/15.18-15.24/forgiveness-of-sins",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 75,
+"record": "romans/9.5-9.5/incarnation",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 76,
+"record": "romans/9.30-9.32/gentile-inclusion",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 77,
+"record": "romans/9.30-9.33/justification-by-faith",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 78,
+"record": "romans/10.3-10.10/justification-by-faith",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 79,
+"record": "romans/10.11-10.13/gentile-inclusion",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 80,
+"record": "romans/11.33-11.36/providence",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 81,
+"record": "1-corinthians/11.2-11.16/men-and-women-in-the-church",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 82,
+"record": "1-corinthians/11.17-11.22/unity-of-the-church",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 83,
+"record": "1-corinthians/14.33-14.36/men-and-women-in-the-church",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 84,
+"record": "1-corinthians/14.39-14.40/spiritual-gifts",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 85,
+"record": "2-corinthians/8.4-8.5/surrender-to-god",
+"set": "retest",
+"raised": false
+},
+{
+"n": 86,
+"record": "2-corinthians/8.9-8.9/incarnation",
+"set": "retest",
+"raised": false
+},
+{
+"n": 87,
+"record": "2-corinthians/8.24-8.24/loving-others",
+"set": "retest",
+"raised": true
+},
+{
+"n": 88,
+"record": "ephesians/5.6-5.11/love-not-the-world",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 89,
+"record": "ephesians/5.8-5.14/walking-in-the-light",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 90,
+"record": "ephesians/5.18-5.20/walking-by-the-spirit",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 91,
+"record": "ephesians/6.11-6.12/satan",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 92,
+"record": "ephesians/6.19-6.20/sharing-your-faith",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 93,
+"record": "1-timothy/2.5-2.6/mediator",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 94,
+"record": "1-timothy/2.5-2.5/no-other-god",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 95,
+"record": "hebrews/6.1-6.3/spiritual-growth",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 96,
+"record": "hebrews/6.19-6.20/ascension",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 97,
+"record": "hebrews/9.6-9.10/sacrifice-and-atonement",
+"set": "retest",
+"raised": false
+},
+{
+"n": 98,
+"record": "hebrews/9.6-9.7/priesthood",
+"set": "retest",
+"raised": false
+},
+{
+"n": 99,
+"record": "hebrews/9.15-9.15/the-cross",
+"set": "retest",
+"raised": false
+},
+{
+"n": 100,
+"record": "hebrews/9.18-9.22/sacrifice-and-atonement",
+"set": "retest",
+"raised": false
+},
+{
+"n": 101,
+"record": "hebrews/9.24-9.28/the-cross",
+"set": "retest",
+"raised": false
+},
+{
+"n": 102,
+"record": "hebrews/9.24-9.24/ascension",
+"set": "retest",
+"raised": false
+},
+{
+"n": 103,
+"record": "hebrews/10.1-10.4/sacrifice-and-atonement",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 104,
+"record": "hebrews/10.5-10.10/the-cross",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 105,
+"record": "hebrews/10.11-10.14/priesthood",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 106,
+"record": "hebrews/10.19-10.23/assurance-of-salvation",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 107,
+"record": "james/1.10-1.11/mortality",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 108,
+"record": "james/1.13-1.15/sin",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 109,
+"record": "james/1.19-1.20/self-control",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 110,
+"record": "james/1.26-1.26/taming-the-tongue",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 111,
+"record": "james/3.13-3.18/wisdom-from-god",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 112,
+"record": "james/4.7-4.7/surrender-to-god",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 113,
+"record": "james/4.8-4.8/holiness",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 114,
+"record": "james/4.8-4.8/seeking-god",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 115,
+"record": "james/4.11-4.12/taming-the-tongue",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 116,
+"record": "james/5.1-5.6/money-and-possessions",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 117,
+"record": "james/5.19-5.20/repentance",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 118,
+"record": "1-peter/2.4-2.5/the-house-of-god",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 119,
+"record": "1-peter/2.6-2.8/messianic-prophecy",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 120,
+"record": "1-peter/2.9-2.10/identity-in-christ",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 121,
+"record": "1-peter/2.25-2.25/repentance",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 122,
+"record": "1-peter/3.15-3.16/sharing-your-faith",
+"set": "pilot",
+"raised": true
+},
+{
+"n": 123,
+"record": "1-peter/3.15-3.16/giving-an-answer",
+"set": "pilot",
+"raised": false
+},
+{
+"n": 124,
+"record": "1-peter/3.18-3.18/the-cross",
+"set": "pilot",
+"raised": false
+}
+]
+}

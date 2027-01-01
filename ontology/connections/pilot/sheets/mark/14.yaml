@@ -367,9 +367,9 @@ records:
   - at: 14:61-62
     theme: deity-of-christ
     grade: central
-    quotes: ["I am. You will see the Son of Man sitting at the right hand of Power"]
-    why: Asked under trial whether he is the Christ, the Son of God, Jesus says "I am", and that he will sit at God's right hand.
-    speakers: [christ]
+    quotes: ["Are you the Christ, the Son of the Blessed?", "I am. You will see the Son of Man sitting at the right hand of Power, and coming with the clouds of the sky."]
+    why: "The high priest asks Jesus whether he is the Christ, the Son of the Blessed; Jesus says \"I am\", and that they will see him sitting at the right hand of Power."
+    speakers: ["opponent", "christ"]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -402,7 +402,7 @@ records:
   - at: 14:61-62
     theme: witness-testimony
     grade: direct
-    speakers: [christ]
+    speakers: ["opponent", "christ"]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -411,7 +411,7 @@ records:
     sources: [{"id": "jfb", "locator": "14:62", "sentence": "At this moment, and by this speech, did He \"witness the good confession\" emphatically and properly, as the apostle says in 1Ti 6:13 ."}]
     search: "testify about jesus"
     safe: yes
-    quotes: ["Jesus said, “I am. You will see the Son of Man sitting at the right hand of Power"]
+    quotes: ["Are you the Christ, the Son of the Blessed?", "I am. You will see the Son of Man sitting at the right hand of Power"]
   - at: 14:66-72
     theme: repentance
     grade: supporting

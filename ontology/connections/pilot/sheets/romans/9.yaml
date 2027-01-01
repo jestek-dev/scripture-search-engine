@@ -305,7 +305,7 @@ records:
     theme: deity-of-christ
     grade: direct
     quotes: ["Christ as concerning the flesh, who is over all, God, blessed forever"]
-    why: Paul says that Christ came from Israel by human descent, and calls him the one who is over all, God, blessed forever.
+    why: "Paul says that Christ came from Israel by human descent and, as this translation punctuates the verse, is over all, God, blessed forever; some translations read the last words as a separate praise of God."
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
@@ -336,7 +336,7 @@ records:
     polarity: supports
     label: [israel-and-the-church, not-cited-for-a-side]
     was: not-the-main-subject
-    why: "Paul says that Christ came from Israel as concerning the flesh, and that he is over all, God, blessed forever."
+    why: "Paul says that Christ came from Israel as concerning the flesh and, as this translation punctuates it, that he is over all, God, blessed forever, though others read the last words as a separate praise of God."
     sources: [{"id": "clarke", "locator": "9:5", "sentence": "Here the apostle most distinctly points out the twofold nature of our Lord - his eternal Godhead and his humanity; and all the transpositions of particles, and alterations of points in the universe, will not explain away this doctrine."}, {"id": "clarke", "locator": "9:5", "sentence": "And of whom, as concerning the flesh Christ came - These ancestors were the more renowned, as being the progenitors of the human nature of the Messiah."}]
     search: "god became man"
     safe: yes
@@ -377,7 +377,7 @@ records:
   - at: 9:30-33
     theme: justification-by-faith
     grade: central
-    quotes: ["attained to righteousness, even the righteousness which is of faith"]
+    quotes: ["the Gentiles, who didn’t follow after righteousness, attained to righteousness, even the righteousness which is of faith"]
     why: Gentiles who were not seeking righteousness received it by faith, while Israel sought it by works of the law and missed it, stumbling over Christ.
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
@@ -427,7 +427,7 @@ records:
   - at: 9:31-33
     theme: christ-the-cornerstone
     grade: direct
-    quotes: ["I lay in Zion a stumbling stone and a rock of offense"]
+    quotes: ["Behold, I lay in Zion a stumbling stone and a rock of offense; and no one who believes in him will be disappointed."]
     why: Paul reads the stone that God lays in Zion as Christ, over whom Israel stumbled by seeking righteousness through works, and in whom no believer will be disappointed.
     speakers: [prophet-or-apostle-teaching, god]
     treated: affirmed
