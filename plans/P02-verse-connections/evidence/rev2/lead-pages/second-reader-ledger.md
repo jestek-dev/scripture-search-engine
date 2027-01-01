@@ -352,3 +352,20 @@ Critic: the word-page critic (Opus), the same one as in the rounds before. Jesse
   the two into line, when the critic lists those rows.
 - Titus 2:11-14 on the addiction and alcoholism pages waits on Jesse's answer
   in the safety-fixes thread; on a "no" both go back to 2:11-12.
+- From P01's final sweep (its `CRITIC-LEDGER.md`, "Amendment B, final
+  sweep"; records only, nothing a searcher sees):
+  - SB-3: crisis-j11's condition counts 1 Corinthians 7:16; the page shows
+    7:10-15. Correct the condition.
+  - SA-10: the "from" line does not match the passages shown on crisis-d and
+    crisis-ds (Luke 4:18-19 unmentioned), crisis-d2 (Luke 4:18-19, Psalm
+    56:8), crisis-e4 (three each way, not two), crisis-f2 (Mark 3:22-30, not
+    3:28-30), crisis-p2 (Matthew 5:4, Psalm 56:8 added). Correct each.
+  - For the critic: Leviticus 22:13 last on crisis-w-divorce; Ezekiel
+    24:15-24 next to last and Ezekiel 31:15 low on crisis-w-grief and
+    crisis-w-grieving; the second half of Proverbs 27:12 on crisis-d. P01
+    names these to Jesse; he rules if he answers.
+  - Suggested: a bar on `a-good-husband` naming 1 Peter 3:1-6, added together
+    with P01; Matthew 19:3-9 carries its theme label on crisis-j6 and only
+    "Chosen" on crisis-w-divorce.
+  - If Jesse says no to Titus 2:11-14, P01 needs a superseding freeze of
+    crisis-w-addiction and crisis-w-alcoholism with 2:11-12.
