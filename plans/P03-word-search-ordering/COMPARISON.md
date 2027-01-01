@@ -102,12 +102,22 @@ MiB of the 176 MiB budget.
    chosen passage, so this only affects where a bare-word match sits among
    other bare-word matches — but you should know the data is a record of what
    people look up, not of what fits.
-3. **Should a popularity-ordered row say so?** I added no chip, because a chip
-   has to correspond to scoring points and popularity scores nothing. The side
-   effect is that on a one-word search the rows are no longer in descending
-   `score` order — `score` stays the honest evidence weight and the array order
-   is the answer. 0.15.0's pages restate `score` as the order instead. The two
-   shapes differ deliberately; which one discovery should use is your call.
+3. ~~Should a popularity-ordered row say so?~~ **Settled, and recorded here.**
+   No chip: a chip has to correspond to scoring points, and popularity scores
+   nothing (covenant 6). `score` stays the honest sum of the row's evidence
+   points, so on a one-word search the rows are no longer in descending `score`
+   order, and the array order is the answer. I kept it that way rather than
+   restating `score` as the order (what a page does) for three reasons: the
+   contract already tells consumers to keep the engine's order, and the only
+   consumer in this repository sorts by array position, never by score
+   (`workbench/src/judgments.ts:306`); restating `score` on only the reordered
+   rows would make it mean evidence weight on curated rows and position on word
+   rows inside one list; and a rewritten number would claim evidence a verse
+   does not have. `docs/implementation-plan.md` §5 now says this outright — render
+   in the order received, never re-sort by `score`. **I could not check Maskil,
+   LH Worship Setlist or Versed**: this session's GitHub access reaches only this
+   repository. If any of them re-sorts results by score, that app undoes the new
+   order and needs the one-line fix before 0.16.0 ships.
 4. **One pending fixture now passes** (`assurance-forgiveness-query`). G3 says to
    promote it to active. That is a curation decision, so I left it pending.
 

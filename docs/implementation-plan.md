@@ -358,6 +358,21 @@ Three design commitments a consumer can rely on:
   nothing else (it is not a sum of points; each verse of a merged row carries its
   row's number). `themes()` and `forSong()` do not use pages, and over an artifact
   without page rows nothing changes.
+  Since 0.16.0 (artifact schema v11): on a `research()` search the user typed as
+  a single word (no whitespace), results whose every reason is a lexical family
+  (`token_overlap`, `proximity`, `word_other_translation`) are ordered among
+  **their own positions** by the artifact's `verse_popularity` rank; every other
+  result, and every position one of them occupies, is untouched. **The array
+  order is the answer on every `research()` outcome, not just on a page** — a
+  consumer must render results in the order received and must not re-sort by
+  `score`. On such a search `score` is therefore not monotonically decreasing:
+  it stays the honest sum of the row's evidence points, while popularity, which
+  scores nothing, decides only which of two otherwise-level word matches comes
+  first. (A page restates `score` as its order instead; discovery deliberately
+  does not, because restating it on only the reordered rows would make `score`
+  mean two different things inside one result list.) Over an artifact without a
+  `verse_popularity` table the reordering never fires (presence-probed), so
+  pinned pairs are unaffected until re-mint.
 - **`related()` is not similarity.** Every entry exists because a human
   recorded the link — a cross-reference edge, or a concept whose curated
   anchors include the passage. Similarity is what `research()` does, and

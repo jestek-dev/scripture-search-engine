@@ -40,10 +40,13 @@ version cannot ship.
   short-circuits discovery before any of this runs. No chip is added: popularity
   scores nothing, it only breaks the order among rows the ladder left level.
   **Consequence for consumers:** on such a search the rows are no longer in
-  descending `score` order — `score` stays the honest evidence weight, and the
-  array order is the answer. (0.15.0's whole-search pages restate `score` as the
-  order instead; the two shapes differ deliberately, and which one discovery
-  should use is Jesse's call.)
+  descending `score` order — `score` stays the honest sum of the row's evidence
+  points, and the array order is the answer. The consumer contract
+  (`docs/implementation-plan.md` §5) now states that explicitly for every
+  `research()` outcome: render in the order received, never re-sort by `score`.
+  0.15.0's whole-search pages restate `score` as their order; discovery
+  deliberately does not, because restating it on only the reordered rows would
+  make `score` mean two different things inside one result list.
 - **New signal family `word_other_translation`** (weak; `maxPoints` 0.5,
   `maxReasons` 1, sole-evidence cap 0.5). For a single-token search, a verse
   whose *other translations'* vocabulary holds the word, but whose shipped text
