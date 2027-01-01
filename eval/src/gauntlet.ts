@@ -106,7 +106,11 @@ import {
   VOTE_SOURCE_MANIFESTS,
   type PinnedVoteSnapshots,
 } from './gates/judgmentProvenance.js';
-import { budgetsPropertyGate, reviewedConstantsCheck } from './gates/budgetsProperty.js';
+import {
+  budgetsPropertyGate,
+  reviewedConstantsCheck,
+  wordMatchFloorCheck,
+} from './gates/budgetsProperty.js';
 import {
   orderingSnapshotGate,
   type OrderingSnapshot,
@@ -734,6 +738,13 @@ async function runProbeGates(
   readonly gates: readonly GateResult[];
   readonly identity: EngineIdentity;
   readonly builtArtifactBytes: number;
+  /**
+   * Distinct significant tokens in this artifact's LONGEST verse — the input
+   * to G6's word-match floor check (0.16.0). Read from the artifact rather
+   * than assumed, because the floor it derives is what keeps a verse that
+   * does not say the typed word under every verse that does.
+   */
+  readonly longestVerseDistinctTokens: number | null;
   /** null on fixture-database runs: the battery measures a real artifact. */
   readonly batteryOutcomes: readonly BatteryQueryOutcome[] | null;
   /** Corpus presence per harmful guard; null whenever the battery did not run. */
@@ -754,6 +765,17 @@ async function runProbeGates(
     const databasePath = target?.databasePath
       ?? buildFixtureDatabase(join(runDirectory!, `fixture-${process.pid}.db`)).path;
     const builtArtifactBytes = statSync(databasePath).size;
+    const floorPort = openCorpus(databasePath);
+    let longestVerseDistinctTokens: number | null = null;
+    try {
+      const row = (
+        await floorPort.execute('SELECT MAX(distinct_token_count) AS longest FROM verses')
+      ).rows[0];
+      const longest = row?.longest;
+      longestVerseDistinctTokens = typeof longest === 'number' ? longest : null;
+    } finally {
+      await floorPort.close();
+    }
     const engine = await createEngine(openCorpus(databasePath));
     try {
       const evaluatedIdentity = {
@@ -993,6 +1015,7 @@ async function runProbeGates(
         gates: [noise, latencyGate(latenciesMs, budgets.latency.p95Ms), corpusGolden, ordering, harmRegister],
         identity: evaluatedIdentity,
         builtArtifactBytes,
+        longestVerseDistinctTokens,
         batteryOutcomes,
         batteryHarmfulPresence,
         rankMetrics,
@@ -1182,6 +1205,12 @@ async function main(): Promise<void> {
       // state.
       mergeGateResults('Signal budgets', [
         reviewedConstantsCheck(budgets.signalBudgets),
+        // 0.16.0: the promise that a verse which does not hold the typed word
+        // can never outrank one that does is arithmetic, and the arithmetic
+        // depends on the artifact's longest verse. Re-derived here from the
+        // artifact itself, so a future corpus with longer verses fails loudly
+        // instead of quietly inverting the order.
+        wordMatchFloorCheck(probeRun.longestVerseDistinctTokens),
         budgetsPropertyGate(),
       ]),
       correlationGate(),

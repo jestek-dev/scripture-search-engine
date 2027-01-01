@@ -1,38 +1,50 @@
 {
-  "engineVersion": "0.15.0",
+  "engineVersion": "0.16.0",
   "corpusFingerprint": "6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33",
-  "layerFingerprint": "b67fee36dd4cdc95362fcf2bde4993f7cc0f0874abbb99c9d10b04e263537fe5",
+  "layerFingerprint": "b825796d98bd80e7f112081522f5745c22ead975008f7e56e948ae89b8bbf8de",
   "probes": [
     {
       "id": "broad-love",
       "results": [
         {
           "targetId": "WEB:45005008",
-          "score": 25.2
+          "score": 28.533333
         },
         {
           "targetId": "WEB:62004010",
-          "score": 22.1
+          "score": 25.1
+        },
+        {
+          "targetId": "WEB:45008039",
+          "score": 23.207692
+        },
+        {
+          "targetId": "WEB:49002004",
+          "score": 22.7288
+        },
+        {
+          "targetId": "WEB:62004019",
+          "score": 22.5
         },
         {
           "targetId": "WEB:43003016",
           "score": 22
         },
         {
-          "targetId": "WEB:45008038",
-          "score": 20.9
+          "targetId": "WEB:62004016",
+          "score": 21.885714
+        },
+        {
+          "targetId": "WEB:45008035",
+          "score": 21.421897
         },
         {
           "targetId": "WEB:36003017",
           "score": 20.1
         },
         {
-          "targetId": "WEB:49002004",
-          "score": 18.9788
-        },
-        {
-          "targetId": "WEB:45008035",
-          "score": 18.921897
+          "targetId": "WEB:43015013",
+          "score": 19.15
         },
         {
           "targetId": "WEB:24031003",
@@ -43,19 +55,15 @@
           "score": 18.7
         },
         {
-          "targetId": "WEB:62004016",
-          "score": 17.6
+          "targetId": "WEB:62003001",
+          "score": 18.5
+        },
+        {
+          "targetId": "WEB:49003017",
+          "score": 17.3
         },
         {
           "targetId": "WEB:19147011",
-          "score": 16.5
-        },
-        {
-          "targetId": "WEB:62003001",
-          "score": 16.5
-        },
-        {
-          "targetId": "WEB:62004019",
           "score": 16.5
         },
         {
@@ -63,48 +71,40 @@
           "score": 15.4
         },
         {
-          "targetId": "WEB:43015013",
-          "score": 15.4
+          "targetId": "WEB:43013035",
+          "score": 10.285714
         },
         {
-          "targetId": "WEB:49003017",
-          "score": 14.3
+          "targetId": "WEB:48005014",
+          "score": 9.87434
+        },
+        {
+          "targetId": "WEB:43013034",
+          "score": 9.75
+        },
+        {
+          "targetId": "WEB:45013010",
+          "score": 9.604355
         },
         {
           "targetId": "WEB:40022039",
           "score": 9.5
         },
         {
-          "targetId": "WEB:40005044",
-          "score": 7.9
-        },
-        {
-          "targetId": "WEB:42006032",
-          "score": 6.495308
+          "targetId": "WEB:43015012",
+          "score": 9.385714
         },
         {
           "targetId": "WEB:45013008",
-          "score": 6.28896
+          "score": 9.28896
         },
         {
-          "targetId": "WEB:45013010",
-          "score": 6.271022
+          "targetId": "WEB:46013004",
+          "score": 9.033333
         },
         {
-          "targetId": "WEB:48005014",
-          "score": 6.12434
-        },
-        {
-          "targetId": "WEB:19119047",
-          "score": 6
-        },
-        {
-          "targetId": "WEB:22004007",
-          "score": 6
-        },
-        {
-          "targetId": "WEB:23053005",
-          "score": 6
+          "targetId": "WEB:46013008",
+          "score": 8.2
         }
       ]
     },
@@ -140,8 +140,8 @@
           "score": 8.200163
         },
         {
-          "targetId": "WEB:58013025",
-          "score": 7.5
+          "targetId": "WEB:49004029",
+          "score": 2.5
         },
         {
           "targetId": "WEB:45006014",
@@ -172,12 +172,12 @@
           "score": 5.089752
         },
         {
-          "targetId": "WEB:20003022",
-          "score": 5
+          "targetId": "WEB:60003007",
+          "score": 1.578947
         },
         {
-          "targetId": "WEB:46016023",
-          "score": 5
+          "targetId": "WEB:60004010",
+          "score": 2.307692
         },
         {
           "targetId": "WEB:55002001",
@@ -225,6 +225,18 @@
           "score": 24.427692
         },
         {
+          "targetId": "WEB:59002022",
+          "score": 12.515547
+        },
+        {
+          "targetId": "WEB:59002017",
+          "score": 12.490407
+        },
+        {
+          "targetId": "WEB:59002024",
+          "score": 11.758222
+        },
+        {
           "targetId": "WEB:58011001",
           "score": 10.864979
         },
@@ -241,36 +253,24 @@
           "score": 7.537386
         },
         {
-          "targetId": "WEB:59002022",
-          "score": 7.515547
-        },
-        {
-          "targetId": "WEB:59002018",
-          "score": 7.508179
-        },
-        {
-          "targetId": "WEB:45001012",
-          "score": 7.5
-        },
-        {
-          "targetId": "WEB:59002017",
-          "score": 7.490407
+          "targetId": "WEB:54005008",
+          "score": 2.727273
         },
         {
           "targetId": "WEB:20003005",
           "score": 6
         },
         {
-          "targetId": "WEB:41004040",
-          "score": 6
+          "targetId": "WEB:54004012",
+          "score": 2.142857
         },
         {
-          "targetId": "WEB:47005007",
-          "score": 6
+          "targetId": "WEB:54006010",
+          "score": 2.142857
         },
         {
-          "targetId": "WEB:49004005",
-          "score": 6
+          "targetId": "WEB:48005022",
+          "score": 2.727273
         },
         {
           "targetId": "WEB:19037005",
@@ -285,16 +285,16 @@
           "score": 5.163953
         },
         {
-          "targetId": "WEB:41011022",
-          "score": 5
+          "targetId": "WEB:48002020",
+          "score": 2.142857
         },
         {
-          "targetId": "WEB:48003009",
-          "score": 5
+          "targetId": "WEB:55002022",
+          "score": 2.142857
         },
         {
-          "targetId": "WEB:49003012",
-          "score": 5
+          "targetId": "WEB:54004001",
+          "score": 2
         },
         {
           "targetId": "WEB:24029013",
@@ -309,12 +309,12 @@
           "score": 4.8
         },
         {
-          "targetId": "WEB:23040031",
-          "score": 4.5
+          "targetId": "WEB:58011030",
+          "score": 4.670572
         },
         {
-          "targetId": "WEB:47001024",
-          "score": 4.471902
+          "targetId": "WEB:23040031",
+          "score": 4.5
         }
       ]
     },
@@ -596,6 +596,26 @@
           "score": 6
         },
         {
+          "targetId": "WEB:41004040",
+          "score": 6
+        },
+        {
+          "targetId": "WEB:43006020",
+          "score": 6
+        },
+        {
+          "targetId": "WEB:48004011",
+          "score": 6
+        },
+        {
+          "targetId": "WEB:41009032",
+          "score": 5.885946
+        },
+        {
+          "targetId": "WEB:40017006",
+          "score": 5.855845
+        },
+        {
           "targetId": "WEB:19091001",
           "score": 5.7
         },
@@ -610,26 +630,6 @@
         {
           "targetId": "WEB:07007010",
           "score": 5
-        },
-        {
-          "targetId": "WEB:18003025",
-          "score": 5
-        },
-        {
-          "targetId": "WEB:19118006",
-          "score": 5
-        },
-        {
-          "targetId": "WEB:06001006",
-          "score": 4.88743
-        },
-        {
-          "targetId": "WEB:19032007",
-          "score": 4.8
-        },
-        {
-          "targetId": "WEB:19034007",
-          "score": 4.8
         }
       ]
     },

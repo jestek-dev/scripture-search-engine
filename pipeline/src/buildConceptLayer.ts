@@ -16,6 +16,7 @@ import { scoreToWeight } from './importers/openbibleImporter.js';
 import type { SqliteDatabase } from './buildCorpus.js';
 import type { PericopeRow } from './buildPericopes.js';
 import type { CrossReferencePhraseRow } from './importers/tskImporter.js';
+import { rankVersePopularity, type VersePopularityRow } from './buildVersePopularity.js';
 
 export interface ConceptLayerInput {
   readonly ontology: CompiledOntology;
@@ -45,6 +46,14 @@ export interface ConceptLayerInput {
    * Empty when the derived index has not been generated.
    */
   readonly translationTokens?: ReadonlyMap<number, readonly string[]>;
+  /**
+   * Verse popularity (schema v11): the scaled OpenBible vote totals, already
+   * derived over this artifact's verses by buildVersePopularity.ts. Ranked
+   * here, not there, so the dense 1..N rank is a function of exactly the
+   * verses that shipped. Absent means the artifact carries no popularity and
+   * the engine orders word matches the way it always did.
+   */
+  readonly versePopularity?: readonly VersePopularityRow[];
   /** Layer B distillate, verse-keyed. Empty until expositions are ingested. */
   readonly verseTerms?: readonly {
     verseId: number;
@@ -68,6 +77,7 @@ export interface ConceptLayerResult {
   readonly crossReferencePhrases: number;
   readonly verseTerms: number;
   readonly translationTokens: number;
+  readonly versePopularity: number;
   readonly droppedOutOfCorpus: number;
   /**
    * Identifies everything in the curated layers that can change a result.
@@ -104,6 +114,10 @@ export function buildConceptLayer(
   // to remember not to release.
   const topicCited = input.ontology.topicSubscriptions.length > 0 ? ['openbible-topics'] : [];
   const xrefCited = input.crossReferences.length > 0 ? ['openbible-xrefs'] : [];
+  // Popularity is DERIVED from both OpenBible files, so both must be admitted
+  // even in a build that ships no topic anchors and no edges of its own.
+  const popularityCited =
+    (input.versePopularity ?? []).length > 0 ? ['openbible-topics', 'openbible-xrefs'] : [];
   const pericopeCited = (input.pericopes ?? []).length > 0 ? ['openbible-sections'] : [];
   const phraseCited = (input.crossReferencePhrases ?? []).length > 0 ? ['tsk-text'] : [];
   const termCited = [
@@ -115,6 +129,7 @@ export function buildConceptLayer(
       ...input.ontology.citedSourceIds,
       ...topicCited,
       ...xrefCited,
+      ...popularityCited,
       ...pericopeCited,
       ...phraseCited,
       ...termCited,
@@ -138,6 +153,15 @@ export function buildConceptLayer(
   );
   const insertTranslationToken = database.prepare(
     'INSERT INTO verse_translation_tokens(verse_id, token) VALUES (?, ?)',
+  );
+  // Ranked before the transaction so a derivation error cannot leave a
+  // half-written table behind.
+  const rankedPopularity =
+    (input.versePopularity ?? []).length > 0
+      ? rankVersePopularity(input.versePopularity!, input.presentVerseIds)
+      : [];
+  const insertPopularity = database.prepare(
+    'INSERT INTO verse_popularity(verse_id, rank, topic_points, xref_points) VALUES (?, ?, ?, ?)',
   );
   const insertVerseTerm = database.prepare(
     `INSERT INTO verse_terms(verse_id, term, pmi, count, source_ids, author_count,
@@ -307,6 +331,12 @@ export function buildConceptLayer(
         translationTokens += 1;
       }
     }
+    // Popularity is ranked HERE, over exactly the verses that shipped, so the
+    // rank is dense and means "of this artifact" rather than "of some corpus
+    // the derivation happened to see".
+    for (const row of rankedPopularity) {
+      insertPopularity.run(row.verseId, row.rank, row.topicPoints, row.xrefPoints);
+    }
     database.exec('COMMIT');
   } catch (error) {
     database.exec('ROLLBACK');
@@ -383,6 +413,14 @@ export function buildConceptLayer(
   // The phrase count joined in the v9 move — this widening moves EVERY
   // layer fingerprint once, sanctioned and baselined in-train (the exact
   // pericope-count precedent).
+  // Popularity joins the fingerprint PER-RECORD, for the same reason the
+  // pericope tiling does: it changes the ORDER a consumer sees, so a consumer
+  // must be able to tell that the shipped ordering data changed. Rows arrive
+  // sorted by rank from rankVersePopularity; fed in that order, which is the
+  // order that decides results.
+  for (const row of rankedPopularity) {
+    feed(['pop', row.verseId, row.rank, row.topicPoints, row.xrefPoints]);
+  }
   feed(['counts', topicAnchors, crossReferences, verseTerms, translationTokens, pericopes, crossReferencePhrases]);
   const layerFingerprint = hash.digest('hex');
 
@@ -402,6 +440,7 @@ export function buildConceptLayer(
     crossReferencePhrases,
     verseTerms,
     translationTokens,
+    versePopularity: rankedPopularity.length,
     droppedOutOfCorpus: dropped,
   };
 }

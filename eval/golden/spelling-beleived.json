@@ -5,11 +5,12 @@
   "note": [
     "QR-5 (P5.4) cited spelling correction — the plan-named STEM-DIVERGENCE case: 'beleived' tokenizes to 'beleiv' (the -ed rule) BEFORE correction, so a naive implementation would cite the stem. This fixture pins that the corrected-from half cites the TYPED word, never the stem: the chip is 'Shared word: believ (corrected from \"beleived\")' — corrected term 'believ' (the corpus stem of believed/believes), typed surface 'beleived'. Correction key 'beleiv' (length 6 -> edit budget 1) reaches 'believ' at Damerau distance 1 (ei->ie transposition — Damerau again).",
     "Written fixture-first (committed pending and failing); ACTIVATED in the P5.4 deciding commit (0.12.0 + schema v7), the commit that made it pass.",
-    "SUPPLEMENT ROW S5 (approved as proposed, 2026-08-30): on the full release bed the primary was displaced — 1 Cor 15:11 at #7 (expected top 3) — while the measured top corrected result was John 10:42 #1 and the fixture's own secondary John 8:30 held. Correction machinery fully intact. Row-16 parallel verbatim: the corrected-chip pin rides the measured top — John 10:42 within top 3, label byte-identical — and 1 Cor 15:11 moves to a top-10 secondary."
+    "SUPPLEMENT ROW S5 (approved as proposed, 2026-08-30): on the full release bed the primary was displaced — 1 Cor 15:11 at #7 (expected top 3) — while the measured top corrected result was John 10:42 #1 and the fixture's own secondary John 8:30 held. Correction machinery fully intact. Row-16 parallel verbatim: the corrected-chip pin rides the measured top — John 10:42 within top 3, label byte-identical — and 1 Cor 15:11 moves to a top-10 secondary.",
+    "0.16.0 RE-POINT (single-word popularity ordering): for a query typed as ONE word, results whose only evidence is that the word occurs are now ordered by verse popularity — OpenBible community votes — instead of by the precision factor, which on a one-word query is a function of verse length alone. The correction machinery this fixture exists to pin is fully intact: the cited chip is byte-identical on every top-10 row, typed surface form and all. The verse pins follow the same treatment as rows 16-17, S4/S5 and drift packet D2 — they carry to the measured top, windows unchanged in kind. Release-bed re-verification is owed at mint, as on every earlier re-point."
   ],
   "expectedTop": [
     {
-      "ref": "John 10:42",
+      "ref": "John 3:16",
       "withinTop": 3,
       "requiredReasonLabel": "Shared word: believ (corrected from \"beleived\")"
     },

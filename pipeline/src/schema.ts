@@ -42,8 +42,13 @@
  *      of each, and the word matches a lead page lets follow. Hymn rows are
  *      unchanged in every column they had. (The 2026-08-20 plan had reserved
  *      this number for lemma anchors, B5-S3; those take the next free one.)
+ * v11 — Verse popularity (verse_popularity table, derived by
+ *      buildVersePopularity.ts from OpenBible.info's two community-vote
+ *      files). One number per verse, read ONLY to order results whose sole
+ *      evidence is that the typed word occurs in them. It adds no points, and
+ *      no curated row moves because of it.
  */
-export const SCHEMA_VERSION = '10';
+export const SCHEMA_VERSION = '11';
 
 /**
  * `verses.id` (plain rowid) is the true primary key, NOT `verse_id`. The
@@ -263,6 +268,26 @@ CREATE TABLE verse_translation_tokens (
 );
 CREATE INDEX idx_verse_translation_tokens_token ON verse_translation_tokens(token);
 CREATE INDEX idx_verse_translation_tokens_verse ON verse_translation_tokens(verse_id);
+
+/*
+ * ---- Verse popularity (schema v11) ----
+ *
+ * How often a verse is looked up, as a dense rank over this artifact's
+ * verses: 1 is the most looked up. Derived from OpenBible.info's topic votes
+ * and cross-reference votes (CC BY 4.0, attribution shipped).
+ *
+ * It is a prior about ATTENTION, never a claim about fit, truth or
+ * importance, and the engine spends it on one job only: ordering results
+ * whose only evidence is that the word occurs in them, where the alternative
+ * is Bible order. The scaled vote totals are kept beside the rank so the
+ * ordering can be audited against the source files without re-deriving it.
+ */
+CREATE TABLE verse_popularity (
+  verse_id INTEGER PRIMARY KEY,
+  rank INTEGER NOT NULL,
+  topic_points INTEGER NOT NULL,
+  xref_points INTEGER NOT NULL
+);
 
 CREATE INDEX idx_verse_terms_term ON verse_terms(term, pmi DESC);
 CREATE INDEX idx_verse_terms_verse ON verse_terms(verse_id);

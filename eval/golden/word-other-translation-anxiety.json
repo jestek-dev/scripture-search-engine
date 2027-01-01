@@ -1,0 +1,38 @@
+{
+  "id": "word-other-translation-anxiety",
+  "query": "anxiety",
+  "status": "active",
+  "note": [
+    "0.16.0 change 1, written fixture-first: a query of ONE word reaches a verse",
+    "that words it only in another translation. WEB 1 Peter 5:7 reads 'casting all",
+    "your worries on him' — the word typed here is not in the shipped text at all,",
+    "and before this change the verse was unreachable by it, because the",
+    "cross-translation step demanded two matched stems and one word can never",
+    "supply two.",
+    "",
+    "What the fixture pins is the pair of promises that make the change safe, not",
+    "merely that the verse appears. (1) The chip SAYS the wording is another",
+    "translation's — a row that read 'Shared word: anxiety' beside a verse whose",
+    "text never says it would be a result carrying the wrong reason, which this",
+    "repository treats as a G3 failure rather than a cosmetic one. (2) It ranks",
+    "BELOW every verse whose shipped text does hold the word: Proverbs 12:25,",
+    "Luke 21:25 and 2 Corinthians 11:28 all precede it, which the",
+    "word_other_translation budget (0.5, under the 0.9375 arithmetic floor of a",
+    "one-word token_overlap score) makes structural rather than lucky.",
+    "Measured on the fixture bed at introduction: #12, under the curated theme",
+    "row, the three shipped-text matches and the preached-vocabulary rows.",
+    "The 1 Peter row is a presence-with-provenance assertion: its rank is not the claim — it must be REACHABLE and it must say why. Its place under the shipped-text matches is pinned by arithmetic (G6's word-match floor check) and by engine/test/rank.test.ts, not by a rank window."
+  ],
+  "expectedTop": [
+    {
+      "ref": "1 Peter 5:7",
+      "presenceOnly": true,
+      "requiredReasonLabel": "Another translation of this verse uses the word: anxiety"
+    },
+    {
+      "ref": "Proverbs 12:25",
+      "withinTop": 5,
+      "requiredReasonLabel": "Shared word: anxiety"
+    }
+  ]
+}

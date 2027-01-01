@@ -216,3 +216,76 @@ describe('deterministic ranking', () => {
     expect(results).toHaveLength(4);
   });
 });
+
+describe('popularity orders only what nothing else ordered (0.16.0)', () => {
+  const word = (token: string, strength = 1): Evidence[] => [
+    { family: 'token_overlap', label: `Shared word: ${token}`, strength },
+  ];
+  const otherTranslation = (token: string): Evidence[] => [
+    {
+      family: 'word_other_translation',
+      label: `Another translation of this verse uses the word: ${token}`,
+      strength: 1,
+    },
+  ];
+  const curated = (strength = 1): Evidence[] => [
+    { family: 'concept_anchor', label: 'Chosen passage', strength },
+  ];
+
+  it('reorders word rows among their own seats and moves nothing else', () => {
+    const candidates = [
+      candidate('curated-top', 'g0', curated(1)),
+      candidate('word-a', 'g1', word('world')),
+      candidate('word-b', 'g2', word('world')),
+      candidate('word-c', 'g3', word('world')),
+    ];
+    const plain = rank(candidates);
+    const seats = plain.map((result) => result.targetId);
+    expect(seats[0]).toBe('curated-top');
+
+    const ordered = rank(candidates, {
+      popularity: new Map([
+        ['word-c', 1],
+        ['word-a', 2],
+        ['word-b', 3],
+      ]),
+    });
+
+    // The curated row keeps its seat; only the three word rows are permuted,
+    // and they occupy exactly the seats they occupied before.
+    expect(ordered.map((result) => result.targetId)).toEqual([
+      'curated-top',
+      'word-c',
+      'word-a',
+      'word-b',
+    ]);
+    expect([...ordered.map((r) => r.targetId)].sort()).toEqual([...seats].sort());
+  });
+
+  it('never lifts an other-translation row above a row whose own text holds the word', () => {
+    const results = rank(
+      [
+        candidate('shipped-text', 'g1', word('anxiety')),
+        candidate('other-translation', 'g2', otherTranslation('anxiety')),
+      ],
+      // Popularity that would invert them if pools were not kept apart.
+      { popularity: new Map([['other-translation', 1], ['shipped-text', 9_999]]) },
+    );
+
+    expect(results.map((result) => result.targetId)).toEqual([
+      'shipped-text',
+      'other-translation',
+    ]);
+    expect(results[0]!.score).toBeGreaterThan(results[1]!.score);
+  });
+
+  it('leaves the order untouched when no candidate carries a popularity rank', () => {
+    const candidates = [
+      candidate('word-a', 'g1', word('grief')),
+      candidate('word-b', 'g2', word('grief')),
+    ];
+    expect(rank(candidates, { popularity: new Map() }).map((r) => r.targetId)).toEqual(
+      rank(candidates).map((r) => r.targetId),
+    );
+  });
+});

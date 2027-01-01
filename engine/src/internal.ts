@@ -42,6 +42,7 @@ export {
   groupIdFor,
   mergeCandidates,
   phraseEvidence,
+  PRECISION_SMOOTHING,
   queryIdfTotal,
   referenceLabel,
   subsumeCompletePhraseRestatements,

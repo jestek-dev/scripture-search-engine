@@ -24,6 +24,20 @@ import type {
 
 export const MAX_PHRASE_LENGTH = 500;
 export const MAX_CANDIDATES = 200;
+/**
+ * The candidate ceiling for a query of ONE significant word (0.16.0).
+ *
+ * SQLite reads a negative LIMIT as no limit, which is the literal promise
+ * here: a one-word search considers every verse that holds the word. The
+ * 200-candidate ceiling above is ordered by Bible position, so on a common
+ * word it used to decide by where a verse sits in the canon — the last
+ * twenty verses holding `world` are simply late in the New Testament. The
+ * ceiling stays for queries of two or more words, where it bounds a join
+ * across several posting lists.
+ */
+export const NO_CANDIDATE_LIMIT = -1;
+/** Verses per popularity lookup statement. See versePopularity. */
+const POPULARITY_CHUNK = 500;
 
 function num(row: Readonly<Record<string, ContentScalar>>, key: string): number {
   const value = row[key];
@@ -967,6 +981,46 @@ export class ConceptRepository {
       unique,
     );
     return new Map(result.rows.map((row) => [str(row, 'token'), num(row, 'n')]));
+  }
+
+  /**
+   * Popularity ranks for the given verses (schema v11), most looked up = 1.
+   *
+   * Asked for the candidates of ONE search, in one batched statement (G11).
+   * A verse the table does not carry is absent from the map, and the caller
+   * treats absence as "not ordered by this", never as rank 0.
+   */
+  async versePopularity(verseIds: readonly number[]): Promise<ReadonlyMap<number, number>> {
+    const unique = [...new Set(verseIds)];
+    if (unique.length === 0) return new Map();
+    const out = new Map<number, number>();
+    // Chunked because a bound-parameter list is not unbounded and a one-word
+    // search can now carry thousands of candidates. The chunk size is well
+    // inside SQLite's default ceiling and the statement is identical every
+    // time, so the plan is reused rather than recompiled per chunk.
+    for (let start = 0; start < unique.length; start += POPULARITY_CHUNK) {
+      const chunk = unique.slice(start, start + POPULARITY_CHUNK);
+      const result = await this.database.execute(
+        `SELECT verse_id AS verseId, rank AS rank
+         FROM verse_popularity
+         WHERE verse_id IN (${chunk.map(() => '?').join(', ')})`,
+        chunk,
+      );
+      for (const row of result.rows) out.set(num(row, 'verseId'), num(row, 'rank'));
+    }
+    return out;
+  }
+
+  /** Whether the artifact carries a popularity ranking at all (schema v11). */
+  async hasVersePopularity(): Promise<boolean> {
+    try {
+      const result = await this.database.execute(
+        "SELECT name FROM sqlite_master WHERE type = 'table' AND name = 'verse_popularity'",
+      );
+      return result.rows.length > 0;
+    } catch {
+      return false;
+    }
   }
 
   /** Whether the artifact carries cross-translation vocabulary at all. */

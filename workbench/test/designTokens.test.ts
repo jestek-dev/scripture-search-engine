@@ -130,14 +130,14 @@ describe('DESIGN.md rename tables', () => {
 });
 
 describe('DESIGN.md reason-pill mapping', () => {
-  it('covers exactly the nine non-reference SignalFamily values from the engine', () => {
+  it('covers exactly the ten non-reference SignalFamily values from the engine', () => {
     const familySource = readFileSync(new URL('../../engine/src/reasons/types.ts', import.meta.url), 'utf8');
     const unionBlock = /export type SignalFamily =([\s\S]*?);/.exec(familySource);
     expect(unionBlock, 'SignalFamily union found in engine/src/reasons/types.ts').not.toBeNull();
     const families = [...unionBlock![1]!.matchAll(/'([a-z_]+)'/g)].map((match) => match[1]!);
     expect(families).toContain('reference');
     const nonReference = families.filter((family) => family !== 'reference');
-    expect(nonReference).toHaveLength(9);
+    expect(nonReference).toHaveLength(10);
 
     const rows = tableWithHeader('Family', 'Pill');
     expect([...rows.map((row) => row.cells[0])].sort()).toEqual([...nonReference].sort());

@@ -157,8 +157,9 @@ nothing more.
 | passage_terms | Close in meaning |
 | cross_reference | Close in meaning |
 | co_citation | Close in meaning |
+| word_other_translation | Close in meaning |
 
-(The tenth family, `reference`, never appears on discovery results — a
+(The eleventh family, `reference`, never appears on discovery results — a
 parseable reference short-circuits to the `reference` result kind.)
 
 ## Keyboard model

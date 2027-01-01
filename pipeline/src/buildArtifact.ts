@@ -61,6 +61,7 @@ import { compileOntology } from './importers/ontologyImporter.js';
 import { loadExposition, readTestament } from './loadExpositions.js';
 import { fingerprintDirectory } from './provenance/contentFingerprint.js';
 import { manifestFingerprint } from './provenance/manifest.js';
+import { deriveVersePopularity } from './buildVersePopularity.js';
 import {
   importCrossReferences,
   importSectionCounts,
@@ -496,10 +497,25 @@ export function buildArtifact(options: BuildArtifactOptions = {}): ArtifactDescr
     }
     process.stdout.write(`${declaredNullLine(versification)}\n`);
 
+    // Verse popularity (schema v11): derived HERE from the checksum-verified
+    // full vote files rather than read from the committed fixture, so the
+    // released artifact's ordering data traces to the pinned sources
+    // themselves. The fixture copy exists only so the hermetic fixture build
+    // does not need the downloads; both go through deriveVersePopularity.
+    const versePopularity = deriveVersePopularity({
+      topicRows: topics.rows,
+      crossReferences: xrefs.rows,
+      presentVerseIds,
+    });
+    process.stdout.write(
+      `popular  : ${versePopularity.length} verses carry a vote total\n`,
+    );
+
     const layer = buildConceptLayer(database as unknown as SqliteDatabase, {
       ontology,
       topicRows: topics.rows,
       crossReferences: xrefs.rows,
+      versePopularity,
       pericopes: derivePericopes(sections.rows, presentVerseIds),
       crossReferencePhrases: tsk.rows,
       manifests,
@@ -511,7 +527,8 @@ export function buildArtifact(options: BuildArtifactOptions = {}): ArtifactDescr
       `layer    : ${layer.concepts} concepts, ${layer.editorialAnchors} editorial anchors, ` +
         `${layer.topicAnchors} topic anchors, ${layer.crossReferences} xrefs, ` +
         `${layer.pericopes} pericopes, ${layer.crossReferencePhrases} tsk phrase triples, ` +
-        `${layer.verseTerms} verse terms (${layer.droppedOutOfCorpus} dropped out of corpus)\n`,
+        `${layer.verseTerms} verse terms, ${layer.versePopularity} popularity ranks ` +
+        `(${layer.droppedOutOfCorpus} dropped out of corpus)\n`,
     );
 
     // Spelling index next-to-last (schema v7, QR-5): derived from rows
