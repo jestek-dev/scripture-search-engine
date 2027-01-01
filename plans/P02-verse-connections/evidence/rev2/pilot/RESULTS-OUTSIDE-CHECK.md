@@ -26,7 +26,10 @@ for the same four kinds (`rest-key.json`, `rest-found.jsonl`): 53 had a fault, 8
 the critic ruled on 13 proposed lowerings (`rest-lower-rulings.jsonl`; it kept 5 direct). These readers were told what
 to look for and were stricter than the outside models, so 53 of 124 is not comparable with 37 of 300.
 
-In all 90 records were corrected and 18 lowered. Both sets are written with 0 problems.
+Three more that those readers had set aside were settled the same day by the critic: 2 Corinthians 8:4-5 for
+surrender lowered, 2 Corinthians 8:24 for loving others widened to 8:23-24, and a quotation at 1 Peter 3:15-16 split.
+
+In all 93 records were corrected and 19 lowered. Both sets are written with 0 problems.
 
 ## What changed
 - READERS-RULES Version 4, section 12: shown words must carry the theme alone; name the speaker of the shown
@@ -41,7 +44,17 @@ In all 90 records were corrected and 18 lowered. Both sets are written with 0 pr
 - The sample held no chapter of set H2, which is unread.
 - The fixed records have not been read again by an outside model. Version 4 has not been tried on new chapters.
 
-## What follows
-The full reading does not start. The passage-to-theme choices held (no misuse); the writing of each link (quote,
-speaker, reason) and about one grade in thirty did not. Version 4 needs a trial on new chapters and a second outside
-sample before a verdict.
+## Where it stands: PAUSED on Jesse's word (2027-01-01, 08:11 ET)
+"Update what you need to update then pause until I tell you to begin the Bible sweep." No reading starts before he says so.
+
+When he says begin, in this order:
+1. His answer on true passages that could wound someone in a crisis (card open in the thread). The sweep needs it:
+   every chapter produces such records.
+2. About 8 unread chapters under Version 4, drawn by lot, then a second outside sample with planted links. Limits as
+   before: no misuse, at most 2% other faults. This was recommended to him; the passage choices held, but the
+   writing of the links has not yet been shown to be fixed.
+3. Only on a pass, the rest of the Bible, in batches, each with its own sample.
+
+Still to build before step 3: a desk list of verses whose words the oldest manuscripts lack; a desk warning for quotes
+that open on a pronoun; the proposals the desk prints, ruled on. The cards the readers questioned are listed by
+`readingDesk.ts write`.

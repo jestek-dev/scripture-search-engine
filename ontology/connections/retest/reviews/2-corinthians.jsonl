@@ -38,7 +38,8 @@
 {"record_id":"2-corinthians/8.20-8.21/integrity","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Paul aims at what is honorable before the Lord and before people","safe":"yes"}
 {"record_id":"2-corinthians/8.23-8.24/supporting-gospel-workers","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"2-corinthians/8.23-8.24/supporting-gospel-workers","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Commends the churches' envoys, but the giving is for poor saints, not workers' support"}
-{"record_id":"2-corinthians/8.24-8.24/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
-{"record_id":"2-corinthians/8.24-8.24/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The verse's one command: show the proof of your love to them","safe":"yes"}
-{"record_id":"2-corinthians/8.24-8.24/loving-others","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"The verse's one command: show the proof of your love to these brothers","safe":"yes"}
+{"record_id":"2-corinthians/8.23-8.24/loving-others","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
+{"record_id":"2-corinthians/8.23-8.24/loving-others","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The verse's one command: show the proof of your love to them","safe":"yes"}
+{"record_id":"2-corinthians/8.23-8.24/loving-others","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"The verse's one command: show the proof of your love to these brothers","safe":"yes"}
 {"record_id": "2-corinthians/8.9-8.9/incarnation", "role": "third-reader", "model": "claude-opus-5-6", "grade": "supporting", "reason": "The verse says \"he became poor\", not that he became man, and says it to urge giving, so the incarnation is inferred; \"left what he had with the Father\" and \"a poor man's life\" are not in the text, and \"he\" is shown without its noun."}
+{"record_id": "2-corinthians/8.4-8.5/surrender-to-god", "role": "third-reader", "model": "claude-opus-5-6", "grade": "supporting", "reason": "A reported act, used to urge giving (8:6-8) and not to teach surrender; \"they\" has no noun in the range"}

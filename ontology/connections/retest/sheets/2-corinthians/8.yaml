@@ -121,10 +121,10 @@ records:
     safe: yes
     label: [tithing, not-cited-for-a-side]
     not_for: ["he says i have to give him money to prove i love him"]
-  - at: "8:24"
+  - at: 8:23-24
     theme: loving-others
     grade: direct
-    quotes: ["show the proof of your love to them"]
+    quotes: ["As for our brothers, they are the apostles of the assemblies, the glory of Christ.", "show the proof of your love to them before the assemblies"]
     speakers: [prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
@@ -133,7 +133,7 @@ records:
     polarity: supports
     label: [war-and-peace, not-cited-for-a-side]
     was: not-the-main-subject
-    why: "The verse's one command is to show love openly: the church proves it by what it does for the brothers sent to it and by finishing its gift."
+    why: Paul tells the church at Corinth to show the proof of its love, before the assemblies, to the brothers sent to it.
     sources: [{"id": "mhc", "locator": "8:24", "sentence": "Wherefore, upon the whole, he exhorts them to show their liberality, answerable to the great expectation others had concerning them at this time, that these messengers of the churches, and the churches themselves, might see a full proof of their love to God and to their afflicted brethren, and that it was with good reason the apostle had even boasted on their behalf, v. 24 ."}]
     search: "love one another"
     safe: yes
