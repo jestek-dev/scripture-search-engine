@@ -101,7 +101,7 @@ records:
     grade: central
     quotes: [many tax collectors and sinners came and sat down with Jesus and his disciples, "When the Pharisees saw it, they said to his disciples, “Why does your teacher eat with tax collectors and sinners?” When Jesus heard it, he said to them, “Those who are healthy have no need for a physician, but those who are sick do. But you go and learn what this means: ‘I desire mercy, and not sacrifice,’"]
     why: When the Pharisees ask his disciples why he eats with tax collectors and sinners, Jesus tells them to learn what "I desire mercy, and not sacrifice" (Hosea 6:6) means.
-    speakers: [narrator, opponent, christ]
+    speakers: [narrator, opponent, christ, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -151,7 +151,7 @@ records:
     grade: central
     quotes: ["Then John’s disciples came to him, saying, “Why do we and the Pharisees fast often, but your disciples don’t fast?”", "Jesus said to them, “Can the friends of the bridegroom mourn as long as the bridegroom is with them? But the days will come when the bridegroom will be taken away from them, and then they will fast."]
     why: Jesus says his disciples cannot mourn while the bridegroom is with them, and will fast when he is taken away.
-    speakers: [narrator, crowd, christ]
+    speakers: [narrator, bystander, christ]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -161,6 +161,7 @@ records:
     search: fasting in the bible
     safe: yes
     not_for: ["is it a sin to eat", "anorexia"]
+    treated_each: {bystander: not-judged}
   - at: 9:18-26
     theme: signs-and-wonders
     grade: direct

@@ -15,7 +15,7 @@ records:
     grade: direct
     quotes: ["For God commanded, ‘Honor your father and your mother,’", "But you say, ‘Whoever may tell his father or his mother, “Whatever help you might otherwise have gotten from me is a gift devoted to God,” he shall not honor his father or mother.’ You have made the commandment of God void because of your tradition."]
     why: Jesus upholds God's command to honor father and mother against a tradition that let a gift devoted to God take the place of help owed to them.
-    speakers: [christ]
+    speakers: [christ, god, opponent]
     treated: affirmed
     mode: teaching
     to: Pharisees and scribes from Jerusalem who let a vow excuse withholding help from parents
@@ -28,6 +28,7 @@ records:
     safe: no
     unsafe_for: {abuse: "presses honor, with a death penalty for evil words, on someone harmed by a parent"}
     question: family.honouring-parents
+    treated_each: {opponent: corrected}
   - at: 15:3-6
     theme: caring-for-aging-parents
     grade: supporting

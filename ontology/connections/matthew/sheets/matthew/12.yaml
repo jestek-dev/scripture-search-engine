@@ -57,8 +57,7 @@ records:
     quotes:
       - But if you had known what this means, ‘I desire mercy, and not sacrifice,’ you wouldn’t have condemned the guiltless.
     why: Jesus tells the Pharisees that if they had known what God means by desiring mercy and not sacrifice, they would not have condemned his guiltless disciples.
-    speakers:
-      - christ
+    speakers: [christ, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports

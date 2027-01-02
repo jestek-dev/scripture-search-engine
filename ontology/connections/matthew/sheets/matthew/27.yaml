@@ -260,7 +260,7 @@ records:
     grade: direct
     quotes: ["Jesus cried again with a loud voice, and yielded up his spirit. Behold, the veil of the temple was torn in two from the top to the bottom. The earth quaked and the rocks were split.", "Now the centurion and those who were with him watching Jesus, when they saw the earthquake and the things that were done, were terrified, saying, “Truly this was the Son of God!”"]
     why: When Jesus dies the veil is torn, the earth quakes and tombs open, and the centurion and his men, seeing it, call him the Son of God.
-    speakers: [narrator, crowd]
+    speakers: [narrator, bystander]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -300,7 +300,7 @@ records:
     grade: direct
     quotes: ["Now the centurion and those who were with him watching Jesus, when they saw the earthquake and the things that were done, were terrified, saying, “Truly this was the Son of God!”"]
     why: The centurion and those watching Jesus with him, terrified at the earthquake and the things that were done, say of him, "Truly this was the Son of God!"
-    speakers: [narrator, crowd]
+    speakers: [narrator, bystander]
     treated: affirmed
     mode: narrative
     polarity: supports

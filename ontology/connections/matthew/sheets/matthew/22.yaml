@@ -172,7 +172,7 @@ records:
     grade: central
     quotes: ["“Teacher, which is the greatest commandment in the law?”", "‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’", "A second likewise is this, ‘You shall love your neighbor as yourself.’", The whole law and the prophets depend on these two commandments.”]
     why: Asked for the greatest commandment, Jesus puts beside love for God a second like it, to love your neighbor as yourself, and says the law and prophets depend on both.
-    speakers: [opponent, christ]
+    speakers: [opponent, christ, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
     to: a lawyer of the Pharisees who tested him with a question
@@ -213,7 +213,7 @@ records:
     grade: central
     quotes: ["“What do you think of the Christ? Whose son is he?” They said to him, “Of David.”", "“How then does David in the Spirit call him Lord, saying, ‘The Lord said to my Lord, sit on my right hand, until I make your enemies a footstool for your feet’?"]
     why: Jesus asks whose son the Christ is, and cites the psalm in which David, in the Spirit, calls him Lord.
-    speakers: [christ, narrator, opponent]
+    speakers: [christ, narrator, opponent, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports

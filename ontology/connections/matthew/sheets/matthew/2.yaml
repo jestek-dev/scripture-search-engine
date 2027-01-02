@@ -13,7 +13,7 @@ records:
     grade: central
     quotes: [Now when Jesus was born in Bethlehem of Judea in the days of King Herod, "Gathering together all the chief priests and scribes of the people, he asked them where the Christ would be born. They said to him, “In Bethlehem of Judea, for this is written through the prophet,", "You Bethlehem, land of Judah, are in no way least among the princes of Judah; for out of you shall come a governor who shall shepherd my people, Israel."]
     why: Jesus is born in Bethlehem, and the chief priests and scribes answer from the prophet, in words found at Micah 5:2, that the Christ would be born there.
-    speakers: [narrator, crowd, god, prophet-or-apostle-teaching]
+    speakers: [narrator, bystander, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -68,7 +68,7 @@ records:
     grade: direct
     quotes: ["Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying, “Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”", "They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him."]
     why: Wise men from the east come to worship the one born King of the Jews, and when they find the child with Mary they fall down and worship him.
-    speakers: [crowd, narrator]
+    speakers: [narrator, bystander]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -83,7 +83,7 @@ records:
     grade: direct
     quotes: ["Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying, “Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”", "They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him. Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh."]
     why: The wise men say they have come to worship the one born King of the Jews, and when they see the young child they fall down, worship him and offer him gifts.
-    speakers: [narrator, crowd]
+    speakers: [narrator, bystander]
     treated: affirmed
     mode: narrative
     polarity: supports

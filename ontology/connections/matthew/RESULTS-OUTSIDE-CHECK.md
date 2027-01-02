@@ -43,3 +43,16 @@ Jesse, 01-01: "fix what you need to from the Matthew report".
   68 sound, 9 not; 7 corrected as ruled. Two left: 26:3-16 betrayal keeps `opponent` for Judas, since the pinned
   speaker list does not name him at 26:14-16 (the reason names him); 10:37 loving-god stays supporting, because two
   critics disagree and the lower grade stands.
+
+## Round 2 (2027-01-02), Codex only so far
+
+- Codex read all 293, caught 11 of 11 planted, and objected to 33 real links. A fresh critic ruled: 11 stand (9 whole,
+  2 in part), 22 rejected, **no misuse** (`checks/outside/round-2-codex-rulings.jsonl`). 11 of 282 is 3.9%: **over the
+  2% limit, so round 2 does not pass**, whatever Google finds. Round 1 was 8.7%. Ten of the 11 are speaker labels or
+  verdicts; one is a reason that did not name a disputed reading (26:63-64 second-coming). None is a wrong theme.
+- Its 20 sweep cases: 18 "missing" ones were already linked by hand (the list it was given left those out; fixed).
+  Two are graded too low in the critic's view: 14:34-36 prayer-for-healing and 10:21 betrayal.
+- Applied: 9 of the 11, and the same faults in 6 look-alikes (Scripture quoted with only `christ` named; wise men,
+  scribes and the centurion called `crowd`).
+- Open: Judas at 27:3-10 and 26:3-16 (the pinned speaker list must change first); the two too-low grades (raising needs
+  the section-10 steps).

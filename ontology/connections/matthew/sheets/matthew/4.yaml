@@ -12,7 +12,7 @@ records:
     grade: central
     quotes: ["Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil.", "Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’” Then the devil left him"]
     why: Jesus meets each of the devil's three temptations with what is written, orders him away, and the devil leaves him.
-    speakers: [narrator, christ]
+    speakers: [narrator, christ, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -118,7 +118,7 @@ records:
     grade: central
     quotes: ["Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”"]
     why: Offered the world's kingdoms for one act of worship, Jesus sends Satan away with the command to worship the Lord God and serve him only.
-    speakers: [christ]
+    speakers: [christ, prophet-or-apostle-teaching]
     treated: affirmed
     mode: command
     to: Satan, as the written rule Jesus himself keeps, first given to Israel
@@ -133,7 +133,7 @@ records:
     grade: direct
     quotes: ["Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”"]
     why: Satan asks Jesus to worship him in return for the kingdoms of the world, and Jesus refuses because only the Lord God may be worshipped.
-    speakers: [christ]
+    speakers: [christ, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: warns
