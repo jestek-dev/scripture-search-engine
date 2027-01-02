@@ -20,12 +20,13 @@ rows = set()
 for m in re.finditer(r'^\*\*\d+\.\*\* ' + re.escape(book) + r' (\S+) \| theme: \*\*([a-z0-9-]+)\*\* \((\w+)\)', s, re.M): rows.add((m[1], m[2], m[3]))
 for f in sorted(glob.glob(f'{repo}/ontology/connections/{sett}/*.jsonl')):
     for r in map(json.loads, open(f)):
-        if r.get('grade') not in ('central', 'direct', 'supporting') or r.get('status') == 'held': continue
+        hand = r.get('status') == 'note' and r.get('already_hand_linked')
+        if not hand and (r.get('grade') not in ('central', 'direct', 'supporting') or r.get('status') == 'held'): continue
         a, b = r['passage']['from'], r['passage']['to']
         ref = f"{a['chapter']}:{a['verse']}" + ('' if a == b else f"-{b['verse']}" if a['chapter'] == b['chapter'] else f"-{b['chapter']}:{b['verse']}")
-        if not any(x[0] == ref and x[1] == r['theme'] for x in rows): rows.add((ref, r['theme'], r['grade']))
+        if not any(x[0] == ref and x[1] == r['theme'] for x in rows): rows.add((ref, r['theme'], 'already in the engine' if hand else r['grade']))
 key = lambda x: tuple(int(v) for v in re.findall(r'\d+', x[0])[:2]) + (x[1],)
-open(f'{out}/all-links.md', 'w').write(f"# {book}: every link, at any grade\n\n`supporting` means the passage only touches the theme. Use this list to look for what is missing or graded too low.\n\n| Passage | Theme | Grade |\n|---|---|---|\n" + ''.join(f'| {a} | {t} | {g} |\n' for a, t, g in sorted(rows, key=key)))
+open(f'{out}/all-links.md', 'w').write(f"# {book}: every link, at any grade\n\n`supporting` means the passage only touches the theme. `already in the engine` means the link was chosen by hand earlier and is live; it is complete as it stands, so do not report it as missing. Use this list to look for what is missing or graded too low.\n\n| Passage | Theme | Grade |\n|---|---|---|\n" + ''.join(f'| {a} | {t} | {g} |\n' for a, t, g in sorted(rows, key=key)))
 data = json.load(open(f'{repo}/pipeline/fixtures/web-subset.json')); verses = data if isinstance(data, list) else data['verses']
 txt, ch = [f'# {book} (World English Bible)\n'], None
 for v in verses:

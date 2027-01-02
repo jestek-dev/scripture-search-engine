@@ -1,6 +1,6 @@
 # Matthew: every link, at any grade
 
-`supporting` means the passage only touches the theme. Use this list to look for what is missing or graded too low.
+`supporting` means the passage only touches the theme. `already in the engine` means the link was chosen by hand earlier and is live; it is complete as it stands, so do not report it as missing. Use this list to look for what is missing or graded too low.
 
 | Passage | Theme | Grade |
 |---|---|---|
@@ -8,17 +8,22 @@
 | 1:1-17 | messianic-prophecy | supporting |
 | 1:18-20 | holy-spirit | direct |
 | 1:18-23 | incarnation | direct |
+| 1:18 | virgin-birth | already in the engine |
 | 1:18-25 | virgin-birth | central |
 | 1:20-21 | angels | direct |
+| 1:20 | dreams-and-visions | already in the engine |
 | 1:20 | fear-not | supporting |
 | 1:20-21 | guidance | supporting |
+| 1:20 | virgin-birth | already in the engine |
 | 1:21-23 | deity-of-christ | direct |
 | 1:21 | forgiveness-of-sins | supporting |
 | 1:21-23 | messianic-prophecy | central |
 | 1:21-23 | presence-of-god | direct |
 | 1:21 | salvation | central |
 | 1:22-23 | gods-faithfulness | supporting |
+| 1:22-23 | virgin-birth | already in the engine |
 | 1:24-25 | obedience-to-the-word | supporting |
+| 1:25 | virgin-birth | already in the engine |
 | 2:1-2 | god-reigns | supporting |
 | 2:1-11 | honor-the-son | direct |
 | 2:1-6 | messianic-prophecy | direct |
@@ -74,9 +79,10 @@
 | 4:1-11 | resisting-the-devil | central |
 | 4:1-11 | satan | direct |
 | 4:1-4 | studying-the-word | supporting |
+| 4:1-11 | temptation | already in the engine |
 | 4:1 | walking-by-the-spirit | supporting |
-| 4:5-6 | gods-protection | direct |
 | 4:5-7 | gods-protection | supporting |
+| 4:5-6 | gods-protection | direct |
 | 4:8-10 | idolatry | direct |
 | 4:8-10 | love-not-the-world | supporting |
 | 4:8-10 | no-other-god | supporting |
@@ -93,32 +99,49 @@
 | 4:23 | kingdom-of-heaven | supporting |
 | 4:23-24 | prayer-for-healing | direct |
 | 4:23-25 | signs-and-wonders | direct |
+| 5:3-12 | blessing | already in the engine |
 | 5:3 | good-news-for-the-poor | supporting |
 | 5:3 | humble-exaltation | supporting |
+| 5:3 | kingdom-of-heaven | already in the engine |
+| 5:4 | god-of-all-comfort | already in the engine |
 | 5:4 | grief-and-loss | direct |
+| 5:4 | near-to-the-brokenhearted | already in the engine |
 | 5:5 | humble-exaltation | supporting |
 | 5:5 | inheritance | direct |
+| 5:6 | hunger-for-god | already in the engine |
+| 5:7 | mercy | already in the engine |
 | 5:8 | heavenly-reward | supporting |
 | 5:8 | holiness | direct |
 | 5:9 | adoption-as-gods-children | direct |
 | 5:9 | harmony-with-others | direct |
+| 5:10 | suffering-for-christ | already in the engine |
 | 5:11-12 | heavenly-reward | direct |
 | 5:11-12 | joy-in-the-lord | direct |
+| 5:11 | slander-and-false-accusation | already in the engine |
 | 5:13 | identity-in-christ | supporting |
 | 5:14-16 | glory-of-god | direct |
 | 5:14-16 | identity-in-christ | supporting |
 | 5:14-16 | sharing-your-faith | supporting |
 | 5:14-16 | walking-in-the-light | supporting |
+| 5:16 | faith-and-works | already in the engine |
 | 5:17-19 | obedience-to-the-word | direct |
 | 5:17-18 | trustworthiness-of-scripture | supporting |
+| 5:18 | power-of-gods-word | already in the engine |
 | 5:20 | kingdom-of-heaven | direct |
 | 5:21-24 | human-anger | central |
 | 5:21-22 | taming-the-tongue | direct |
+| 5:22 | hell | already in the engine |
+| 5:23-24 | family-reconciliation | already in the engine |
 | 5:23-26 | harmony-with-others | supporting |
+| 5:27-28 | sexual-purity | already in the engine |
 | 5:27-28 | thought-life | supporting |
 | 5:29-30 | hell | direct |
+| 5:31-32 | marriage-divorce-teaching | already in the engine |
 | 5:33-37 | honesty | direct |
+| 5:33-37 | oaths-and-vows | already in the engine |
 | 5:38-42 | harmony-with-others | supporting |
+| 5:38-39 | vengeance | already in the engine |
+| 5:42 | generosity | already in the engine |
 | 5:43-45 | forgiving-others | supporting |
 | 5:43-48 | holiness | supporting |
 | 5:43-48 | loving-others | central |
@@ -126,43 +149,66 @@
 | 5:44-48 | adoption-as-gods-children | supporting |
 | 5:44-45 | gods-love | supporting |
 | 5:44-45 | gods-provision | supporting |
+| 5:44-45 | loving-others | already in the engine |
+| 6:1-2 | empty-worship | already in the engine |
 | 6:1-4 | generosity | direct |
 | 6:1-4 | heavenly-reward | supporting |
+| 6:5 | empty-worship | already in the engine |
 | 6:5-8 | prayer | central |
+| 6:6 | prayer | already in the engine |
 | 6:9 | adoption-as-gods-children | supporting |
 | 6:9-13 | asking-in-gods-will | supporting |
 | 6:9-13 | deliverance | direct |
 | 6:9-10 | kingdom-of-heaven | direct |
+| 6:9-13 | prayer | already in the engine |
 | 6:9-10 | surrender-to-god | supporting |
 | 6:9-13 | temptation | direct |
+| 6:11 | gods-provision | already in the engine |
 | 6:12-15 | forgiveness-of-sins | direct |
 | 6:13 | glory-of-god | supporting |
 | 6:13 | resisting-the-devil | supporting |
+| 6:14-15 | forgiving-others | already in the engine |
 | 6:16-18 | empty-worship | central |
+| 6:16-18 | fasting | already in the engine |
 | 6:16-18 | god-looks-at-the-heart | supporting |
+| 6:19-21 | contentment | already in the engine |
 | 6:19-21 | heavenly-reward | direct |
+| 6:24 | contentment | already in the engine |
 | 6:24 | idolatry | supporting |
 | 6:24 | loving-god | direct |
+| 6:25-27 | peace-of-god | already in the engine |
 | 6:25-34 | peace-of-god | central |
 | 6:25-34 | trust-in-god | direct |
+| 6:26 | gods-provision | already in the engine |
 | 6:26 | identity-in-christ | supporting |
 | 6:28-30 | gods-provision | direct |
 | 6:30 | faith | supporting |
+| 6:31-33 | gods-provision | already in the engine |
+| 6:33 | putting-god-first | already in the engine |
+| 7:1-5 | judging-others | already in the engine |
 | 7:3-5 | self-deception | supporting |
 | 7:7-11 | asking-in-gods-will | supporting |
+| 7:7 | prayer | already in the engine |
 | 7:7-11 | prayer | central |
 | 7:7-8 | seeking-god | supporting |
 | 7:9-11 | gods-provision | direct |
+| 7:12 | loving-others | already in the engine |
 | 7:13-14 | hell | supporting |
+| 7:13-14 | jesus-the-only-way | already in the engine |
 | 7:13-14 | salvation | supporting |
 | 7:15-20 | false-prophets | central |
+| 7:15-16 | false-prophets | already in the engine |
+| 7:15-16 | mormon-evangelism | already in the engine |
 | 7:21-23 | assurance-of-salvation | supporting |
 | 7:21-23 | divine-judgment | direct |
 | 7:21-23 | empty-worship | supporting |
 | 7:21-23 | faith-and-works | supporting |
 | 7:21 | kingdom-of-heaven | direct |
+| 7:21 | obedience-to-the-word | already in the engine |
 | 7:21-23 | self-deception | supporting |
 | 7:21-23 | spiritual-gifts | supporting |
+| 7:24-27 | building-on-the-rock | already in the engine |
+| 7:24-27 | obedience-to-the-word | already in the engine |
 | 7:28-29 | supremacy-of-christ | supporting |
 | 8:2-4 | clean-and-unclean | direct |
 | 8:2 | honor-the-son | supporting |
@@ -181,6 +227,7 @@
 | 8:14-17 | messianic-prophecy | direct |
 | 8:14-17 | prayer-for-healing | direct |
 | 8:14-17 | signs-and-wonders | direct |
+| 8:16 | deliverance-from-demons | already in the engine |
 | 8:16-17 | servant-of-the-lord | supporting |
 | 8:18-22 | discipleship | central |
 | 8:21-22 | putting-god-first | direct |
@@ -254,10 +301,13 @@
 | 10:27 | sharing-your-faith | direct |
 | 10:28 | fear-of-the-lord | direct |
 | 10:28 | hell | direct |
+| 10:28 | the-breath-of-life | already in the engine |
 | 10:29-31 | gods-love | supporting |
 | 10:29-31 | identity-in-christ | direct |
+| 10:29-31 | providence | already in the engine |
 | 10:32-33 | sharing-your-faith | direct |
 | 10:34-36 | suffering-for-christ | direct |
+| 10:37-39 | discipleship | already in the engine |
 | 10:37 | loving-god | supporting |
 | 10:37 | putting-god-first | direct |
 | 10:38-39 | surrender-to-god | direct |
@@ -292,6 +342,8 @@
 | 11:27 | supremacy-of-christ | direct |
 | 11:28-30 | discipleship | direct |
 | 11:28-30 | god-of-all-comfort | direct |
+| 11:28-29 | hope-in-despair | already in the engine |
+| 11:28-30 | rest-for-the-weary | already in the engine |
 | 11:28-30 | salvation | supporting |
 | 11:28-30 | surrender-to-god | supporting |
 | 11:29 | humble-exaltation | supporting |
@@ -324,13 +376,15 @@
 | 12:28-29 | resisting-the-devil | supporting |
 | 12:28-29 | victory-in-christ | supporting |
 | 12:30 | discipleship | supporting |
+| 12:31-32 | blasphemy-against-the-spirit | already in the engine |
 | 12:31-32 | forgiveness-of-sins | direct |
 | 12:31-32 | holy-spirit | supporting |
 | 12:33-35 | sin | supporting |
 | 12:33-37 | taming-the-tongue | central |
 | 12:36-37 | divine-judgment | direct |
-| 12:38-39 | signs-and-wonders | direct |
+| 12:36 | taming-the-tongue | already in the engine |
 | 12:38-40 | signs-and-wonders | direct |
+| 12:38-39 | signs-and-wonders | direct |
 | 12:39-40 | resurrection | supporting |
 | 12:41-42 | divine-judgment | direct |
 | 12:41 | repentance | direct |
@@ -354,6 +408,7 @@
 | 13:22 | peace-of-god | supporting |
 | 13:24-30 | kingdom-of-heaven | direct |
 | 13:24-30 | prosperity-of-the-wicked | supporting |
+| 13:31-33 | kingdom-of-heaven | already in the engine |
 | 13:34-35 | messianic-prophecy | direct |
 | 13:36-43 | kingdom-of-heaven | central |
 | 13:37-39 | resisting-the-devil | supporting |
@@ -365,6 +420,7 @@
 | 13:43 | adoption-as-gods-children | supporting |
 | 13:43 | heavenly-reward | direct |
 | 13:44 | joy-in-the-lord | supporting |
+| 13:44-46 | kingdom-of-heaven | already in the engine |
 | 13:44-46 | putting-god-first | supporting |
 | 13:44-46 | surrender-to-god | supporting |
 | 13:47-50 | divine-judgment | central |
@@ -396,6 +452,7 @@
 | 14:28-31 | doubt | direct |
 | 14:28-31 | faith | supporting |
 | 14:30-31 | prayer | supporting |
+| 14:33 | honor-the-son | already in the engine |
 | 14:34-36 | prayer-for-healing | supporting |
 | 14:34-36 | signs-and-wonders | supporting |
 | 15:3-6 | family-and-honoring-parents | direct |
@@ -441,7 +498,10 @@
 | 16:21-23 | temptation | supporting |
 | 16:21 | the-cross | supporting |
 | 16:21-23 | thought-life | supporting |
+| 16:23 | satan | already in the engine |
 | 16:24-25 | suffering-for-christ | direct |
+| 16:24 | surrender-to-god | already in the engine |
+| 16:25-26 | discipleship | already in the engine |
 | 16:26 | love-not-the-world | supporting |
 | 16:26 | money-and-possessions | supporting |
 | 16:27 | angels | supporting |
@@ -468,6 +528,7 @@
 | 17:14-18 | signs-and-wonders | supporting |
 | 17:19-21 | fasting | supporting |
 | 17:19-21 | prayer | supporting |
+| 17:20 | remembered-faith-like-a-mustard-seed | already in the engine |
 | 17:22-23 | resurrection | direct |
 | 17:22-23 | the-cross | supporting |
 | 17:24-27 | disputable-matters | supporting |
@@ -480,16 +541,21 @@
 | 18:5-6 | refuge-and-justice-for-the-oppressed | supporting |
 | 18:6-7 | divine-judgment | direct |
 | 18:7-9 | temptation | direct |
+| 18:8-9 | hell | already in the engine |
 | 18:8-9 | sin | supporting |
+| 18:10 | angels | already in the engine |
 | 18:11 | salvation | supporting |
 | 18:12-14 | backsliding | direct |
 | 18:12-14 | gods-love | direct |
 | 18:12-14 | shepherds-and-the-flock | direct |
+| 18:15-17 | church-discipline | already in the engine |
 | 18:15-20 | deity-of-christ | supporting |
 | 18:15 | forgiving-others | direct |
 | 18:15-17 | harmony-with-others | supporting |
 | 18:15-20 | prayer | direct |
 | 18:15-20 | presence-of-god | direct |
+| 18:20 | gathering-together | already in the engine |
+| 18:21-22 | forgiving-others | already in the engine |
 | 18:21-35 | forgiving-others | central |
 | 18:23-35 | divine-judgment | direct |
 | 18:23-35 | forgiveness-of-sins | supporting |
@@ -497,12 +563,15 @@
 | 18:23-35 | mercy | direct |
 | 18:23-35 | patience | supporting |
 | 19:1-2 | prayer-for-healing | supporting |
+| 19:3-9 | marriage-divorce-teaching | already in the engine |
 | 19:3-7 | marriage-divorce-teaching | central |
 | 19:10-12 | singleness | direct |
+| 19:12 | singleness | already in the engine |
 | 19:13-15 | kingdom-of-heaven | direct |
 | 19:13-15 | parenting | supporting |
 | 19:13-15 | prayer | supporting |
 | 19:13-15 | youth | supporting |
+| 19:14 | pregnancy-and-child-loss | already in the engine |
 | 19:16-22 | discipleship | direct |
 | 19:16-26 | money-and-possessions | central |
 | 19:16-22 | obedience-to-the-word | supporting |
@@ -574,7 +643,9 @@
 | 22:1-14 | election-and-predestination | direct |
 | 22:1-14 | kingdom-of-heaven | central |
 | 22:1-14 | salvation | supporting |
+| 22:13 | hell | already in the engine |
 | 22:15-22 | favoritism | supporting |
+| 22:15-22 | governing-authorities | already in the engine |
 | 22:15-18 | honesty | supporting |
 | 22:23-33 | resurrection-of-the-dead | central |
 | 22:29-30 | angels | supporting |
@@ -583,7 +654,9 @@
 | 22:29-32 | trustworthiness-of-scripture | supporting |
 | 22:34-40 | loving-others | central |
 | 22:34-40 | obedience-to-the-word | supporting |
+| 22:36-38 | loving-god | already in the engine |
 | 22:36-38 | thought-life | supporting |
+| 22:39 | loving-others | already in the engine |
 | 22:41-46 | ascension | supporting |
 | 22:41-46 | deity-of-christ | supporting |
 | 22:41-46 | holy-spirit | supporting |
@@ -607,6 +680,7 @@
 | 23:23-24 | faith | supporting |
 | 23:23-24 | justice-and-oppression | supporting |
 | 23:23-24 | mercy | direct |
+| 23:23 | tithing | already in the engine |
 | 23:25-28 | empty-worship | central |
 | 23:25-28 | god-looks-at-the-heart | supporting |
 | 23:25-28 | holiness | supporting |
@@ -631,8 +705,14 @@
 | 24:12-13 | complacency | supporting |
 | 24:13 | salvation | supporting |
 | 24:16-20 | prayer | supporting |
+| 24:24 | false-prophets | already in the engine |
+| 24:24 | jehovahs-witness-evangelism | already in the engine |
+| 24:30 | second-coming | already in the engine |
+| 24:35 | power-of-gods-word | already in the engine |
+| 24:35 | studying-the-word | already in the engine |
 | 24:36-41 | second-coming | central |
 | 24:37-41 | divine-judgment | direct |
+| 24:42-44 | second-coming | already in the engine |
 | 24:44-51 | divine-judgment | direct |
 | 24:44-51 | heavenly-reward | direct |
 | 24:44-51 | hell | supporting |
@@ -647,8 +727,10 @@
 | 25:13-30 | stewardship | central |
 | 25:14-30 | kingdom-of-heaven | supporting |
 | 25:14-30 | second-coming | supporting |
+| 25:14-15 | stewardship | already in the engine |
 | 25:14-30 | work-and-diligence | supporting |
 | 25:19-23 | joy-in-the-lord | supporting |
+| 25:20-21 | stewardship | already in the engine |
 | 25:24-25 | fear-of-the-lord | direct |
 | 25:24-30 | hell | direct |
 | 25:31 | angels | supporting |
@@ -667,6 +749,7 @@
 | 25:34-40 | inheritance | direct |
 | 25:34-40 | kingdom-of-heaven | direct |
 | 25:34-40 | loving-others | supporting |
+| 25:35 | hospitality | already in the engine |
 | 25:40-46 | hell | central |
 | 25:41-46 | generosity | supporting |
 | 25:41 | satan | supporting |
@@ -683,11 +766,13 @@
 | 26:13 | sharing-your-faith | supporting |
 | 26:14-16 | covetousness | supporting |
 | 26:14-16 | money-and-possessions | supporting |
+| 26:17-19 | passover | already in the engine |
 | 26:19-25 | betrayal | central |
 | 26:24 | divine-judgment | supporting |
 | 26:26-28 | covenant | direct |
 | 26:26-28 | forgiveness-of-sins | direct |
 | 26:26-29 | lords-supper | central |
+| 26:26-28 | lords-supper | already in the engine |
 | 26:26-27 | thanksgiving | supporting |
 | 26:26-28 | the-cross | direct |
 | 26:27-28 | salvation | supporting |
@@ -696,6 +781,7 @@
 | 26:31-32 | messianic-prophecy | direct |
 | 26:31-32 | resurrection | direct |
 | 26:31-35 | self-deception | supporting |
+| 26:31 | shepherds-and-the-flock | already in the engine |
 | 26:33-35 | courage | direct |
 | 26:36-39 | incarnation | supporting |
 | 26:36-39 | lament | supporting |
@@ -704,7 +790,11 @@
 | 26:36-42 | surrender-to-god | central |
 | 26:36-44 | unanswered-prayer | supporting |
 | 26:38-40 | loneliness | supporting |
+| 26:39 | asking-in-gods-will | already in the engine |
+| 26:41 | freedom-from-bondage | already in the engine |
+| 26:47-50 | betrayal | already in the engine |
 | 26:47-54 | vengeance | supporting |
+| 26:53 | angels | already in the engine |
 | 26:53-56 | messianic-prophecy | direct |
 | 26:53-56 | power-of-gods-word | direct |
 | 26:53-56 | providence | supporting |
@@ -713,6 +803,7 @@
 | 26:57-68 | justice-and-oppression | direct |
 | 26:59-63 | slander-and-false-accusation | direct |
 | 26:63-64 | ascension | direct |
+| 26:63-64 | deity-of-christ | already in the engine |
 | 26:63-64 | messianic-prophecy | supporting |
 | 26:63-64 | second-coming | direct |
 | 26:67-68 | servant-of-the-lord | supporting |
@@ -752,8 +843,11 @@
 | 28:1-10 | resurrection | central |
 | 28:2-4 | angels | direct |
 | 28:5-10 | fear-not | direct |
+| 28:5-6 | resurrection | already in the engine |
 | 28:5-9 | worship | direct |
 | 28:8-9 | joy-in-the-lord | supporting |
+| 28:9 | honor-the-son | already in the engine |
+| 28:9 | jehovahs-witness-evangelism | already in the engine |
 | 28:10 | relapse-and-restoration | supporting |
 | 28:11-15 | honesty | supporting |
 | 28:11-15 | opposition-to-gods-work | supporting |
@@ -765,6 +859,12 @@
 | 28:16-17 | resurrection | supporting |
 | 28:16-20 | sharing-your-faith | central |
 | 28:16-17 | worship | direct |
+| 28:17 | honor-the-son | already in the engine |
 | 28:18-20 | deity-of-christ | supporting |
 | 28:18 | supremacy-of-christ | direct |
+| 28:19 | baptism | already in the engine |
 | 28:19 | holy-spirit | supporting |
+| 28:19 | mormon-evangelism | already in the engine |
+| 28:19 | nations-and-peoples | already in the engine |
+| 28:19 | trinity | already in the engine |
+| 28:20 | loneliness | already in the engine |

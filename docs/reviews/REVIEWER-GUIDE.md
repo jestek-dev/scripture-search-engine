@@ -48,6 +48,12 @@ without saying so, not because the passage is disputed.
 - B5 the shown words do not carry the theme, are cut so the sense is lost, or the search does not fit
 - B6 a speaker missing, wrongly named or wrongly judged; or anything else wrong (say what)
 
+**Speaker labels are broad on purpose.** The list is fixed: narrator, God, Christ, angel, prophet or apostle teaching,
+faithful person (a disciple or believer), opponent, crowd, bystander (anyone else in the scene: a petitioner, a parent,
+Pilate), adversary, and a few named people. Do not object that a label is broad; object when it is the wrong one of
+these, when someone whose words are shown is left out, or when the verdict on the words is wrong. A parable is Christ's
+own speech, so its characters are not listed.
+
 Work in blocks of about 50 and do not stop before the last number.
 
 ## Job 2. Your own sweep for what is missing
@@ -55,7 +61,7 @@ Work in blocks of about 50 and do not stop before the last number.
 Read `text.md` from start to finish with `THEMES.md` and `all-links.md` beside you. Report **at most 20** cases, the
 most important first, of these two kinds only:
 
-- **missing**: the passage plainly teaches a listed theme as a main point, and `all-links.md` has no link for it.
+- **missing**: the passage plainly teaches a listed theme as a main point, and `all-links.md` has no link for it. A link marked `already in the engine` counts as a link.
 - **too low**: it is listed as `supporting` but the theme is plainly a main point of the passage.
 
 Quote the words of the text that show it. Do not propose new themes, and do not list a passage that merely mentions
