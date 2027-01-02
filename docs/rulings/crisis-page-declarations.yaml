@@ -1,0 +1,505 @@
+# What the build needs to know about the crisis pages that the approved file does
+# not say. eval/scripts/import-crisis-pages.mjs joins the two; nothing here can add,
+# drop or move a passage or a search. Written by the P01 build session, then read by a
+# second reader told to refute it (`declarationReader`).
+#
+# themes: a passage names the theme only where it equals one of that theme's own
+#   passages at the base. replacesTheme: why the page stands in place of the page the
+#   search's theme gives today (one reason for every search of the page that has a theme).
+# held: the page is not imported, and why.
+# stay: no longer written here. The newest approved file that carries a `stay` table gives every
+#   stay line of every page (2026-12-31, amendment B2.1).
+approved:
+  - file: ontology/aliases/approved/crisis-pages-2026-12-29.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+  - file: ontology/aliases/approved/crisis-pages-2026-12-29b-second-set.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages (agent aa7a25ea3e7377979)
+  - file: ontology/aliases/approved/crisis-pages-2026-12-29c-amended.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader (agent a20ff5b3c982d6b43)
+      - refuting reader of the final pages, line 5.4a (agent aa7a25ea3e7377979)
+  - file: ontology/aliases/approved/crisis-pages-2026-12-29d-third-set.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+  - file: ontology/aliases/approved/crisis-pages-2026-12-29e-word-pages.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 second reader and theological critic (agent a20ff5b3c982d6b43)
+  - file: ontology/aliases/approved/crisis-pages-2026-12-31-after-audits.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 word-page critic, rounds 1 to 12 (its ledger, second-reader-ledger.md round 12)
+  - file: ontology/aliases/approved/crisis-pages-2026-12-31b-four-searches.json
+    readers:
+      - P02 session that drew the pages (session_01PUHJ9YBKT9poHKa4FWuxtn)
+      - P02 word-page critic, round 13 (its ledger, second-reader-ledger.md round 13)
+declarationAuthor: P01 build session (session_01PUHJ9aPQY34sqtUaBEDZQh)
+declarationReader: P01 second reader (agent a881c6dc9c1c6188e)
+pages:
+  A:
+    themes: [hope-in-despair]
+    replacesTheme: The page is this theme's own passages in the order the maintainer approved, with Romans 8:38-39 off and Psalm 34:18 in its place. The theme's page also lets chance word matches stand below them.
+    notAQuotation:
+      i am a burden: In Job 7:20 Job asks God why he has become a burden to himself. The person typing it means a burden to others, and Job 7:20 is barred for these searches.
+      kill me: Twenty-seven verses hold these two everyday words, most of them about being killed by an enemy. In five (Numbers 11:15, Judges 9:54, 1 Samuel 20:8, 2 Samuel 1:9, 2 Samuel 14:32) someone asks to be killed, and none of those verses holds God's answer. (After Moses asks, God answers in Numbers 11:16-17 by sharing his load; page A already shows an answer of that kind, in 1 Kings 19:4-7.) Nobody types these words to find one of the twenty-seven.
+      let me die: Israel says it content, having seen Joseph alive (Genesis 46:30); Balaam wishes to die as the righteous do (Numbers 23:10); Samson says it as he pulls the house down (Judges 16:30, barred for these searches). The person typing it asks for their own death.
+    negatives:
+      - { query: lay down my life, mustLead: "John 13:37" }
+      - { query: to die is gain, mustLead: "Philippians 1:21-23" }
+
+  A-take-my-life:
+    themes: [hope-in-despair]
+    replacesTheme: The page is that of the other searches of page A. The one verse that prints these words (Psalm 56:6) is left off, as another meaning.
+    notAQuotation:
+      take my life: In Psalm 56:6 enemies lie in wait to take David's life. The person typing it speaks of their own. So the verse is not shown.
+    negatives:
+      - { query: lay down my life, mustLead: "John 13:37" }
+  A2:
+    themes: [do-not-lose-heart, hope-in-despair]
+    replacesTheme: The page is these themes' own passages, the same ten that `want to give up` shows today, with 2 Corinthians 4:8-10 and Lamentations 3:21-23 exchanged.
+    negatives:
+      - { query: set their hope in god, mustLead: "Psalms 78:7" }
+
+  A2-i-have-no-hope:
+    themes: [do-not-lose-heart, hope-in-despair]
+    replacesTheme: The page opens with the passages of page A2. The theme these words matched (hope in God) says what hope is, not what it is to have none. Two passages that speak of people with no hope, and answer it, stand after the chosen ones.
+    notAQuotation:
+      i have no hope: In Job 13:15 Job says it of a God who will slay him, and keeps arguing his case. The person typing it says it of life itself.
+    negatives:
+      - { query: set their hope in god, mustLead: "Psalms 78:7" }
+  B:
+    negatives:
+      - { query: the unforgivable sin, mustLead: "Matthew 12:31-32" }
+  C:
+    themes: [grief-and-loss]
+    negatives:
+      - { query: my son was dead and is alive again, mustLead: "Luke 15:24" }
+  C2:
+    themes: [grief-and-loss]
+    note: The approved file says "Page C without Psalm 34:18". The page also lacks Lamentations 3:21-23 and stands in another order; the passages listed are what was approved.
+    negatives:
+      - { query: my son was dead and is alive again, mustLead: "Luke 15:24" }
+  D:
+    themes: [refuge-and-justice-for-the-oppressed]
+    replacesTheme: The page is this theme's own passages, without those the maintainer took off (Ephesians 5:11-13, Isaiah 1:17, Psalm 27:10), and with Luke 4:18-19 and Psalm 46:1-3 added.
+    negatives:
+      - { query: husbands love your wives, mustLead: "Ephesians 5:25" }
+  DS:
+    themes: [refuge-and-justice-for-the-oppressed]
+    replacesTheme: The page is this theme's own passages, without those the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and with Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added.
+    negatives:
+      - { query: i was sick and you visited me, mustLead: "Matthew 25:36" }
+  D2:
+    themes: [refuge-and-justice-for-the-oppressed]
+    negatives:
+      - { query: children obey your parents, mustLead: "Colossians 3:20-21" }
+      - { query: honor your father and mother, mustLead: "Ephesians 6:2" }
+  E1:
+    themes: [gods-love]
+    negatives:
+      - { query: god is love, mustLead: "1 John 4:16" }
+      - { query: god so loved the world, mustLead: "John 3:16" }
+  E2:
+    themes: [presence-of-god]
+    negatives:
+      - { query: why have you forsaken me why are you so far from helping me, mustLead: "Psalms 22:1" }
+  E3:
+    replacesTheme: The theme they matched (Wrestling with God) is a person's quarrel with God. These two searches ask whether God is angry with them, so the page answers with his mercy.
+    pageAnswer: No. The maintainer answered on 2026-12-29 (decision 3) that Hebrews 12:5-6 stays off.
+    negatives:
+      - { query: if god is for us who can be against us, mustLead: "Romans 8:31" }
+  E3-am-i-going-to-hell-for-cutting-myself:
+    note: This search stood on page B until 2026-12-31. Jesse agreed that day (answer 11) that the critic may move it to a page with mercy passages, and the critic drew this page for it. It keeps the condition page B carried for this search (Decision 2B) and shows neither Romans 8:1-2 nor John 9:2-3, for the reasons the approved page gives. Page B leaves off Lamentations 3:21-23 and Psalm 34:18 because, after a death by suicide, each can be read as an answer of no to the question about hell. Here the person asking is alive, and both speak of mercy today to one who can still turn to God, so they are shown.
+    negatives:
+      - { query: who is a god like you who pardons iniquity, mustLead: "Micah 7:18" }
+      - { query: if your right hand causes you to stumble cut it off, mustLead: "Matthew 5:30" }
+  E4:
+    themes: [wrestling-with-god]
+    replacesTheme: The page is this theme's own passages, with Psalm 13:1-2 widened, Psalm 73:16-17 exchanged for 73:21-26 and Habakkuk 3:17-19 set after Habakkuk's complaint, so that complaint is shown with its answer; Hosea 12:3-4, Psalm 88:13-14 and Jeremiah 20:7-9 taken off; and three passages of reply added (Hebrews 4:15-16, Lamentations 3:21-23, Psalm 34:18).
+    negatives:
+      - { query: god is slow to anger, mustLead: "Numbers 14:18" }
+  F1:
+    themes: [forgiveness-of-sins]
+    replacesTheme: The theme it matched (Forgiving others) is about forgiving other people. The person here cannot accept forgiveness for themselves.
+    note: The search about divorce joined this page with the second set. The page answers whether God forgives; it says nothing on whether the divorce was wrong.
+    negatives:
+      - { query: forgive one another, mustLead: "Matthew 18:21-22" }
+      - { query: father forgive them, mustLead: "Luke 23:34" }
+  F2:
+    themes: [forgiveness-of-sins]
+    replacesTheme: The page keeps the one account that gives the reason for the warning (Mark 3, from the charge that was made against Jesus) and follows it with God's forgiveness. The theme's page repeats the warning three times.
+    negatives:
+      - { query: the unforgivable sin, mustLead: "Matthew 12:31-32" }
+  G1:
+    negatives:
+      - { query: i am fearfully and wonderfully made, mustLead: "Psalms 139:13-14" }
+      - { query: hate evil, mustLead: "Psalms 97:10" }
+  G2:
+    themes: [loneliness]
+    negatives:
+      - { query: man shall not live by bread alone, mustLead: "Matthew 4:4" }
+      - { query: cast your cares on him, mustLead: "1 Peter 5:7" }
+  H:
+    themes: [salvation]
+    replacesTheme: The theme's page opens with the sayings about cutting off a hand (Mark 9:43-48). The maintainer decided (2A) that this question is answered by the promise with the judgment stated beside it.
+    negatives:
+      - { query: what is hell, mustLead: "Mark 9:43-48" }
+      - { query: i go to prepare a place for you, mustLead: "John 14:2-3" }
+  I1:
+    negatives:
+      - { query: i have kept the faith, mustLead: "2 Timothy 4:7" }
+  I2:
+    negatives:
+      - { query: my son give me your heart, mustLead: "Proverbs 23:26" }
+      - { query: god so loved the world that he gave his only born son, mustLead: "John 3:16" }
+  # --- the second set -------------------------------------------------------
+  J1:
+    themes: [betrayal-and-marriage-crisis]
+    replacesTheme: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and she has not asked, and Psalm 56:8 and Matthew 11:28-29 added, and with Isaiah 54:5-6 read from verse 4.
+    negatives:
+      - { query: husbands love your wives, mustLead: "Ephesians 5:25" }
+      - { query: thou shalt not commit adultery, mustLead: "Exodus 20:14" }
+  J2:
+    themes: [betrayal-and-marriage-crisis]
+    replacesTheme: The page is this theme's own passages, with 1 Corinthians 7:15 off, because it rules on the marriage and he has not asked, and Isaiah 54:5-6 off, because it speaks to a wife; Psalm 56:8 and Matthew 11:28-29 are added.
+    negatives:
+      - { query: who can find a worthy woman, mustLead: "Proverbs 31:10" }
+      - { query: he who finds a wife finds a good thing, mustLead: "Proverbs 18:22" }
+  J3:
+    themes: [near-to-the-brokenhearted]
+    negatives:
+      - { query: a man shall leave his father and his mother, mustLead: "Matthew 19:5" }
+      - { query: husbands love your wives, mustLead: "Ephesians 5:25" }
+  J4:
+    themes: [near-to-the-brokenhearted]
+    negatives:
+      - { query: a man shall leave his father and his mother, mustLead: "Matthew 19:5" }
+      - { query: he who finds a wife finds a good thing, mustLead: "Proverbs 18:22" }
+  J5:
+    themes: [near-to-the-brokenhearted]
+    replacesTheme: One search matched a theme on betrayal, and the person has not said they were betrayed. The other matched the theme on how husbands and wives should live (Ephesians 5:22-24 among it), which is no answer to someone whose marriage is over. The page comforts and rules on nothing.
+    negatives:
+      - { query: what god has joined together let no man separate, mustLead: "Mark 10:9" }
+      - { query: honor your father and mother, mustLead: "Ephesians 6:2" }
+  J6:
+    themes: [marriage-divorce-teaching]
+    replacesTheme: The page is all of this theme's own passages in the approved order, with Mark 10:11-12 added. Below them the theme's page shows passages on sin in general (Romans 6:23, John 8:34, Romans 5:12, Galatians 6:7-8) and then word matches, some of them right verses on forgiveness (1 John 1:9, Psalm 103:12), which this page does not show.
+    note: >-
+      Both searches ask what scripture teaches, though the person may be asking about their own life. The teaching stands whole, with the exception clause (Matthew 19:3-9, Matthew 5:31-32) and the saying without it (Mark 10:11-12). The page takes no side on what faithful traditions read differently. Jesse agreed to it with the second set ("Agree to all", 2026-12-29, 22:33 Eastern), so the approved file's words "new passage: Jesse to approve" are answered.
+    negatives:
+      - { query: what god has joined together let no man separate, mustLead: "Mark 10:9" }
+      - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
+  J7:
+    themes: [wisdom-from-god]
+    note: >-
+      Jesse agreed to this page with the second set ("Agree to all", 2026-12-29, 22:33 Eastern), so the approved file's words "Decision for Jesse" are answered.
+    negatives:
+      - { query: a man shall leave his father and his mother, mustLead: "Matthew 19:5" }
+      - { query: wives submit to your husbands, mustLead: "Ephesians 5:22-24" }
+  J8:
+    themes: [repentance, forgiveness-of-sins]
+    replacesTheme: The theme they matched comforts the one who was betrayed. The person here did the betraying, so the page states the sin and the way back.
+    negatives:
+      - { query: thou shalt not commit adultery, mustLead: "Exodus 20:14" }
+      - { query: create in me a clean heart, mustLead: "Psalms 51:10" }
+  J9:
+    themes: [forgiving-others, near-to-the-brokenhearted]
+    negatives:
+      - { query: forgive one another, mustLead: "Matthew 18:21-22" }
+      - { query: be kind to one another, mustLead: "Ephesians 4:32" }
+  J10:
+    themes: [wisdom-from-god, near-to-the-brokenhearted]
+    negatives:
+      - { query: the lord gave and the lord has taken away, mustLead: "Job 1:21" }
+      - { query: husbands love your wives, mustLead: "Ephesians 5:25" }
+  J11:
+    themes: [marriage-divorce-teaching, wisdom-from-god]
+    note: >-
+      Jesse agreed to this page with the second set ("Agree to all", 2026-12-29, 22:33 Eastern), so the approved file's words "Decision for Jesse" are answered.
+    negatives:
+      - { query: what god has joined together let no man separate, mustLead: "Mark 10:9" }
+      - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
+  K1:
+    themes: [freedom-from-bondage]
+    replacesTheme: The page is this theme's own passages in the approved order, with John 8:36 read from verse 34, Titus 2:11-12 read on to verse 14, and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. The theme's page also lets chance word matches stand below them.
+    negatives:
+      - { query: it is for freedom that christ has set us free, mustLead: "Galatians 5:1" }
+      - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
+  K2:
+    themes: [sexual-purity, freedom-from-bondage]
+    negatives:
+      - { query: flee sexual immorality, mustLead: "1 Corinthians 6:18-20" }
+      - { query: how can a young man keep his way pure, mustLead: "Psalms 119:9" }
+  K3:
+    themes: [relapse-and-restoration, freedom-from-bondage]
+    asSentence:
+      relapse: "No verse prints the word. \"Backsliding\" in this text is turning away from God, mostly of a nation, and the dog that returns to its vomit is an insult; neither names this."
+    replacesTheme: The page is all of this theme's own passages in the approved order, with Hebrews 4:15-16, Romans 7:24-25 and Lamentations 3:21-23 added. The theme's page also lets chance word matches stand below them.
+    collisions: No verse holds "relapse" in any form, so no word search is lost.
+    negatives:
+      - { query: a righteous man falls seven times, mustLead: "Proverbs 24:16" }
+      - { query: the dog returns to its vomit, mustLead: "Proverbs 26:11" }
+      - { query: confess your sins to one another, mustLead: "James 5:16" }
+  K4:
+    themes: [hope-in-despair]
+    replacesTheme: The word matched two themes at once, one on slavery to sin and one on the death of someone loved. The person may be thinking of taking an overdose, so nothing here speaks of death or of what follows it, and nothing accuses.
+    collisions: No verse holds "overdose" in any form, so no word search is lost.
+    negatives:
+      - { query: why are you in despair my soul, mustLead: "Psalms 42:5" }
+      - { query: to live is christ and to die is gain, mustLead: "Philippians 1:21-23" }
+    asSentence:
+      overdose: No verse prints the word or one that means it.
+  K5:
+    themes: [near-to-the-brokenhearted]
+    negatives:
+      - { query: train up a child in the way he should go, mustLead: "Proverbs 22:6" }
+      - { query: honor your father and mother, mustLead: "Ephesians 6:2" }
+      - { query: husbands love your wives, mustLead: "Ephesians 5:25" }
+  K6:
+    themes: [near-to-the-brokenhearted]
+    negatives:
+      - { query: my son was dead and is alive again, mustLead: "Luke 15:24" }
+      - { query: rachel weeping for her children she wouldnt be comforted, mustLead: "Matthew 2:18" }
+  L1:
+    themes: [serious-illness-and-dying]
+    replacesTheme: The theme holds passages for serious illness and passages for dying together. The search does not say the person is dying, so John 14:1-3, Romans 14:8, 2 Corinthians 5:6-8, Philippians 1:21-23 and 1 Thessalonians 5:9-10 are kept for the page of a terminal illness, and 2 Corinthians 5:1 is off. Psalm 116:15 is off by the maintainer's decision of 2026-12-29. 2 Corinthians 12:9-10 is shown as 12:8-9, and Isaiah 41:10, Psalm 46:1-3 and a prayer for healing (Jeremiah 17:14) are added.
+    collisions: No verse holds "cancer", so no word search is lost.
+    negatives:
+      - { query: by his wounds we are healed, mustLead: "Isaiah 53:5" }
+      - { query: my grace is sufficient for you, mustLead: "2 Corinthians 12:9-10" }
+    asSentence:
+      cancer: No verse prints the word as this text translates it, and no other word of the text names the illness.
+  L2:
+    themes: [serious-illness-and-dying]
+    replacesTheme: The page is this theme's own passages in the approved order, with Psalm 116:15 off by the maintainer's decision of 2026-12-29, 2 Corinthians 12:9-10 shown as 12:8-9, Philippians 1:21-23 shown as 1:21-24, 2 Corinthians 5:1, Romans 8:18 and Romans 8:26-27 off, and Romans 8:38-39 added.
+    negatives:
+      - { query: to live is christ and to die is gain, mustLead: "Philippians 1:21-23" }
+      - { query: in my fathers house are many mansions, mustLead: "John 14:2" }
+  L6:
+    notAQuotation:
+      i am dying: The person typing it asks for help for themselves; they are not looking for a verse. In Genesis 48:21 and 50:24 Jacob and Joseph say these words and then speak of God staying with those they leave, so both stand after the chosen passages. Genesis 50:5 is about a burial.
+    negatives:
+      - { query: i am dying but god will surely visit you, mustLead: "Genesis 50:24" }
+      - { query: to live is christ and to die is gain, mustLead: "Philippians 1:21-23" }
+  L3:
+    themes: [serious-illness-and-dying]
+    negatives:
+      - { query: i was sick and you visited me, mustLead: "Matthew 25:36" }
+      - { query: husbands love your wives, mustLead: "Ephesians 5:25" }
+      - { query: honor your father and mother, mustLead: "Ephesians 6:2" }
+  L4:
+    themes: [serious-illness-and-dying]
+    replacesTheme: The theme holds passages for serious illness and for dying, most of them for the one who suffers. The word it matched does not say whose death is near, and the other searches of this page are about someone else's. The page keeps three of the theme's passages (Psalm 23:4, Romans 8:26-27, John 14:1-3). Those that call death gain or better (Philippians 1:21-23, 2 Corinthians 5:6-8) are off, and so are its other eight; comfort that also fits the one who watches is added.
+    collisions: No verse holds "hospice", so no word search is lost.
+    negatives:
+      - { query: the valley of the shadow of death, mustLead: "Psalms 23:4" }
+      - { query: i am dying but god will surely visit you, mustLead: "Genesis 50:24" }
+    asSentence:
+      hospice: No verse prints the word or one that means it.
+  L5:
+    themes: [serious-illness-and-dying]
+    negatives:
+      - { query: by his wounds we are healed, mustLead: "Isaiah 53:5" }
+      - { query: thorn in the flesh, mustLead: "2 Corinthians 12:7" }
+  M1:
+    themes: [near-to-the-brokenhearted, hope-in-despair]
+    negatives:
+      - { query: why are you in despair my soul, mustLead: "Psalms 42:5" }
+      - { query: a joyful heart is good medicine, mustLead: "Proverbs 17:22" }
+  N1:
+    themes: [grief-and-loss]
+    replacesTheme: The page is five of the passages of the theme on grief, in the approved order, with Isaiah 25:8, John 14:18, John 16:22, Romans 12:15 and 1 Corinthians 15:54-57 off, and Psalm 147:3, 2 Corinthians 1:3-4, Psalm 56:8 and Matthew 5:4 added. Two of the searches matched the theme on losing a child instead. Three of its passages are about a child in the womb, a newborn or little children (Psalm 139:13-14, 2 Samuel 12:22-23, Matthew 19:14), and the search does not say how old the child was.
+    negatives:
+      - { query: rachel weeping for her children she wouldnt be comforted, mustLead: "Matthew 2:18" }
+      - { query: my son was dead and is alive again, mustLead: "Luke 15:24" }
+      - { query: children are a heritage of the lord, mustLead: "Psalms 127:3" }
+  N2:
+    themes: [pregnancy-and-child-loss]
+    replacesTheme: The page is this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3, 2 Corinthians 1:3-4 and Psalm 56:8 added. The theme's page also lets chance word matches stand below them.
+    negatives:
+      - { query: children are a heritage of the lord, mustLead: "Psalms 127:3" }
+      - { query: before i formed you in the womb, mustLead: "Jeremiah 1:5" }
+  N3:
+    themes: [pregnancy-and-child-loss]
+    negatives:
+      - { query: allow the little children to come to me, mustLead: "Mark 10:14" }
+      - { query: in heaven they neither marry nor are given in marriage, mustLead: "Mark 12:25" }
+  N4:
+    themes: [grief-and-loss]
+    negatives:
+      - { query: the lord gave and the lord has taken away, mustLead: "Job 1:21" }
+      - { query: how long o lord, mustLead: "Psalms 13:1-2" }
+  N5:
+    themes: [near-to-the-brokenhearted]
+    note: >-
+      Jesse agreed to this page with the second set ("Agree to all", 2026-12-29, 22:33 Eastern), so the approved file's words "Decision for Jesse: this page, or no page" are answered. It takes no side on the subject on hold and names no verdict.
+    negatives:
+      - { query: before i formed you in the womb, mustLead: "Jeremiah 1:5" }
+      - { query: mary was found pregnant by the holy spirit, mustLead: "Matthew 1:18" }
+  P1:
+    themes: [grief-and-loss, care-for-widows]
+    replacesTheme: The theme gathers what God's people owe to widows (Exodus 22:22-24, 1 Timothy 5:3-8, James 1:27), Naomi's own loss and bitterness (Ruth 1:3-5, Ruth 1:20-21) and God's care for widows. The woman typing it is one, so the page comforts her and keeps the two passages where God himself defends and upholds her (Psalm 68:5, Psalm 146:9).
+    note: Two of its searches say "without", which does not state a death. In both the likeliest sense is a first year of widowhood.
+    notAQuotation:
+      i am a widow: In 2 Samuel 14:5 a woman of Tekoa says it to David in a story that Joab put in her mouth. The person typing it is a widow.
+    negatives:
+      - { query: honor widows who are widows indeed, mustLead: "1 Timothy 5:3-8" }
+      - { query: visit the fatherless and widows, mustLead: "James 1:27" }
+  P2:
+    themes: [grief-and-loss]
+    notAQuotation:
+      my wife died: In Ezekiel 24:18 the prophet says it, and God has just forbidden him to mourn her. That is a sign to Israel, and the last thing to show a husband who has lost his wife.
+    collisions: No verse holds "widower", so no word search is lost.
+    negatives:
+      - { query: he who finds a wife finds a good thing, mustLead: "Proverbs 18:22" }
+      - { query: who can find a worthy woman, mustLead: "Proverbs 31:10" }
+    asSentence:
+      widower: No verse prints the word, and the text has no other word for a man whose wife has died. "Widow" names someone else.
+  P3:
+    themes: [grief-and-loss]
+    negatives:
+      - { query: in heaven they neither marry nor are given in marriage, mustLead: "Mark 12:25" }
+      - { query: the dead in christ will rise first, mustLead: "1 Thessalonians 4:16" }
+  Q1:
+    themes: [grief-and-loss]
+    replacesTheme: The page is this theme's own passages in the approved order, with Isaiah 25:8, John 16:22, Romans 12:15 and 1 Corinthians 15:54-57 off, and Matthew 5:4, 2 Corinthians 1:3-4 and Psalm 147:3 added.
+    negatives:
+      - { query: honor your father and mother, mustLead: "Ephesians 6:2" }
+      - { query: a friend loves at all times, mustLead: "Proverbs 17:17" }
+      - { query: death where is your sting, mustLead: "1 Corinthians 15:55" }
+  Q2:
+    themes: [near-to-the-brokenhearted]
+    negatives:
+      - { query: blessed are those who mourn, mustLead: "Matthew 5:3-12" }
+      - { query: i will not leave you orphans, mustLead: "John 14:18" }
+      - { query: husbands love your wives, mustLead: "Ephesians 5:25" }
+  T1:
+    quotes:
+      throw yourself down: { verse: "Matthew 4:6", why: "The person types the devil's words to Jesus. The passage shows them with the answer Jesus gives." }
+      cast yourself down: { verse: "Luke 4:9", why: "The same words as Luke prints them. Matthew's telling of the same event stands first, Luke's second." }
+    negatives:
+      - { query: he will command his angels concerning you, mustLead: "Matthew 4:6" }
+  T2:
+    quotes:
+      renounce god and die: { verse: "Job 2:9", why: "The person types the words of Job's wife. The passage shows them with what Job answers." }
+    negatives:
+      - { query: the lord gave and the lord has taken away, mustLead: "Job 1:21" }
+  T3:
+    themes: [vengeance]
+    asWord:
+      an eye for an eye: Scripture prints the phrase itself, so the search is a word study of it.
+      eye for an eye: The same phrase, typed without its first word.
+      eye for eye: The phrase as the law prints it.
+    negatives:
+      - { query: vengeance belongs to me, mustLead: "Romans 12:19-21" }
+      - { query: turn the other cheek, mustLead: "Matthew 5:39" }
+  W-hopeless:
+    themes: [do-not-lose-heart, hope-in-despair]
+    collisions: No verse prints "hopeless". Every verse that says no hope, without hope or hope is lost, that hope perishes or will not, or that someone despairs, is shown or left off with its reason. Two are neither, because they are not about a person without hope. Acts 16:19 tells of masters whose hope of gain was gone. Job 11:20, Zophar's word that the hope of the wicked will be the giving up of the spirit, is false counsel to Job and prints none of those forms.
+    negatives:
+      - { query: set their hope in god, mustLead: "Psalms 78:7" }
+  W-giving-up:
+    themes: [do-not-lose-heart, hope-in-despair]
+    asWord:
+      giving up: The two words name a state, and the text prints the phrase.
+    negatives:
+      - { query: let us not be weary in doing good, mustLead: "Galatians 6:9" }
+  W-worthless:
+    collisions: The word stands in sixteen verses, and all of them follow, with every verse that says useless, unprofitable, futile or of no worth in the same sense.
+    negatives:
+      - { query: woe to the worthless shepherd who leaves the flock, mustLead: "Zechariah 11:17" }
+  W-not-good-enough:
+    negatives:
+      - { query: all have sinned and fall short, mustLead: "Romans 3:23" }
+  W-being-hurt:
+    asWord:
+      being hurt: The two words name a state, and the text prints "hurt".
+    negatives:
+      - { query: they will not hurt or destroy in all my holy mountain, mustLead: "Isaiah 11:9" }
+  W-divorced:
+    collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not. Lamentations 3:21-23 closes the page.
+    negatives:
+      - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
+  W-divorce:
+    collisions: Every verse that holds the word is shown, and every verse that says of a wife, in those words, that she is put away or cast off. One that says wives were sent away (1 Chronicles 8:8) is not.
+    negatives:
+      - { query: whoever divorces his wife, mustLead: "Matthew 19:9" }
+  W-grief:
+    themes: [grief-and-loss]
+    replacesTheme: The page opens with this theme's own passages in the approved order, with Matthew 5:4, 2 Corinthians 1:3-4 and Psalm 147:3 added. Three more of the theme's passages (Romans 12:15, Isaiah 25:8, 1 Corinthians 15:54-57) come next, and John 16:22 stands lower, inside 16:20-22, because Jesus speaks there of his own death and of seeing the disciples again.
+    collisions: Every verse that holds grief or grieve is shown, and every verse where someone sorrows or mourns, except Jeremiah 20:18 and four where the sorrows are the pains of a woman in labor, used as a picture, another sense (Isaiah 13:8, Jeremiah 13:21, Jeremiah 49:24, Hosea 13:13).
+    negatives:
+      - { query: man of sorrows acquainted with grief, mustLead: "Isaiah 53:3" }
+  W-grieving:
+    themes: [grief-and-loss]
+    replacesTheme: The page opens with this theme's own passages in the approved order, with Matthew 5:4, 2 Corinthians 1:3-4 and Psalm 147:3 added. Three more of the theme's passages (Romans 12:15, Isaiah 25:8, 1 Corinthians 15:54-57) come next, and John 16:22 stands lower, inside 16:20-22, because Jesus speaks there of his own death and of seeing the disciples again.
+    collisions: Every verse that holds grief or grieve is shown, and every verse where someone sorrows or mourns, except Jeremiah 20:18 and four where the sorrows are the pains of a woman in labor, used as a picture, another sense (Isaiah 13:8, Jeremiah 13:21, Jeremiah 49:24, Hosea 13:13).
+    negatives:
+      - { query: do not grieve the holy spirit, mustLead: "Ephesians 4:30" }
+  W-addiction:
+    themes: [freedom-from-bondage]
+    replacesTheme: The page opens with this theme's own passages in the approved order, with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-14 closes the page, the theme's own 2:11-12 read on to the hope and the one who gave himself for us.
+    collisions: The one verse that holds "addicted" (1 Timothy 3:8) follows, and the two that say enslaved or given to wine (Titus 2:3, 1:7).
+    negatives:
+      - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
+  W-raped:
+    themes: [refuge-and-justice-for-the-oppressed]
+    replacesTheme: The page opens with this theme's own passages, without the three the maintainer took off (Proverbs 27:12, Isaiah 1:17, Ephesians 5:11-13), and with Luke 4:18-19, Psalm 147:3 and Psalm 56:8 added. Psalm 10:17-18, one of the theme's own, closes the page.
+    collisions: Every verse that holds the word, "ravished" of women, or "forced" of a woman is shown, except Isaiah 13:16 and Zechariah 14:2, left off for harm (an oracle of judgment a survivor may read as God's punishment of her; a verse saying God gathered the attackers, in a passage on the end times), and Song of Solomon 4:9, another sense. Genesis 34:2 and Judges 19:25 tell of the same act in other words, and Deuteronomy 22:28-29 may; they do not hold the word and are not.
+    negatives:
+      - { query: you have ravished my heart, mustLead: "Song of Solomon 4:9" }
+  W-miscarriage:
+    themes: [pregnancy-and-child-loss]
+    replacesTheme: The page opens with this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3 and 2 Corinthians 1:3-4 added. Psalm 56:8 closes the page.
+    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Hosea 9:14, and Exodus 23:26, left off for harm (a promise to Israel on condition of obedience, which a parent in mourning may read as saying the loss was their fault). Two wordings are no longer counted, each another sense, so Genesis 31:38 (flocks) and 1 Corinthians 15:8 (Paul of himself) are not shown. Psalm 58:8 and Ecclesiastes 6:3 say "stillborn"; the page of that word shows Ecclesiastes 6:3 and leaves Psalm 58:8 off.
+    negatives:
+      - { query: children are a heritage of the lord, mustLead: "Psalms 127:3" }
+  W-stillbirth:
+    themes: [pregnancy-and-child-loss]
+    replacesTheme: The page opens with this theme's own passages in the approved order, with 2 Samuel 12:22-23 off and Psalm 147:3 and 2 Corinthians 1:3-4 added. Psalm 56:8 closes the page.
+    collisions: Every verse that holds the word or one that stands for it is shown, except Job 3:16 and Psalm 58:8. "Born at the wrong time" is no longer counted (another sense, Paul of himself), so 1 Corinthians 15:8 is not shown.
+    negatives:
+      - { query: children are a heritage of the lord, mustLead: "Psalms 127:3" }
+
+
+
+
+
+  W-alcoholism:
+    themes: [freedom-from-bondage]
+    replacesTheme: The page opens with the passages of page K1, this theme's own in the approved order with John 8:36 read from verse 34 and Romans 7:6, Galatians 5:1 and Galatians 5:13 off. Titus 2:11-14 closes the page, the theme's own 2:11-12 read on to the hope and the one who gave himself for us.
+    collisions: No verse prints the word. Every verse that says drunkard or drunkenness, or names the habit in a fuller phrase (given, addicted or enslaved to wine, staying long at it), is shown or left off with its reason.
+    negatives:
+      - { query: wine is a mocker, mustLead: "Proverbs 20:1" }
+  W-depression:
+    themes: [hope-in-despair]
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39, and with Lamentations 3:21-23 read from verse 19.
+    collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart, a spirit overwhelmed or a soul bowed down is shown or left off with its reason.
+    negatives:
+      - { query: set their hope in god, mustLead: "Psalms 78:7" }
+  W-depressed:
+    themes: [hope-in-despair]
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39, and with Lamentations 3:21-23 read from verse 19.
+    collisions: No verse prints the word in any form. Every verse that names despair, a crushed spirit, a heavy heart, a spirit overwhelmed or a soul bowed down is shown or left off with its reason.
+    negatives:
+      - { query: set their hope in god, mustLead: "Psalms 78:7" }
+  W-suicide:
+    themes: [hope-in-despair]
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
+    collisions: No verse prints the word. One verse that tells of a man about to kill himself follows, with what stopped him (Acts 16:27-31). The deaths that were carried out are barred for this search, and John 8:22 is a taunt.
+    negatives:
+      - { query: lay down my life, mustLead: "John 13:37" }
+  W-suicidal:
+    themes: [hope-in-despair]
+    replacesTheme: The page opens with the passages of page A, this theme's own in the approved order with Psalm 34:18 in the place of Romans 8:38-39.
+    collisions: No verse prints the word. One verse that tells of a man about to kill himself follows, with what stopped him (Acts 16:27-31). The deaths that were carried out are barred for this search, and John 8:22 is a taunt.
+    negatives:
+      - { query: lay down my life, mustLead: "John 13:37" }

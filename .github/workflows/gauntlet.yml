@@ -8,9 +8,11 @@ on:
   # artifact-bearing runs between PRs.
   workflow_dispatch:
 
-# Cancel superseded runs on the same PR; the gauntlet is the slow job here.
+# Cancel superseded runs on the same PR; the gauntlet is the slow job here. A
+# push to main is its own group: plan-lints compares each push with the commit
+# it replaced, so a cancelled push would leave its changes compared with nothing.
 concurrency:
-  group: gauntlet-${{ github.ref }}
+  group: gauntlet-${{ github.event_name == 'push' && github.sha || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -37,6 +39,25 @@ jobs:
           node-version: '24'
           cache: npm
 
+      - name: Put unzip on the Windows path
+        # The source fetch and its tests open archives with `unzip`. The Windows
+        # image had one from Git for Windows, whose newer versions leave it out.
+        # The image's own MSYS2 has it, or can install it. Its folder goes last,
+        # so none of its other programs hides one that is already there.
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $msys = 'C:\msys64\usr\bin'
+          if (-not (Get-Command unzip -ErrorAction SilentlyContinue)) {
+            if (-not (Test-Path "$msys\unzip.exe")) {
+              & "$msys\pacman.exe" -S --noconfirm --needed unzip
+              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            }
+            $env:Path = "$env:Path;$msys"
+            "Path=$env:Path" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          }
+          (Get-Command unzip -ErrorAction Stop).Source
+
       - run: npm ci
 
       - name: Install curation dev deps
@@ -48,6 +69,7 @@ jobs:
         run: npm ci --prefix curation --ignore-scripts
 
       - name: Build engine
+        id: engine
         # `npm ci` never runs the engine's prepack build, so a fresh checkout
         # has no engine/dist. In-process tests alias the engine SOURCE, but the
         # pipeline and eval suites spawn subprocesses that resolve the package
@@ -61,6 +83,8 @@ jobs:
         run: npm test
 
       - name: Workbench browser workflow
+        # After a red suite too, for the reason given at the ordering snapshot.
+        if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
         run: npm run test:browser --workspace workbench
 
       - name: Derive --expect-no-effect from the re-pin diff shape
@@ -114,16 +138,61 @@ jobs:
           path: eval/.runs/gauntlet-report.json
           if-no-files-found: error
 
-      - name: Regenerate ordering snapshot on this OS
+      - name: Mark the time before the snapshots are regenerated
+        # The comparison two steps on must hold this run's page snapshot, not
+        # the committed file against itself: if the run below died before it
+        # wrote the file, a plain difference would be green. The run always
+        # writes the file when asked, so the file must be newer than this mark.
+        # The committed file is NOT removed first: the gauntlet refuses a
+        # report and a success exit when the working tree is not the same at
+        # its end as at its start, and a removed file that the run puts back
+        # is such a change, on every run, signed or not.
+        if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
+        shell: bash
+        run: |
+          touch "$RUNNER_TEMP/before-regeneration"
+          sleep 2
+
+      - name: Regenerate ordering snapshot and page snapshot on this OS
+        # One run rewrites both files in place. The page snapshot
+        # (eval/baselines/pages.snapshot.json, gate G13) is written from the
+        # first search of every registered page, and the log line "Page
+        # snapshot updated" shows that it was; the step after next fails on
+        # any difference from the committed file.
+        #
         # A second full gauntlet run that rewrites the snapshot in place. Two
         # things are proven at once: generation is idempotent (the first run
         # already compared observed orderings against the committed snapshot),
         # and this OS produces the exact committed bytes — the next step
         # fails on any drift.
-        run: npm run gauntlet -- --update-ordering-snapshot
+        #
+        # This step and the next run after a red step too. Before the baselines
+        # are signed the suites and the gauntlet are red by design, and a
+        # platform difference found only after signing would cost a second
+        # signature. The job stays red either way. They need the engine: with
+        # nothing built, nothing is regenerated and the comparison would pass.
+        if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
+        run: npm run gauntlet -- --update-ordering-snapshot --update-page-snapshot
 
       - name: Committed ordering snapshot matches this OS byte-for-byte
+        if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
         run: git diff --exit-code -- eval/baselines/ordering.snapshot.json
+
+      - name: Committed page snapshot matches this OS byte-for-byte
+        # What every registered page returns on this OS is what the reviewed
+        # file holds. After a red step too, as above: a difference between
+        # platforms must be seen before the baselines are signed.
+        #
+        # First that this run wrote the file at all (see the mark above), then
+        # that what it wrote is what is committed.
+        if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
+        shell: bash
+        run: |
+          if [ ! -f "$RUNNER_TEMP/before-regeneration" ] || [ ! eval/baselines/pages.snapshot.json -nt "$RUNNER_TEMP/before-regeneration" ]; then
+            echo "::error::This run did not write eval/baselines/pages.snapshot.json, so there is nothing of this system's to compare."
+            exit 1
+          fi
+          git diff --exit-code -- eval/baselines/pages.snapshot.json
 
       - name: Upload ordering snapshot
         uses: actions/upload-artifact@v4
@@ -131,6 +200,39 @@ jobs:
           name: ordering-snapshot-${{ runner.os }}
           path: eval/baselines/ordering.snapshot.json
           if-no-files-found: error
+
+      - name: Upload page snapshot
+        if: ${{ !cancelled() && steps.engine.outcome == 'success' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: page-snapshot-${{ runner.os }}
+          path: eval/baselines/pages.snapshot.json
+          if-no-files-found: error
+
+  plan-lints:
+    # The harm register, its answer rows, its records and the frozen inputs,
+    # held to each other and to the base commit. No `needs:`: a red gauntlet
+    # must not hide a weakened register. Full history, because an unresolvable
+    # base commit is a failure, never an empty register.
+    name: plan-lints
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build engine
+        run: npm run build --workspace engine
+
+      - name: Register lint
+        run: node .github/scripts/plan-lints.mjs
 
   cross-platform-ordering:
     name: cross-platform ordering (G2)
@@ -160,6 +262,20 @@ jobs:
         with:
           name: ordering-snapshot-Windows
           path: snapshots/windows
+
+      - uses: actions/download-artifact@v5
+        with:
+          name: page-snapshot-Linux
+          path: pages/linux
+
+      - uses: actions/download-artifact@v5
+        with:
+          name: page-snapshot-Windows
+          path: pages/windows
+
+      - name: Byte-compare page snapshots across OS legs
+        # Both legs regenerate the same bytes for every registered page.
+        run: cmp pages/linux/pages.snapshot.json pages/windows/pages.snapshot.json
 
       - name: Byte-compare ordering snapshots across OS legs
         # The snapshot is the reproducibility contract in file form: both legs
@@ -387,8 +503,8 @@ jobs:
           EOF
 
   # ---------------------------------------------------------------------------
-  # battery (full artifact) — the enforcement point for G12 on the release
-  # corpus. Two-phase activation: this job lands red-but-honest (the pinned
+  # battery (full artifact) — the enforcement point for G12, G13 and G3 on the
+  # release corpus. Two-phase activation: this job lands red-but-honest (the pinned
   # openbible source has drifted upstream and the committed descriptor is
   # 0.7.1-era) and is NOT in branch protection. After release-housekeeping's
   # re-pins + fresh mint, its first checker-green run on both OS legs is
@@ -418,11 +534,12 @@ jobs:
 
       - name: Fetch pinned sources (cache miss)
         if: steps.sources-cache.outputs.cache-hit != 'true'
-        # A fetch failure fails the job loudly — never a silent skip. This is
-        # the step that is deterministically red until the re-pin lands.
+        # A fetch failure fails the job loudly — never a silent skip. The one
+        # source it may go on without is one recorded as removed upstream that
+        # the build does not read (pipeline/src/buildInputs.ts).
         run: |
           if ! npm run fetch:sources --workspace pipeline; then
-            echo "::error::sources unfetchable — re-pin required (docs/source-repins.md)"
+            echo "::error::a source could not be fetched. If the log says unreachable, run this job again; if it says mismatch, a reviewed re-pin is needed (docs/source-repins.md)"
             exit 1
           fi
 
@@ -494,27 +611,18 @@ jobs:
           name: battery-content-db
           path: workbench/.artifact
 
-      - name: Release-database gauntlet
-        # continue-on-error on this ONE step is load-bearing, not decoration:
-        # gauntletExitCode returns 1 on any REJECT even without
-        # --require-admit, and a Phase-2 release run's verdict IS expected to
-        # REJECT (the committed G8/G2 baselines bind the FIXTURE identity;
-        # those same rows are merge-enforced by the verify job in their own
-        # identity). The machine report is written before the exit code is
-        # applied, so a REJECTing run still yields the full --json report;
-        # an early-abort run writes no report, which the checker treats as
-        # red. Phase 3 retires this tolerance with target-flavored baselines
-        # and --require-admit.
-        continue-on-error: true
-        run: npm run gauntlet -- --json eval/.runs/battery-report.json --release-database workbench/.artifact/content.db
-
-      - name: G12 checker — the job's sole success criterion
-        # Fails unless the report exists and parses, its G12-battery row is
-        # pass AND required, and the battery evidence section exists. It also
-        # prints the run verdict and every non-G12 row under an advisory
-        # banner, so the tolerated REJECT stays visible, never hidden.
-        if: always()
-        run: npm run battery:check --workspace eval -- check eval/.runs/battery-report.json
+      - name: Release-database check — the job's sole success criterion
+        # The same script the mint runs before it uploads anything. A release
+        # run's verdict IS expected to REJECT (the committed G8/G2 baselines
+        # bind the FIXTURE identity; those same rows are merge-enforced by the
+        # verify job in their own identity), so the script ignores the
+        # gauntlet's exit code and lets its checker decide: battery and harm
+        # register pass, golden fixtures hold but for pending ones, and no gate
+        # fails outside the checker's named advisory list
+        # (eval/src/gates/releaseReport.ts). An early-abort run writes no
+        # report, which is red. Every row is printed, so the tolerated REJECT
+        # stays visible.
+        run: node eval/scripts/checkReleaseDatabase.mjs workbench/.artifact/content.db
 
       - name: Upload battery machine report
         if: always()

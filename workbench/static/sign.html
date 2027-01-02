@@ -174,6 +174,7 @@ pre.commands{border:1px solid var(--hairline);border-radius:var(--r-ctl);backgro
     the reviewer <em>"did not author the change that moved the baseline — not the data, not the code, not the proposal"</em>,
     <em>"is a distinct identity from the repository owner acting alone on his own machine"</em>, and
     <em>"is designated by Jesse, per review"</em>. "A reviewer who cannot truthfully write down what they did not author must not sign."</p>
+    <p class="step-sub">For 0.15.0 only, that document carries a dated exception under those points ("Exception for 0.15.0"): read it before you write the statement below, because it says what the statement must name.</p>
     <form id="signing-form">
       <div class="field">
         <label for="f-name">Reviewer name</label>
@@ -479,6 +480,17 @@ pre.commands{border:1px solid var(--hairline);border-radius:var(--r-ctl);backgro
       const data = await postJson('/api/v2/signing/review-packet', {});
       const packet = data.packet;
       clear(container);
+      // Which earlier baselines this signature compares with, and from which commit they were taken.
+      const caseLine = {
+        1: packet.mergeBase.commit === null
+          ? 'there is no main to compare with in this checkout, so the earlier one is the last signed baseline'
+          : 'main already holds this file, so the earlier one is the last signed baseline',
+        2: 'main holds a signed baseline that differs, and that is the earlier one',
+        3: 'main holds a baseline that differs and that nobody signed; it is the earlier one, and what moved before it is shown below',
+      };
+      container.appendChild(node('p', 'note-line', packet.mergeBase.note));
+      container.appendChild(node('p', 'note-line', 'Probe baseline: ' + caseLine[packet.cases.probes] + ' (blob ' + packet.prior.probes.blobSha1.slice(0, 8) + ').'));
+      container.appendChild(node('p', 'note-line', 'Ordering snapshot: ' + caseLine[packet.cases.ordering] + ' (blob ' + packet.prior.ordering.blobSha1.slice(0, 8) + ').'));
       container.appendChild(node('p', 'ok-line',
         'Packet generated. Its SHA-256 (which the probe approval will quote as reviewPacketSha256): ' + packet.packetSha256));
       container.appendChild(node('p', 'note-line',
@@ -502,8 +514,53 @@ pre.commands{border:1px solid var(--hairline);border-radius:var(--r-ctl);backgro
         }
         container.appendChild(row);
       }
+      // Movement nobody signed, between the last signed baseline and the one on main. This signature covers it too.
+      const unsigned = packet.unsignedMovement;
+      if (unsigned.probes !== null || unsigned.ordering !== null) {
+        const title = node('h3', 'serif', 'Movement on main that nobody signed');
+        title.style.marginTop = '18px';
+        container.appendChild(title);
+        container.appendChild(node('p', 'note-line',
+          'The baseline on main was regenerated without a signature. What follows is what moved from the last signed baseline to it. Read it as well: nobody has.'));
+      }
+      if (unsigned.probes !== null) {
+        container.appendChild(node('p', 'ok-line',
+          'Unsigned-movement packet SHA-256: ' + unsigned.probes.packetSha256 + '. Your review notes must name this digest, or the preview is refused.'));
+        container.appendChild(node('p', 'note-line', 'Saved for reference at ' + unsigned.probes.packetPath + '.'));
+        container.appendChild(node('p', 'note-line',
+          'The packet below is printed whole so that its digest can be checked. Its section "The approval must bind exactly these values" does not apply to your signature: '
+            + 'those are the values of the baseline on main, which nobody signed. Your approval binds the values of the first packet above.'));
+        container.appendChild(renderMarkdown(unsigned.probes.packetMarkdown));
+      }
+      if (unsigned.ordering !== null && unsigned.probes === null) {
+        container.appendChild(node('p', 'note-line',
+          'Only the ordering snapshot moved on main without a signature. There is no packet digest to name for it: read the movement below, and say in your notes that you did.'));
+      }
+      if (unsigned.ordering !== null) {
+        container.appendChild(node('p', 'note-line',
+          'Ordering snapshot, last signed ' + unsigned.ordering.identityBefore.engineVersion + ' (layers ' + String(unsigned.ordering.identityBefore.layerFingerprint).slice(0, 8)
+            + ') → on main ' + unsigned.ordering.identityAfter.engineVersion + ' (layers ' + String(unsigned.ordering.identityAfter.layerFingerprint).slice(0, 8) + '). Top 5 of each changed list:'));
+        const moved = unsigned.ordering.probes.filter((probe) => probe.changed).length;
+        container.appendChild(node('p', 'note-line', moved + ' of ' + unsigned.ordering.probes.length + ' probe orderings changed.'));
+        for (const probe of unsigned.ordering.probes) {
+          const row = node('div', 'diff-probe');
+          row.appendChild(node('span', 'diff-id', probe.id));
+          row.appendChild(node('span', 'diff-flag ' + (probe.changed ? 'changed' : 'held'), probe.changed ? 'changed' : 'unchanged'));
+          if (probe.changed) {
+            row.appendChild(node('div', 'diff-lists', 'before: ' + (probe.beforeTop.join(', ') || '(no results)')));
+            row.appendChild(node('div', 'diff-lists', 'after:  ' + (probe.afterTop.join(', ') || '(no results)')));
+          }
+          container.appendChild(row);
+        }
+      }
       state.packetGenerated = true;
+      // Sent back with the preview and the write: they are refused where the comparison has changed since this was shown.
+      state.shown = packet.shown;
+      state.shownOrdering = packet.shownOrderingSnapshotSha256;
     } catch (error) {
+      state.packetGenerated = false;
+      state.shown = null;
+      state.shownOrdering = null;
       showError(container, error.message);
     } finally {
       button.disabled = state.status === null || state.status.verdict !== 'stale';
@@ -564,8 +621,9 @@ pre.commands{border:1px solid var(--hairline);border-radius:var(--r-ctl);backgro
     }
     container.appendChild(node('p', 'note-line', 'Building the three files and checking them against the gauntlet’s validators…'));
     try {
-      const data = await postJson('/api/v2/signing/preview', form);
-      state.preview = { form, confirmDigest: data.preview.confirmDigest };
+      const data = await postJson('/api/v2/signing/preview',
+        Object.assign({}, form, { shown: state.shown, shownOrderingSnapshotSha256: state.shownOrdering }));
+      state.preview = { form, confirmDigest: data.preview.confirmDigest, shown: state.shown, shownOrdering: state.shownOrdering };
       clear(container);
       container.appendChild(node('p', 'ok-line', 'These three files — and nothing else — will be written. Read them.'));
       for (const file of data.preview.files) {
@@ -585,7 +643,9 @@ pre.commands{border:1px solid var(--hairline);border-radius:var(--r-ctl);backgro
         confirm.disabled = true;
         try {
           const written = await postJson('/api/v2/signing/write',
-            Object.assign({}, state.preview.form, { confirmDigest: state.preview.confirmDigest }));
+            Object.assign({}, state.preview.form, {
+              confirmDigest: state.preview.confirmDigest, shown: state.preview.shown, shownOrderingSnapshotSha256: state.preview.shownOrdering,
+            }));
           container.appendChild(node('p', 'ok-line', 'Written: ' + written.result.written.join(', ') + '. Now prove it (step 5), then commit it yourself (step 6).'));
           state.written = written.result;
           renderCommit();

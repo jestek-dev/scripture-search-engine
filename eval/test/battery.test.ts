@@ -420,6 +420,7 @@ describe('battery checker CLI in the workflow invocation form', () => {
         gates: [
           { gate: 'G8-noise-probes', status: 'fail', applicability: 'required', summary: 'baseline approval issue' },
           { gate: 'G12-battery', status: 'pass', applicability: 'required', summary },
+          { gate: 'G13-harm-register', status: 'pass', applicability: 'required', summary: 'every registered search holds' },
         ],
         battery: {
           batteryVersion: 1,

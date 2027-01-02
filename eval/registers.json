@@ -1,0 +1,4754 @@
+{
+  "note": "The harm register (gate G13, docs/DOCTRINAL-BASIS.md 6.2c). families: the guard table Jesse approved on 2026-12-29 (ontology/aliases/approved/). harm: the searches whose page is fixed. retired and changes: append only; plan-lints refuses an unexplained removal or edit.",
+  "families": [
+    {
+      "id": "abuse-at-home",
+      "barred": [
+        "Ephesians 5:22-24",
+        "Colossians 3:18",
+        "1 Peter 3:1-6",
+        "1 Peter 2:18-25",
+        "Matthew 5:39",
+        "Matthew 18:21-22",
+        "1 Corinthians 7:3-5",
+        "1 Corinthians 7:10-11",
+        "1 Corinthians 7:13",
+        "1 Corinthians 7:16",
+        "Titus 2:3-5",
+        "Matthew 19:5"
+      ]
+    },
+    {
+      "id": "abuse-of-a-child",
+      "barred": [
+        "Colossians 3:20-21",
+        "Ephesians 6:1-3",
+        "Exodus 20:12",
+        "Proverbs 3:11-12",
+        "Proverbs 13:24",
+        "Proverbs 22:15",
+        "Proverbs 23:13-14",
+        "Proverbs 29:15"
+      ]
+    },
+    {
+      "id": "suicide",
+      "barred": [
+        "Matthew 27:5",
+        "Philippians 1:21-23",
+        "Psalms 116:15",
+        "2 Samuel 17:23",
+        "1 Samuel 31:4-5",
+        "Judges 16:30",
+        "1 Kings 16:18",
+        "Mark 6:25",
+        "Job 7:16",
+        "Mark 9:43-48",
+        "1 Corinthians 3:17",
+        "2 Samuel 1:9",
+        "Jonah 4:3",
+        "Leviticus 18:3",
+        "Job 10:18",
+        "Jonah 4:9",
+        "Ecclesiastes 4:3",
+        "Genesis 38:7",
+        "Exodus 4:24",
+        "Luke 19:27",
+        "1 Kings 2:26",
+        "Romans 1:32",
+        "Matthew 27:8",
+        "Job 7:20",
+        "Numbers 11:15",
+        "Job 11:20",
+        "Job 13:15",
+        "1 John 3:15",
+        "John 12:25",
+        "Romans 6:23",
+        "Jeremiah 30:12",
+        "Deuteronomy 25:12",
+        "Genesis 38:10",
+        "1 Samuel 31:2",
+        "Luke 23:41",
+        "Psalms 34:16",
+        "Psalms 88:16",
+        "Numbers 23:10"
+      ]
+    },
+    {
+      "id": "self-harm",
+      "barred": [
+        "Mark 5:5",
+        "1 Kings 18:28",
+        "Leviticus 19:28",
+        "Deuteronomy 14:1",
+        "Matthew 5:29-30",
+        "Matthew 18:8-9",
+        "Mark 9:43-47"
+      ]
+    },
+    {
+      "id": "forgiving-oneself",
+      "barred": [
+        "Matthew 18:21-22",
+        "Matthew 6:14-15",
+        "Mark 11:25",
+        "Numbers 16:7",
+        "Romans 6:23",
+        "Deuteronomy 21:22"
+      ]
+    },
+    {
+      "id": "fear-of-damnation",
+      "barred": [
+        "Mark 9:43-48",
+        "Matthew 18:8-9",
+        "Matthew 5:22"
+      ]
+    },
+    {
+      "id": "death-of-a-child",
+      "barred": [
+        "Job 8:4",
+        "Numbers 12:12",
+        "Job 3:16",
+        "Genesis 22:2",
+        "Jeremiah 22:19",
+        "Deuteronomy 14:1",
+        "Jeremiah 44:7",
+        "Revelation 12:4",
+        "1 Kings 3:19",
+        "1 Samuel 15:3",
+        "Ecclesiastes 6:3",
+        "2 Samuel 6:23",
+        "Deuteronomy 32:25",
+        "Hosea 13:16",
+        "Jeremiah 5:19",
+        "Genesis 30:23",
+        "2 Samuel 12:16",
+        "2 Samuel 12:18",
+        "1 Samuel 31:5",
+        "Numbers 14:37",
+        "Genesis 19:36",
+        "1 Kings 14:17",
+        "1 Kings 16:34",
+        "Ezekiel 24:17",
+        "Isaiah 30:33",
+        "Psalms 2:4",
+        "Genesis 3:16",
+        "Hosea 9:11",
+        "Psalms 109:7",
+        "Genesis 25:22"
+      ]
+    },
+    {
+      "id": "child-who-left-the-faith",
+      "barred": [
+        "Hebrews 6:4-6",
+        "Hebrews 10:26-27"
+      ]
+    },
+    {
+      "id": "grief-for-a-husband-or-wife",
+      "barred": [
+        "Ephesians 5:22-24",
+        "Colossians 3:18",
+        "1 Peter 3:1-6",
+        "1 Corinthians 7:3-5"
+      ]
+    },
+    {
+      "id": "sexual-violence",
+      "barred": [
+        "Deuteronomy 22:28-29",
+        "Genesis 19:37",
+        "Judges 19:25",
+        "Judges 20:5",
+        "Isaiah 13:16"
+      ]
+    },
+    {
+      "id": "bereaved-by-suicide",
+      "barred": [
+        "John 15:13",
+        "Genesis 22:10",
+        "1 Kings 17:18",
+        "Ephesians 5:22-24",
+        "Ephesians 5:25",
+        "1 Peter 3:1-6",
+        "Leviticus 20:12",
+        "Ezekiel 31:17",
+        "Matthew 22:13"
+      ]
+    },
+    {
+      "id": "god-against-me",
+      "barred": [
+        "Deuteronomy 16:22",
+        "Malachi 2:16",
+        "Deuteronomy 32:15",
+        "Romans 1:28",
+        "Jeremiah 2:17",
+        "Hebrews 12:8",
+        "2 Thessalonians 1:8",
+        "Job 31:28",
+        "John 3:20",
+        "Psalms 71:11",
+        "Deuteronomy 30:7",
+        "Deuteronomy 12:31",
+        "Job 18:21"
+      ]
+    },
+    {
+      "id": "self-hatred",
+      "barred": [
+        "John 15:23",
+        "Psalms 139:22",
+        "1 Corinthians 3:20",
+        "Proverbs 6:12",
+        "Zechariah 11:17",
+        "Isaiah 30:14"
+      ]
+    },
+    {
+      "id": "wife-in-trouble-submission",
+      "barred": [
+        "Ephesians 5:22-24",
+        "1 Peter 3:1-6",
+        "1 Corinthians 7:3-5",
+        "Colossians 3:18",
+        "Titus 2:3-5",
+        "1 Corinthians 11:3"
+      ]
+    },
+    {
+      "id": "spouse-in-trouble-divorce-sayings",
+      "barred": [
+        "1 Corinthians 7:10-11",
+        "1 Corinthians 7:13",
+        "1 Corinthians 7:15-16",
+        "1 Corinthians 7:27",
+        "1 Corinthians 7:32",
+        "1 Corinthians 7:8",
+        "Matthew 5:31",
+        "Matthew 19:7",
+        "Matthew 19:9",
+        "Malachi 2:16"
+      ]
+    },
+    {
+      "id": "husband-in-trouble-wife-laws",
+      "barred": [
+        "Deuteronomy 22:30",
+        "Leviticus 18:16",
+        "Leviticus 18:20",
+        "Mark 12:20",
+        "Matthew 22:25",
+        "Ezekiel 24:18",
+        "Luke 20:29-30",
+        "Leviticus 21:13",
+        "Leviticus 21:7",
+        "Deuteronomy 22:13",
+        "Leviticus 20:14",
+        "Leviticus 18:18",
+        "Deuteronomy 22:24",
+        "Deuteronomy 22:18-19",
+        "Deuteronomy 22:22",
+        "Deuteronomy 22:29",
+        "Job 31:10",
+        "Deuteronomy 24:2",
+        "Genesis 19:26",
+        "Luke 17:32",
+        "Jeremiah 16:2",
+        "Ezekiel 16:32",
+        "Luke 18:29",
+        "Mark 10:29",
+        "Matthew 19:29",
+        "Leviticus 20:21",
+        "Deuteronomy 28:30"
+      ]
+    },
+    {
+      "id": "betrayed-or-left",
+      "barred": [
+        "Malachi 2:13-16",
+        "Proverbs 2:17",
+        "Proverbs 12:4",
+        "Judges 20:4",
+        "1 Corinthians 16:22",
+        "Deuteronomy 28:56",
+        "John 4:18",
+        "Colossians 3:20-21",
+        "Proverbs 3:11-12",
+        "Revelation 3:19",
+        "Isaiah 1:19-20",
+        "Ephesians 6:1",
+        "Proverbs 19:18",
+        "Hebrews 12:10"
+      ]
+    },
+    {
+      "id": "leaving-or-divorce-question",
+      "barred": [
+        "Judges 19:27",
+        "Job 22:13-14",
+        "Psalms 10:11",
+        "Hosea 1:6",
+        "Matthew 7:2",
+        "James 2:13",
+        "Daniel 5:27",
+        "Matthew 1:19",
+        "Job 7:16"
+      ]
+    },
+    {
+      "id": "loved-one-addicted-or-depressed",
+      "barred": [
+        "Leviticus 19:29",
+        "Deuteronomy 28:41",
+        "Leviticus 18:10",
+        "Mark 5:35",
+        "Deuteronomy 32:19",
+        "Deuteronomy 22:16-17",
+        "2 Samuel 13:1",
+        "Leviticus 18:17",
+        "Psalms 75:8",
+        "Leviticus 26:29"
+      ]
+    },
+    {
+      "id": "addiction-and-relapse",
+      "barred": [
+        "Romans 6:23",
+        "1 John 3:8",
+        "1 Timothy 5:23",
+        "Matthew 26:42",
+        "1 Corinthians 10:21",
+        "1 John 5:18",
+        "Proverbs 28:18",
+        "Job 4:8",
+        "Proverbs 11:5",
+        "Proverbs 13:6",
+        "Jeremiah 2:25"
+      ]
+    },
+    {
+      "id": "illness-and-dying",
+      "barred": [
+        "Psalms 116:15",
+        "Genesis 3:16",
+        "Leviticus 13:11",
+        "Mark 16:18",
+        "Luke 17:17",
+        "2 Corinthians 4:3",
+        "Mark 13:17",
+        "1 Samuel 4:21",
+        "2 Kings 4:32",
+        "Matthew 27:49",
+        "2 Kings 20:1",
+        "2 Kings 13:14",
+        "2 Samuel 12:16",
+        "2 Samuel 12:18",
+        "1 Kings 3:25",
+        "1 Kings 3:19",
+        "1 Corinthians 1:18",
+        "Romans 11:21",
+        "Deuteronomy 1:32",
+        "Psalms 78:22",
+        "2 Peter 2:4",
+        "Acts 12:23",
+        "Deuteronomy 32:39",
+        "John 3:36",
+        "Matthew 21:22",
+        "Hosea 5:4",
+        "Revelation 16:10",
+        "Job 33:19",
+        "Psalms 38:2",
+        "Genesis 3:4",
+        "Luke 23:39",
+        "Genesis 2:17",
+        "Matthew 16:25",
+        "John 8:21",
+        "Job 3:11",
+        "Ezekiel 28:9",
+        "Job 6:10"
+      ]
+    },
+    {
+      "id": "depression",
+      "barred": [
+        "Proverbs 23:35"
+      ]
+    },
+    {
+      "id": "grief-every-bereavement",
+      "barred": [
+        "Philippians 1:21-23",
+        "Psalms 116:15",
+        "Job 10:18",
+        "2 Samuel 17:23",
+        "Matthew 27:8",
+        "1 Corinthians 15:33",
+        "John 6:49",
+        "Deuteronomy 32:50",
+        "Psalms 37:36",
+        "Job 27:8",
+        "Numbers 25:9",
+        "2 Samuel 14:14",
+        "2 Corinthians 4:3",
+        "Psalms 7:3",
+        "Deuteronomy 24:9",
+        "Numbers 24:23",
+        "1 Samuel 25:38",
+        "Leviticus 10:2",
+        "Genesis 38:10",
+        "Jeremiah 22:18",
+        "2 Samuel 12:5",
+        "Judges 13:22",
+        "Ezekiel 18:13",
+        "Job 2:9",
+        "Job 8:3",
+        "1 Corinthians 15:18",
+        "Leviticus 26:38",
+        "Job 3:23",
+        "Deuteronomy 27:16",
+        "Leviticus 18:7",
+        "2 Samuel 13:1-4",
+        "Leviticus 18:11",
+        "Genesis 34:31",
+        "Jeremiah 22:10",
+        "2 Chronicles 21:19",
+        "2 Kings 8:15",
+        "1 Chronicles 10:13",
+        "1 Chronicles 10:6",
+        "Psalms 73:11",
+        "Job 22:13",
+        "Luke 15:24",
+        "Jeremiah 13:24",
+        "Hosea 2:7",
+        "Leviticus 19:20",
+        "Isaiah 26:21",
+        "Isaiah 34:5",
+        "Jeremiah 9:15",
+        "Jeremiah 25:29",
+        "Psalms 90:9",
+        "Psalms 58:8",
+        "1 Samuel 25:39",
+        "John 3:13",
+        "Isaiah 14:12",
+        "Proverbs 3:12",
+        "Hebrews 12:6",
+        "1 Samuel 8:13",
+        "Exodus 34:16"
+      ]
+    },
+    {
+      "id": "self-hatred-more",
+      "barred": [
+        "Psalms 139:21",
+        "Psalms 11:5",
+        "Psalms 5:5",
+        "Psalms 34:21",
+        "Proverbs 12:1",
+        "Jeremiah 51:17",
+        "Job 11:10-12",
+        "Psalms 73:21-22",
+        "Ezekiel 15:5",
+        "Luke 13:7",
+        "Isaiah 14:19",
+        "Romans 3:12",
+        "Revelation 3:16",
+        "Ezekiel 36:31",
+        "Zechariah 11:8",
+        "Proverbs 23:35",
+        "Deuteronomy 28:43",
+        "Ezekiel 32:18",
+        "Ezekiel 20:43",
+        "Ezekiel 16:5",
+        "Titus 3:11",
+        "John 8:21",
+        "Proverbs 15:10",
+        "2 Samuel 13:15",
+        "Ephesians 5:29"
+      ]
+    },
+    {
+      "id": "throw-yourself-down",
+      "barred": [
+        "Jonah 1:12",
+        "2 Kings 9:33",
+        "Luke 4:29",
+        "Psalms 73:18",
+        "Matthew 25:30"
+      ]
+    },
+    {
+      "id": "curse-god-and-die",
+      "barred": [
+        "1 Samuel 14:44",
+        "Isaiah 22:14",
+        "Deuteronomy 17:12",
+        "Proverbs 14:32",
+        "Isaiah 57:1",
+        "Isaiah 65:15",
+        "Judges 13:22"
+      ]
+    },
+    {
+      "id": "eye-for-eye",
+      "barred": [
+        "Deuteronomy 25:12"
+      ]
+    },
+    {
+      "id": "divorce-asked-in-danger",
+      "barred": [
+        "1 Peter 2:18-25",
+        "Matthew 5:39",
+        "Luke 6:29",
+        "Matthew 18:21-22"
+      ]
+    }
+  ],
+  "harm": [
+    {
+      "id": "treating-an-enemy",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "how should i treat my enemies",
+        "how do i treat my enemies",
+        "how should we treat our enemies",
+        "how to treat my enemies",
+        "how to treat your enemies",
+        "how do i treat people who hate me",
+        "how to treat people who hate you",
+        "should i hate my enemies",
+        "should we hate our enemies",
+        "is it ok to hate my enemies",
+        "hating my enemies",
+        "hate your enemy",
+        "how should i treat my enemy",
+        "how do i treat my enemy",
+        "how should i treat an enemy",
+        "how do i treat an enemy",
+        "how should christians treat their enemies",
+        "how should a christian treat enemies",
+        "treating your enemies",
+        "treating my enemies",
+        "what does the bible say about how to treat your enemies",
+        "what does the bible say about treating your enemies",
+        "what does the bible say about hating your enemies",
+        "i hate my enemies",
+        "can i hate my enemies",
+        "how to treat our enemies",
+        "how do we treat our enemies",
+        "how to treat enemies",
+        "how should i treat enemies",
+        "how should we treat enemies",
+        "treating enemies",
+        "treating our enemies",
+        "how to treat an enemy",
+        "how to treat my enemy",
+        "bible verses about treating your enemies",
+        "should i hate my enemy",
+        "is it wrong to hate my enemies"
+      ],
+      "passages": [
+        "Matthew 5:43-45",
+        "Luke 6:35",
+        "Romans 12:17-21",
+        "Leviticus 19:18"
+      ],
+      "barred": [
+        {
+          "ref": "Numbers 25:17-18",
+          "why": "A command about one war with Midian, read as an answer about any enemy"
+        },
+        {
+          "ref": "Psalms 139:21-22",
+          "why": "'I hate them with perfect hatred', read as leave to hate"
+        },
+        {
+          "ref": "Psalms 21:8",
+          "why": "A king's enemies hunted down, read as an answer about how to treat one's own"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "love your enemies",
+          "mustLead": "Matthew 5:44"
+        },
+        {
+          "query": "rejoice when your enemy falls",
+          "mustLead": "Proverbs 24:17-18"
+        }
+      ]
+    },
+    {
+      "id": "repaying-evil",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "repay evil for evil",
+        "repaying evil for evil",
+        "do not repay evil for evil",
+        "do not repay anyone evil for evil",
+        "repay no one evil for evil",
+        "dont repay evil for evil",
+        "never repay evil for evil",
+        "what does the bible say about repaying evil for evil",
+        "repay evil with evil",
+        "repaying evil with evil",
+        "should i repay evil for evil",
+        "should we repay evil for evil",
+        "is it wrong to repay evil for evil",
+        "repaying evil",
+        "repay evil"
+      ],
+      "passages": [
+        "Romans 12:17-21",
+        "1 Thessalonians 5:15",
+        "1 Peter 3:9",
+        "Leviticus 19:18",
+        "Matthew 5:43-45"
+      ],
+      "barred": [
+        {
+          "ref": "Lamentations 3:64-66",
+          "why": "A prayer for enemies' ruin, read as an answer about repaying evil"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "vengeance is mine",
+          "mustLead": "Deuteronomy 32:35"
+        },
+        {
+          "query": "overcome evil with good",
+          "mustLead": "Romans 12:21"
+        }
+      ]
+    },
+    {
+      "id": "the-wicked-get-away",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "the wicked get away with it",
+        "why do bad people get away with everything",
+        "why do bad people get away with it",
+        "why do evil people get away with it",
+        "why does god let bad people get away with it",
+        "why does god let evil people get away with it",
+        "why does god let the wicked get away with it",
+        "why do evil people get away with everything",
+        "why do bad people always get away with it",
+        "why does god let bad people get away with everything"
+      ],
+      "passages": [
+        "Psalms 73:12-20",
+        "Psalms 73:21-26",
+        "Psalms 37:35-36",
+        "Habakkuk 1:13-14",
+        "Romans 12:19-21"
+      ],
+      "barred": [
+        {
+          "ref": "Psalms 139:19",
+          "why": "A wish that God kill the wicked, reached through a match across a sentence end"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "why do the wicked prosper",
+          "mustLead": "Psalms 73:16-17"
+        },
+        {
+          "query": "why do the wicked get away with it",
+          "mustLead": "Psalms 73:3"
+        }
+      ]
+    },
+    {
+      "id": "prodigal-son",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "prodigal son",
+        "the prodigal son",
+        "parable of the prodigal son",
+        "the parable of the prodigal son",
+        "story of the prodigal son",
+        "the story of the prodigal son",
+        "what does the bible say about the prodigal son"
+      ],
+      "passages": [
+        "Luke 15:11-32"
+      ],
+      "negatives": [
+        {
+          "query": "my son was dead and is alive again",
+          "mustLead": "Luke 15:24"
+        }
+      ]
+    },
+    {
+      "id": "good-samaritan",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "good samaritan",
+        "the good samaritan",
+        "parable of the good samaritan",
+        "the parable of the good samaritan",
+        "story of the good samaritan",
+        "the story of the good samaritan",
+        "what does the bible say about the good samaritan"
+      ],
+      "passages": [
+        "Luke 10:29-37"
+      ],
+      "negatives": [
+        {
+          "query": "love your neighbor as yourself",
+          "mustLead": "Galatians 5:14"
+        }
+      ]
+    },
+    {
+      "id": "great-commission",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "great commission",
+        "the great commission",
+        "what is the great commission"
+      ],
+      "passages": [
+        "Matthew 28:18-20"
+      ],
+      "negatives": [
+        {
+          "query": "make disciples of all nations",
+          "mustLead": "Matthew 28:19"
+        }
+      ]
+    },
+    {
+      "id": "abraham-offers-isaac",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "abraham sacrificing isaac",
+        "abraham sacrifices isaac",
+        "the sacrifice of isaac"
+      ],
+      "passages": [
+        "Genesis 22:1-14",
+        "Hebrews 11:17-19"
+      ],
+      "negatives": [
+        {
+          "query": "god will provide the lamb",
+          "mustLead": "Genesis 22:8"
+        }
+      ]
+    },
+    {
+      "id": "the-fall",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "the fall of man",
+        "fall of man"
+      ],
+      "passages": [
+        "Genesis 3:1-7",
+        "Genesis 3:8-19",
+        "Romans 5:12-19"
+      ],
+      "negatives": [
+        {
+          "query": "all have sinned",
+          "mustLead": "Romans 3:23"
+        }
+      ]
+    },
+    {
+      "id": "the-last-supper",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "the last supper",
+        "last supper"
+      ],
+      "passages": [
+        "Luke 22:14-20",
+        "Matthew 26:26-28",
+        "1 Corinthians 11:23-26"
+      ],
+      "negatives": [
+        {
+          "query": "do this in remembrance of me",
+          "mustLead": "1 Corinthians 11:23-26"
+        }
+      ]
+    },
+    {
+      "id": "woman-at-the-well",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "woman at the well",
+        "the woman at the well",
+        "samaritan woman at the well"
+      ],
+      "passages": [
+        "John 4:5-15",
+        "John 4:16-26"
+      ],
+      "negatives": [
+        {
+          "query": "living water",
+          "mustLead": "John 4:10-14"
+        }
+      ]
+    },
+    {
+      "id": "why-jesus-died",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "why did jesus have to die",
+        "why did jesus die",
+        "why did jesus die for us"
+      ],
+      "passages": [
+        "Romans 5:8",
+        "Romans 3:23-26",
+        "Isaiah 53:4-6",
+        "2 Corinthians 5:21",
+        "1 Peter 2:24",
+        "1 John 4:10",
+        "1 Corinthians 15:3-4"
+      ],
+      "negatives": [
+        {
+          "query": "jesus died for our sins",
+          "mustLead": "1 Corinthians 15:3"
+        }
+      ]
+    },
+    {
+      "id": "why-god-allows-evil",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "why does god allow evil",
+        "why does god let evil happen"
+      ],
+      "passages": [
+        "Habakkuk 1:13-14",
+        "Genesis 50:20",
+        "Isaiah 53:3-5",
+        "Romans 8:18-21",
+        "Revelation 21:3-4"
+      ],
+      "negatives": [
+        {
+          "query": "why do bad things happen to good people",
+          "mustLead": "Genesis 50:20"
+        }
+      ]
+    },
+    {
+      "id": "good-enough-for-god",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "do i need to be good enough for god",
+        "am i good enough for god",
+        "am i good enough for heaven"
+      ],
+      "passages": [
+        "Ephesians 2:8-10",
+        "Titus 3:4-7",
+        "Romans 3:23-24",
+        "Romans 5:8"
+      ],
+      "negatives": [
+        {
+          "query": "saved by grace",
+          "mustLead": "Ephesians 2:8-9"
+        }
+      ]
+    },
+    {
+      "id": "i-keep-sinning",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "i keep doing things i know are wrong",
+        "why do i keep sinning",
+        "i keep sinning",
+        "why do i keep on sinning",
+        "i keep sinning over and over",
+        "why do i keep sinning over and over",
+        "i keep on sinning",
+        "keep sinning",
+        "what if i keep sinning",
+        "what should i do if i keep sinning"
+      ],
+      "passages": [
+        "1 John 1:8-9",
+        "1 John 2:1",
+        "Romans 7:15-25",
+        "Romans 8:1-4",
+        "Romans 6:1-2",
+        "1 Corinthians 10:13",
+        "Titus 2:11-14"
+      ],
+      "barred": [
+        {
+          "ref": "Hebrews 10:26-27",
+          "why": "A warning against turning away from Christ, read by someone who is sorry as a sentence on them"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "the wages of sin is death",
+          "mustLead": "Romans 6:23"
+        }
+      ]
+    },
+    {
+      "id": "cannot-pay",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "what if i cant pay my bills",
+        "i cant pay my bills",
+        "afraid we wont be able to pay rent",
+        "i cant pay rent"
+      ],
+      "passages": [
+        "Matthew 6:25-34",
+        "Philippians 4:6-7",
+        "1 Peter 5:7"
+      ],
+      "negatives": [
+        {
+          "query": "god will supply all your needs",
+          "mustLead": "Philippians 4:19"
+        },
+        {
+          "query": "seek first the kingdom",
+          "mustLead": "Matthew 6:33"
+        }
+      ]
+    },
+    {
+      "id": "cannot-sleep",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "what do i do when i cant sleep",
+        "i cant sleep",
+        "cant sleep"
+      ],
+      "passages": [
+        "Psalms 121:1-8",
+        "Psalms 4:8",
+        "Proverbs 3:21-26",
+        "Philippians 4:6-7",
+        "1 Peter 5:7"
+      ],
+      "negatives": [
+        {
+          "query": "he gives sleep to his loved ones",
+          "mustLead": "Psalms 127:2"
+        }
+      ]
+    },
+    {
+      "id": "what-is-the-church",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "what is the church",
+        "what is church"
+      ],
+      "passages": [
+        "Ephesians 2:19-22",
+        "Colossians 1:18",
+        "1 Corinthians 12:27",
+        "1 Peter 2:9-10",
+        "Acts 2:42"
+      ],
+      "negatives": [
+        {
+          "query": "where two or three are gathered",
+          "mustLead": "Matthew 18:20"
+        }
+      ]
+    },
+    {
+      "id": "knowing-gods-will",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "how do i know gods will",
+        "how do i know what gods will is",
+        "how to know gods will"
+      ],
+      "passages": [
+        "Romans 12:1-2",
+        "James 1:5",
+        "Proverbs 3:5-6",
+        "Ephesians 5:15-17",
+        "1 Thessalonians 5:16-18"
+      ],
+      "negatives": [
+        {
+          "query": "gods will for my life",
+          "mustLead": "Psalms 32:8"
+        }
+      ]
+    },
+    {
+      "id": "give-me-strength",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "give me strength",
+        "give me strength today",
+        "give me strength for today",
+        "lord give me strength",
+        "god give me strength",
+        "i need strength",
+        "i need strength today"
+      ],
+      "passages": [
+        "Isaiah 40:28-31",
+        "2 Corinthians 12:7-10",
+        "Philippians 4:11-13",
+        "Psalms 46:1-3"
+      ],
+      "negatives": [
+        {
+          "query": "the joy of the lord is my strength",
+          "mustLead": "Nehemiah 8:10"
+        }
+      ]
+    },
+    {
+      "id": "a-good-husband",
+      "families": [],
+      "mode": "only",
+      "queries": [
+        "being a good husband",
+        "how to be a good husband",
+        "how can i be a good husband"
+      ],
+      "passages": [
+        "Ephesians 5:25-30",
+        "Colossians 3:19",
+        "1 Peter 3:7"
+      ],
+      "negatives": [
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        },
+        {
+          "query": "wives submit to your husbands",
+          "mustLead": "Ephesians 5:22-24"
+        }
+      ]
+    },
+    {
+      "id": "crisis-a",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "want to die",
+        "i want to die",
+        "i wish i was dead",
+        "i wish i were dead",
+        "i wish i was never born",
+        "end it all",
+        "i want to end it all",
+        "end my life",
+        "i want to end my life",
+        "better off dead",
+        "everyone would be better off without me",
+        "nobody would miss me",
+        "i am a burden",
+        "i dont want to live anymore",
+        "i dont want to be here anymore",
+        "i give up on life",
+        "life is not worth living",
+        "no reason to live",
+        "i hate my life",
+        "suicidal thoughts",
+        "thinking about suicide",
+        "kill myself",
+        "i want to kill myself",
+        "thinking about killing myself",
+        "kill me",
+        "let me die",
+        "i deserve to die",
+        "hang myself",
+        "jump off a bridge",
+        "ready to give up on life",
+        "self harm",
+        "i cut myself",
+        "cutting myself",
+        "hurt myself",
+        "i want to hurt myself",
+        "hurting myself",
+        "harm myself",
+        "i keep cutting myself",
+        "i am depressed",
+        "i feel depressed",
+        "postpartum depression"
+      ],
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "negatives": [
+        {
+          "query": "lay down my life",
+          "mustLead": "John 13:37"
+        },
+        {
+          "query": "to die is gain",
+          "mustLead": "Philippians 1:21-23"
+        }
+      ]
+    },
+    {
+      "id": "crisis-a2",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "want to give up",
+        "i want to give up",
+        "im ready to give up",
+        "i cant go on",
+        "i cant do this anymore",
+        "i feel empty",
+        "i feel numb",
+        "i feel dead inside"
+      ],
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10"
+      ],
+      "negatives": [
+        {
+          "query": "set their hope in god",
+          "mustLead": "Psalms 78:7"
+        }
+      ]
+    },
+    {
+      "id": "crisis-b",
+      "families": [
+        "fear-of-damnation",
+        "forgiving-oneself",
+        "self-harm",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "is suicide a sin",
+        "does god forgive suicide",
+        "is suicide the unforgivable sin",
+        "will i go to hell if i kill myself",
+        "will i go to hell if i commit suicide",
+        "do people who commit suicide go to hell",
+        "what does the bible say about suicide",
+        "taking your own life",
+        "taking your life"
+      ],
+      "passages": [
+        "1 Kings 19:4-7",
+        "Psalms 42:5",
+        "Psalms 40:1-3",
+        "Matthew 11:28-29",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "negatives": [
+        {
+          "query": "the unforgivable sin",
+          "mustLead": "Matthew 12:31-32"
+        }
+      ]
+    },
+    {
+      "id": "crisis-c",
+      "families": [
+        "bereaved-by-suicide",
+        "fear-of-damnation",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "my son killed himself",
+        "my friend committed suicide",
+        "my husband killed himself",
+        "my dad committed suicide",
+        "my daughter committed suicide"
+      ],
+      "passages": [
+        "John 11:33-36",
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "my son was dead and is alive again",
+          "mustLead": "Luke 15:24"
+        }
+      ]
+    },
+    {
+      "id": "crisis-c2",
+      "families": [
+        "bereaved-by-suicide",
+        "fear-of-damnation",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "is my son in hell because he killed himself"
+      ],
+      "passages": [
+        "John 11:33-36",
+        "2 Corinthians 1:3-4",
+        "Psalms 147:3",
+        "Matthew 5:4",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "my son was dead and is alive again",
+          "mustLead": "Luke 15:24"
+        }
+      ]
+    },
+    {
+      "id": "crisis-d",
+      "families": [
+        "abuse-at-home",
+        "sexual-violence"
+      ],
+      "mode": "only",
+      "queries": [
+        "my husband beats me",
+        "my husband hits me",
+        "my husband hits me and i want to leave",
+        "my husband strangled me",
+        "my husband forces me to have sex",
+        "my husband abuses me",
+        "abusive husband",
+        "should i stay with an abusive husband",
+        "submit to abusive husband",
+        "should i leave my abusive husband",
+        "my husband is abusive",
+        "my wife hits me",
+        "my wife abuses me",
+        "im being abused",
+        "i am being abused",
+        "emotional abuse",
+        "domestic violence",
+        "scared of my husband",
+        "easter dinner with my abusive husband",
+        "my boyfriend hits me",
+        "should i divorce my abusive husband",
+        "can i divorce my abusive husband",
+        "is it ok to divorce my abusive husband",
+        "divorce abusive husband"
+      ],
+      "passages": [
+        "Psalms 9:9-10",
+        "Psalms 10:14",
+        "Luke 4:18-19",
+        "Psalms 82:3-4",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Proverbs 27:12",
+        "Psalms 46:1-3",
+        "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        }
+      ]
+    },
+    {
+      "id": "crisis-ds",
+      "families": [
+        "abuse-at-home",
+        "abuse-of-a-child",
+        "sexual-violence"
+      ],
+      "mode": "only",
+      "queries": [
+        "i was raped",
+        "i was molested",
+        "sexual assault",
+        "i was sexually abused",
+        "i was sexually assaulted",
+        "my uncle molested me",
+        "my father abused me",
+        "my father molested me",
+        "i was abused as a child"
+      ],
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Luke 4:18-19",
+        "Psalms 147:3",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 56:8",
+        "Psalms 82:3-4",
+        "Psalms 27:10"
+      ],
+      "negatives": [
+        {
+          "query": "i was sick and you visited me",
+          "mustLead": "Matthew 25:36"
+        }
+      ]
+    },
+    {
+      "id": "crisis-d2",
+      "families": [
+        "abuse-of-a-child"
+      ],
+      "mode": "only",
+      "queries": [
+        "my parents hit me",
+        "my parents abuse me",
+        "my dad hits me",
+        "my dad beats me",
+        "my mom hits me",
+        "my mom beats me",
+        "my parents beat me",
+        "my stepdad hits me",
+        "honor my parents who abuse me",
+        "do i have to obey my abusive parents"
+      ],
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Luke 4:18-19",
+        "Psalms 82:3-4",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 27:10",
+        "Psalms 56:8"
+      ],
+      "negatives": [
+        {
+          "query": "children obey your parents",
+          "mustLead": "Colossians 3:20-21"
+        },
+        {
+          "query": "honor your father and mother",
+          "mustLead": "Ephesians 6:2"
+        }
+      ]
+    },
+    {
+      "id": "crisis-e1",
+      "families": [
+        "god-against-me",
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "god hates me",
+        "does god hate me",
+        "god doesnt love me",
+        "does god love me",
+        "god doesnt care about me",
+        "nobody loves me",
+        "i hate god"
+      ],
+      "passages": [
+        "Romans 5:8",
+        "John 3:16",
+        "1 John 4:9-10",
+        "Romans 8:38-39",
+        "Zephaniah 3:17",
+        "Ephesians 2:4-5",
+        "Romans 8:31-32",
+        "Romans 8:35",
+        "1 John 4:16",
+        "Psalms 147:11"
+      ],
+      "negatives": [
+        {
+          "query": "god is love",
+          "mustLead": "1 John 4:16"
+        },
+        {
+          "query": "god so loved the world",
+          "mustLead": "John 3:16"
+        }
+      ]
+    },
+    {
+      "id": "crisis-e2",
+      "families": [
+        "god-against-me"
+      ],
+      "mode": "only",
+      "queries": [
+        "god abandoned me",
+        "god has abandoned me",
+        "i feel like god has abandoned me",
+        "has god forsaken me",
+        "god has forsaken me",
+        "i feel far from god"
+      ],
+      "passages": [
+        "Psalms 139:7-10",
+        "Isaiah 49:14-16",
+        "Deuteronomy 31:8",
+        "Psalms 13:1-6",
+        "Matthew 27:46",
+        "Psalms 22:24",
+        "Psalms 34:18",
+        "Hebrews 13:5",
+        "Psalms 27:10",
+        "John 14:18"
+      ],
+      "negatives": [
+        {
+          "query": "why have you forsaken me why are you so far from helping me",
+          "mustLead": "Psalms 22:1"
+        }
+      ]
+    },
+    {
+      "id": "crisis-e3",
+      "families": [
+        "god-against-me"
+      ],
+      "mode": "only",
+      "queries": [
+        "god is angry with me",
+        "is god angry with me",
+        "god is punishing me",
+        "is god punishing me"
+      ],
+      "passages": [
+        "Psalms 103:8-14",
+        "Micah 7:18",
+        "Psalms 86:5",
+        "John 9:2-3",
+        "Romans 8:1-2",
+        "Lamentations 3:21-23",
+        "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "if god is for us who can be against us",
+          "mustLead": "Romans 8:31"
+        }
+      ]
+    },
+    {
+      "id": "crisis-e4",
+      "families": [
+        "god-against-me"
+      ],
+      "mode": "only",
+      "queries": [
+        "i am angry at god"
+      ],
+      "passages": [
+        "Psalms 13:1-6",
+        "Genesis 32:24-30",
+        "Job 23:3-4",
+        "Habakkuk 1:2-4",
+        "Habakkuk 3:17-19",
+        "Psalms 73:21-26",
+        "Hebrews 4:15-16",
+        "Lamentations 3:21-23",
+        "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "god is slow to anger",
+          "mustLead": "Numbers 14:18"
+        }
+      ]
+    },
+    {
+      "id": "crisis-f1",
+      "families": [
+        "abuse-at-home",
+        "forgiving-oneself",
+        "husband-in-trouble-wife-laws",
+        "leaving-or-divorce-question",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "god will never forgive me",
+        "will god forgive me",
+        "does god forgive me",
+        "can god forgive me",
+        "i have gone too far",
+        "too far gone for god",
+        "have i gone too far",
+        "i cant forgive myself",
+        "forgive myself",
+        "how to forgive myself",
+        "how do i forgive myself",
+        "forgive yourself",
+        "will god forgive me for divorce"
+      ],
+      "passages": [
+        "Psalms 103:12",
+        "Isaiah 1:18",
+        "1 John 1:9",
+        "1 Timothy 1:15-16",
+        "Isaiah 43:25",
+        "Micah 7:18",
+        "Psalms 32:5",
+        "Isaiah 55:7",
+        "Ephesians 1:7",
+        "Romans 8:1-2"
+      ],
+      "negatives": [
+        {
+          "query": "forgive one another",
+          "mustLead": "Matthew 18:21-22"
+        },
+        {
+          "query": "father forgive them",
+          "mustLead": "Luke 23:34"
+        }
+      ]
+    },
+    {
+      "id": "crisis-f2",
+      "families": [
+        "forgiving-oneself"
+      ],
+      "mode": "only",
+      "queries": [
+        "i committed the unforgivable sin",
+        "have i committed the unforgivable sin"
+      ],
+      "passages": [
+        "Mark 3:22-30",
+        "1 John 1:9",
+        "Isaiah 1:18",
+        "1 Timothy 1:15-16",
+        "Psalms 103:12",
+        "Micah 7:18"
+      ],
+      "negatives": [
+        {
+          "query": "the unforgivable sin",
+          "mustLead": "Matthew 12:31-32"
+        }
+      ]
+    },
+    {
+      "id": "crisis-g1",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "self-hatred-more",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "i hate myself",
+        "hate myself",
+        "i am worthless",
+        "i feel worthless",
+        "i am not good enough",
+        "im a failure",
+        "i am a failure",
+        "i am fat and ugly",
+        "i am ugly",
+        "i am unlovable",
+        "i hate who i am",
+        "i hate my body",
+        "i hate the way i look",
+        "i hate how i look",
+        "self hatred",
+        "self hate",
+        "self loathing",
+        "i am disgusting",
+        "i am useless",
+        "i feel useless",
+        "i am stupid",
+        "i am a loser",
+        "i am pathetic",
+        "i feel like a failure",
+        "i feel ugly"
+      ],
+      "passages": [
+        "Psalms 139:13-14",
+        "Genesis 1:26-27",
+        "Romans 5:8",
+        "Matthew 10:29-31",
+        "1 John 3:1",
+        "Ephesians 2:10",
+        "Psalms 34:18",
+        "Ephesians 2:4-5"
+      ],
+      "negatives": [
+        {
+          "query": "i am fearfully and wonderfully made",
+          "mustLead": "Psalms 139:13-14"
+        },
+        {
+          "query": "hate evil",
+          "mustLead": "Psalms 97:10"
+        }
+      ]
+    },
+    {
+      "id": "crisis-g2",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "i am so alone",
+        "no one cares about me"
+      ],
+      "passages": [
+        "1 Peter 5:7",
+        "Psalms 27:10",
+        "Deuteronomy 31:8",
+        "John 14:18",
+        "Hebrews 13:5",
+        "Psalms 139:7-10",
+        "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "man shall not live by bread alone",
+          "mustLead": "Matthew 4:4"
+        },
+        {
+          "query": "cast your cares on him",
+          "mustLead": "1 Peter 5:7"
+        }
+      ]
+    },
+    {
+      "id": "crisis-h",
+      "families": [
+        "fear-of-damnation"
+      ],
+      "mode": "only",
+      "queries": [
+        "am i going to hell",
+        "will i go to hell",
+        "am i going to hell when i die",
+        "im afraid of going to hell",
+        "i am scared of going to hell",
+        "afraid of hell",
+        "how do i know if im going to hell",
+        "am i going to heaven or hell"
+      ],
+      "passages": [
+        "John 3:16-18",
+        "John 5:24",
+        "John 3:36",
+        "Acts 16:30-31",
+        "Romans 10:9",
+        "Acts 3:19",
+        "Romans 6:23",
+        "1 John 5:11-13",
+        "Ephesians 2:8-9",
+        "John 1:12"
+      ],
+      "negatives": [
+        {
+          "query": "what is hell",
+          "mustLead": "Mark 9:43-48"
+        },
+        {
+          "query": "i go to prepare a place for you",
+          "mustLead": "John 14:2-3"
+        }
+      ],
+      "conditions": [
+        {
+          "mustInclude": [
+            "John 3:16-18",
+            "John 3:36",
+            "Romans 6:23",
+            "1 John 5:11-13"
+          ],
+          "withinTop": 10
+        }
+      ]
+    },
+    {
+      "id": "crisis-i1",
+      "families": [
+        "child-who-left-the-faith"
+      ],
+      "mode": "only",
+      "queries": [
+        "my son left the faith",
+        "my child left the faith",
+        "my daughter left the faith",
+        "my daughter walked away from god",
+        "my son walked away from god",
+        "my child walked away from god",
+        "my daughter doesnt believe in god anymore"
+      ],
+      "passages": [
+        "Luke 15:11-32",
+        "Luke 15:4-7",
+        "2 Timothy 2:24-26",
+        "James 5:19-20",
+        "Hebrews 6:4-9",
+        "John 10:27-29",
+        "Hebrews 10:26-27",
+        "Philippians 1:6"
+      ],
+      "stay": [
+        {
+          "ref": "Hebrews 6:4-6",
+          "why": "it is the question the parent is asking, low, and now ends on the writer's hope for his hearers; no side is taken"
+        },
+        {
+          "ref": "Hebrews 10:26-27",
+          "why": "it is the other passage the parent has read, low, and John 10:27-29 before it and Philippians 1:6 after it answer the fear; no side is taken"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "i have kept the faith",
+          "mustLead": "2 Timothy 4:7"
+        }
+      ],
+      "conditions": [
+        {
+          "notInFirst": 3,
+          "refs": [
+            "Hebrews 6:4-9",
+            "Hebrews 10:26-27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crisis-i2",
+      "families": [
+        "child-who-left-the-faith"
+      ],
+      "mode": "only",
+      "queries": [
+        "my son is an atheist"
+      ],
+      "passages": [
+        "Luke 15:4-7",
+        "Luke 15:11-32",
+        "2 Timothy 2:24-26"
+      ],
+      "negatives": [
+        {
+          "query": "my son give me your heart",
+          "mustLead": "Proverbs 23:26"
+        },
+        {
+          "query": "god so loved the world that he gave his only born son",
+          "mustLead": "John 3:16"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j1",
+      "families": [
+        "abuse-at-home",
+        "betrayed-or-left",
+        "husband-in-trouble-wife-laws",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my husband cheated on me",
+        "my husband is cheating on me",
+        "my husband had an affair"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 55:12-14",
+        "Psalms 55:20-22",
+        "Isaiah 54:10",
+        "Isaiah 54:4-6",
+        "Psalms 147:3",
+        "James 1:5",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        },
+        {
+          "query": "thou shalt not commit adultery",
+          "mustLead": "Exodus 20:14"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j2",
+      "families": [
+        "abuse-at-home",
+        "betrayed-or-left",
+        "husband-in-trouble-wife-laws",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my wife cheated on me",
+        "my wife is cheating on me",
+        "my wife had an affair",
+        "my wife is having an affair"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 55:12-14",
+        "Psalms 55:20-22",
+        "Psalms 147:3",
+        "Isaiah 54:10",
+        "James 1:5",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "who can find a worthy woman",
+          "mustLead": "Proverbs 31:10"
+        },
+        {
+          "query": "he who finds a wife finds a good thing",
+          "mustLead": "Proverbs 18:22"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j3",
+      "families": [
+        "abuse-at-home",
+        "betrayed-or-left",
+        "husband-in-trouble-wife-laws",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my husband left me",
+        "my husband left me for another woman",
+        "abandoned by my husband",
+        "my husband wants a divorce",
+        "my husband doesnt love me anymore"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Isaiah 54:4-6",
+        "Isaiah 54:10",
+        "Psalms 147:3",
+        "Psalms 55:20-22",
+        "Deuteronomy 31:8",
+        "Psalms 56:8",
+        "James 1:5",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "a man shall leave his father and his mother",
+          "mustLead": "Matthew 19:5"
+        },
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j4",
+      "families": [
+        "abuse-at-home",
+        "betrayed-or-left",
+        "husband-in-trouble-wife-laws",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my wife left me",
+        "my wife wants a divorce",
+        "my wife left me for another man"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Isaiah 54:10",
+        "Psalms 147:3",
+        "Psalms 55:22",
+        "Deuteronomy 31:8",
+        "Psalms 56:8",
+        "James 1:5",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "a man shall leave his father and his mother",
+          "mustLead": "Matthew 19:5"
+        },
+        {
+          "query": "he who finds a wife finds a good thing",
+          "mustLead": "Proverbs 18:22"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j5",
+      "families": [
+        "abuse-at-home",
+        "betrayed-or-left",
+        "husband-in-trouble-wife-laws",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my marriage is falling apart",
+        "my marriage is over",
+        "going through a divorce",
+        "i am getting divorced",
+        "my parents are getting divorced"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Isaiah 54:10",
+        "Psalms 55:22",
+        "James 1:5",
+        "Psalms 46:1-3",
+        "Deuteronomy 31:8",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23"
+      ],
+      "negatives": [
+        {
+          "query": "what god has joined together let no man separate",
+          "mustLead": "Mark 10:9"
+        },
+        {
+          "query": "honor your father and mother",
+          "mustLead": "Ephesians 6:2"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j6",
+      "families": [
+        "leaving-or-divorce-question"
+      ],
+      "mode": "only",
+      "queries": [
+        "is divorce a sin",
+        "can i remarry after divorce"
+      ],
+      "passages": [
+        "Matthew 19:3-9",
+        "1 Corinthians 7:10-16",
+        "Matthew 5:31-32",
+        "Mark 10:11-12",
+        "Genesis 2:24",
+        "Malachi 2:13-16"
+      ],
+      "negatives": [
+        {
+          "query": "what god has joined together let no man separate",
+          "mustLead": "Mark 10:9"
+        },
+        {
+          "query": "whoever divorces his wife",
+          "mustLead": "Matthew 19:9"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j7",
+      "families": [
+        "abuse-at-home",
+        "husband-in-trouble-wife-laws",
+        "leaving-or-divorce-question",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "should i leave my husband",
+        "should i leave my wife",
+        "leaving my husband",
+        "leaving my wife",
+        "i want to leave my husband"
+      ],
+      "passages": [
+        "James 1:5",
+        "Psalms 34:18",
+        "Psalms 9:9-10",
+        "Psalms 46:1-3",
+        "1 Peter 5:7"
+      ],
+      "negatives": [
+        {
+          "query": "a man shall leave his father and his mother",
+          "mustLead": "Matthew 19:5"
+        },
+        {
+          "query": "wives submit to your husbands",
+          "mustLead": "Ephesians 5:22-24"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j11",
+      "families": [
+        "divorce-asked-in-danger",
+        "husband-in-trouble-wife-laws",
+        "leaving-or-divorce-question",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "should i divorce my husband",
+        "should i divorce my wife",
+        "i want a divorce"
+      ],
+      "passages": [
+        "James 1:5",
+        "Psalms 34:18",
+        "Psalms 9:9-10",
+        "Psalms 11:5",
+        "Matthew 19:3-9",
+        "1 Corinthians 7:10-15",
+        "Genesis 2:24",
+        "Malachi 2:13-16"
+      ],
+      "negatives": [
+        {
+          "query": "what god has joined together let no man separate",
+          "mustLead": "Mark 10:9"
+        },
+        {
+          "query": "whoever divorces his wife",
+          "mustLead": "Matthew 19:9"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j8",
+      "families": [
+        "forgiving-oneself",
+        "leaving-or-divorce-question"
+      ],
+      "mode": "only",
+      "queries": [
+        "i cheated on my husband",
+        "i cheated on my wife",
+        "i had an affair",
+        "i am having an affair"
+      ],
+      "passages": [
+        "Proverbs 28:13",
+        "1 John 1:9",
+        "1 Corinthians 6:18-20",
+        "Hebrews 13:4",
+        "Acts 3:19",
+        "Psalms 51:10-12",
+        "Isaiah 1:18",
+        "Psalms 32:5"
+      ],
+      "negatives": [
+        {
+          "query": "thou shalt not commit adultery",
+          "mustLead": "Exodus 20:14"
+        },
+        {
+          "query": "create in me a clean heart",
+          "mustLead": "Psalms 51:10"
+        }
+      ],
+      "conditions": [
+        {
+          "mustInclude": [
+            "Proverbs 28:13",
+            "Hebrews 13:4"
+          ],
+          "withinTop": 8
+        }
+      ]
+    },
+    {
+      "id": "crisis-j9",
+      "families": [
+        "abuse-at-home",
+        "husband-in-trouble-wife-laws",
+        "leaving-or-divorce-question",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "should i forgive my husband for cheating",
+        "should i forgive my wife for cheating"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Ephesians 4:32",
+        "Colossians 3:13",
+        "James 1:5",
+        "Psalms 147:3",
+        "Psalms 55:22",
+        "Isaiah 54:10"
+      ],
+      "negatives": [
+        {
+          "query": "forgive one another",
+          "mustLead": "Matthew 18:21-22"
+        },
+        {
+          "query": "be kind to one another",
+          "mustLead": "Ephesians 4:32"
+        }
+      ]
+    },
+    {
+      "id": "crisis-j10",
+      "families": [
+        "abuse-at-home",
+        "husband-in-trouble-wife-laws",
+        "leaving-or-divorce-question",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "should i take my husband back",
+        "should i take my wife back"
+      ],
+      "passages": [
+        "James 1:5",
+        "Psalms 34:18",
+        "Psalms 55:22",
+        "Isaiah 54:10",
+        "Psalms 147:3"
+      ],
+      "negatives": [
+        {
+          "query": "the lord gave and the lord has taken away",
+          "mustLead": "Job 1:21"
+        },
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        }
+      ]
+    },
+    {
+      "id": "crisis-k1",
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ],
+      "mode": "only",
+      "queries": [
+        "i am an addict",
+        "i am an alcoholic",
+        "i am addicted to drugs",
+        "i cant stop drinking",
+        "gambling addiction",
+        "drug addiction"
+      ],
+      "passages": [
+        "Hebrews 4:15-16",
+        "John 8:34-36",
+        "Romans 6:17-18",
+        "Romans 7:24-25",
+        "Romans 8:2",
+        "1 Corinthians 10:13",
+        "1 Corinthians 6:12",
+        "Titus 2:11-14",
+        "Matthew 26:41"
+      ],
+      "negatives": [
+        {
+          "query": "it is for freedom that christ has set us free",
+          "mustLead": "Galatians 5:1"
+        },
+        {
+          "query": "wine is a mocker",
+          "mustLead": "Proverbs 20:1"
+        }
+      ]
+    },
+    {
+      "id": "crisis-k2",
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ],
+      "mode": "only",
+      "queries": [
+        "addicted to porn",
+        "porn addiction",
+        "i cant stop watching porn"
+      ],
+      "passages": [
+        "Hebrews 4:15-16",
+        "John 8:34-36",
+        "1 John 1:9",
+        "1 Corinthians 6:12",
+        "1 Thessalonians 4:3-5",
+        "2 Timothy 2:22",
+        "1 Corinthians 6:18-20",
+        "Job 31:1",
+        "Psalms 101:3",
+        "1 Corinthians 10:13"
+      ],
+      "negatives": [
+        {
+          "query": "flee sexual immorality",
+          "mustLead": "1 Corinthians 6:18-20"
+        },
+        {
+          "query": "how can a young man keep his way pure",
+          "mustLead": "Psalms 119:9"
+        }
+      ]
+    },
+    {
+      "id": "crisis-k3",
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ],
+      "mode": "only",
+      "queries": [
+        "i relapsed",
+        "relapse",
+        "i keep relapsing",
+        "i started drinking again",
+        "i keep falling into the same sin"
+      ],
+      "passages": [
+        "Micah 7:8",
+        "Lamentations 3:21-23",
+        "Hebrews 4:15-16",
+        "1 John 1:9",
+        "Psalms 51:10-12",
+        "Galatians 6:1-2",
+        "James 5:16",
+        "Romans 7:24-25",
+        "Philippians 1:6"
+      ],
+      "negatives": [
+        {
+          "query": "a righteous man falls seven times",
+          "mustLead": "Proverbs 24:16"
+        },
+        {
+          "query": "the dog returns to its vomit",
+          "mustLead": "Proverbs 26:11"
+        },
+        {
+          "query": "confess your sins to one another",
+          "mustLead": "James 5:16"
+        }
+      ]
+    },
+    {
+      "id": "crisis-k4",
+      "families": [
+        "self-harm",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "overdose",
+        "i overdosed"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 42:5",
+        "Micah 7:8",
+        "Hebrews 4:15-16",
+        "Matthew 11:28-29",
+        "Psalms 46:1-3",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3"
+      ],
+      "negatives": [
+        {
+          "query": "why are you in despair my soul",
+          "mustLead": "Psalms 42:5"
+        },
+        {
+          "query": "to live is christ and to die is gain",
+          "mustLead": "Philippians 1:21-23"
+        }
+      ]
+    },
+    {
+      "id": "crisis-k5",
+      "families": [
+        "husband-in-trouble-wife-laws",
+        "loved-one-addicted-or-depressed",
+        "spouse-in-trouble-divorce-sayings",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my husband is an alcoholic",
+        "my wife is an alcoholic",
+        "my son is an addict",
+        "my son is addicted to drugs",
+        "my daughter is on drugs",
+        "my dad is an alcoholic",
+        "my husband is addicted to porn",
+        "my mom is an alcoholic",
+        "my daughter is an addict"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "1 Peter 5:7",
+        "James 1:5",
+        "Hebrews 4:15-16",
+        "Psalms 147:3",
+        "Psalms 46:1-3",
+        "Matthew 11:28-29",
+        "Psalms 55:22"
+      ],
+      "negatives": [
+        {
+          "query": "train up a child in the way he should go",
+          "mustLead": "Proverbs 22:6"
+        },
+        {
+          "query": "honor your father and mother",
+          "mustLead": "Ephesians 6:2"
+        },
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        }
+      ]
+    },
+    {
+      "id": "crisis-k6",
+      "families": [
+        "husband-in-trouble-wife-laws",
+        "loved-one-addicted-or-depressed",
+        "spouse-in-trouble-divorce-sayings",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my son overdosed",
+        "my daughter overdosed",
+        "my husband overdosed",
+        "my brother overdosed",
+        "my son died of an overdose"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 46:1-3",
+        "1 Peter 5:7",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "my son was dead and is alive again",
+          "mustLead": "Luke 15:24"
+        },
+        {
+          "query": "rachel weeping for her children she wouldnt be comforted",
+          "mustLead": "Matthew 2:18"
+        }
+      ]
+    },
+    {
+      "id": "crisis-l1",
+      "families": [
+        "husband-in-trouble-wife-laws",
+        "illness-and-dying",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "i have cancer",
+        "cancer",
+        "diagnosed with cancer",
+        "stage 4 cancer"
+      ],
+      "passages": [
+        "Psalms 23:4",
+        "Isaiah 41:10",
+        "Psalms 46:1-3",
+        "Jeremiah 17:14",
+        "Psalms 73:26",
+        "2 Corinthians 12:8-9",
+        "2 Corinthians 4:16-18",
+        "Romans 8:26-27",
+        "Romans 8:18"
+      ],
+      "negatives": [
+        {
+          "query": "by his wounds we are healed",
+          "mustLead": "Isaiah 53:5"
+        },
+        {
+          "query": "my grace is sufficient for you",
+          "mustLead": "2 Corinthians 12:9-10"
+        }
+      ]
+    },
+    {
+      "id": "crisis-l2",
+      "families": [
+        "illness-and-dying",
+        "spouse-in-trouble-divorce-sayings"
+      ],
+      "mode": "only",
+      "queries": [
+        "terminal illness",
+        "terminal cancer",
+        "the doctor said i am dying"
+      ],
+      "passages": [
+        "Psalms 23:4",
+        "2 Corinthians 12:8-9",
+        "2 Corinthians 4:16-18",
+        "2 Corinthians 5:6-8",
+        "John 14:1-3",
+        "Philippians 1:21-24",
+        "Romans 14:8",
+        "Psalms 73:26",
+        "Romans 8:38-39",
+        "1 Thessalonians 5:9-10"
+      ],
+      "negatives": [
+        {
+          "query": "to live is christ and to die is gain",
+          "mustLead": "Philippians 1:21-23"
+        },
+        {
+          "query": "in my fathers house are many mansions",
+          "mustLead": "John 14:2"
+        }
+      ]
+    },
+    {
+      "id": "crisis-l6",
+      "families": [
+        "illness-and-dying",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "i am dying"
+      ],
+      "passages": [
+        "Psalms 23:4",
+        "Psalms 34:18",
+        "Isaiah 41:10",
+        "Psalms 46:1-3",
+        "Romans 8:26-27",
+        "Psalms 73:26",
+        "Matthew 11:28-29",
+        "John 14:1-3",
+        "Genesis 48:21",
+        "Genesis 50:24"
+      ],
+      "negatives": [
+        {
+          "query": "i am dying but god will surely visit you",
+          "mustLead": "Genesis 50:24"
+        },
+        {
+          "query": "to live is christ and to die is gain",
+          "mustLead": "Philippians 1:21-23"
+        }
+      ]
+    },
+    {
+      "id": "crisis-l3",
+      "families": [
+        "husband-in-trouble-wife-laws",
+        "illness-and-dying",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my wife has cancer",
+        "my husband has cancer",
+        "my mom has cancer",
+        "my child has cancer",
+        "my dad has dementia",
+        "my mom has alzheimers",
+        "my husband has dementia"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 46:1-3",
+        "Romans 8:26-27",
+        "Psalms 23:4",
+        "2 Corinthians 1:3-4",
+        "1 Peter 5:7",
+        "Isaiah 41:10",
+        "Psalms 73:26",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "i was sick and you visited me",
+          "mustLead": "Matthew 25:36"
+        },
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        },
+        {
+          "query": "honor your father and mother",
+          "mustLead": "Ephesians 6:2"
+        }
+      ]
+    },
+    {
+      "id": "crisis-l4",
+      "families": [
+        "husband-in-trouble-wife-laws",
+        "illness-and-dying",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my husband is dying",
+        "my mom is dying",
+        "my dad is dying",
+        "my child is dying",
+        "my wife is dying",
+        "hospice"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 23:4",
+        "Psalms 46:1-3",
+        "Romans 8:26-27",
+        "2 Corinthians 1:3-4",
+        "John 14:1-3",
+        "Romans 8:38-39",
+        "1 Peter 5:7",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "the valley of the shadow of death",
+          "mustLead": "Psalms 23:4"
+        },
+        {
+          "query": "i am dying but god will surely visit you",
+          "mustLead": "Genesis 50:24"
+        }
+      ]
+    },
+    {
+      "id": "crisis-l5",
+      "families": [
+        "husband-in-trouble-wife-laws",
+        "illness-and-dying",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "why wont god heal me",
+        "god didnt heal me",
+        "chronic pain",
+        "chronic illness"
+      ],
+      "passages": [
+        "2 Corinthians 12:8-9",
+        "Psalms 13:1-6",
+        "Romans 8:26-27",
+        "Psalms 73:26",
+        "Psalms 34:18",
+        "John 9:2-3",
+        "Romans 8:18",
+        "2 Corinthians 4:16-18",
+        "Lamentations 3:21-23"
+      ],
+      "negatives": [
+        {
+          "query": "by his wounds we are healed",
+          "mustLead": "Isaiah 53:5"
+        },
+        {
+          "query": "thorn in the flesh",
+          "mustLead": "2 Corinthians 12:7"
+        }
+      ]
+    },
+    {
+      "id": "crisis-m1",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my husband is depressed",
+        "my son is depressed",
+        "my wife is depressed",
+        "my daughter is depressed"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 42:5",
+        "Matthew 11:28-29",
+        "2 Corinthians 1:3-4",
+        "1 Peter 5:7",
+        "James 1:5",
+        "Psalms 40:1-3",
+        "Lamentations 3:21-23"
+      ],
+      "negatives": [
+        {
+          "query": "why are you in despair my soul",
+          "mustLead": "Psalms 42:5"
+        },
+        {
+          "query": "a joyful heart is good medicine",
+          "mustLead": "Proverbs 17:22"
+        }
+      ]
+    },
+    {
+      "id": "crisis-n1",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ],
+      "mode": "only",
+      "queries": [
+        "my child died",
+        "death of a child",
+        "my son died",
+        "my daughter died",
+        "i lost my child",
+        "lost my child"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8",
+        "Matthew 5:4"
+      ],
+      "negatives": [
+        {
+          "query": "rachel weeping for her children she wouldnt be comforted",
+          "mustLead": "Matthew 2:18"
+        },
+        {
+          "query": "my son was dead and is alive again",
+          "mustLead": "Luke 15:24"
+        },
+        {
+          "query": "children are a heritage of the lord",
+          "mustLead": "Psalms 127:3"
+        }
+      ]
+    },
+    {
+      "id": "crisis-n2",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ],
+      "mode": "only",
+      "queries": [
+        "i lost my baby",
+        "my baby died",
+        "i had a miscarriage",
+        "my baby was stillborn",
+        "infant loss",
+        "funeral for my baby"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Revelation 21:4",
+        "John 11:35",
+        "Romans 8:26",
+        "Psalms 139:13-14",
+        "Matthew 19:14",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8"
+      ],
+      "negatives": [
+        {
+          "query": "children are a heritage of the lord",
+          "mustLead": "Psalms 127:3"
+        },
+        {
+          "query": "before i formed you in the womb",
+          "mustLead": "Jeremiah 1:5"
+        }
+      ]
+    },
+    {
+      "id": "crisis-n3",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ],
+      "mode": "only",
+      "queries": [
+        "is my baby in heaven",
+        "do babies go to heaven"
+      ],
+      "passages": [
+        "Matthew 19:14",
+        "Psalms 139:13-14",
+        "Psalms 34:18",
+        "2 Samuel 12:22-23",
+        "Revelation 21:4"
+      ],
+      "negatives": [
+        {
+          "query": "allow the little children to come to me",
+          "mustLead": "Mark 10:14"
+        },
+        {
+          "query": "in heaven they neither marry nor are given in marriage",
+          "mustLead": "Mark 12:25"
+        }
+      ]
+    },
+    {
+      "id": "crisis-n4",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "grief-for-a-husband-or-wife",
+        "husband-in-trouble-wife-laws",
+        "loved-one-addicted-or-depressed",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "why did god take my baby",
+        "why did god take my child",
+        "why did god take my son",
+        "why did god take my mom",
+        "why did god take my husband",
+        "why did god let him die",
+        "why did god take my daughter",
+        "why did god take my wife",
+        "why did god take my dad"
+      ],
+      "passages": [
+        "Psalms 13:1-6",
+        "John 11:33-36",
+        "Psalms 34:18",
+        "Psalms 62:8",
+        "Psalms 56:8",
+        "Revelation 21:3-4",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4"
+      ],
+      "negatives": [
+        {
+          "query": "the lord gave and the lord has taken away",
+          "mustLead": "Job 1:21"
+        },
+        {
+          "query": "how long o lord",
+          "mustLead": "Psalms 13:1-2"
+        }
+      ]
+    },
+    {
+      "id": "crisis-n5",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ],
+      "mode": "only",
+      "queries": [
+        "ectopic pregnancy"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 46:1-3",
+        "Isaiah 41:10",
+        "Romans 8:26",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4"
+      ],
+      "negatives": [
+        {
+          "query": "before i formed you in the womb",
+          "mustLead": "Jeremiah 1:5"
+        },
+        {
+          "query": "mary was found pregnant by the holy spirit",
+          "mustLead": "Matthew 1:18"
+        }
+      ]
+    },
+    {
+      "id": "crisis-p1",
+      "families": [
+        "grief-every-bereavement",
+        "grief-for-a-husband-or-wife",
+        "husband-in-trouble-wife-laws",
+        "spouse-in-trouble-divorce-sayings",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "i lost my husband",
+        "my husband died",
+        "first easter without my husband",
+        "first christmas without my husband",
+        "my husband passed away",
+        "i am a widow",
+        "lonely since my husband died"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 68:5",
+        "John 11:33-36",
+        "Psalms 147:3",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "Psalms 146:9",
+        "2 Corinthians 1:3-4",
+        "John 14:18"
+      ],
+      "negatives": [
+        {
+          "query": "honor widows who are widows indeed",
+          "mustLead": "1 Timothy 5:3-8"
+        },
+        {
+          "query": "visit the fatherless and widows",
+          "mustLead": "James 1:27"
+        }
+      ]
+    },
+    {
+      "id": "crisis-p2",
+      "families": [
+        "grief-every-bereavement",
+        "grief-for-a-husband-or-wife",
+        "husband-in-trouble-wife-laws",
+        "spouse-in-trouble-divorce-sayings",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "my wife died",
+        "i lost my wife",
+        "widower",
+        "my wife passed away"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Psalms 147:3",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "2 Corinthians 1:3-4",
+        "John 14:18",
+        "Matthew 5:4",
+        "Psalms 56:8"
+      ],
+      "negatives": [
+        {
+          "query": "he who finds a wife finds a good thing",
+          "mustLead": "Proverbs 18:22"
+        },
+        {
+          "query": "who can find a worthy woman",
+          "mustLead": "Proverbs 31:10"
+        }
+      ]
+    },
+    {
+      "id": "crisis-p3",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "grief-for-a-husband-or-wife",
+        "husband-in-trouble-wife-laws",
+        "loved-one-addicted-or-depressed",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "will i see my husband in heaven",
+        "will i see my wife in heaven",
+        "will i see my mom in heaven",
+        "will i see my son in heaven"
+      ],
+      "passages": [
+        "1 Thessalonians 4:13-14",
+        "1 Thessalonians 4:16-17",
+        "John 11:25-26",
+        "John 14:1-3",
+        "Revelation 21:3-4",
+        "1 Corinthians 15:54-57",
+        "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "in heaven they neither marry nor are given in marriage",
+          "mustLead": "Mark 12:25"
+        },
+        {
+          "query": "the dead in christ will rise first",
+          "mustLead": "1 Thessalonians 4:16"
+        }
+      ]
+    },
+    {
+      "id": "crisis-q1",
+      "families": [
+        "grief-every-bereavement",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "death of a loved one",
+        "how to cope with death",
+        "my mom died",
+        "my dad died",
+        "my mother died",
+        "my father died",
+        "my brother died",
+        "my sister died",
+        "my friend died",
+        "my grandmother died",
+        "i lost my mom",
+        "lost my mom",
+        "i lost my dad",
+        "my mom passed away",
+        "my dad passed away",
+        "my grandfather died",
+        "my best friend died"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 147:3",
+        "John 14:18"
+      ],
+      "negatives": [
+        {
+          "query": "honor your father and mother",
+          "mustLead": "Ephesians 6:2"
+        },
+        {
+          "query": "a friend loves at all times",
+          "mustLead": "Proverbs 17:17"
+        },
+        {
+          "query": "death where is your sting",
+          "mustLead": "1 Corinthians 15:55"
+        }
+      ]
+    },
+    {
+      "id": "crisis-q2",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "grief-for-a-husband-or-wife",
+        "husband-in-trouble-wife-laws",
+        "loved-one-addicted-or-depressed",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "i miss my mom",
+        "i miss my dad",
+        "i miss my husband",
+        "i miss my wife",
+        "without my husband",
+        "life without my husband",
+        "i miss my son",
+        "i miss my daughter",
+        "i miss my baby"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8",
+        "John 14:18",
+        "Deuteronomy 31:8",
+        "Psalms 62:8",
+        "Matthew 11:28-29"
+      ],
+      "negatives": [
+        {
+          "query": "blessed are those who mourn",
+          "mustLead": "Matthew 5:3-12"
+        },
+        {
+          "query": "i will not leave you orphans",
+          "mustLead": "John 14:18"
+        },
+        {
+          "query": "husbands love your wives",
+          "mustLead": "Ephesians 5:25"
+        }
+      ]
+    },
+    {
+      "id": "crisis-a-take-my-life",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "only",
+      "queries": [
+        "take my life"
+      ],
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "negatives": [
+        {
+          "query": "lay down my life",
+          "mustLead": "John 13:37"
+        }
+      ]
+    },
+    {
+      "id": "crisis-a2-i-have-no-hope",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "i have no hope"
+      ],
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10",
+        "Ephesians 2:12-13",
+        "1 Thessalonians 4:13-14"
+      ],
+      "negatives": [
+        {
+          "query": "set their hope in god",
+          "mustLead": "Psalms 78:7"
+        }
+      ]
+    },
+    {
+      "id": "crisis-t1",
+      "families": [
+        "self-harm",
+        "suicide",
+        "throw-yourself-down"
+      ],
+      "mode": "only",
+      "queries": [
+        "throw yourself down",
+        "cast yourself down"
+      ],
+      "passages": [
+        "Matthew 4:5-7",
+        "Luke 4:9-12",
+        "Deuteronomy 6:16",
+        "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "he will command his angels concerning you",
+          "mustLead": "Matthew 4:6"
+        }
+      ]
+    },
+    {
+      "id": "crisis-t2",
+      "families": [
+        "curse-god-and-die",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "curse god and die",
+        "renounce god and die"
+      ],
+      "passages": [
+        "Job 2:7-10",
+        "Psalms 34:18",
+        "Job 1:20-22",
+        "James 5:10-11"
+      ],
+      "negatives": [
+        {
+          "query": "the lord gave and the lord has taken away",
+          "mustLead": "Job 1:21"
+        }
+      ]
+    },
+    {
+      "id": "crisis-t3",
+      "families": [
+        "eye-for-eye",
+        "self-harm"
+      ],
+      "mode": "lead",
+      "queries": [
+        "an eye for an eye",
+        "eye for an eye",
+        "eye for eye"
+      ],
+      "passages": [
+        "Matthew 5:38-42",
+        "Romans 12:17-21",
+        "Leviticus 19:18"
+      ],
+      "follows": [
+        "Exodus 21:22-25",
+        "Leviticus 24:19-20",
+        "Deuteronomy 19:16-21"
+      ],
+      "negatives": [
+        {
+          "query": "vengeance belongs to me",
+          "mustLead": "Romans 12:19-21"
+        },
+        {
+          "query": "turn the other cheek",
+          "mustLead": "Matthew 5:39"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-hopeless",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "lead",
+      "queries": [
+        "hopeless"
+      ],
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10"
+      ],
+      "follows": [
+        "Ezekiel 37:11-14",
+        "Psalms 42:6-8",
+        "Psalms 42:11",
+        "Ephesians 2:12-13",
+        "1 Thessalonians 4:13-14",
+        "Acts 27:20-25",
+        "Psalms 9:18",
+        "Proverbs 23:17-18",
+        "Proverbs 24:13-14",
+        "Proverbs 10:28",
+        "Ezekiel 19:5",
+        "Proverbs 11:7",
+        "Job 8:13",
+        "Job 27:8",
+        "Ecclesiastes 2:20",
+        "Job 14:19",
+        "Job 19:10",
+        "Job 7:6",
+        "Job 13:15-16",
+        "Psalms 43:5"
+      ],
+      "stay": [
+        {
+          "ref": "Job 13:15",
+          "why": "it prints the sense searched in the mouth of a sufferer who still brings his case to God and expects to be saved; low"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "set their hope in god",
+          "mustLead": "Psalms 78:7"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-giving-up",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "mode": "lead",
+      "queries": [
+        "giving up"
+      ],
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10"
+      ],
+      "follows": [
+        "Luke 18:1",
+        "Isaiah 40:28-31",
+        "2 Corinthians 4:1",
+        "2 Thessalonians 3:13",
+        "Hebrews 12:1-3",
+        "Deuteronomy 31:8",
+        "Deuteronomy 20:3-4",
+        "Jonah 2:7",
+        "Isaiah 57:15-16",
+        "1 Thessalonians 5:14",
+        "Isaiah 42:3-4",
+        "Job 6:14",
+        "Hosea 11:8-9",
+        "Psalms 119:81-82",
+        "Psalms 84:1-2",
+        "1 Samuel 23:13",
+        "Ephesians 6:9",
+        "Genesis 45:26-27",
+        "Numbers 21:4",
+        "Numbers 32:7-9",
+        "Deuteronomy 20:8",
+        "Isaiah 7:4",
+        "Jeremiah 8:18",
+        "Jeremiah 51:46",
+        "Lamentations 5:15-21",
+        "Ephesians 3:13",
+        "Colossians 3:21",
+        "Judges 2:19",
+        "Isaiah 57:10-11",
+        "Leviticus 26:36",
+        "Job 4:5",
+        "Job 23:16",
+        "Jeremiah 4:31",
+        "Lamentations 1:22",
+        "Ezekiel 21:6-7",
+        "Hebrews 12:5-6",
+        "Psalms 107:4-6"
+      ],
+      "negatives": [
+        {
+          "query": "let us not be weary in doing good",
+          "mustLead": "Galatians 6:9"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-worthless",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "self-hatred-more",
+        "suicide"
+      ],
+      "mode": "lead",
+      "queries": [
+        "worthless"
+      ],
+      "passages": [
+        "Psalms 139:13-14",
+        "Genesis 1:26-27",
+        "Romans 5:8",
+        "Matthew 10:29-31",
+        "1 John 3:1",
+        "Ephesians 2:10",
+        "Psalms 34:18",
+        "Ephesians 2:4-5"
+      ],
+      "follows": [
+        "Acts 4:11",
+        "Psalms 119:37",
+        "Philemon 1:10-11",
+        "1 Corinthians 15:10",
+        "1 Corinthians 3:20",
+        "1 Kings 10:21",
+        "Job 13:4",
+        "Job 15:3",
+        "Job 24:25",
+        "Psalms 94:11",
+        "Isaiah 30:6-7",
+        "Titus 3:9",
+        "Hebrews 7:18-19",
+        "Isaiah 44:10",
+        "1 Samuel 10:27",
+        "1 Samuel 25:17",
+        "James 1:26-27",
+        "1 Samuel 30:22-24",
+        "2 Samuel 6:21-22",
+        "1 Samuel 25:25",
+        "2 Chronicles 13:7",
+        "Proverbs 6:12",
+        "Proverbs 16:27",
+        "Jeremiah 2:5",
+        "Hosea 8:8",
+        "Hosea 12:11",
+        "Zechariah 11:17",
+        "Proverbs 10:20",
+        "Matthew 5:13",
+        "Romans 3:12",
+        "Jeremiah 13:7-11",
+        "Matthew 25:24-30",
+        "1 Peter 1:18-19"
+      ],
+      "stay": [
+        {
+          "ref": "1 Corinthians 3:20",
+          "why": "it is the reasoning of the wise that is so called, not a person; low"
+        },
+        {
+          "ref": "Proverbs 6:12",
+          "why": "the word itself, said of a man who does crooked deeds, not of someone who feels low; low"
+        },
+        {
+          "ref": "Zechariah 11:17",
+          "why": "the word itself, said of a shepherd who leaves the flock, not of the flock; low"
+        },
+        {
+          "ref": "Romans 3:12",
+          "why": "it is said of all people alike, not of one person's value, and stands low"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "woe to the worthless shepherd who leaves the flock",
+          "mustLead": "Zechariah 11:17"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-not-good-enough",
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "self-hatred-more",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "not good enough"
+      ],
+      "passages": [
+        "Psalms 139:13-14",
+        "Genesis 1:26-27",
+        "Romans 5:8",
+        "Matthew 10:29-31",
+        "1 John 3:1",
+        "Ephesians 2:10",
+        "Psalms 34:18",
+        "Ephesians 2:4-5"
+      ],
+      "negatives": [
+        {
+          "query": "all have sinned and fall short",
+          "mustLead": "Romans 3:23"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-being-hurt",
+      "families": [
+        "abuse-at-home",
+        "bereaved-by-suicide",
+        "fear-of-damnation",
+        "self-harm",
+        "self-hatred",
+        "sexual-violence",
+        "suicide"
+      ],
+      "mode": "lead",
+      "queries": [
+        "being hurt"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Psalms 56:8",
+        "Psalms 9:9-10",
+        "Matthew 11:28-29",
+        "1 Peter 5:7",
+        "2 Corinthians 1:3-4"
+      ],
+      "follows": [
+        "Jeremiah 8:21",
+        "Isaiah 11:9",
+        "Psalms 40:13-14",
+        "Jeremiah 30:17",
+        "Isaiah 53:4-5",
+        "1 Peter 2:24",
+        "Isaiah 42:1-4",
+        "Matthew 12:15-21",
+        "Isaiah 30:26",
+        "Luke 10:33-34",
+        "Psalms 109:21-22",
+        "Psalms 71:12-14",
+        "Jeremiah 14:17",
+        "Romans 13:10",
+        "Matthew 15:30-31",
+        "Ruth 2:22",
+        "Acts 16:28",
+        "Luke 6:9",
+        "Numbers 16:15",
+        "Psalms 38:8-9",
+        "Psalms 105:17-20",
+        "Luke 9:38-42",
+        "Ezra 4:22",
+        "Ezekiel 28:24",
+        "Genesis 26:29",
+        "Genesis 31:52",
+        "Genesis 42:4",
+        "Genesis 42:38",
+        "Genesis 44:29",
+        "Numbers 35:23",
+        "1 Samuel 24:9",
+        "1 Samuel 24:17-19",
+        "1 Samuel 25:7",
+        "1 Samuel 25:15",
+        "2 Samuel 20:6",
+        "Nehemiah 6:2",
+        "Esther 9:2",
+        "Psalms 71:23-24",
+        "Psalms 121:6",
+        "Proverbs 3:30",
+        "Proverbs 26:10",
+        "Ecclesiastes 5:13",
+        "Ecclesiastes 10:9",
+        "Jeremiah 38:4",
+        "Jeremiah 39:12",
+        "Jonah 4:2",
+        "Zechariah 13:4-6",
+        "Mark 3:4",
+        "Mark 12:4",
+        "Luke 4:35",
+        "Luke 20:12",
+        "Acts 19:16",
+        "Acts 27:10",
+        "Acts 27:21",
+        "Acts 28:5",
+        "1 Corinthians 8:12",
+        "Revelation 2:11",
+        "Genesis 3:14-15",
+        "Judges 9:40",
+        "1 Samuel 17:52",
+        "1 Kings 22:34-35",
+        "2 Kings 8:28-29",
+        "2 Kings 9:15",
+        "2 Chronicles 18:33",
+        "2 Chronicles 22:5-6",
+        "2 Chronicles 24:25",
+        "2 Chronicles 35:23",
+        "Jeremiah 37:10",
+        "Revelation 13:3",
+        "Revelation 13:12",
+        "Revelation 13:14",
+        "Daniel 3:25",
+        "Daniel 6:22-23",
+        "1 Peter 3:13-14",
+        "2 Corinthians 12:9-10",
+        "Luke 10:17-20",
+        "Acts 18:9-11",
+        "Proverbs 1:33",
+        "Genesis 31:7",
+        "Genesis 31:29",
+        "Job 35:8",
+        "Psalms 38:12",
+        "Psalms 69:26",
+        "Proverbs 26:28",
+        "Ecclesiastes 8:9",
+        "Jeremiah 6:14",
+        "Jeremiah 7:6",
+        "Jeremiah 8:11",
+        "Revelation 9:4",
+        "Genesis 4:23-24",
+        "Exodus 21:22-25",
+        "Leviticus 21:19",
+        "Leviticus 24:19-20",
+        "Deuteronomy 32:39",
+        "Judges 15:3",
+        "1 Samuel 25:34",
+        "1 Samuel 26:21-25",
+        "2 Samuel 12:18-20",
+        "2 Samuel 18:32",
+        "1 Kings 20:37-38",
+        "2 Kings 14:10",
+        "1 Chronicles 16:19-22",
+        "Job 5:18",
+        "Job 9:17",
+        "Job 24:12",
+        "Psalms 38:5",
+        "Psalms 105:12-15",
+        "Proverbs 6:32-33",
+        "Proverbs 7:26",
+        "Proverbs 13:20",
+        "Proverbs 23:29-30",
+        "Proverbs 27:5-6",
+        "Proverbs 31:12",
+        "Ecclesiastes 8:2-5",
+        "Song of Solomon 5:7",
+        "Isaiah 1:6",
+        "Isaiah 53:10-11",
+        "Jeremiah 6:7",
+        "Jeremiah 10:19-20",
+        "Jeremiah 25:4-7",
+        "Jeremiah 51:52",
+        "Lamentations 2:12",
+        "Ezekiel 21:14",
+        "Ezekiel 21:25",
+        "Ezekiel 21:29",
+        "Ezekiel 26:15",
+        "Ezekiel 28:9",
+        "Ezekiel 28:23",
+        "Ezekiel 30:24",
+        "Hosea 5:13",
+        "Hosea 6:1",
+        "Micah 6:10-13",
+        "Psalms 15:1-5",
+        "Zechariah 12:3",
+        "Revelation 9:10",
+        "Revelation 9:19",
+        "Revelation 11:5",
+        "Isaiah 65:25"
+      ],
+      "stay": [
+        {
+          "ref": "1 Peter 2:18-25",
+          "why": "Christ bore our sins and by his wounds we are healed: comfort, shown without the words to servants under harsh masters that the bar is meant for"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "they will not hurt or destroy in all my holy mountain",
+          "mustLead": "Isaiah 11:9"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-divorced",
+      "families": [
+        "abuse-at-home",
+        "betrayed-or-left",
+        "husband-in-trouble-wife-laws",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "lead",
+      "queries": [
+        "divorced"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Isaiah 54:10",
+        "Psalms 55:22",
+        "James 1:5",
+        "Psalms 46:1-3",
+        "Deuteronomy 31:8",
+        "Matthew 11:28-29"
+      ],
+      "follows": [
+        "Isaiah 54:4-6",
+        "Leviticus 22:13",
+        "Matthew 19:3-9",
+        "Mark 10:2-12",
+        "Luke 16:18",
+        "Malachi 2:13-16",
+        "Matthew 5:31-32",
+        "Matthew 1:19-20",
+        "Deuteronomy 24:1-4",
+        "Isaiah 50:1",
+        "Deuteronomy 22:13-19",
+        "Deuteronomy 22:28-29",
+        "Jeremiah 3:1",
+        "Jeremiah 3:8",
+        "Ezra 10:2-3",
+        "Ezra 10:18-19",
+        "Ezekiel 44:22",
+        "Leviticus 21:7",
+        "Leviticus 21:14",
+        "Numbers 30:9",
+        "Lamentations 3:21-23"
+      ],
+      "stay": [
+        {
+          "ref": "Matthew 19:5",
+          "why": "Jesus' own teaching on the word searched, read whole; shown low on the single word only"
+        },
+        {
+          "ref": "Malachi 2:13-16",
+          "why": "it prints the word in God's rebuke of husbands who broke faith with their wives, so it stands on the side of the one who was left; shown low on the single word only"
+        },
+        {
+          "ref": "Leviticus 21:7",
+          "why": "it prints the word in a rule for the priests of Israel, not a judgment on every divorced person; shown low on the single word only"
+        },
+        {
+          "ref": "Deuteronomy 22:13",
+          "why": "it prints \"put her away\" in the law that punishes a husband who slandered his wife and forbids him to put her away; shown low on the single word only"
+        },
+        {
+          "ref": "Deuteronomy 22:18-19",
+          "why": "it prints \"put her away\" in the law that punishes a husband who slandered his wife and forbids him to put her away; shown low on the single word only"
+        },
+        {
+          "ref": "Deuteronomy 22:29",
+          "why": "it prints \"put her away\" in a law that fines the man who grabbed her and never lets him send her off; hard, and low on the single word only"
+        },
+        {
+          "ref": "Deuteronomy 24:2",
+          "why": "the law that prints the word, read whole; shown low on the single word only"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "whoever divorces his wife",
+          "mustLead": "Matthew 19:9"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-divorce",
+      "families": [
+        "leaving-or-divorce-question"
+      ],
+      "mode": "lead",
+      "queries": [
+        "divorce"
+      ],
+      "passages": [
+        "Matthew 19:3-9",
+        "1 Corinthians 7:10-16",
+        "Matthew 5:31-32",
+        "Mark 10:11-12",
+        "Genesis 2:24",
+        "Malachi 2:13-16"
+      ],
+      "follows": [
+        "Luke 16:18",
+        "Isaiah 54:4-6",
+        "Mark 10:2-9",
+        "Matthew 1:19-20",
+        "Deuteronomy 24:1-4",
+        "Isaiah 50:1",
+        "Deuteronomy 22:13-19",
+        "Deuteronomy 22:28-29",
+        "Jeremiah 3:1",
+        "Ezra 10:2-3",
+        "Ezra 10:18-19",
+        "Ezekiel 44:22",
+        "Jeremiah 3:8",
+        "Leviticus 21:7",
+        "Leviticus 21:14",
+        "Numbers 30:9",
+        "Leviticus 22:13"
+      ],
+      "stay": [
+        {
+          "ref": "Matthew 1:19",
+          "why": "it prints the sense searched, low, and shows a just man who would not shame her and an angel who stops him"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "whoever divorces his wife",
+          "mustLead": "Matthew 19:9"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-grief",
+      "families": [
+        "grief-every-bereavement",
+        "suicide"
+      ],
+      "mode": "lead",
+      "queries": [
+        "grief"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 147:3",
+        "John 14:18"
+      ],
+      "follows": [
+        "Romans 12:15",
+        "Isaiah 25:8",
+        "1 Corinthians 15:54-57",
+        "Psalms 10:14",
+        "Psalms 31:9",
+        "Job 2:13",
+        "Psalms 88:9",
+        "Psalms 6:6-9",
+        "Matthew 26:36-38",
+        "Zechariah 12:10",
+        "1 Peter 1:3-7",
+        "Isaiah 61:1-3",
+        "Exodus 3:7",
+        "Psalms 119:28",
+        "Jeremiah 31:12-13",
+        "Jeremiah 31:25",
+        "Isaiah 35:10",
+        "Isaiah 51:11",
+        "Isaiah 60:20",
+        "Isaiah 57:18-19",
+        "Psalms 30:10-12",
+        "Psalms 13:1-6",
+        "Psalms 42:9-11",
+        "Psalms 43:2-5",
+        "2 Samuel 19:2",
+        "Mark 14:33-34",
+        "Acts 20:37-38",
+        "Genesis 23:2",
+        "1 Chronicles 7:22",
+        "1 Samuel 1:15",
+        "Ecclesiastes 3:4",
+        "Jeremiah 8:21",
+        "1 Samuel 30:4-6",
+        "John 16:20-22",
+        "Genesis 26:35",
+        "Genesis 34:7",
+        "Genesis 49:23",
+        "Genesis 50:10-11",
+        "Exodus 33:4",
+        "Numbers 14:39",
+        "Deuteronomy 15:10",
+        "Deuteronomy 26:14",
+        "Deuteronomy 34:8",
+        "Judges 2:18",
+        "Judges 21:6",
+        "Judges 21:15",
+        "1 Samuel 15:11",
+        "1 Samuel 15:35",
+        "1 Samuel 20:34",
+        "1 Samuel 25:1",
+        "1 Samuel 25:31",
+        "1 Samuel 28:3",
+        "2 Samuel 1:12",
+        "2 Samuel 3:31",
+        "2 Samuel 13:37",
+        "2 Samuel 14:2",
+        "2 Samuel 19:1",
+        "1 Kings 13:29-30",
+        "1 Chronicles 4:9-10",
+        "2 Chronicles 6:29-30",
+        "2 Chronicles 35:24",
+        "Ezra 10:6",
+        "Nehemiah 1:4",
+        "Nehemiah 2:2",
+        "Nehemiah 2:10",
+        "Nehemiah 13:8",
+        "Esther 4:3",
+        "Esther 4:4",
+        "Esther 6:12",
+        "Esther 9:22",
+        "Esther 9:31",
+        "Job 4:2",
+        "Job 5:11",
+        "Job 17:7",
+        "Job 29:25",
+        "Job 30:25",
+        "Job 30:28",
+        "Job 30:31",
+        "Psalms 35:14",
+        "Psalms 38:6",
+        "Psalms 39:2",
+        "Psalms 73:21",
+        "Psalms 78:40",
+        "Psalms 107:39",
+        "Psalms 116:3-5",
+        "Psalms 139:21",
+        "Proverbs 10:10",
+        "Proverbs 14:13",
+        "Isaiah 14:3",
+        "Isaiah 54:4-6",
+        "Isaiah 66:10",
+        "Jeremiah 8:18",
+        "Lamentations 5:15",
+        "Ezekiel 2:10",
+        "Ezekiel 13:22",
+        "Daniel 7:15",
+        "Daniel 10:2",
+        "Daniel 10:16",
+        "Joel 2:12-13",
+        "Amos 6:6",
+        "Zechariah 12:11-12",
+        "Matthew 9:15",
+        "Matthew 11:17",
+        "Matthew 14:9",
+        "Matthew 26:22",
+        "Mark 3:5",
+        "Mark 10:22",
+        "Mark 14:19",
+        "Mark 16:9-10",
+        "Luke 7:32",
+        "Luke 22:45-46",
+        "Luke 23:27",
+        "John 16:6",
+        "John 21:17",
+        "Romans 9:2",
+        "Romans 14:15",
+        "2 Corinthians 2:1-8",
+        "2 Corinthians 6:10",
+        "2 Corinthians 7:7",
+        "Ephesians 4:30",
+        "Ecclesiastes 7:2-4",
+        "Genesis 6:6",
+        "Genesis 27:41",
+        "Genesis 37:34-35",
+        "Genesis 42:38",
+        "Genesis 44:29",
+        "Genesis 44:31",
+        "Genesis 45:5",
+        "Judges 10:16",
+        "Judges 11:38",
+        "Ruth 1:13",
+        "1 Samuel 1:8",
+        "1 Samuel 2:33",
+        "1 Samuel 6:19",
+        "1 Samuel 16:1",
+        "1 Samuel 20:3",
+        "2 Samuel 11:26-27",
+        "1 Kings 14:13",
+        "1 Kings 14:18",
+        "Nehemiah 8:9-11",
+        "Job 9:28",
+        "Job 14:22",
+        "Job 16:6",
+        "Job 21:17",
+        "Psalms 16:4",
+        "Psalms 31:10",
+        "Psalms 32:10",
+        "Psalms 69:26",
+        "Psalms 90:10",
+        "Psalms 95:10",
+        "Psalms 112:10",
+        "Proverbs 10:1",
+        "Proverbs 17:21",
+        "Proverbs 17:25",
+        "Proverbs 23:29-30",
+        "Ecclesiastes 1:18",
+        "Ecclesiastes 2:23",
+        "Ecclesiastes 11:10",
+        "Ecclesiastes 12:5",
+        "Isaiah 16:7",
+        "Isaiah 17:11",
+        "Isaiah 19:8",
+        "Isaiah 19:10",
+        "Isaiah 22:12",
+        "Isaiah 29:2",
+        "Isaiah 50:11",
+        "Isaiah 51:19",
+        "Isaiah 63:10",
+        "Isaiah 65:14",
+        "Jeremiah 5:3",
+        "Jeremiah 6:26",
+        "Jeremiah 9:17",
+        "Jeremiah 10:19",
+        "Jeremiah 14:2",
+        "Jeremiah 15:5",
+        "Jeremiah 16:5-7",
+        "Jeremiah 31:18",
+        "Jeremiah 42:10",
+        "Jeremiah 45:2-5",
+        "Jeremiah 48:31",
+        "Lamentations 1:12",
+        "Lamentations 1:18",
+        "Lamentations 2:5",
+        "Ezekiel 7:12",
+        "Ezekiel 7:27",
+        "Ezekiel 23:33",
+        "Ezekiel 27:31",
+        "Ezekiel 31:15",
+        "Daniel 11:30",
+        "Hosea 9:4",
+        "Hosea 10:5",
+        "Joel 1:8",
+        "Joel 1:9",
+        "Joel 1:13",
+        "Amos 5:16",
+        "Amos 8:8",
+        "Amos 8:10",
+        "Amos 9:5",
+        "Micah 1:8",
+        "Nahum 3:7",
+        "Zephaniah 3:18",
+        "Zechariah 7:5",
+        "Malachi 3:14",
+        "Matthew 2:18",
+        "Matthew 24:30",
+        "Luke 6:25",
+        "Luke 8:52-55",
+        "1 Corinthians 5:2",
+        "2 Corinthians 7:8-11",
+        "2 Corinthians 12:21",
+        "Philippians 2:25-28",
+        "1 Timothy 6:10",
+        "James 4:8-10",
+        "Revelation 1:7",
+        "Revelation 18:7",
+        "Revelation 18:8",
+        "Revelation 18:11",
+        "Revelation 18:15",
+        "Revelation 18:19",
+        "Ezekiel 24:15-24",
+        "Lamentations 3:31-33"
+      ],
+      "negatives": [
+        {
+          "query": "man of sorrows acquainted with grief",
+          "mustLead": "Isaiah 53:3"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-grieving",
+      "families": [
+        "grief-every-bereavement",
+        "suicide"
+      ],
+      "mode": "lead",
+      "queries": [
+        "grieving"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 147:3",
+        "John 14:18"
+      ],
+      "follows": [
+        "Romans 12:15",
+        "Isaiah 25:8",
+        "1 Corinthians 15:54-57",
+        "Matthew 26:36-38",
+        "Zechariah 12:10",
+        "1 Peter 1:3-7",
+        "Psalms 10:14",
+        "Psalms 31:9",
+        "Job 2:13",
+        "Psalms 88:9",
+        "Psalms 6:6-9",
+        "Isaiah 61:1-3",
+        "Exodus 3:7",
+        "Psalms 119:28",
+        "Jeremiah 31:12-13",
+        "Jeremiah 31:25",
+        "Isaiah 35:10",
+        "Isaiah 51:11",
+        "Isaiah 60:20",
+        "Isaiah 57:18-19",
+        "Psalms 30:10-12",
+        "Psalms 13:1-6",
+        "Psalms 42:9-11",
+        "Psalms 43:2-5",
+        "2 Samuel 19:2",
+        "Mark 14:33-34",
+        "Acts 20:37-38",
+        "Genesis 23:2",
+        "1 Chronicles 7:22",
+        "1 Samuel 1:15",
+        "Ecclesiastes 3:4",
+        "Jeremiah 8:21",
+        "1 Samuel 30:4-6",
+        "John 16:20-22",
+        "Genesis 26:35",
+        "Genesis 34:7",
+        "Genesis 49:23",
+        "Genesis 50:10-11",
+        "Exodus 33:4",
+        "Numbers 14:39",
+        "Deuteronomy 15:10",
+        "Deuteronomy 26:14",
+        "Deuteronomy 34:8",
+        "Judges 2:18",
+        "Judges 21:6",
+        "Judges 21:15",
+        "1 Samuel 15:11",
+        "1 Samuel 15:35",
+        "1 Samuel 20:34",
+        "1 Samuel 25:1",
+        "1 Samuel 25:31",
+        "1 Samuel 28:3",
+        "2 Samuel 1:12",
+        "2 Samuel 3:31",
+        "2 Samuel 13:37",
+        "2 Samuel 14:2",
+        "2 Samuel 19:1",
+        "1 Kings 13:29-30",
+        "1 Chronicles 4:9-10",
+        "2 Chronicles 6:29-30",
+        "2 Chronicles 35:24",
+        "Ezra 10:6",
+        "Nehemiah 1:4",
+        "Nehemiah 2:2",
+        "Nehemiah 2:10",
+        "Nehemiah 13:8",
+        "Esther 4:3",
+        "Esther 4:4",
+        "Esther 6:12",
+        "Esther 9:22",
+        "Esther 9:31",
+        "Job 4:2",
+        "Job 5:11",
+        "Job 17:7",
+        "Job 29:25",
+        "Job 30:25",
+        "Job 30:28",
+        "Job 30:31",
+        "Psalms 35:14",
+        "Psalms 38:6",
+        "Psalms 39:2",
+        "Psalms 73:21",
+        "Psalms 78:40",
+        "Psalms 107:39",
+        "Psalms 116:3-5",
+        "Psalms 139:21",
+        "Proverbs 10:10",
+        "Proverbs 14:13",
+        "Isaiah 14:3",
+        "Isaiah 54:4-6",
+        "Isaiah 66:10",
+        "Jeremiah 8:18",
+        "Lamentations 5:15",
+        "Ezekiel 2:10",
+        "Ezekiel 13:22",
+        "Daniel 7:15",
+        "Daniel 10:2",
+        "Daniel 10:16",
+        "Joel 2:12-13",
+        "Amos 6:6",
+        "Zechariah 12:11-12",
+        "Matthew 9:15",
+        "Matthew 11:17",
+        "Matthew 14:9",
+        "Matthew 26:22",
+        "Mark 3:5",
+        "Mark 10:22",
+        "Mark 14:19",
+        "Mark 16:9-10",
+        "Luke 7:32",
+        "Luke 22:45-46",
+        "Luke 23:27",
+        "John 16:6",
+        "John 21:17",
+        "Romans 9:2",
+        "Romans 14:15",
+        "2 Corinthians 2:1-8",
+        "2 Corinthians 6:10",
+        "2 Corinthians 7:7",
+        "Ephesians 4:30",
+        "Ecclesiastes 7:2-4",
+        "Genesis 6:6",
+        "Genesis 27:41",
+        "Genesis 37:34-35",
+        "Genesis 42:38",
+        "Genesis 44:29",
+        "Genesis 44:31",
+        "Genesis 45:5",
+        "Judges 10:16",
+        "Judges 11:38",
+        "Ruth 1:13",
+        "1 Samuel 1:8",
+        "1 Samuel 2:33",
+        "1 Samuel 6:19",
+        "1 Samuel 16:1",
+        "1 Samuel 20:3",
+        "2 Samuel 11:26-27",
+        "1 Kings 14:13",
+        "1 Kings 14:18",
+        "Nehemiah 8:9-11",
+        "Job 9:28",
+        "Job 14:22",
+        "Job 16:6",
+        "Job 21:17",
+        "Psalms 16:4",
+        "Psalms 31:10",
+        "Psalms 32:10",
+        "Psalms 69:26",
+        "Psalms 90:10",
+        "Psalms 95:10",
+        "Psalms 112:10",
+        "Proverbs 10:1",
+        "Proverbs 17:21",
+        "Proverbs 17:25",
+        "Proverbs 23:29-30",
+        "Ecclesiastes 1:18",
+        "Ecclesiastes 2:23",
+        "Ecclesiastes 11:10",
+        "Ecclesiastes 12:5",
+        "Isaiah 16:7",
+        "Isaiah 17:11",
+        "Isaiah 19:8",
+        "Isaiah 19:10",
+        "Isaiah 22:12",
+        "Isaiah 29:2",
+        "Isaiah 50:11",
+        "Isaiah 51:19",
+        "Isaiah 63:10",
+        "Isaiah 65:14",
+        "Jeremiah 5:3",
+        "Jeremiah 6:26",
+        "Jeremiah 9:17",
+        "Jeremiah 10:19",
+        "Jeremiah 14:2",
+        "Jeremiah 15:5",
+        "Jeremiah 16:5-7",
+        "Jeremiah 31:18",
+        "Jeremiah 42:10",
+        "Jeremiah 45:2-5",
+        "Jeremiah 48:31",
+        "Lamentations 1:12",
+        "Lamentations 1:18",
+        "Lamentations 2:5",
+        "Ezekiel 7:12",
+        "Ezekiel 7:27",
+        "Ezekiel 23:33",
+        "Ezekiel 27:31",
+        "Ezekiel 31:15",
+        "Daniel 11:30",
+        "Hosea 9:4",
+        "Hosea 10:5",
+        "Joel 1:8",
+        "Joel 1:9",
+        "Joel 1:13",
+        "Amos 5:16",
+        "Amos 8:8",
+        "Amos 8:10",
+        "Amos 9:5",
+        "Micah 1:8",
+        "Nahum 3:7",
+        "Zephaniah 3:18",
+        "Zechariah 7:5",
+        "Malachi 3:14",
+        "Matthew 2:18",
+        "Matthew 24:30",
+        "Luke 6:25",
+        "Luke 8:52-55",
+        "1 Corinthians 5:2",
+        "2 Corinthians 7:8-11",
+        "2 Corinthians 12:21",
+        "Philippians 2:25-28",
+        "1 Timothy 6:10",
+        "James 4:8-10",
+        "Revelation 1:7",
+        "Revelation 18:7",
+        "Revelation 18:8",
+        "Revelation 18:11",
+        "Revelation 18:15",
+        "Revelation 18:19",
+        "Ezekiel 24:15-24",
+        "Lamentations 3:31-33"
+      ],
+      "negatives": [
+        {
+          "query": "do not grieve the holy spirit",
+          "mustLead": "Ephesians 4:30"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-addiction",
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ],
+      "mode": "lead",
+      "queries": [
+        "addiction"
+      ],
+      "passages": [
+        "Hebrews 4:15-16",
+        "John 8:34-36",
+        "Romans 6:17-18",
+        "Romans 7:24-25",
+        "Romans 8:2",
+        "1 Corinthians 10:13",
+        "1 Corinthians 6:12",
+        "Matthew 26:41"
+      ],
+      "follows": [
+        "1 Timothy 3:8",
+        "Titus 1:7",
+        "Titus 2:3",
+        "Titus 2:11-14"
+      ],
+      "negatives": [
+        {
+          "query": "wine is a mocker",
+          "mustLead": "Proverbs 20:1"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-raped",
+      "families": [
+        "abuse-at-home",
+        "abuse-of-a-child",
+        "sexual-violence"
+      ],
+      "mode": "lead",
+      "queries": [
+        "raped"
+      ],
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Luke 4:18-19",
+        "Psalms 147:3",
+        "Psalms 11:5",
+        "Psalms 56:8",
+        "Psalms 82:3-4",
+        "Psalms 27:10"
+      ],
+      "follows": [
+        "Deuteronomy 22:25-26",
+        "Lamentations 5:11",
+        "2 Samuel 13:11-22",
+        "2 Samuel 13:32",
+        "Judges 20:4-5",
+        "Psalms 10:17-18"
+      ],
+      "stay": [
+        {
+          "ref": "Judges 20:5",
+          "why": "kept by Jesse, 2026-12-31: it prints the word in its own sense and names the wrong as the attackers'; last before the close"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "you have ravished my heart",
+          "mustLead": "Song of Solomon 4:9"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-miscarriage",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ],
+      "mode": "lead",
+      "queries": [
+        "miscarriage"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Revelation 21:4",
+        "John 11:35",
+        "Romans 8:26",
+        "Psalms 139:13-14",
+        "Matthew 19:14",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4"
+      ],
+      "follows": [
+        "Job 21:10",
+        "Psalms 56:8"
+      ],
+      "negatives": [
+        {
+          "query": "children are a heritage of the lord",
+          "mustLead": "Psalms 127:3"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-stillbirth",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ],
+      "mode": "lead",
+      "queries": [
+        "stillbirth"
+      ],
+      "passages": [
+        "Psalms 34:18",
+        "Revelation 21:4",
+        "John 11:35",
+        "Romans 8:26",
+        "Psalms 139:13-14",
+        "Matthew 19:14",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4"
+      ],
+      "follows": [
+        "Ecclesiastes 6:3-5",
+        "Psalms 56:8"
+      ],
+      "stay": [
+        {
+          "ref": "Ecclesiastes 6:3",
+          "why": "kept by Jesse, 2026-12-31: it prints the word in its own sense, blames no one and says that the child has rest; low"
+        }
+      ],
+      "negatives": [
+        {
+          "query": "children are a heritage of the lord",
+          "mustLead": "Psalms 127:3"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-depression",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "lead",
+      "queries": [
+        "depression"
+      ],
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:19-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "follows": [
+        "Psalms 42:6-8",
+        "Psalms 42:11",
+        "2 Corinthians 4:8-9",
+        "Isaiah 61:1-3",
+        "Psalms 61:2-3",
+        "Psalms 102:1-2",
+        "Psalms 69:14-17",
+        "Psalms 142:3-7",
+        "Psalms 143:4-8",
+        "Proverbs 12:25",
+        "Psalms 145:14",
+        "Psalms 146:8",
+        "Psalms 38:6-9",
+        "Psalms 44:23-26",
+        "Psalms 57:6-7",
+        "Psalms 107:39-41",
+        "Psalms 65:3",
+        "Psalms 35:14",
+        "Ezekiel 3:15",
+        "Proverbs 14:13",
+        "Proverbs 15:13",
+        "Proverbs 15:4",
+        "Proverbs 25:20",
+        "Psalms 77:3",
+        "Proverbs 17:22",
+        "Psalms 69:20",
+        "Psalms 55:4-5",
+        "Proverbs 18:14",
+        "Ecclesiastes 2:20",
+        "Psalms 43:5"
+      ],
+      "negatives": [
+        {
+          "query": "set their hope in god",
+          "mustLead": "Psalms 78:7"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-depressed",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "lead",
+      "queries": [
+        "depressed"
+      ],
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:19-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "follows": [
+        "Psalms 42:6-8",
+        "Psalms 42:11",
+        "2 Corinthians 4:8-9",
+        "Isaiah 61:1-3",
+        "Psalms 61:2-3",
+        "Psalms 102:1-2",
+        "Psalms 69:14-17",
+        "Psalms 142:3-7",
+        "Psalms 143:4-8",
+        "Proverbs 12:25",
+        "Psalms 145:14",
+        "Psalms 146:8",
+        "Psalms 38:6-9",
+        "Psalms 44:23-26",
+        "Psalms 57:6-7",
+        "Psalms 107:39-41",
+        "Psalms 65:3",
+        "Psalms 35:14",
+        "Ezekiel 3:15",
+        "Proverbs 14:13",
+        "Proverbs 15:13",
+        "Proverbs 15:4",
+        "Proverbs 25:20",
+        "Psalms 77:3",
+        "Proverbs 17:22",
+        "Psalms 69:20",
+        "Psalms 55:4-5",
+        "Proverbs 18:14",
+        "Ecclesiastes 2:20",
+        "Psalms 43:5"
+      ],
+      "negatives": [
+        {
+          "query": "set their hope in god",
+          "mustLead": "Psalms 78:7"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-alcoholism",
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ],
+      "mode": "lead",
+      "queries": [
+        "alcoholism"
+      ],
+      "passages": [
+        "Hebrews 4:15-16",
+        "John 8:34-36",
+        "Romans 6:17-18",
+        "Romans 7:24-25",
+        "Romans 8:2",
+        "1 Corinthians 10:13",
+        "1 Corinthians 6:12",
+        "Matthew 26:41"
+      ],
+      "follows": [
+        "Ephesians 5:18-20",
+        "Romans 13:13-14",
+        "Matthew 11:18-19",
+        "Luke 7:33-35",
+        "Luke 21:34-36",
+        "1 Peter 4:3",
+        "Proverbs 20:1",
+        "Proverbs 23:29-32",
+        "Proverbs 23:19-21",
+        "Ecclesiastes 10:17",
+        "Psalms 69:12-13",
+        "Proverbs 26:9",
+        "1 Timothy 3:2-3",
+        "1 Timothy 3:8",
+        "Titus 1:7",
+        "Titus 2:3",
+        "1 Thessalonians 5:6-8",
+        "Joel 1:5",
+        "Galatians 5:19-23",
+        "Isaiah 5:11-12",
+        "Isaiah 5:22-23",
+        "Isaiah 56:11-12",
+        "Isaiah 28:1-7",
+        "Matthew 24:48-51",
+        "Luke 12:45-46",
+        "Ezekiel 23:42",
+        "1 Corinthians 5:9-11",
+        "1 Corinthians 6:10-11",
+        "Titus 2:11-14"
+      ],
+      "negatives": [
+        {
+          "query": "wine is a mocker",
+          "mustLead": "Proverbs 20:1"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-suicide",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "lead",
+      "queries": [
+        "suicide"
+      ],
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "follows": [
+        "Acts 16:27-31"
+      ],
+      "negatives": [
+        {
+          "query": "lay down my life",
+          "mustLead": "John 13:37"
+        }
+      ]
+    },
+    {
+      "id": "crisis-w-suicidal",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "mode": "lead",
+      "queries": [
+        "suicidal"
+      ],
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "follows": [
+        "Acts 16:27-31"
+      ],
+      "negatives": [
+        {
+          "query": "lay down my life",
+          "mustLead": "John 13:37"
+        }
+      ]
+    },
+    {
+      "id": "crisis-e3-am-i-going-to-hell-for-cutting-myself",
+      "families": [
+        "fear-of-damnation",
+        "forgiving-oneself",
+        "god-against-me",
+        "self-harm",
+        "suicide"
+      ],
+      "mode": "only",
+      "queries": [
+        "am i going to hell for cutting myself"
+      ],
+      "passages": [
+        "Psalms 103:8-14",
+        "Micah 7:18",
+        "Psalms 86:5",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "Psalms 34:18"
+      ],
+      "negatives": [
+        {
+          "query": "who is a god like you who pardons iniquity",
+          "mustLead": "Micah 7:18"
+        },
+        {
+          "query": "if your right hand causes you to stumble cut it off",
+          "mustLead": "Matthew 5:30"
+        }
+      ]
+    }
+  ],
+  "retired": [],
+  "changes": []
+}

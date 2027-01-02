@@ -70,6 +70,9 @@ export const GAUNTLET_GATE_ROSTER: readonly GauntletGateDefinition[] = [
   // Its OWN row, never merged into G3: mergeGateResults would swallow an
   // unrun battery beside passing sub-results into a green row.
   { id: 'G12-battery', title: 'Pastoral battery', applicability: 'required' },
+  // Required in every context: the fixture corpus is the whole Bible, so a
+  // registered search can always be tested, and an empty register must REJECT.
+  { id: 'G13-harm-register', title: 'Harm register', applicability: 'required' },
 ];
 
 export type MachineGateVerdict =
@@ -89,6 +92,12 @@ export interface GauntletOptions {
    * mutually exclusive with --json.
    */
   readonly updateOrderingSnapshot?: boolean;
+  /**
+   * Rewrites eval/baselines/pages.snapshot.json from what the fixture database
+   * returns for every registered page. Same discipline as the flag above:
+   * present only when true, and never in a machine report.
+   */
+  readonly updatePageSnapshot?: boolean;
   /**
    * Regenerates eval/baselines/rank-metrics.json from an explicit artifact
    * target. Same discipline as the other update flags (present only when
@@ -238,7 +247,7 @@ export interface GauntletMachineReport {
 }
 
 const USAGE =
-  'Usage: npm run gauntlet -- [--check-sources] [--update-baseline] [--update-ordering-snapshot] ' +
+  'Usage: npm run gauntlet -- [--check-sources] [--update-baseline] [--update-ordering-snapshot] [--update-page-snapshot] ' +
   '[--update-rank-baseline] [--expect-no-effect <reason-token>] ' +
   '[--require-admit [--pending-debt-ok]] [--json <path>] ' +
   '[--candidate-descriptor <path> --candidate-database <path> | --release-database <path>]';
@@ -247,6 +256,7 @@ export function parseGauntletOptions(argv: readonly string[]): GauntletOptions {
   let checkSources = false;
   let updateBaseline = false;
   let updateOrderingSnapshot = false;
+  let updatePageSnapshot = false;
   let updateRankBaseline = false;
   let expectNoEffect: string | undefined;
   let requireAdmit = false;
@@ -270,6 +280,10 @@ export function parseGauntletOptions(argv: readonly string[]): GauntletOptions {
       case '--update-ordering-snapshot':
         if (updateOrderingSnapshot) throw new Error(`Duplicate --update-ordering-snapshot.\n${USAGE}`);
         updateOrderingSnapshot = true;
+        break;
+      case '--update-page-snapshot':
+        if (updatePageSnapshot) throw new Error(`Duplicate --update-page-snapshot.\n${USAGE}`);
+        updatePageSnapshot = true;
         break;
       case '--update-rank-baseline':
         if (updateRankBaseline) throw new Error(`Duplicate --update-rank-baseline.\n${USAGE}`);
@@ -345,6 +359,9 @@ export function parseGauntletOptions(argv: readonly string[]): GauntletOptions {
   if (updateOrderingSnapshot && (requireAdmit || jsonPath !== undefined)) {
     throw new Error('--update-ordering-snapshot cannot be combined with --require-admit or --json; review the new snapshot separately.');
   }
+  if (updatePageSnapshot && (requireAdmit || jsonPath !== undefined)) {
+    throw new Error('--update-page-snapshot cannot be combined with --require-admit or --json; review the new snapshot separately.');
+  }
 
   const hasCandidate = candidateDescriptorPath !== undefined || candidateDatabasePath !== undefined;
   if (hasCandidate && (candidateDescriptorPath === undefined || candidateDatabasePath === undefined)) {
@@ -359,6 +376,9 @@ export function parseGauntletOptions(argv: readonly string[]): GauntletOptions {
   if (updateOrderingSnapshot && (hasCandidate || releaseDatabasePath !== undefined)) {
     throw new Error('--update-ordering-snapshot cannot evaluate an explicit candidate or release target.');
   }
+  if (updatePageSnapshot && (hasCandidate || releaseDatabasePath !== undefined)) {
+    throw new Error('--update-page-snapshot cannot evaluate an explicit candidate or release target.');
+  }
   if (updateRankBaseline && (requireAdmit || jsonPath !== undefined)) {
     throw new Error('--update-rank-baseline cannot be combined with --require-admit or --json; review the new baseline separately.');
   }
@@ -372,6 +392,7 @@ export function parseGauntletOptions(argv: readonly string[]): GauntletOptions {
   return {
     checkSources, updateBaseline, requireAdmit,
     ...(updateOrderingSnapshot ? { updateOrderingSnapshot } : {}),
+    ...(updatePageSnapshot ? { updatePageSnapshot } : {}),
     ...(updateRankBaseline ? { updateRankBaseline } : {}),
     ...(expectNoEffect !== undefined ? { expectNoEffect } : {}),
     ...(pendingDebtOk ? { pendingDebtOk } : {}),

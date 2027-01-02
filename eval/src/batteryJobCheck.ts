@@ -1,13 +1,17 @@
 /**
- * CLI for the `battery (full artifact)` CI job.
+ * CLI for the check of a release database (the mint and the `battery (full
+ * artifact)` CI job, through eval/scripts/checkReleaseDatabase.mjs).
  *
- * `check <report.json>` — the job's SOLE success criterion: exits non-zero
- * unless the machine report exists, parses, carries a G12-battery row with
- * status pass and applicability required, and includes the battery evidence
- * section. A missing report (the gauntlet's early-abort path writes none)
- * is red, never green. The tolerated non-G12 rows and the run verdict are
- * always printed under an advisory banner so the REJECT this job tolerates
- * stays visible.
+ * `release <report.json>` — the SOLE success criterion of both: `check`, and
+ * the report must hold a row for every gate of the gauntlet's roster.
+ *
+ * `check <report.json>` — exits non-zero unless
+ * the machine report exists, parses and satisfies `checkReleaseReport`: the
+ * battery (G12) and the harm register (G13) ran and passed, the golden
+ * fixtures (G3) hold but for pending ones, and no gate failed outside a named
+ * advisory list. A missing report (the gauntlet's early-abort path writes
+ * none) is red, never green. Every other row and the run verdict are always
+ * printed so the REJECT this check tolerates stays visible.
  *
  * `compare <left.json> <right.json>` — byte-compares the two OS legs' G12 +
  * battery sections via canonical JSON.
@@ -17,10 +21,11 @@ import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { isAbsolute, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { batteryComparableSection, checkBatteryJobReport } from './gates/rankMetrics.js';
+import { batteryComparableSection } from './gates/rankMetrics.js';
+import { GAUNTLET_GATE_ROSTER } from './gauntletMachineReport.js';
+import { ADVISORY_ON_RELEASE, checkReleaseReport } from './gates/releaseReport.js';
 
-const ADVISORY_BANNER =
-  'advisory in this job — these rows are merge-enforced by the verify job on the fixture identity';
+const ADVISORY_BANNER = `every other gate; only ${Object.keys(ADVISORY_ON_RELEASE).join(', ')} may fail here`;
 
 // `npm run battery:check --workspace eval` executes with cwd = <repo>/eval,
 // while the workflow and the docs pass repository-root-relative report paths
@@ -55,16 +60,16 @@ function emit(lines: readonly string[]): void {
   }
 }
 
-function runCheck(path: string): number {
+function runCheck(path: string, roster: readonly string[] = []): number {
   const resolved = resolveReportPath(path);
-  const check = checkBatteryJobReport(parseReport(resolved));
-  const lines = [`## Battery checker — ${path}`, `reading ${resolved}`, '', `### ${ADVISORY_BANNER}`, ...check.advisory, ''];
+  const check = checkReleaseReport(parseReport(resolved), roster);
+  const lines = [`## Release database checker — ${path}`, `reading ${resolved}`, '', `### ${ADVISORY_BANNER}`, ...check.advisory, ''];
   if (check.ok) {
     const tolerated = check.advisory.some((line) => line.startsWith('G12-battery warn'));
     lines.push(
       tolerated
-        ? 'G12-battery: warn (required, tolerated — read the vacuity advisory above) — checker green'
-        : 'G12-battery: pass (required) — checker green',
+        ? 'G12-battery: warn (required, tolerated — read the vacuity advisory above), G13-harm-register: pass — checker green'
+        : 'G12-battery: pass (required), G13-harm-register: pass — checker green',
     );
   } else {
     lines.push('### Checker failures');
@@ -96,9 +101,11 @@ function runCompare(leftPath: string, rightPath: string): number {
 const [mode, ...paths] = process.argv.slice(2);
 if (mode === 'check' && paths.length === 1) {
   process.exitCode = runCheck(paths[0]!);
+} else if (mode === 'release' && paths.length === 1) {
+  process.exitCode = runCheck(paths[0]!, GAUNTLET_GATE_ROSTER.map((definition) => definition.id));
 } else if (mode === 'compare' && paths.length === 2) {
   process.exitCode = runCompare(paths[0]!, paths[1]!);
 } else {
-  process.stderr.write('Usage: battery-check check <report.json> | compare <left.json> <right.json>\n');
+  process.stderr.write('Usage: battery-check release <report.json> | check <report.json> | compare <left.json> <right.json>\n');
   process.exitCode = 2;
 }

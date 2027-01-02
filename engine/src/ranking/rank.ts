@@ -32,6 +32,12 @@ export interface RankedResult {
 
 export interface RankOptions {
   readonly budgets?: SignalBudgets;
+  /**
+   * Most results returned. Left out, an ordinary search returns 25 and a
+   * whole-search page returns every row it has. A whole number of zero or
+   * more: `createEngine` throws a `RangeError` for anything else, and zero
+   * returns no results.
+   */
   readonly limit?: number;
   /**
    * Most results allowed from one passage group, applied ONLY to results

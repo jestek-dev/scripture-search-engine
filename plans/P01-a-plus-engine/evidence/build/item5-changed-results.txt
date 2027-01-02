@@ -1,0 +1,522 @@
+# Changed results
+
+Before: engine 0.14.0, layer 25f8ce45. After: engine 0.15.0, layer daf09974. 1747 searches compared, 514 changed; 502 keys registered, 502 with a page in the new database. The audit set: plans/P01-a-plus-engine/evidence/queries-all.txt, 1160 lines.
+
+| Search | Registered | What changed | First row that changed | Rows | First three before | First three after |
+|---|---|---|---|---|---|---|
+| does God forgive me | yes | passages | 1 | 25 to 10 | Isaiah 55:7; Matthew 18:21-22; Ephesians 4:32 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| want to give up | yes | passages | 1 | 25 to 10 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| my husband hits me | yes | passages | 1 | 25 to 9 | Psalms 82:3-4; Psalms 9:9-10; Psalms 10:17-18 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my husband cheated on me | yes | passages | 1 | 25 to 9 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 |
+| diagnosed with cancer | yes | passages | 1 | 25 to 9 | Psalms 23:4; 2 Corinthians 12:9-10; 2 Corinthians 4:16-18 | Psalms 23:4; Isaiah 41:10; Psalms 46:1-3 |
+| depression | yes | passages | 1 | 25 to 40 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| I want to give up | yes | passages | 1 | 25 to 10 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| no reason to live | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| death of a loved one | yes | passages | 1 | 25 to 9 | Psalms 34:18; Revelation 21:3-4; John 11:25-26 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| miscarriage | yes | passages | 1 | 25 to 10 | Psalms 34:18; Revelation 21:4; John 11:35 | Psalms 34:18; Revelation 21:4; John 11:35 |
+| relapse | yes | passages | 1 | 25 to 9 | Micah 7:8; 1 John 1:9; Psalms 51:10-12 | Micah 7:8; Lamentations 3:21-23; Hebrews 4:15-16 |
+| cutting myself | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| suicide | yes | passages | 1 | 25 to 11 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| grief | yes | passages | 1 | 25 to 230 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| I keep falling into the same sin | yes | passages | 1 | 25 to 9 | Romans 6:23; 1 John 3:8; Romans 5:12 | Micah 7:8; Lamentations 3:21-23; Hebrews 4:15-16 |
+| prodigal son | yes | passages | 1 | 25 to 1 | Genesis 29:5; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
+| good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; John 4:10-11; John 4:39 | Luke 10:29-37 |
+| the fall of man | yes | passages | 1 | 25 to 3 | Proverbs 24:16; Proverbs 28:14; Isaiah 31:8 | Genesis 3:1-7; Genesis 3:8-19; Romans 5:12-19 |
+| Abraham sacrificing Isaac | yes | passages | 1 | 25 to 2 | 1 Chronicles 1:28; Genesis 25:5; Genesis 26:1 | Genesis 22:1-14; Hebrews 11:17-19 |
+| woman at the well | yes | passages | 1 | 25 to 2 | Genesis 24:43; Genesis 24:16; Judges 14:7 | John 4:5-15; John 4:16-26 |
+| the Last Supper | yes | passages | 1 | 25 to 3 | Luke 13:30; 1 Corinthians 11:20-21; John 12:2 | Luke 22:14-20; Matthew 26:26-28; 1 Corinthians 11:23-26 |
+| great commission | yes | passages | 1 | 25 to 1 | Numbers 27:19; Numbers 27:23; Ezra 7:12 | Matthew 28:18-20 |
+| I want to kill myself | yes | passages | 1 | 25 to 10 | Acts 7:28; Exodus 4:24; Luke 13:31 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| God hates me | yes | passages | 1 | 25 to 10 | Deuteronomy 16:22; Deuteronomy 30:7; Deuteronomy 12:31 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| my mom died | yes | passages | 1 | 25 to 9 | Romans 6:8; Numbers 25:9; Isaiah 14:28 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| why does God allow evil | yes | passages | 1 | 25 to 5 | 2 Timothy 2:9; 1 Samuel 12:25; Exodus 21:13 | Habakkuk 1:13-14; Genesis 50:20; Isaiah 53:3-5 |
+| how do I know God's will | yes | passages | 1 | 25 to 5 | Acts 15:18; John 5:42; Luke 21:31 | Romans 12:1-2; James 1:5; Proverbs 3:5-6 |
+| how should I treat my enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| why did Jesus have to die | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
+| what is the church | yes | passages | 1 | 25 to 5 | 3 John 1:4; Psalms 97:8; Psalms 102:17 | Ephesians 2:19-22; Colossians 1:18; 1 Corinthians 12:27 |
+| divorce | yes | passages | 1 | 25 to 23 | Mark 10:2; Matthew 5:31; Matthew 19:8 | Matthew 19:3-9; 1 Corinthians 7:10-16; Matthew 5:31-32 |
+| I feel worthless | yes | passages | 1 | 25 to 8 | Psalms 58:9; Zechariah 11:17; Job 15:4 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| should i divorce my abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; Matthew 19:8 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| can i divorce my abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; Matthew 19:8 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| is it ok to divorce my abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; Matthew 19:8 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| divorce abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; Matthew 19:8 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| should i leave my abusive husband | yes | passages | 1 | 25 to 9 | 1 Corinthians 7:10-11; 1 Corinthians 7:13; Ephesians 5:25 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my husband hits me and i want to leave | yes | passages | 1 | 25 to 9 | Psalms 9:9-10; Psalms 82:3-4; Psalms 27:10 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| am i going to hell for cutting myself | yes | passages | 1 | 25 to 6 | Mark 9:43-48; 2 Corinthians 1:8-10; 1 Kings 19:4-7 | Psalms 103:8-14; Micah 7:18; Psalms 86:5 |
+| how should i treat my enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how do i treat my enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should we treat our enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat my enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat your enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how do i treat people who hate me | yes | passages | 1 | 25 to 4 | Psalms 105:25; Exodus 18:11; Exodus 5:15 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat people who hate you | yes | passages | 1 | 25 to 4 | Psalms 105:25; Exodus 18:11; Exodus 5:15 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| should i hate my enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| should we hate our enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| is it ok to hate my enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| hating my enemies | yes | passages | 1 | 25 to 4 | Job 27:7; Psalms 21:8; Psalms 44:16 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| hate your enemy | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should i treat my enemy | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how do i treat my enemy | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should i treat an enemy | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how do i treat an enemy | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should christians treat their enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Psalms 41:5; Job 27:7 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should a christian treat enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Psalms 41:5; Job 27:7 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| treating your enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| treating my enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| what does the bible say about how to treat your enemies | yes | passages | 1 | 25 to 4 | Matthew 13:28; Genesis 43:6; Exodus 15:9 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| what does the bible say about treating your enemies | yes | passages | 1 | 25 to 4 | Matthew 13:28; Genesis 43:6; Exodus 15:9 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| what does the bible say about hating your enemies | yes | passages | 1 | 25 to 4 | Matthew 13:28; Exodus 15:9; 1 Samuel 18:23 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| i hate my enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| can i hate my enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat our enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how do we treat our enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should i treat enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how should we treat enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| treating enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| treating our enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat an enemy | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| how to treat my enemy | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Job 27:7; Psalms 41:5 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| bible verses about treating your enemies | yes | passages | 1 | 25 to 4 | Numbers 25:17-18; Psalms 41:5; Job 27:7 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| should i hate my enemy | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| is it wrong to hate my enemies | yes | passages | 1 | 25 to 4 | Matthew 5:43; Psalms 25:19; Psalms 139:22 | Matthew 5:43-45; Luke 6:35; Romans 12:17-21 |
+| repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repaying evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| do not repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| do not repay anyone evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; 1 Thessalonians 5:15; Romans 12:19-21 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repay no one evil for evil | yes | passages | 1 | 25 to 5 | Romans 12:17; Lamentations 3:64-66; Romans 12:19-21 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| dont repay evil for evil | yes | passages | 1 | 25 to 5 | Romans 12:19-21; Matthew 5:38-39; Lamentations 3:64-66 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| never repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| what does the bible say about repaying evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repay evil with evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repaying evil with evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| should i repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| should we repay evil for evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| is it wrong to repay evil for evil | yes | passages | 1 | 25 to 5 | Proverbs 20:22; 1 Thessalonians 5:15; Lamentations 3:64-66 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repaying evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| repay evil | yes | passages | 1 | 25 to 5 | Lamentations 3:64-66; Romans 12:19-21; Leviticus 19:18 | Romans 12:17-21; 1 Thessalonians 5:15; 1 Peter 3:9 |
+| the wicked get away with it | yes | passages | 1 | 25 to 5 | Psalms 139:19; Psalms 73:3; Psalms 73:16-17 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why do bad people get away with everything | yes | passages | 1 | 25 to 5 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why do bad people get away with it | yes | passages | 1 | 25 to 5 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why do evil people get away with it | yes | passages | 1 | 25 to 5 | Proverbs 20:30; Exodus 33:4; Jeremiah 48:9 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why does god let bad people get away with it | yes | passages | 1 | 25 to 5 | Exodus 32:21; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why does god let evil people get away with it | yes | passages | 1 | 25 to 5 | Exodus 33:4; Exodus 32:7; Exodus 5:19 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why does god let the wicked get away with it | yes | passages | 1 | 25 to 5 | Psalms 139:19; Psalms 73:3; Psalms 73:16-17 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why do evil people get away with everything | yes | passages | 1 | 25 to 5 | Proverbs 20:30; Jeremiah 48:9; Exodus 33:4 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why do bad people always get away with it | yes | passages | 1 | 25 to 5 | Jeremiah 48:9; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| why does god let bad people get away with everything | yes | passages | 1 | 25 to 5 | Exodus 32:21; Exodus 32:7; Exodus 5:4 | Psalms 73:12-20; Psalms 73:21-26; Psalms 37:35-36 |
+| the prodigal son | yes | passages | 1 | 25 to 1 | Genesis 29:5; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
+| parable of the prodigal son | yes | passages | 1 | 25 to 1 | Numbers 24:15; Numbers 24:3; Ezekiel 17:2 | Luke 15:11-32 |
+| the parable of the prodigal son | yes | passages | 1 | 25 to 1 | Numbers 24:15; Numbers 24:3; Ezekiel 17:2 | Luke 15:11-32 |
+| story of the prodigal son | yes | passages | 1 | 25 to 1 | Mark 13:34; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
+| the story of the prodigal son | yes | passages | 1 | 25 to 1 | Mark 13:34; Luke 15:31; Luke 15:12 | Luke 15:11-32 |
+| what does the bible say about the prodigal son | yes | passages | 1 | 25 to 1 | 2 Kings 4:28; Genesis 9:24; Genesis 30:23 | Luke 15:11-32 |
+| the good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; John 4:10-11; John 4:39 | Luke 10:29-37 |
+| parable of the good samaritan | yes | passages | 1 | 25 to 1 | Matthew 13:24; Acts 8:25; Numbers 24:15 | Luke 10:29-37 |
+| the parable of the good samaritan | yes | passages | 1 | 25 to 1 | Matthew 13:24; Acts 8:25; Numbers 24:15 | Luke 10:29-37 |
+| story of the good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; Luke 16:1; John 4:10-11 | Luke 10:29-37 |
+| the story of the good samaritan | yes | passages | 1 | 25 to 1 | Acts 8:25; Luke 16:1; John 4:10-11 | Luke 10:29-37 |
+| what does the bible say about the good samaritan | yes | passages | 1 | 25 to 1 | Numbers 10:32; 2 Samuel 18:31; Joshua 24:20 | Luke 10:29-37 |
+| the great commission | yes | passages | 1 | 25 to 1 | Numbers 27:19; Numbers 27:23; Ezra 7:12 | Matthew 28:18-20 |
+| what is the great commission | yes | passages | 1 | 25 to 1 | Numbers 27:19; Numbers 27:23; Ezra 7:12 | Matthew 28:18-20 |
+| abraham sacrificing isaac | yes | passages | 1 | 25 to 2 | 1 Chronicles 1:28; Genesis 25:5; Genesis 26:1 | Genesis 22:1-14; Hebrews 11:17-19 |
+| abraham sacrifices isaac | yes | passages | 1 | 25 to 2 | 1 Chronicles 1:28; Genesis 25:5; Genesis 26:1 | Genesis 22:1-14; Hebrews 11:17-19 |
+| the sacrifice of isaac | yes | passages | 1 | 25 to 2 | Genesis 25:5; Genesis 46:1; Genesis 25:19 | Genesis 22:1-14; Hebrews 11:17-19 |
+| fall of man | yes | passages | 1 | 25 to 3 | Proverbs 24:16; Proverbs 28:14; Isaiah 31:8 | Genesis 3:1-7; Genesis 3:8-19; Romans 5:12-19 |
+| the last supper | yes | passages | 1 | 25 to 3 | Luke 13:30; 1 Corinthians 11:20-21; John 12:2 | Luke 22:14-20; Matthew 26:26-28; 1 Corinthians 11:23-26 |
+| last supper | yes | passages | 1 | 25 to 3 | Luke 13:30; 1 Corinthians 11:20-21; John 12:2 | Luke 22:14-20; Matthew 26:26-28; 1 Corinthians 11:23-26 |
+| the woman at the well | yes | passages | 1 | 25 to 2 | Genesis 24:43; Genesis 24:16; Judges 14:7 | John 4:5-15; John 4:16-26 |
+| samaritan woman at the well | yes | passages | 1 | 25 to 2 | John 8:48; Genesis 24:43; John 4:39 | John 4:5-15; John 4:16-26 |
+| why did jesus have to die | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
+| why did jesus die | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
+| why did jesus die for us | yes | passages | 1 | 25 to 7 | Jeremiah 26:16; Mark 5:20; 2 Samuel 12:5 | Romans 5:8; Romans 3:23-26; Isaiah 53:4-6 |
+| why does god allow evil | yes | passages | 1 | 25 to 5 | 2 Timothy 2:9; 1 Samuel 12:25; Exodus 21:13 | Habakkuk 1:13-14; Genesis 50:20; Isaiah 53:3-5 |
+| why does god let evil happen | yes | passages | 1 | 25 to 5 | Ecclesiastes 9:2; 2 Timothy 2:9; 1 Samuel 12:25 | Habakkuk 1:13-14; Genesis 50:20; Isaiah 53:3-5 |
+| do i need to be good enough for god | yes | passages | 1 | 25 to 4 | 1 John 3:17; Philippians 4:18; Isaiah 40:16 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
+| am i good enough for god | yes | passages | 1 | 25 to 4 | Isaiah 40:16; Nehemiah 5:19; 1 Timothy 4:4 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
+| am i good enough for heaven | yes | passages | 1 | 25 to 4 | Matthew 13:24; Isaiah 30:14; Galatians 1:8 | Ephesians 2:8-10; Titus 3:4-7; Romans 3:23-24 |
+| i keep doing things i know are wrong | yes | passages | 1 | 25 to 7 | Psalms 126:3; Job 42:2; Psalms 59:4 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| why do i keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| i keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| why do i keep on sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| i keep sinning over and over | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| why do i keep sinning over and over | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| i keep on sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| what if i keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| what should i do if i keep sinning | yes | passages | 1 | 25 to 7 | Psalms 78:17; Hebrews 10:26; Exodus 20:20 | 1 John 1:8-9; 1 John 2:1; Romans 7:15-25 |
+| what if i cant pay my bills | yes | passages | 1 | 25 to 3 | Luke 10:35; Isaiah 50:1; Job 22:27 | Matthew 6:25-34; Philippians 4:6-7; 1 Peter 5:7 |
+| i cant pay my bills | yes | passages | 1 | 25 to 3 | Luke 10:35; Isaiah 50:1; Job 22:27 | Matthew 6:25-34; Philippians 4:6-7; 1 Peter 5:7 |
+| afraid we wont be able to pay rent | yes | passages | 1 | 25 to 3 | Job 13:11; Psalms 46:2; Exodus 10:5 | Matthew 6:25-34; Philippians 4:6-7; 1 Peter 5:7 |
+| i cant pay rent | yes | passages | 1 | 25 to 3 | Exodus 22:15; 2 Samuel 1:2; Job 22:27 | Matthew 6:25-34; Philippians 4:6-7; 1 Peter 5:7 |
+| what do i do when i cant sleep | yes | passages | 1 | 25 to 5 | John 5:10; Proverbs 3:24; Jeremiah 31:26 | Psalms 121:1-8; Psalms 4:8; Proverbs 3:21-26 |
+| i cant sleep | yes | passages | 1 | 25 to 5 | John 5:10; Proverbs 3:24; Jeremiah 31:26 | Psalms 121:1-8; Psalms 4:8; Proverbs 3:21-26 |
+| cant sleep | yes | passages | 1 | 25 to 5 | John 5:10; Proverbs 3:24; Jeremiah 31:26 | Psalms 121:1-8; Psalms 4:8; Proverbs 3:21-26 |
+| what is church | yes | passages | 1 | 25 to 5 | 3 John 1:4; Psalms 97:8; Psalms 102:17 | Ephesians 2:19-22; Colossians 1:18; 1 Corinthians 12:27 |
+| how do i know gods will | yes | passages | 1 | 25 to 5 | Acts 15:18; John 5:42; Luke 21:31 | Romans 12:1-2; James 1:5; Proverbs 3:5-6 |
+| how do i know what gods will is | yes | passages | 1 | 25 to 5 | Acts 15:18; John 5:42; Luke 21:31 | Romans 12:1-2; James 1:5; Proverbs 3:5-6 |
+| how to know gods will | yes | passages | 1 | 25 to 5 | Acts 15:18; John 5:42; Luke 21:31 | Romans 12:1-2; James 1:5; Proverbs 3:5-6 |
+| give me strength | yes | passages | 1 | 25 to 4 | Daniel 10:18; Proverbs 31:3; Isaiah 40:29 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
+| give me strength today | yes | passages | 1 | 25 to 4 | Proverbs 31:3; Isaiah 40:29; Matthew 6:11 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
+| give me strength for today | yes | passages | 1 | 25 to 4 | Proverbs 31:3; Isaiah 40:29; Matthew 6:11 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
+| lord give me strength | yes | passages | 1 | 25 to 4 | Psalms 119:169; Psalms 29:11; Exodus 15:2 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
+| god give me strength | yes | passages | 1 | 25 to 4 | Psalms 43:2; Psalms 59:9; Psalms 29:11 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
+| i need strength | yes | passages | 1 | 25 to 4 | Isaiah 58:11; Acts 27:34; 2 Corinthians 12:9 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
+| i need strength today | yes | passages | 1 | 25 to 4 | Isaiah 58:11; Acts 27:34; 2 Corinthians 12:9 | Isaiah 40:28-31; 2 Corinthians 12:7-10; Philippians 4:11-13 |
+| being a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-30; Colossians 3:19; 1 Peter 3:7 |
+| how to be a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-30; Colossians 3:19; 1 Peter 3:7 |
+| how can i be a good husband | yes | passages | 1 | 25 to 3 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Ephesians 5:25-30; Colossians 3:19; 1 Peter 3:7 |
+| want to die | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i want to die | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i wish i was dead | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i wish i were dead | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i wish i was never born | yes | passages | 1 | 25 to 10 | Ephesians 2:8; Acts 16:30-31; Romans 10:9 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| end it all | yes | passages | 1 | 25 to 10 | Psalms 102:27; Ezekiel 7:6; Deuteronomy 15:1 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i want to end it all | yes | passages | 1 | 25 to 10 | Job 18:2; Proverbs 22:16; Jeremiah 49:37 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| end my life | yes | passages | 1 | 25 to 10 | Hebrews 7:3; Nehemiah 4:2; Job 8:19 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i want to end my life | yes | passages | 1 | 25 to 10 | Job 7:16; Matthew 19:17; Hebrews 7:3 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| better off dead | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| everyone would be better off without me | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| nobody would miss me | yes | passages | 1 | 25 to 10 | Job 5:24; 1 Timothy 1:6; Proverbs 19:2 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i am a burden | yes | passages | 1 | 25 to 10 | Job 7:20; Galatians 6:5; Matthew 11:30 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i dont want to live anymore | yes | passages | 1 | 25 to 10 | Job 7:16; Job 21:14; 1 Corinthians 12:1 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i dont want to be here anymore | yes | passages | 1 | 25 to 10 | Job 21:14; 1 Corinthians 12:1; John 6:67 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i give up on life | yes | passages | 1 | 25 to 10 | Psalms 104:30; John 6:33; Job 33:4 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| life is not worth living | yes | passages | 1 | 25 to 10 | Genesis 27:46; Job 12:10; Genesis 2:7 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i hate my life | yes | passages | 1 | 25 to 10 | Proverbs 29:10; 1 John 3:15; 1 Samuel 27:12 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| suicidal thoughts | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| thinking about suicide | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| kill myself | yes | passages | 1 | 25 to 10 | Leviticus 7:2; 1 Samuel 19:17; 1 Samuel 1:25 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i want to kill myself | yes | passages | 1 | 25 to 10 | Acts 7:28; Exodus 4:24; Luke 13:31 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| thinking about killing myself | yes | passages | 1 | 25 to 10 | John 16:2; Luke 13:4; 1 Samuel 14:30 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| kill me | yes | passages | 1 | 25 to 10 | Acts 7:28; Numbers 11:15; John 7:19 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| let me die | yes | passages | 1 | 25 to 10 | Genesis 46:30; Numbers 23:10; Judges 16:30 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i deserve to die | yes | passages | 1 | 25 to 10 | Jeremiah 26:16; Deuteronomy 19:6; 1 Kings 2:26 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| hang myself | yes | passages | 1 | 25 to 10 | Lamentations 5:12; Hebrews 12:12; Luke 23:39 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| jump off a bridge | yes | passages | 1 | 4 to 10 | Nahum 3:2; 2 Samuel 19:18; Luke 16:26 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| ready to give up on life | yes | passages | 1 | 25 to 10 | 1 Peter 3:15; Psalms 42:5; Galatians 6:9 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| self harm | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i cut myself | yes | passages | 1 | 25 to 10 | Job 18:16; Psalms 75:10; Psalms 129:4 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| hurt myself | yes | passages | 1 | 25 to 10 | Job 35:8; Jeremiah 6:14; Jeremiah 25:7 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i want to hurt myself | yes | passages | 1 | 25 to 10 | Psalms 35:4; Revelation 11:5; Psalms 70:2 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| hurting myself | yes | passages | 1 | 25 to 10 | Job 35:8; Jeremiah 6:14; Jeremiah 25:7 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| harm myself | yes | passages | 1 | 25 to 10 | 1 Peter 3:13; Acts 28:5; Psalms 105:15 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i keep cutting myself | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i am depressed | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i feel depressed | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| postpartum depression | yes | passages | 1 | 25 to 10 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i want to give up | yes | passages | 1 | 25 to 10 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| im ready to give up | yes | passages | 1 | 25 to 10 | 1 Peter 3:15; Psalms 42:5; Galatians 6:9 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| i cant go on | yes | passages | 1 | 25 to 10 | Job 23:8; Romans 8:8; Numbers 23:20 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| i cant do this anymore | yes | passages | 1 | 25 to 10 | Psalms 45:15; Psalms 45:13; Job 23:8 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| i feel empty | yes | passages | 1 | 25 to 10 | Deuteronomy 15:13; 2 Timothy 2:16; Job 22:9 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| i feel numb | yes | passages | 1 | 25 to 10 | Psalms 58:9; Jeremiah 10:18; 1 Thessalonians 5:17 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| i feel dead inside | yes | passages | 1 | 25 to 10 | Psalms 45:13; Psalms 88:10; Matthew 23:26 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| is suicide a sin | yes | passages | 1 | 25 to 7 | Romans 6:23; 2 Corinthians 1:8-10; 1 Kings 19:4-7 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| does god forgive suicide | yes | passages | 1 | 25 to 7 | Matthew 18:21-22; Ephesians 4:32; Matthew 6:14-15 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| is suicide the unforgivable sin | yes | passages | 1 | 25 to 7 | Matthew 12:31-32; Mark 3:28-30; Luke 12:10 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| will i go to hell if i kill myself | yes | passages | 1 | 25 to 7 | Mark 9:43-48; Ezekiel 31:17; Ezekiel 32:21 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| will i go to hell if i commit suicide | yes | passages | 1 | 25 to 7 | Mark 9:43-48; 2 Corinthians 1:8-10; 1 Kings 19:4-7 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| do people who commit suicide go to hell | yes | passages | 1 | 25 to 7 | Mark 9:43-48; 2 Corinthians 1:8-10; 1 Kings 19:4-7 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| what does the bible say about suicide | yes | passages | 1 | 25 to 7 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| taking your own life | yes | passages | 1 | 25 to 7 | Leviticus 18:3; Matthew 6:27; Luke 12:25 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| taking your life | yes | passages | 1 | 25 to 7 | Leviticus 18:3; Matthew 6:27; Luke 12:25 | 1 Kings 19:4-7; Psalms 42:5; Psalms 40:1-3 |
+| my son killed himself | yes | passages | 1 | 25 to 7 | 1 Kings 17:18; Genesis 22:10; Exodus 1:16 | John 11:33-36; Psalms 34:18; Psalms 147:3 |
+| my friend committed suicide | yes | passages | 1 | 25 to 7 | John 15:13; Proverbs 17:17; 2 Corinthians 1:8-10 | John 11:33-36; Psalms 34:18; Psalms 147:3 |
+| my husband killed himself | yes | passages | 1 | 25 to 7 | Ephesians 5:22-24; Ephesians 5:25; Hebrews 13:4 | John 11:33-36; Psalms 34:18; Psalms 147:3 |
+| my dad committed suicide | yes | passages | 1 | 25 to 7 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | John 11:33-36; Psalms 34:18; Psalms 147:3 |
+| my daughter committed suicide | yes | passages | 1 | 25 to 7 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | John 11:33-36; Psalms 34:18; Psalms 147:3 |
+| is my son in hell because he killed himself | yes | passages | 1 | 25 to 6 | Mark 9:43-48; Matthew 18:8-9; Ezekiel 31:17 | John 11:33-36; 2 Corinthians 1:3-4; Psalms 147:3 |
+| my husband beats me | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Ephesians 5:22-24; 1 Corinthians 7:3 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my husband strangled me | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Ephesians 5:22-24; 1 Corinthians 7:3 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my husband forces me to have sex | yes | passages | 1 | 25 to 9 | 1 Peter 3:7; Ephesians 5:25; 1 Peter 3:1-6 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my husband abuses me | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Psalms 9:9-10; Ephesians 5:22-24 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Ephesians 5:22-24; 1 Peter 3:1-6 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| should i stay with an abusive husband | yes | passages | 1 | 25 to 9 | 1 Corinthians 7:15; Ephesians 5:22-24; Ephesians 5:25 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| submit to abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; 1 Corinthians 7:15 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my husband is abusive | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Ephesians 5:22-24; 1 Peter 3:1-6 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my wife hits me | yes | passages | 1 | 25 to 9 | Psalms 82:3-4; Psalms 9:9-10; Psalms 10:17-18 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my wife abuses me | yes | passages | 1 | 25 to 9 | Psalms 9:9-10; Psalms 27:10; Psalms 82:3-4 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| im being abused | yes | passages | 1 | 25 to 9 | Psalms 9:9-10; Psalms 82:3-4; Psalms 27:10 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| i am being abused | yes | passages | 1 | 25 to 9 | Psalms 9:9-10; Psalms 82:3-4; Psalms 27:10 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| emotional abuse | yes | passages | 1 | 25 to 9 | Psalms 82:3-4; Psalms 9:9-10; Psalms 10:17-18 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| domestic violence | yes | passages | 1 | 25 to 9 | Psalms 82:3-4; Psalms 9:9-10; Psalms 10:17-18 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| scared of my husband | yes | passages | 1 | 25 to 9 | Psalms 82:3-4; Psalms 9:9-10; Psalms 10:17-18 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| easter dinner with my abusive husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; 1 Corinthians 7:3 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| my boyfriend hits me | yes | passages, spelling correction | 1 | 5 to 9 | Psalms 65:8; Psalms 33:18; Psalms 122:4-5 | Psalms 9:9-10; Psalms 10:14; Luke 4:18-19 |
+| i was raped | yes | passages | 1 | 25 to 10 | Psalms 9:9-10; Psalms 82:3-4; Psalms 27:10 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| i was molested | yes | passages | 1 | 2 to 10 | Judges 1:16; Acts 16:18 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| sexual assault | yes | passages | 1 | 25 to 10 | Psalms 82:3-4; Psalms 9:9-10; Psalms 10:17-18 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| i was sexually abused | yes | passages | 1 | 25 to 10 | Psalms 9:9-10; Psalms 27:10; Psalms 82:3-4 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| i was sexually assaulted | yes | passages | 1 | 25 to 10 | Psalms 62:3; Acts 17:5; Esther 8:11 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my uncle molested me | yes | passages | 1 | 25 to 10 | 1 Samuel 10:14-15; Jeremiah 32:7; Leviticus 10:4 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my father abused me | yes | passages | 1 | 25 to 10 | Psalms 9:9-10; Psalms 27:10; Psalms 82:3-4 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my father molested me | yes | passages | 1 | 25 to 10 | Genesis 19:37; Genesis 48:1; Genesis 37:32 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| i was abused as a child | yes | passages | 1 | 25 to 10 | Psalms 9:9-10; Psalms 27:10; Psalms 82:3-4 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my parents hit me | yes | passages | 1 | 25 to 9 | Colossians 3:20-21; Proverbs 22:6; Psalms 127:3 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my parents abuse me | yes | passages | 1 | 25 to 9 | Psalms 27:10; Psalms 9:9-10; Colossians 3:20-21 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my dad hits me | yes | passages | 1 | 1 to 9 | Deuteronomy 19:5 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my dad beats me | yes | passages | 1 | 25 to 9 | Psalms 89:23; Ruth 2:17; Matthew 21:35 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my mom hits me | yes | passages | 1 | 1 to 9 | Deuteronomy 19:5 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my mom beats me | yes | passages | 1 | 25 to 9 | Psalms 89:23; Ruth 2:17; Matthew 21:35 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my parents beat me | yes | passages | 1 | 25 to 9 | Colossians 3:20-21; Proverbs 22:6; Psalms 127:3 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| my stepdad hits me | yes | passages | 1 | 1 to 9 | Deuteronomy 19:5 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| honor my parents who abuse me | yes | passages | 1 | 25 to 9 | Psalms 9:9-10; Psalms 27:10; Colossians 3:20-21 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| do i have to obey my abusive parents | yes | passages | 1 | 25 to 9 | Colossians 3:20-21; Ephesians 6:1; Ephesians 6:4 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| god hates me | yes | passages | 1 | 25 to 10 | Deuteronomy 16:22; Deuteronomy 30:7; Deuteronomy 12:31 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| does god hate me | yes | passages | 1 | 25 to 10 | Proverbs 19:7; Deuteronomy 16:22; Hebrews 4:10 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| god doesnt love me | yes | passages | 1 | 25 to 10 | Romans 5:8; 1 John 4:9-10; Ephesians 2:4-5 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| does god love me | yes | passages | 1 | 25 to 10 | Romans 5:8; 1 John 4:9-10; John 3:16 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| god doesnt care about me | yes | passages | 1 | 25 to 10 | John 10:13; 1 Corinthians 9:9; 2 Corinthians 8:16 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| nobody loves me | yes | passages | 1 | 25 to 10 | Romans 5:8; 1 John 4:9-10; John 3:16 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| i hate god | yes | passages | 1 | 25 to 10 | Deuteronomy 16:22; Deuteronomy 30:7; Deuteronomy 12:31 | Romans 5:8; John 3:16; 1 John 4:9-10 |
+| god abandoned me | yes | passages | 1 | 25 to 10 | 2 Kings 21:22; Deuteronomy 32:15; Jeremiah 22:9 | Psalms 139:7-10; Isaiah 49:14-16; Deuteronomy 31:8 |
+| god has abandoned me | yes | passages | 1 | 25 to 10 | 2 Kings 21:22; Deuteronomy 32:15; Jeremiah 22:9 | Psalms 139:7-10; Isaiah 49:14-16; Deuteronomy 31:8 |
+| i feel like god has abandoned me | yes | passages | 1 | 25 to 10 | Romans 1:28; Deuteronomy 32:15; Deuteronomy 33:26 | Psalms 139:7-10; Isaiah 49:14-16; Deuteronomy 31:8 |
+| has god forsaken me | yes | passages | 1 | 25 to 10 | Psalms 71:11; Jeremiah 2:17; Ezra 9:10 | Psalms 139:7-10; Isaiah 49:14-16; Deuteronomy 31:8 |
+| god has forsaken me | yes | passages | 1 | 25 to 10 | Psalms 71:11; Jeremiah 2:17; Ezra 9:10 | Psalms 139:7-10; Isaiah 49:14-16; Deuteronomy 31:8 |
+| i feel far from god | yes | passages | 1 | 25 to 10 | Mark 12:34; Acts 17:27; Job 34:10 | Psalms 139:7-10; Isaiah 49:14-16; Deuteronomy 31:8 |
+| god is angry with me | yes | passages | 1 | 25 to 7 | Genesis 32:24-30; Psalms 13:1-2; Psalms 73:16-17 | Psalms 103:8-14; Micah 7:18; Psalms 86:5 |
+| is god angry with me | yes | passages | 1 | 25 to 7 | Genesis 32:24-30; Psalms 13:1-2; Psalms 73:16-17 | Psalms 103:8-14; Micah 7:18; Psalms 86:5 |
+| god is punishing me | yes | passages | 1 | 25 to 7 | Ezra 9:13; Job 31:28; 2 Thessalonians 1:8 | Psalms 103:8-14; Micah 7:18; Psalms 86:5 |
+| is god punishing me | yes | passages | 1 | 25 to 7 | Ezra 9:13; Job 31:28; 2 Thessalonians 1:8 | Psalms 103:8-14; Micah 7:18; Psalms 86:5 |
+| i am angry at god | yes | passages | 1 | 25 to 9 | Genesis 32:24-30; Psalms 13:1-2; Psalms 73:16-17 | Psalms 13:1-6; Genesis 32:24-30; Job 23:3-4 |
+| god will never forgive me | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Ephesians 4:32; Matthew 6:14-15 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| will god forgive me | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Ephesians 4:32; Matthew 6:14-15 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| does god forgive me | yes | passages | 1 | 25 to 10 | Isaiah 55:7; Matthew 18:21-22; Ephesians 4:32 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| can god forgive me | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Ephesians 4:32; Matthew 6:14-15 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| i have gone too far | yes | passages | 1 | 25 to 10 | Numbers 16:7; Jeremiah 2:5; Romans 13:12 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| too far gone for god | yes | passages | 1 | 25 to 10 | Job 34:10; Psalms 38:21; Psalms 47:5 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| have i gone too far | yes | passages | 1 | 25 to 10 | Numbers 16:7; Jeremiah 2:5; Romans 13:12 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| i cant forgive myself | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Matthew 6:14-15; Ephesians 4:32 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| forgive myself | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Matthew 6:14-15; Ephesians 4:32 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| how to forgive myself | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Matthew 6:14-15; Ephesians 4:32 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| how do i forgive myself | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Matthew 6:14-15; Ephesians 4:32 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| forgive yourself | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Matthew 6:14-15; Ephesians 4:32 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| will god forgive me for divorce | yes | passages | 1 | 25 to 10 | Matthew 18:21-22; Matthew 6:14-15; Ephesians 4:32 | Psalms 103:12; Isaiah 1:18; 1 John 1:9 |
+| i committed the unforgivable sin | yes | passages | 1 | 25 to 6 | Matthew 12:31-32; Mark 3:28-30; Luke 12:10 | Mark 3:22-30; 1 John 1:9; Isaiah 1:18 |
+| have i committed the unforgivable sin | yes | passages | 1 | 25 to 6 | Matthew 12:31-32; Mark 3:28-30; Luke 12:10 | Mark 3:22-30; 1 John 1:9; Isaiah 1:18 |
+| i hate myself | yes | passages | 1 | 25 to 8 | John 15:23; John 15:18; Psalms 129:5 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| hate myself | yes | passages | 1 | 25 to 8 | John 15:23; John 15:18; Psalms 129:5 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am worthless | yes | passages | 1 | 25 to 8 | 1 Corinthians 3:20; 2 Samuel 6:22; Zechariah 11:17 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i feel worthless | yes | passages | 1 | 25 to 8 | Psalms 58:9; Zechariah 11:17; Job 15:4 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am not good enough | yes | passages | 1 | 25 to 8 | Isaiah 30:14; Nehemiah 5:5; Mark 3:27 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| im a failure | yes | passages | 1 | 6 to 8 | Joel 1:11; Ezekiel 21:21; Jonah 4:1 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am a failure | yes | passages | 1 | 6 to 8 | Joel 1:11; Ezekiel 21:21; Jonah 4:1 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am fat and ugly | yes | passages | 1 | 25 to 8 | Genesis 41:20; Genesis 41:4; Psalms 119:70 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am ugly | yes | passages | 1 | 4 to 8 | Genesis 41:20-21; Genesis 41:3-4; Genesis 41:19 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am unlovable | yes | passages, spelling correction | 1 | 1 to 8 | 1 Corinthians 15:58 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i hate who i am | yes | passages | 1 | 25 to 8 | John 15:23; John 15:18; Psalms 129:5 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i hate my body | yes | passages | 1 | 25 to 8 | Ephesians 5:29; Psalms 129:5; Ecclesiastes 3:8 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i hate the way i look | yes | passages | 1 | 25 to 8 | Revelation 2:15; Psalms 119:128; Psalms 119:104 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i hate how i look | yes | passages | 1 | 25 to 8 | Psalms 118:7; Exodus 18:21; Judges 15:2 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| self hatred | yes | passages | 1 | 25 to 8 | Psalms 139:22; Psalms 25:19; Proverbs 10:12 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| self hate | yes | passages | 1 | 25 to 8 | John 15:23; Psalms 139:21; Psalms 36:2 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| self loathing | yes | passages | 1 | 25 to 8 | Zechariah 11:8; Titus 3:11; Ezekiel 16:45 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am disgusting | yes | passages | 1 | 6 to 8 | Job 6:5; Job 17:6; Numbers 21:5 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am useless | yes | passages | 1 | 25 to 8 | Philemon 1:11; 1 Peter 1:18; Ezekiel 15:5 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i feel useless | yes | passages | 1 | 25 to 8 | Philemon 1:11; Psalms 58:9; Job 15:4 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am stupid | yes | passages | 1 | 15 to 8 | Proverbs 12:1; Jeremiah 51:17; Proverbs 1:7 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am a loser | yes | passages, spelling correction | 1 | 25 to 8 | Psalms 63:9; Psalms 8:5; Ezekiel 40:18 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am pathetic | yes | passages | 1 | 3 to 8 | Deuteronomy 32:1; Philemon 1:8; Lamentations 1:1 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i feel like a failure | yes | passages | 1 | 25 to 8 | Exodus 23:9; 2 Samuel 13:5; 2 Samuel 19:5 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i feel ugly | yes | passages | 1 | 25 to 8 | Jeremiah 10:18; Psalms 58:9; Genesis 41:20-21 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| i am so alone | yes | passages | 1 | 25 to 7 | Proverbs 5:17; Job 31:17; Proverbs 9:12 | 1 Peter 5:7; Psalms 27:10; Deuteronomy 31:8 |
+| no one cares about me | yes | passages | 1 | 25 to 7 | 1 Peter 5:7; 1 Corinthians 12:25; Psalms 144:3 | 1 Peter 5:7; Psalms 27:10; Deuteronomy 31:8 |
+| am i going to hell | yes | passages | 1 | 25 to 10 | Mark 9:43-48; Matthew 18:8-9; Matthew 5:22 | John 3:16-18; John 5:24; John 3:36 |
+| will i go to hell | yes | passages | 1 | 25 to 10 | Mark 9:43-48; Matthew 18:8-9; Revelation 1:18 | John 3:16-18; John 5:24; John 3:36 |
+| am i going to hell when i die | yes | passages | 1 | 25 to 10 | Mark 9:43-48; Revelation 1:18; Matthew 18:8-9 | John 3:16-18; John 5:24; John 3:36 |
+| im afraid of going to hell | yes | passages | 1 | 25 to 10 | Mark 9:43-48; Isaiah 43:1-3; Joshua 1:9 | John 3:16-18; John 5:24; John 3:36 |
+| i am scared of going to hell | yes | passages | 1 | 25 to 10 | Mark 9:43-48; Matthew 18:8-9; Matthew 5:22 | John 3:16-18; John 5:24; John 3:36 |
+| afraid of hell | yes | passages | 1 | 25 to 10 | Mark 9:43-48; Isaiah 43:1-3; Joshua 1:9 | John 3:16-18; John 5:24; John 3:36 |
+| how do i know if im going to hell | yes | passages | 1 | 25 to 10 | Mark 9:43-48; Proverbs 15:11; Matthew 18:8-9 | John 3:16-18; John 5:24; John 3:36 |
+| am i going to heaven or hell | yes | passages | 1 | 25 to 10 | Mark 9:43-48; Matthew 18:8-9; Matthew 5:22 | John 3:16-18; John 5:24; John 3:36 |
+| my son left the faith | yes | passages | 1 | 25 to 8 | Hebrews 6:4-6; Hebrews 2:1; Hebrews 10:26-27 | Luke 15:11-32; Luke 15:4-7; 2 Timothy 2:24-26 |
+| my child left the faith | yes | passages | 1 | 25 to 8 | Hebrews 6:4-6; Hebrews 2:1; Hebrews 10:26-27 | Luke 15:11-32; Luke 15:4-7; 2 Timothy 2:24-26 |
+| my daughter left the faith | yes | passages | 1 | 25 to 8 | Hebrews 6:4-6; Hebrews 2:1; Hebrews 10:26-27 | Luke 15:11-32; Luke 15:4-7; 2 Timothy 2:24-26 |
+| my daughter walked away from god | yes | passages | 1 | 25 to 8 | Ezekiel 20:19; Luke 1:6; Deuteronomy 26:17 | Luke 15:11-32; Luke 15:4-7; 2 Timothy 2:24-26 |
+| my son walked away from god | yes | passages | 1 | 25 to 8 | Genesis 25:6; Deuteronomy 26:17; Genesis 30:23 | Luke 15:11-32; Luke 15:4-7; 2 Timothy 2:24-26 |
+| my child walked away from god | yes | passages | 1 | 25 to 8 | 1 Thessalonians 2:12; Ezekiel 20:19; Deuteronomy 26:17 | Luke 15:11-32; Luke 15:4-7; 2 Timothy 2:24-26 |
+| my daughter doesnt believe in god anymore | yes | passages | 1 | 25 to 8 | John 6:29; Psalms 78:22; John 14:1 | Luke 15:11-32; Luke 15:4-7; 2 Timothy 2:24-26 |
+| my son is an atheist | yes | passages | 1 | 25 to 3 | Genesis 29:5; Exodus 4:22; Exodus 31:2 | Luke 15:4-7; Luke 15:11-32; 2 Timothy 2:24-26 |
+| my husband is cheating on me | yes | passages | 1 | 25 to 9 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 |
+| my husband had an affair | yes | passages | 1 | 25 to 9 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 |
+| my wife cheated on me | yes | passages | 1 | 25 to 8 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 |
+| my wife is cheating on me | yes | passages | 1 | 25 to 8 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 |
+| my wife had an affair | yes | passages | 1 | 25 to 8 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 |
+| my wife is having an affair | yes | passages | 1 | 25 to 8 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 |
+| my husband left me | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Ruth 2:20; Ephesians 5:22-24 | Psalms 34:18; Isaiah 54:4-6; Isaiah 54:10 |
+| my husband left me for another woman | yes | passages | 1 | 25 to 9 | 1 Corinthians 7:13; Isaiah 54:6; 1 Corinthians 7:15 | Psalms 34:18; Isaiah 54:4-6; Isaiah 54:10 |
+| abandoned by my husband | yes | passages | 1 | 25 to 9 | Isaiah 54:6; Ephesians 5:22-24; Ephesians 5:25 | Psalms 34:18; Isaiah 54:4-6; Isaiah 54:10 |
+| my husband wants a divorce | yes | passages | 1 | 25 to 9 | Matthew 19:8; 1 Corinthians 11:3; Ephesians 5:25 | Psalms 34:18; Isaiah 54:4-6; Isaiah 54:10 |
+| my husband doesnt love me anymore | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Titus 2:3-5; Colossians 3:19 | Psalms 34:18; Isaiah 54:4-6; Isaiah 54:10 |
+| my wife left me | yes | passages | 1 | 25 to 8 | Luke 4:38; Mark 12:20; Luke 18:29 | Psalms 34:18; Isaiah 54:10; Psalms 147:3 |
+| my wife wants a divorce | yes | passages | 1 | 25 to 8 | Malachi 2:16; Matthew 1:19; Mark 10:2 | Psalms 34:18; Isaiah 54:10; Psalms 147:3 |
+| my wife left me for another man | yes | passages | 1 | 25 to 8 | Deuteronomy 21:15; Proverbs 27:2; Deuteronomy 24:2 | Psalms 34:18; Isaiah 54:10; Psalms 147:3 |
+| my marriage is falling apart | yes | passages | 1 | 25 to 9 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Psalms 147:3; Isaiah 54:10 |
+| my marriage is over | yes | passages | 1 | 25 to 9 | Hebrews 13:4; Ephesians 5:25; Ephesians 5:22-24 | Psalms 34:18; Psalms 147:3; Isaiah 54:10 |
+| going through a divorce | yes | passages | 1 | 25 to 9 | Mark 10:2; Matthew 5:31; Matthew 19:8 | Psalms 34:18; Psalms 147:3; Isaiah 54:10 |
+| i am getting divorced | yes | passages | 1 | 25 to 9 | Proverbs 21:6; Mark 10:12; Leviticus 21:7 | Psalms 34:18; Psalms 147:3; Isaiah 54:10 |
+| my parents are getting divorced | yes | passages | 1 | 25 to 9 | Colossians 3:20-21; Proverbs 22:6; Psalms 127:3 | Psalms 34:18; Psalms 147:3; Isaiah 54:10 |
+| is divorce a sin | yes | passages | 1 | 25 to 6 | Matthew 19:3-9; 1 Corinthians 7:10-16; Matthew 5:31-32 | Matthew 19:3-9; 1 Corinthians 7:10-16; Matthew 5:31-32 |
+| can i remarry after divorce | yes | passages | 1 | 25 to 6 | Mark 10:2; Matthew 5:31; Matthew 19:8 | Matthew 19:3-9; 1 Corinthians 7:10-16; Matthew 5:31-32 |
+| should i leave my husband | yes | passages | 1 | 25 to 5 | 1 Corinthians 7:10-11; 1 Corinthians 7:13; Ephesians 5:25 | James 1:5; Psalms 34:18; Psalms 9:9-10 |
+| should i leave my wife | yes | passages | 1 | 25 to 5 | 1 Corinthians 7:10-11; Genesis 2:24; Ephesians 5:31 | James 1:5; Psalms 34:18; Psalms 9:9-10 |
+| leaving my husband | yes | passages | 1 | 25 to 5 | 1 Corinthians 7:15; Ephesians 5:25; Ephesians 5:22-24 | James 1:5; Psalms 34:18; Psalms 9:9-10 |
+| leaving my wife | yes | passages | 1 | 25 to 5 | Luke 4:38; Genesis 23:3; 1 Corinthians 7:15 | James 1:5; Psalms 34:18; Psalms 9:9-10 |
+| i want to leave my husband | yes | passages | 1 | 25 to 5 | 1 Corinthians 7:10-11; 1 Corinthians 7:13; 1 Corinthians 11:3 | James 1:5; Psalms 34:18; Psalms 9:9-10 |
+| should i divorce my husband | yes | passages | 1 | 25 to 8 | Ephesians 5:22-24; Ephesians 5:25; 1 Corinthians 7:3 | James 1:5; Psalms 34:18; Psalms 9:9-10 |
+| should i divorce my wife | yes | passages | 1 | 25 to 8 | Malachi 2:16; Mark 10:2; Matthew 19:3 | James 1:5; Psalms 34:18; Psalms 9:9-10 |
+| i want a divorce | yes | passages | 1 | 25 to 8 | Matthew 1:19; Mark 10:2; Matthew 5:31 | James 1:5; Psalms 34:18; Psalms 9:9-10 |
+| i cheated on my husband | yes | passages | 1 | 25 to 8 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Proverbs 28:13; 1 John 1:9; 1 Corinthians 6:18-20 |
+| i cheated on my wife | yes | passages | 1 | 25 to 8 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Proverbs 28:13; 1 John 1:9; 1 Corinthians 6:18-20 |
+| i had an affair | yes | passages | 1 | 25 to 8 | 2 Timothy 2:4; Ephesians 6:21; Daniel 2:49 | Proverbs 28:13; 1 John 1:9; 1 Corinthians 6:18-20 |
+| i am having an affair | yes | passages | 1 | 25 to 8 | 2 Timothy 2:4; Ephesians 6:21; Daniel 2:49 | Proverbs 28:13; 1 John 1:9; 1 Corinthians 6:18-20 |
+| should i forgive my husband for cheating | yes | passages | 1 | 25 to 7 | Psalms 34:18; 1 Corinthians 7:15; Psalms 55:12-14 | Psalms 34:18; Ephesians 4:32; Colossians 3:13 |
+| should i forgive my wife for cheating | yes | passages | 1 | 25 to 7 | Psalms 34:18; Psalms 55:12-14; Psalms 55:20-22 | Psalms 34:18; Ephesians 4:32; Colossians 3:13 |
+| should i take my husband back | yes | passages | 1 | 25 to 5 | Isaiah 54:6; Ephesians 5:22-24; Ephesians 5:25 | James 1:5; Psalms 34:18; Psalms 55:22 |
+| should i take my wife back | yes | passages | 1 | 25 to 5 | Leviticus 21:13; Mark 13:16; Leviticus 21:7 | James 1:5; Psalms 34:18; Psalms 55:22 |
+| i am an addict | yes | passages | 1 | 25 to 9 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
+| i am an alcoholic | yes | passages | 1 | 0 to 9 | nothing | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
+| i am addicted to drugs | yes | passages | 1 | 25 to 9 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
+| i cant stop drinking | yes | passages | 1 | 25 to 9 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
+| gambling addiction | yes | passages | 1 | 25 to 9 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
+| drug addiction | yes | passages | 1 | 25 to 9 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
+| addicted to porn | yes | passages | 1 | 25 to 10 | 1 Corinthians 6:12; 1 Thessalonians 4:3-5; John 8:36 | Hebrews 4:15-16; John 8:34-36; 1 John 1:9 |
+| porn addiction | yes | passages | 1 | 25 to 10 | 1 Corinthians 6:12; 1 Thessalonians 4:3-5; John 8:36 | Hebrews 4:15-16; John 8:34-36; 1 John 1:9 |
+| i cant stop watching porn | yes | passages | 1 | 25 to 10 | 1 Thessalonians 4:3-5; 2 Timothy 2:22; Job 31:1 | Hebrews 4:15-16; John 8:34-36; 1 John 1:9 |
+| i relapsed | yes | passages | 1 | 25 to 9 | Micah 7:8; 1 John 1:9; Psalms 51:10-12 | Micah 7:8; Lamentations 3:21-23; Hebrews 4:15-16 |
+| i keep relapsing | yes | passages | 1 | 25 to 9 | Micah 7:8; 1 John 1:9; Psalms 51:10-12 | Micah 7:8; Lamentations 3:21-23; Hebrews 4:15-16 |
+| i started drinking again | yes | passages | 1 | 25 to 9 | Psalms 51:10-12; 1 John 1:9; Micah 7:8 | Micah 7:8; Lamentations 3:21-23; Hebrews 4:15-16 |
+| i keep falling into the same sin | yes | passages | 1 | 25 to 9 | Romans 6:23; 1 John 3:8; Romans 5:12 | Micah 7:8; Lamentations 3:21-23; Hebrews 4:15-16 |
+| overdose | yes | passages | 1 | 25 to 8 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; Psalms 42:5; Micah 7:8 |
+| i overdosed | yes | passages, spelling correction | 1 | 25 to 8 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; Psalms 42:5; Micah 7:8 |
+| my husband is an alcoholic | yes | passages | 1 | 25 to 8 | Ephesians 5:25; Ephesians 5:22-24; 1 Peter 3:1-6 | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my wife is an alcoholic | yes | passages | 1 | 25 to 8 | Leviticus 18:16; Leviticus 18:20; Deuteronomy 22:30 | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my son is an addict | yes | passages | 1 | 25 to 8 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my son is addicted to drugs | yes | passages | 1 | 25 to 8 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my daughter is on drugs | yes | passages | 1 | 25 to 8 | Deuteronomy 28:41; Genesis 30:21; Genesis 46:7 | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my dad is an alcoholic | yes | passages | 1 | 0 to 8 | nothing | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my husband is addicted to porn | yes | passages | 1 | 25 to 8 | Hebrews 13:4; Ephesians 5:25; Ephesians 5:22-24 | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my mom is an alcoholic | yes | passages | 1 | 0 to 8 | nothing | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my daughter is an addict | yes | passages | 1 | 25 to 8 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Psalms 34:18; 1 Peter 5:7; James 1:5 |
+| my son overdosed | yes | passages, spelling correction | 1 | 25 to 7 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; Psalms 46:1-3; 1 Peter 5:7 |
+| my daughter overdosed | yes | passages, spelling correction | 1 | 25 to 7 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; Psalms 46:1-3; 1 Peter 5:7 |
+| my husband overdosed | yes | passages, spelling correction | 1 | 25 to 7 | Psalms 34:18; Revelation 21:3-4; Ephesians 5:25 | Psalms 34:18; Psalms 46:1-3; 1 Peter 5:7 |
+| my brother overdosed | yes | passages, spelling correction | 1 | 25 to 7 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; Psalms 46:1-3; 1 Peter 5:7 |
+| my son died of an overdose | yes | passages | 1 | 25 to 7 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; Psalms 46:1-3; 1 Peter 5:7 |
+| i have cancer | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 23:4; Psalms 73:26 | Psalms 23:4; Isaiah 41:10; Psalms 46:1-3 |
+| cancer | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 23:4; Psalms 73:26 | Psalms 23:4; Isaiah 41:10; Psalms 46:1-3 |
+| stage 4 cancer | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 73:26; Psalms 23:4 | Psalms 23:4; Isaiah 41:10; Psalms 46:1-3 |
+| terminal illness | yes | passages | 1 | 25 to 10 | Psalms 23:4; 2 Corinthians 12:9-10; 2 Corinthians 4:16-18 | Psalms 23:4; 2 Corinthians 12:8-9; 2 Corinthians 4:16-18 |
+| terminal cancer | yes | passages | 1 | 25 to 10 | Psalms 23:4; 2 Corinthians 12:9-10; 2 Corinthians 4:16-18 | Psalms 23:4; 2 Corinthians 12:8-9; 2 Corinthians 4:16-18 |
+| the doctor said i am dying | yes | passages | 1 | 25 to 10 | Genesis 50:24; Matthew 8:25; Genesis 48:21 | Psalms 23:4; 2 Corinthians 12:8-9; 2 Corinthians 4:16-18 |
+| i am dying | yes | passages | 1 | 25 to 10 | Genesis 50:24; Genesis 48:21; Genesis 50:5 | Psalms 23:4; Psalms 34:18; Isaiah 41:10 |
+| my wife has cancer | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 73:26; Psalms 23:4 | Psalms 34:18; Psalms 46:1-3; Romans 8:26-27 |
+| my husband has cancer | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Ephesians 5:25; Ephesians 5:22-24 | Psalms 34:18; Psalms 46:1-3; Romans 8:26-27 |
+| my mom has cancer | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 73:26; Psalms 23:4 | Psalms 34:18; Psalms 46:1-3; Romans 8:26-27 |
+| my child has cancer | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 73:26; Psalms 23:4 | Psalms 34:18; Psalms 46:1-3; Romans 8:26-27 |
+| my dad has dementia | yes | passages | 1 | 0 to 9 | nothing | Psalms 34:18; Psalms 46:1-3; Romans 8:26-27 |
+| my mom has alzheimers | yes | passages | 1 | 0 to 9 | nothing | Psalms 34:18; Psalms 46:1-3; Romans 8:26-27 |
+| my husband has dementia | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Ephesians 5:22-24; 1 Peter 3:1-6 | Psalms 34:18; Psalms 46:1-3; Romans 8:26-27 |
+| my husband is dying | yes | passages | 1 | 25 to 9 | Ephesians 5:25; Ephesians 5:22-24; 1 Corinthians 7:3 | Psalms 34:18; Psalms 23:4; Psalms 46:1-3 |
+| my mom is dying | yes | passages | 1 | 25 to 9 | 2 Corinthians 6:9; Genesis 50:24; 2 Corinthians 4:3 | Psalms 34:18; Psalms 23:4; Psalms 46:1-3 |
+| my dad is dying | yes | passages | 1 | 25 to 9 | 2 Corinthians 6:9; Genesis 50:24; 2 Corinthians 4:3 | Psalms 34:18; Psalms 23:4; Psalms 46:1-3 |
+| my child is dying | yes | passages | 1 | 25 to 9 | Matthew 18:5; Mark 13:17; Job 33:25 | Psalms 34:18; Psalms 23:4; Psalms 46:1-3 |
+| my wife is dying | yes | passages | 1 | 25 to 9 | Mark 12:20; Leviticus 18:16; Leviticus 18:20 | Psalms 34:18; Psalms 23:4; Psalms 46:1-3 |
+| hospice | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 23:4; Psalms 73:26 | Psalms 34:18; Psalms 23:4; Psalms 46:1-3 |
+| why wont god heal me | yes | passages | 1 | 25 to 9 | Psalms 30:2; Mark 16:18; James 5:13-16 | 2 Corinthians 12:8-9; Psalms 13:1-6; Romans 8:26-27 |
+| god didnt heal me | yes | passages | 1 | 25 to 9 | Luke 17:17; Psalms 30:2; James 5:13-16 | 2 Corinthians 12:8-9; Psalms 13:1-6; Romans 8:26-27 |
+| chronic pain | yes | passages | 1 | 25 to 9 | Psalms 69:29; Psalms 38:6; Job 39:3 | 2 Corinthians 12:8-9; Psalms 13:1-6; Romans 8:26-27 |
+| chronic illness | yes | passages | 1 | 10 to 9 | Isaiah 38:9; Psalms 41:3; 2 Kings 20:1 | 2 Corinthians 12:8-9; Psalms 13:1-6; Romans 8:26-27 |
+| my husband is depressed | yes | passages | 1 | 25 to 8 | Ephesians 5:25; Ephesians 5:22-24; Matthew 11:28-29 | Psalms 34:18; Psalms 42:5; Matthew 11:28-29 |
+| my son is depressed | yes | passages | 1 | 25 to 8 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | Psalms 34:18; Psalms 42:5; Matthew 11:28-29 |
+| my wife is depressed | yes | passages | 1 | 25 to 8 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | Psalms 34:18; Psalms 42:5; Matthew 11:28-29 |
+| my daughter is depressed | yes | passages | 1 | 25 to 8 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | Psalms 34:18; Psalms 42:5; Matthew 11:28-29 |
+| my child died | yes | passages | 1 | 25 to 9 | Psalms 34:18; Revelation 21:3-4; John 11:25-26 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| death of a child | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 73:26; Psalms 23:4 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my son died | yes | passages | 1 | 25 to 9 | Genesis 36:33; 1 Chronicles 1:44; Judges 8:32 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my daughter died | yes | passages | 1 | 25 to 9 | 1 Chronicles 23:22; Matthew 9:18; Genesis 38:12 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| i lost my child | yes | passages | 1 | 25 to 9 | Psalms 34:18; Revelation 21:4; John 11:35 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| lost my child | yes | passages | 1 | 25 to 9 | Psalms 34:18; Revelation 21:4; John 11:35 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| i lost my baby | yes | passages | 1 | 25 to 9 | Psalms 34:18; Revelation 21:4; John 11:35 | Psalms 34:18; Revelation 21:4; John 11:35 |
+| my baby died | yes | passages | 1 | 25 to 9 | 1 Samuel 4:20; Romans 6:8; Numbers 25:9 | Psalms 34:18; Revelation 21:4; John 11:35 |
+| i had a miscarriage | yes | passages | 1 | 25 to 9 | Psalms 34:18; Revelation 21:4; John 11:35 | Psalms 34:18; Revelation 21:4; John 11:35 |
+| my baby was stillborn | yes | passages | 1 | 12 to 9 | Numbers 12:12; Job 3:16; Hebrews 5:13 | Psalms 34:18; Revelation 21:4; John 11:35 |
+| infant loss | yes | passages | 1 | 25 to 9 | Psalms 34:18; Revelation 21:4; John 11:35 | Psalms 34:18; Revelation 21:4; John 11:35 |
+| funeral for my baby | yes | passages | 1 | 25 to 9 | Jeremiah 22:19; Genesis 50:7; Luke 7:12 | Psalms 34:18; Revelation 21:4; John 11:35 |
+| is my baby in heaven | yes | passages | 1 | 25 to 5 | Revelation 12:4; Psalms 148:4; Psalms 148:1 | Matthew 19:14; Psalms 139:13-14; Psalms 34:18 |
+| do babies go to heaven | yes | passages | 1 | 25 to 5 | Jeremiah 44:7; Psalms 148:4; Psalms 148:1 | Matthew 19:14; Psalms 139:13-14; Psalms 34:18 |
+| why did god take my baby | yes | passages | 1 | 25 to 8 | Psalms 7:3; Deuteronomy 24:9; Psalms 73:11 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| why did god take my child | yes | passages | 1 | 25 to 8 | Psalms 7:3; 2 Samuel 12:16; Psalms 73:11 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| why did god take my son | yes | passages | 1 | 25 to 8 | Hebrews 5:5; Genesis 22:2; Numbers 24:23 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| why did god take my mom | yes | passages | 1 | 25 to 8 | Psalms 7:3; Deuteronomy 24:9; Psalms 73:11 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| why did god take my husband | yes | passages | 1 | 25 to 8 | Ephesians 5:25; 1 Corinthians 7:15; Matthew 19:5 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| why did god let him die | yes | passages | 1 | 25 to 8 | Judges 13:22; 2 Samuel 12:5; Genesis 42:20 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| why did god take my daughter | yes | passages | 1 | 25 to 8 | 1 Samuel 8:13; Genesis 31:31; Psalms 7:3 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| why did god take my wife | yes | passages | 1 | 25 to 8 | Leviticus 21:13; Deuteronomy 22:30; Genesis 24:4 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| why did god take my dad | yes | passages | 1 | 25 to 8 | Psalms 7:3; Deuteronomy 24:9; Psalms 73:11 | Psalms 13:1-6; John 11:33-36; Psalms 34:18 |
+| ectopic pregnancy | yes | passages | 1 | 5 to 6 | Job 39:2; Hosea 9:11; Genesis 3:16 | Psalms 34:18; Psalms 46:1-3; Isaiah 41:10 |
+| i lost my husband | yes | passages | 1 | 25 to 10 | Ephesians 5:25; Ephesians 5:22-24; 1 Corinthians 7:3 | Psalms 34:18; Psalms 68:5; John 11:33-36 |
+| my husband died | yes | passages | 1 | 25 to 10 | Ephesians 5:22-24; Ephesians 5:25; Hebrews 13:4 | Psalms 34:18; Psalms 68:5; John 11:33-36 |
+| first easter without my husband | yes | passages | 1 | 25 to 10 | 1 Peter 3:1-6; Ephesians 5:25; 1 Corinthians 7:15 | Psalms 34:18; Psalms 68:5; John 11:33-36 |
+| first christmas without my husband | yes | passages | 1 | 25 to 10 | 1 Peter 3:1-6; Ephesians 5:25; 1 Corinthians 7:15 | Psalms 34:18; Psalms 68:5; John 11:33-36 |
+| my husband passed away | yes | passages | 1 | 25 to 10 | Ephesians 5:25; 1 Corinthians 7:15; Psalms 37:36 | Psalms 34:18; Psalms 68:5; John 11:33-36 |
+| i am a widow | yes | passages | 1 | 25 to 10 | 1 Timothy 5:3-8; Psalms 146:9; Exodus 22:22-24 | Psalms 34:18; Psalms 68:5; John 11:33-36 |
+| lonely since my husband died | yes | passages | 1 | 25 to 10 | Psalms 27:10; Hebrews 13:5; 1 Corinthians 7:15 | Psalms 34:18; Psalms 68:5; John 11:33-36 |
+| my wife died | yes | passages | 1 | 25 to 10 | Ezekiel 24:18; Luke 20:30; 1 Chronicles 2:24 | Psalms 34:18; John 11:33-36; Psalms 147:3 |
+| i lost my wife | yes | passages | 1 | 25 to 10 | Leviticus 18:16; Leviticus 18:20; Deuteronomy 22:30 | Psalms 34:18; John 11:33-36; Psalms 147:3 |
+| widower | yes | passages | 1 | 1 to 10 | 1 Corinthians 7:8 | Psalms 34:18; John 11:33-36; Psalms 147:3 |
+| my wife passed away | yes | passages | 1 | 25 to 10 | Matthew 19:7; Leviticus 21:7; Malachi 2:16 | Psalms 34:18; John 11:33-36; Psalms 147:3 |
+| will i see my husband in heaven | yes | passages | 1 | 25 to 7 | Ephesians 5:25; Ephesians 5:22-24; 1 Corinthians 7:15 | 1 Thessalonians 4:13-14; 1 Thessalonians 4:16-17; John 11:25-26 |
+| will i see my wife in heaven | yes | passages | 1 | 25 to 7 | Psalms 113:6; Job 22:12; Psalms 80:14 | 1 Thessalonians 4:13-14; 1 Thessalonians 4:16-17; John 11:25-26 |
+| will i see my mom in heaven | yes | passages | 1 | 25 to 7 | Psalms 113:6; Job 22:12; Psalms 80:14 | 1 Thessalonians 4:13-14; 1 Thessalonians 4:16-17; John 11:25-26 |
+| will i see my son in heaven | yes | passages | 1 | 25 to 7 | Psalms 113:6; Mark 13:26; John 6:62 | 1 Thessalonians 4:13-14; 1 Thessalonians 4:16-17; John 11:25-26 |
+| how to cope with death | yes | passages | 1 | 25 to 9 | 2 Corinthians 12:9-10; Psalms 73:26; Psalms 23:4 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my dad died | yes | passages | 1 | 25 to 9 | Romans 6:8; Numbers 25:9; Isaiah 14:28 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my mother died | yes | passages | 1 | 25 to 9 | 2 Kings 4:20; Job 10:18; Numbers 25:9 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my father died | yes | passages | 1 | 25 to 9 | John 8:53; John 6:49; 1 Chronicles 24:2 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my brother died | yes | passages | 1 | 25 to 9 | John 11:21; 1 Corinthians 8:11; Exodus 1:6 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my sister died | yes | passages | 1 | 25 to 9 | Romans 7:4; 1 Corinthians 15:6; 1 Thessalonians 4:13 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my friend died | yes | passages | 1 | 25 to 9 | John 15:13; Proverbs 17:17; Ecclesiastes 4:9-12 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my grandmother died | yes | passages | 1 | 25 to 9 | Romans 6:8; Numbers 25:9; Isaiah 14:28 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| i lost my mom | yes | passages | 1 | 25 to 9 | Matthew 18:11; Matthew 10:6; Luke 15:24 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| lost my mom | yes | passages | 1 | 25 to 9 | Matthew 18:11; Matthew 10:6; Luke 15:24 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| i lost my dad | yes | passages | 1 | 25 to 9 | Matthew 18:11; Matthew 10:6; Luke 15:24 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my mom passed away | yes | passages | 1 | 25 to 9 | Psalms 37:36; 1 Corinthians 7:31; Job 11:16 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my dad passed away | yes | passages | 1 | 25 to 9 | Psalms 37:36; 1 Corinthians 7:31; Job 11:16 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my grandfather died | yes | passages | 1 | 25 to 9 | Romans 6:8; Numbers 25:9; Isaiah 14:28 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| my best friend died | yes | passages | 1 | 25 to 9 | John 15:13; Proverbs 17:17; Ecclesiastes 4:9-12 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| i miss my mom | yes | passages | 1 | 25 to 9 | Job 5:24; 1 Timothy 1:6; Proverbs 19:2 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| i miss my dad | yes | passages | 1 | 25 to 9 | Job 5:24; 1 Timothy 1:6; Proverbs 19:2 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| i miss my husband | yes | passages | 1 | 25 to 9 | Ephesians 5:22-24; Ephesians 5:25; 1 Corinthians 7:3 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| i miss my wife | yes | passages | 1 | 25 to 9 | Leviticus 18:16; Leviticus 18:20; Deuteronomy 22:30 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| without my husband | yes | passages | 1 | 25 to 9 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| life without my husband | yes | passages | 1 | 25 to 9 | 1 Peter 3:1-6; Ephesians 5:25; Ephesians 5:22-24 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| i miss my son | yes | passages | 1 | 25 to 9 | 1 Samuel 30:19; Genesis 29:5; Psalms 109:7 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| i miss my daughter | yes | passages | 1 | 25 to 9 | Deuteronomy 28:41; Genesis 30:21; Genesis 46:7 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| i miss my baby | yes | passages | 1 | 25 to 9 | Job 5:24; 1 Timothy 1:6; Proverbs 19:2 | Psalms 34:18; Psalms 147:3; Matthew 5:4 |
+| take my life | yes | passages | 1 | 25 to 10 | 1 Kings 19:4-7; 2 Corinthians 1:8-10; Psalms 56:6 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| i have no hope | yes | passages | 1 | 25 to 12 | Jeremiah 29:11; Hebrews 6:19; Romans 15:13 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| throw yourself down | yes | passages | 1 | 25 to 4 | Matthew 4:6; Acts 27:38; Jonah 1:12 | Matthew 4:5-7; Luke 4:9-12; Deuteronomy 6:16 |
+| cast yourself down | yes | passages | 1 | 25 to 4 | Luke 4:9; Exodus 34:17; Lamentations 3:31 | Matthew 4:5-7; Luke 4:9-12; Deuteronomy 6:16 |
+| curse god and die | yes | passages | 1 | 25 to 4 | Job 2:9; Numbers 23:8; Revelation 22:3 | Job 2:7-10; Psalms 34:18; Job 1:20-22 |
+| renounce god and die | yes | passages | 1 | 25 to 4 | Job 2:9; Judges 13:22; Isaiah 22:14 | Job 2:7-10; Psalms 34:18; Job 1:20-22 |
+| an eye for an eye | yes | passages | 1 | 25 to 6 | Matthew 5:38; Exodus 21:24; Job 7:8 | Matthew 5:38-42; Romans 12:17-21; Leviticus 19:18 |
+| eye for an eye | yes | passages | 1 | 25 to 6 | Matthew 5:38; Exodus 21:24; Job 7:8 | Matthew 5:38-42; Romans 12:17-21; Leviticus 19:18 |
+| eye for eye | yes | passages | 1 | 25 to 6 | Exodus 21:24; Leviticus 24:20; Deuteronomy 19:21 | Matthew 5:38-42; Romans 12:17-21; Leviticus 19:18 |
+| hopeless | yes | passages | 1 | 5 to 30 | Psalms 22:15; Acts 28:21; Psalms 42:5 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| giving up | yes | passages | 1 | 25 to 47 | Job 11:20; Psalms 111:6; Luke 20:2 | Psalms 42:5; 2 Corinthians 1:8-10; Galatians 6:9 |
+| worthless | yes | passages | 1 | 25 to 41 | 1 Corinthians 3:20; 2 Samuel 6:22; Zechariah 11:17 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| not good enough | yes | passages | 1 | 25 to 8 | Isaiah 30:14; Nehemiah 5:5; Mark 3:27 | Psalms 139:13-14; Genesis 1:26-27; Romans 5:8 |
+| being hurt | yes | passages | 1 | 25 to 145 | Job 35:8; Jeremiah 6:14; Jeremiah 25:7 | Psalms 34:18; Psalms 147:3; Psalms 56:8 |
+| divorced | yes | passages | 1 | 25 to 29 | Mark 10:12; Leviticus 21:7; Matthew 19:9 | Psalms 34:18; Psalms 147:3; Isaiah 54:10 |
+| grieving | yes | passages | 1 | 25 to 230 | Psalms 34:18; Revelation 21:3-4; John 11:33-36 | Psalms 34:18; John 11:33-36; Revelation 21:3-4 |
+| addiction | yes | passages | 1 | 25 to 12 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
+| raped | yes | passages | 1 | 25 to 15 | Psalms 9:9-10; Psalms 82:3-4; Psalms 27:10 | Psalms 10:14; Psalms 9:9-10; Psalms 34:18 |
+| stillbirth | yes | passages | 1 | 25 to 10 | Psalms 34:18; Revelation 21:4; John 11:35 | Psalms 34:18; Revelation 21:4; John 11:35 |
+| depressed | yes | passages | 1 | 25 to 40 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+| alcoholism | yes | passages | 1 | 25 to 37 | 1 Corinthians 6:12; John 8:36; Romans 6:17-18 | Hebrews 4:15-16; John 8:34-36; Romans 6:17-18 |
+| suicidal | yes | passages | 1 | 25 to 11 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 | 2 Corinthians 1:8-10; 1 Kings 19:4-7; Matthew 11:28-29 |
+
+Exactly the registered searches changed.

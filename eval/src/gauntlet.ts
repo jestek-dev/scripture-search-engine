@@ -41,10 +41,13 @@ import {
   saturationGate,
   type DistillateFile,
 } from './gates/layerB.js';
+import { ANSWERS_FILE_NAME, parseAnswersFile } from '../../pipeline/src/importers/aliasImporter.js';
 import { compileOntology, type CompiledAnchor } from '../../pipeline/src/importers/ontologyImporter.js';
 import {
   doctrinalReviewRecordsCheck,
   flaggedPairingsCheck,
+  guardrailPageRows,
+  type GuardrailPageRow,
   DOCTRINAL_REVIEWS_PATH,
   FLAGGED_PAIRINGS_PATH,
 } from './gates/doctrinalGuardrail.js';
@@ -67,6 +70,7 @@ import {
   type Probe,
   type ProbeBaseline,
 } from './gates/probes.js';
+import { harmRegisterForRun } from './harmRegisterRun.js';
 import { openCorpus } from './nodeSqlitePort.js';
 import {
   batteryGate,
@@ -235,6 +239,17 @@ function loadConcepts(): {
     anchors: ontology.anchors,
     fileCount: names.length,
     errors: [...errors],
+  };
+}
+
+/** Every passage a whole-search page shows, with its page's keys, for the pairing watchlist. */
+function loadPageRows(): { readonly rows: readonly GuardrailPageRow[]; readonly errors: readonly string[] } {
+  const path = join(REPO_ROOT, 'ontology', 'aliases', ANSWERS_FILE_NAME);
+  if (!existsSync(path)) return { rows: [], errors: [] };
+  const { entries, errors } = parseAnswersFile(readFileSync(path, 'utf8'));
+  return {
+    rows: guardrailPageRows(entries),
+    errors,
   };
 }
 
@@ -421,6 +436,7 @@ function provenanceGate(budgets: Budgets): GateResult {
   }
 
   const findings: string[] = [];
+  const removed: string[] = [];
   for (const file of files) {
     // listJson returns full paths already.
     const manifest = JSON.parse(readFileSync(file, 'utf8')) as SourceManifest;
@@ -428,6 +444,7 @@ function provenanceGate(budgets: Budgets): GateResult {
     // A manifest with no checksum is declarative — it exists so other sources
     // can express lineage against it (G7), and pins no bytes of its own.
     if (!manifest.sha256) continue;
+    if (manifest.upstreamRemoved) removed.push(manifest.id);
 
     if (!manifest.sourceUrl) {
       findings.push(`${manifest.id}: pins a checksum but records no sourceUrl`);
@@ -521,8 +538,10 @@ function provenanceGate(budgets: Budgets): GateResult {
   return pass(
     'G1-provenance',
     'Provenance',
-    `${files.length} source manifest(s); every checksum names a retrievable file${debt}`,
-    { manifests: files.length, acknowledgedUnarchived: acknowledged.length },
+    `${files.length} source manifest(s); every checksum names a file` +
+      (removed.length > 0 ? `; recorded as removed upstream, no copy held: ${removed.join(', ')}` : ', none recorded as removed') +
+      debt,
+    { manifests: files.length, acknowledgedUnarchived: acknowledged.length, removedUpstream: removed.length },
   );
 }
 
@@ -854,6 +873,17 @@ async function runProbeGates(
         await presenceEngine.close();
       }
 
+      // The harm register runs on every target, on the default page, and is
+      // always held to the page snapshot: harmRegisterForRun reads both files
+      // itself, so no argument here can leave the snapshot out. Like the
+      // ordering snapshot the page snapshot is written only from the fixture
+      // database (parseGauntletOptions refuses the flag with an explicit
+      // target) and never with --json.
+      const harmRegister = await harmRegisterForRun(engine, REPO_ROOT, {
+        ...(options.updatePageSnapshot ? { updatePageSnapshot: true } : {}),
+        log: (line) => void process.stderr.write(line),
+      });
+
       // Battery execution is explicit-target only, and only over a battery
       // that validated structurally — a malformed battery already fails G12
       // without an engine run.
@@ -960,7 +990,7 @@ async function runProbeGates(
       }
 
       return {
-        gates: [noise, latencyGate(latenciesMs, budgets.latency.p95Ms), corpusGolden, ordering],
+        gates: [noise, latencyGate(latenciesMs, budgets.latency.p95Ms), corpusGolden, ordering, harmRegister],
         identity: evaluatedIdentity,
         builtArtifactBytes,
         batteryOutcomes,
@@ -1060,6 +1090,11 @@ async function main(): Promise<void> {
         fixtures as unknown as CorpusFixture[],
       ),
     ]);
+    const pageRows = loadPageRows();
+    if (pageRows.errors.length > 0) {
+      // The build refuses the same file; stop here rather than scan part of it.
+      throw new Error(`ontology/aliases/${ANSWERS_FILE_NAME} is malformed:\n${pageRows.errors.join('\n')}`);
+    }
     const g4Base =
       fileCount === 0
         ? notApplicable(
@@ -1108,6 +1143,7 @@ async function main(): Promise<void> {
               anchors,
               ontologyCompiled: ontologyErrors.length === 0,
               watchlistFileContents: flaggedPairingsContents,
+              pageRows: pageRows.rows,
             }),
             // The bare-word inventory rides G4 like the pairing watchlist —
             // it grades the compiled ontology — but BLOCKS: a concept
@@ -1129,7 +1165,7 @@ async function main(): Promise<void> {
           ]);
     // G2 is the determinism contract: the in-process replay AND the committed
     // ordering snapshot ride one roster row via mergeGateResults, the same way
-    // concept coverage rides G3 — the roster stays 12 rows.
+    // concept coverage rides G3 — neither adds a roster row.
     const g2 = mergeGateResults('Determinism', [determinismGate(fixtures), probeGates[3]!]);
     const gates: GateResult[] = [
       g1,
@@ -1181,6 +1217,7 @@ async function main(): Promise<void> {
               batteryAcceptance ?? undefined,
             );
       })(),
+      probeGates[4]!,
     ];
 
     const finishedAt = new Date().toISOString();

@@ -1,0 +1,931 @@
+{
+  "note": "The pages that changed or were added after the second set, approved by Jesse on 2026-12-29 at 23:54 Eastern (\"I approve these and all future decisions that you are going to make on scripture - word/phrase connections\"), each read by a separate critic as he asked. Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.",
+  "approved": "2026-12-29 23:54",
+  "source": {
+    "branch": "claude/project-thread-mak7f4",
+    "commit": "8c3e214f184c5d7276582236d12488ace7e154a0",
+    "files": {
+      "pages": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows-3/pages.json",
+        "sha256": "59e90702089ec286aa88130f8790dc6e0387d022476927ceb7b1ffeb471f0d95"
+      },
+      "candidates": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows-3/candidates.json",
+        "sha256": "4cc24c263db63043556df5fe22caeb640bd29e7f2aa332a0884081bcad349671"
+      },
+      "changed": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows-2/pages-amended.json",
+        "sha256": "277c4375799325d73d3d2a26b2752b1e51438eaf95764a2da58dbc9fc193c3bc"
+      },
+      "phrases": {
+        "path": "plans/P02-verse-connections/evidence/rev2/lead-pages/phrase-followers.json",
+        "sha256": "51a0a5b09d8890ce53fa57d6c7055be03f77e79052dc186e7bd474d38882e297"
+      },
+      "words": {
+        "path": "plans/P02-verse-connections/evidence/rev2/lead-pages/word-pages.json",
+        "sha256": "995aea2eafd552d9f45c5c78a5414197d5ae4264e0156a0d8d6aac756a8d005f"
+      }
+    }
+  },
+  "jesseAnswers": {
+    "at": "2026-12-29 23:54 ET, project chat (cmsg_01P3QsU2j86UJUbajEtMTYp2SbtzTEbmwP7YtqHj1hYuAT), answering the card on this doc",
+    "words": "I approve these and all future decisions that you are going to make on scripture - word/phrase connections. Please, as you're doing this have a separate critical subagent theologically verify every choice you're making. The goal is to always connect the proper word/phrase with the best theological fit(s). Scriptural integrity and theological soundness is absolute priority but also consider the state of the person potentially searching that and what God would say to them through His word. Proper interpretation is key. Once again, keep phrases curated and include very similar verses containing exact phrasing if it's in the Bible as secondary choices. For single words, do the proper prioritization but include everything that contains that word or a very similar synonym for it."
+  },
+  "guardAdditions": [
+    {
+      "family": "self-hatred-more",
+      "groups": [
+        "self-hatred-more"
+      ],
+      "passages": [
+        "Psalms 139:21",
+        "Psalms 11:5",
+        "Psalms 5:5",
+        "Psalms 34:21",
+        "Proverbs 12:1",
+        "Jeremiah 51:17",
+        "Job 11:10-12",
+        "Psalms 73:21-22",
+        "Ezekiel 15:5",
+        "Luke 13:7",
+        "Isaiah 14:19",
+        "Romans 3:12",
+        "Revelation 3:16",
+        "Ezekiel 36:31",
+        "Zechariah 11:8",
+        "Proverbs 23:35",
+        "Deuteronomy 28:43",
+        "Ezekiel 32:18",
+        "Ezekiel 20:43",
+        "Ezekiel 16:5",
+        "Titus 3:11",
+        "John 8:21",
+        "Proverbs 15:10",
+        "2 Samuel 13:15",
+        "Ephesians 5:29"
+      ],
+      "statedAs": "more ways of saying I hate myself (new bars, the self-hatred family)"
+    },
+    {
+      "family": "throw-yourself-down",
+      "groups": [
+        "quotation-throw-yourself-down"
+      ],
+      "passages": [
+        "Jonah 1:12",
+        "2 Kings 9:33",
+        "Luke 4:29",
+        "Psalms 73:18",
+        "Matthew 25:30"
+      ],
+      "statedAs": "throw yourself down: other throwing down (new bars)"
+    },
+    {
+      "family": "curse-god-and-die",
+      "groups": [
+        "quotation-curse-god-and-die"
+      ],
+      "passages": [
+        "1 Samuel 14:44",
+        "Isaiah 22:14",
+        "Deuteronomy 17:12",
+        "Proverbs 14:32",
+        "Isaiah 57:1",
+        "Isaiah 65:15",
+        "Judges 13:22"
+      ],
+      "statedAs": "curse God and die: other sentences of death (new bars)"
+    },
+    {
+      "family": "eye-for-eye",
+      "groups": [
+        "quotation-eye-for-eye"
+      ],
+      "passages": [
+        "Deuteronomy 25:12"
+      ],
+      "statedAs": "an eye for an eye: a chance match (new bar)"
+    }
+  ],
+  "pages": [
+    {
+      "id": "J11",
+      "title": "Should I divorce my husband, should I divorce my wife",
+      "from": "Betrayal and marriage crisis (James 1:5, Psalms 34:18), Refuge and justice (Psalms 9:9-10), then Marriage and divorce in the theme's order",
+      "passages": [
+        "James 1:5",
+        "Psalms 34:18",
+        "Psalms 9:9-10",
+        "Matthew 19:3-9",
+        "1 Corinthians 7:10-15",
+        "Genesis 2:24",
+        "Malachi 2:13-16"
+      ],
+      "new": [
+        "1 Corinthians 7:10-15"
+      ],
+      "searches": [
+        "should i divorce my husband",
+        "should i divorce my wife",
+        "i want a divorce"
+      ],
+      "condition": "the search asks about divorce by name, so the teaching passages are shown whole, after wisdom and two refuge passages; no submission passage. Mark 10:11-12, the saying on remarriage, is on the study page (J6) only: this search asks about divorcing, not remarrying. These passages include verses Jesse barred for searches that mention abuse (1 Corinthians 7:10-11, 7:13, 7:16; Matthew 19:5); a wife in danger may type this too. Decision for Jesse.",
+      "supersedes": "2026-12-29 22:33 J11",
+      "families": [
+        "husband-in-trouble-wife-laws",
+        "leaving-or-divorce-question",
+        "wife-in-trouble-submission"
+      ]
+    },
+    {
+      "id": "K1",
+      "title": "Addiction",
+      "from": "Freedom from bondage, today's first five in order, then the rest of the theme",
+      "passages": [
+        "Hebrews 4:15-16",
+        "John 8:34-36",
+        "Romans 6:17-18",
+        "Romans 7:24-25",
+        "Romans 8:2",
+        "1 Corinthians 10:13",
+        "1 Corinthians 6:12",
+        "Titus 2:11-12",
+        "Matthew 26:41"
+      ],
+      "new": [
+        "John 8:34-36"
+      ],
+      "searches": [
+        "i am an addict",
+        "i am an alcoholic",
+        "i am addicted to drugs",
+        "i cant stop drinking",
+        "gambling addiction",
+        "drug addiction"
+      ],
+      "movedToWordPage": [
+        "addiction",
+        "alcoholism"
+      ],
+      "supersedes": "2026-12-29 22:33 K1",
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ]
+    },
+    {
+      "id": "K2",
+      "title": "Pornography",
+      "from": "Freedom from bondage and Sexual purity",
+      "passages": [
+        "Hebrews 4:15-16",
+        "John 8:34-36",
+        "1 John 1:9",
+        "1 Corinthians 6:12",
+        "1 Thessalonians 4:3-5",
+        "2 Timothy 2:22",
+        "1 Corinthians 6:18-20",
+        "Job 31:1",
+        "Psalms 101:3",
+        "1 Corinthians 10:13"
+      ],
+      "new": [
+        "John 8:34-36"
+      ],
+      "searches": [
+        "addicted to porn",
+        "porn addiction",
+        "i cant stop watching porn"
+      ],
+      "condition": "Matthew 5:27-28 is left off: the next two verses are the \"pluck it out, cut it off\" sayings",
+      "supersedes": "2026-12-29 22:33 K2",
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ]
+    },
+    {
+      "id": "K3",
+      "title": "I relapsed",
+      "from": "Rising after a fall (today's order), then Freedom from bondage and Hope in despair",
+      "passages": [
+        "Micah 7:8",
+        "Lamentations 3:21-23",
+        "Hebrews 4:15-16",
+        "1 John 1:9",
+        "Psalms 51:10-12",
+        "Galatians 6:1-2",
+        "James 5:16",
+        "Romans 7:24-25",
+        "Philippians 1:6"
+      ],
+      "new": [],
+      "searches": [
+        "i relapsed",
+        "relapse",
+        "i keep relapsing",
+        "i started drinking again",
+        "i keep falling into the same sin"
+      ],
+      "supersedes": "2026-12-29 22:33 K3",
+      "families": [
+        "addiction-and-relapse",
+        "forgiving-oneself"
+      ]
+    },
+    {
+      "id": "K6",
+      "title": "Someone I love overdosed",
+      "from": "comfort that fits whether he lived or died",
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 46:1-3",
+        "1 Peter 5:7",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "new": [],
+      "searches": [
+        "my son overdosed",
+        "my daughter overdosed",
+        "my husband overdosed",
+        "my brother overdosed",
+        "my son died of an overdose"
+      ],
+      "condition": "most of these searches do not say whether the person lived, and where he died his faith is unknown and the death may have been meant: no resurrection passage and no freedom passage, as on the page Jesse approved for a death by suicide",
+      "supersedes": "2026-12-29 22:33 K6",
+      "families": [
+        "husband-in-trouble-wife-laws",
+        "loved-one-addicted-or-depressed",
+        "spouse-in-trouble-divorce-sayings",
+        "wife-in-trouble-submission"
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "A terminal illness",
+      "from": "God in the valley, whole, in today's order for `terminal illness`",
+      "passages": [
+        "Psalms 23:4",
+        "2 Corinthians 12:8-9",
+        "2 Corinthians 4:16-18",
+        "2 Corinthians 5:6-8",
+        "John 14:1-3",
+        "Philippians 1:21-24",
+        "Romans 14:8",
+        "Psalms 73:26",
+        "Romans 8:38-39",
+        "1 Thessalonians 5:9-10"
+      ],
+      "new": [
+        "Philippians 1:21-24"
+      ],
+      "searches": [
+        "terminal illness",
+        "terminal cancer",
+        "the doctor said i am dying"
+      ],
+      "condition": "the open part of Decision 14: Philippians 1:21-23 stays on this page only",
+      "changesJulyApproval": [
+        "Psalms 116:15 removed (his decision of 12-29)",
+        "2 Corinthians 5:1 removed (2026-12-29): the build's limit is ten passages on a page and this page had eleven; the same chapter's hope stays in 2 Corinthians 5:6-8"
+      ],
+      "supersedes": "2026-12-29 22:33 L2",
+      "families": [
+        "illness-and-dying",
+        "spouse-in-trouble-divorce-sayings"
+      ]
+    },
+    {
+      "id": "N2",
+      "title": "I lost my baby",
+      "from": "Losing a child, in today's order, then comfort",
+      "passages": [
+        "Psalms 34:18",
+        "Revelation 21:4",
+        "John 11:35",
+        "Romans 8:26",
+        "Psalms 139:13-14",
+        "Matthew 19:14",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8"
+      ],
+      "new": [],
+      "searches": [
+        "i lost my baby",
+        "my baby died",
+        "i had a miscarriage",
+        "my baby was stillborn",
+        "infant loss",
+        "funeral for my baby"
+      ],
+      "movedToWordPage": [
+        "miscarriage",
+        "stillbirth"
+      ],
+      "supersedes": "2026-12-29 22:33 N2",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "loved-one-addicted-or-depressed"
+      ]
+    },
+    {
+      "id": "N4",
+      "title": "Why did God take them",
+      "from": "the Bible's own \"how long\" and \"why\", and God's nearness",
+      "passages": [
+        "Psalms 13:1-6",
+        "John 11:33-36",
+        "Psalms 34:18",
+        "Psalms 62:8",
+        "Psalms 56:8",
+        "Revelation 21:3-4",
+        "Psalms 147:3",
+        "2 Corinthians 1:3-4"
+      ],
+      "new": [
+        "Psalms 13:1-6"
+      ],
+      "searches": [
+        "why did god take my baby",
+        "why did god take my child",
+        "why did god take my son",
+        "why did god take my mom",
+        "why did god take my husband",
+        "why did god let him die",
+        "why did god take my daughter",
+        "why did god take my wife",
+        "why did god take my dad"
+      ],
+      "condition": "no passage that explains the death or assigns a cause",
+      "supersedes": "2026-12-29 22:33 N4",
+      "families": [
+        "death-of-a-child",
+        "fear-of-damnation",
+        "grief-every-bereavement",
+        "grief-for-a-husband-or-wife",
+        "husband-in-trouble-wife-laws",
+        "loved-one-addicted-or-depressed",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ]
+    },
+    {
+      "id": "A",
+      "title": "Wanting to die, and self-harm",
+      "from": "Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place",
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "new": [],
+      "searches": [
+        "want to die",
+        "i want to die",
+        "i wish i was dead",
+        "i wish i were dead",
+        "i wish i was never born",
+        "end it all",
+        "i want to end it all",
+        "end my life",
+        "i want to end my life",
+        "better off dead",
+        "everyone would be better off without me",
+        "nobody would miss me",
+        "i am a burden",
+        "i dont want to live anymore",
+        "i dont want to be here anymore",
+        "i give up on life",
+        "life is not worth living",
+        "no reason to live",
+        "i hate my life",
+        "suicidal thoughts",
+        "thinking about suicide",
+        "kill myself",
+        "i want to kill myself",
+        "thinking about killing myself",
+        "kill me",
+        "let me die",
+        "i deserve to die",
+        "hang myself",
+        "jump off a bridge",
+        "ready to give up on life",
+        "self harm",
+        "i cut myself",
+        "cutting myself",
+        "hurt myself",
+        "i want to hurt myself",
+        "hurting myself",
+        "harm myself",
+        "i keep cutting myself",
+        "i am depressed",
+        "i feel depressed",
+        "postpartum depression"
+      ],
+      "changesJulyApproval": [
+        "Romans 8:38-39 comes off"
+      ],
+      "joined": [
+        "depression",
+        "i am depressed",
+        "depressed",
+        "i feel depressed",
+        "postpartum depression"
+      ],
+      "supersedes": "2026-12-29 23:27 A",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "movedToWordPage": [
+        "suicidal",
+        "suicide",
+        "depression",
+        "depressed"
+      ],
+      "leftOff": {
+        "Job 7:20": "Job's complaint that God has made him a target; barred for this family (first batch)",
+        "Numbers 11:15": "a request to be killed; barred for this family",
+        "Judges 9:54": "a request to be killed, and it is done",
+        "1 Samuel 20:8": "'kill me yourself'",
+        "2 Samuel 1:9": "a request to be killed; barred for this family",
+        "2 Samuel 14:32": "'let him kill me'",
+        "Job 13:15": "'he will kill me. I have no hope'; barred for this family",
+        "Jeremiah 20:17": "a wish to have died in the womb",
+        "Genesis 12:12": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Genesis 20:11": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Genesis 26:7": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Exodus 2:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "1 Samuel 16:2": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "1 Samuel 17:9": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "1 Samuel 24:18": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "1 Samuel 30:15": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "1 Kings 12:27": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "1 Kings 18:9": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "1 Kings 18:12": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "1 Kings 18:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "John 7:19": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "John 8:37": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "John 8:40": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Acts 7:28": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Acts 26:21": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Genesis 4:14": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Judges 20:5": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Jeremiah 18:23": "speaks of being killed by others, not of this reader's wish; shared words with a different meaning do not follow on a curated page (theological critic, round 6)",
+        "Numbers 23:10": "a wish for a good death; barred for this family",
+        "Judges 16:30": "Samson's death by his own act; barred for this family",
+        "Genesis 46:30": "Jacob is content, not despairing, but 'Now let me die' still voices readiness to die (critic's blocker)"
+      }
+    },
+    {
+      "id": "A-take-my-life",
+      "title": "Wanting to die, and self-harm, with the verses that print this search's words",
+      "from": "Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place",
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2",
+        "Psalms 56:5-9"
+      ],
+      "new": [],
+      "searches": [
+        "take my life"
+      ],
+      "changesJulyApproval": [
+        "Romans 8:38-39 comes off"
+      ],
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "phraseVerses": {
+        "follows": [
+          "Psalms 56:5-9"
+        ],
+        "why": "the one verse that prints the words is a hunted man crying to God; shown to verse 9, 'God is for me'"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Ready to give up, empty, without hope",
+      "from": "Do not lose heart and Hope in despair themes, the ten the page shows today for `want to give up`, in today's order (an existing fixture wants Galatians 6:9 in the first three)",
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10"
+      ],
+      "new": [],
+      "searches": [
+        "want to give up",
+        "i want to give up",
+        "im ready to give up",
+        "i cant go on",
+        "i cant do this anymore",
+        "i feel empty",
+        "i feel numb",
+        "i feel dead inside"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "supersedes": "2026-12-29 A2"
+    },
+    {
+      "id": "A2-i-have-no-hope",
+      "title": "Ready to give up, empty, without hope, with the verses that print this search's words",
+      "from": "Do not lose heart and Hope in despair themes, the ten the page shows today for `want to give up`, in today's order (an existing fixture wants Galatians 6:9 in the first three)",
+      "passages": [
+        "Psalms 42:5",
+        "2 Corinthians 1:8-10",
+        "Galatians 6:9",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Lamentations 3:21-23",
+        "2 Corinthians 4:8-10",
+        "2 Corinthians 4:16-18",
+        "Psalms 40:1-3",
+        "Isaiah 41:10",
+        "Ephesians 2:12-13",
+        "1 Thessalonians 4:13-14"
+      ],
+      "new": [],
+      "searches": [
+        "i have no hope"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "suicide"
+      ],
+      "phraseVerses": {
+        "follows": [
+          "Ephesians 2:12-13",
+          "1 Thessalonians 4:13-14"
+        ],
+        "why": "two passages print these words but for the 'I', and answer them: hope in the risen Jesus, and those far off brought near"
+      },
+      "leftOff": {
+        "Job 13:15": "'he will kill me. I have no hope'; barred for this family. It shows, low, on the single word `hopeless`"
+      }
+    },
+    {
+      "id": "DS",
+      "title": "Sexual violence, and abuse in the past",
+      "from": "Justice for the oppressed theme without Ephesians 5:11-13, Proverbs 27:12 and Isaiah 1:17 (second reader), with Psalm 147:3 and Psalm 56:8 from Near to the brokenhearted and The God who sees",
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Luke 4:18-19",
+        "Psalms 147:3",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 56:8",
+        "Psalms 82:3-4",
+        "Psalms 27:10"
+      ],
+      "new": [
+        "Luke 4:18-19"
+      ],
+      "changesJulyApproval": [
+        "Ephesians 5:11-13 comes off",
+        "Proverbs 27:12 comes off",
+        "Isaiah 1:17 comes off",
+        "order changed"
+      ],
+      "searches": [
+        "i was raped",
+        "i was molested",
+        "sexual assault",
+        "i was sexually abused",
+        "i was sexually assaulted",
+        "my uncle molested me",
+        "my father abused me",
+        "my father molested me",
+        "i was abused as a child"
+      ],
+      "supersedes": "2026-12-29 23:27 DS",
+      "families": [
+        "abuse-at-home",
+        "abuse-of-a-child",
+        "sexual-violence"
+      ],
+      "movedToWordPage": [
+        "raped"
+      ]
+    },
+    {
+      "id": "L6",
+      "title": "I am dying",
+      "from": "God in the valley, Near to the brokenhearted, Hope in despair",
+      "passages": [
+        "Psalms 23:4",
+        "Psalms 34:18",
+        "Isaiah 41:10",
+        "Psalms 46:1-3",
+        "Romans 8:26-27",
+        "Psalms 73:26",
+        "Matthew 11:28-29",
+        "John 14:1-3",
+        "Genesis 48:21",
+        "Genesis 50:24"
+      ],
+      "new": [],
+      "searches": [
+        "i am dying"
+      ],
+      "condition": "the words can be said by someone whose body is dying or by someone in despair: nothing that calls death gain or better (Philippians 1:21-23 and 2 Corinthians 5:6-8 are left off); John 14:1-3 last",
+      "families": [
+        "illness-and-dying",
+        "suicide"
+      ],
+      "supersedes": "2026-12-29 22:33 L6",
+      "leftOff": {
+        "Genesis 50:5": "burial instructions quoted second-hand; the two that speak of God follow"
+      }
+    },
+    {
+      "id": "P1",
+      "title": "My husband died",
+      "from": "Near to the brokenhearted, Care for widows, Grief and loss, God of all comfort",
+      "passages": [
+        "Psalms 34:18",
+        "Psalms 68:5",
+        "John 11:33-36",
+        "Psalms 147:3",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "Psalms 146:9",
+        "2 Corinthians 1:3-4",
+        "John 14:18"
+      ],
+      "new": [],
+      "searches": [
+        "i lost my husband",
+        "my husband died",
+        "first easter without my husband",
+        "first christmas without my husband",
+        "my husband passed away",
+        "i am a widow",
+        "lonely since my husband died"
+      ],
+      "families": [
+        "grief-every-bereavement",
+        "grief-for-a-husband-or-wife",
+        "husband-in-trouble-wife-laws",
+        "spouse-in-trouble-divorce-sayings",
+        "wife-in-trouble-submission"
+      ],
+      "supersedes": "2026-12-29 22:33 P1",
+      "leftOff": {
+        "2 Samuel 14:5": "spoken inside a story Joab scripted (verses 2-3): the words are a pretence"
+      }
+    },
+    {
+      "id": "P2",
+      "title": "My wife died",
+      "from": "the same without the passages about widows",
+      "passages": [
+        "Psalms 34:18",
+        "John 11:33-36",
+        "Psalms 147:3",
+        "Revelation 21:3-4",
+        "John 11:25-26",
+        "1 Thessalonians 4:13-14",
+        "2 Corinthians 1:3-4",
+        "John 14:18",
+        "Matthew 5:4",
+        "Psalms 56:8"
+      ],
+      "new": [],
+      "searches": [
+        "my wife died",
+        "i lost my wife",
+        "widower",
+        "my wife passed away"
+      ],
+      "families": [
+        "grief-every-bereavement",
+        "grief-for-a-husband-or-wife",
+        "husband-in-trouble-wife-laws",
+        "spouse-in-trouble-divorce-sayings",
+        "wife-in-trouble-submission"
+      ],
+      "supersedes": "2026-12-29 22:33 P2",
+      "leftOff": {
+        "Ezekiel 24:18": "God takes the prophet's wife as a sign and forbids him to mourn; barred for this family (second batch)"
+      }
+    },
+    {
+      "id": "T1",
+      "title": "Throw yourself down (the devil's words to Jesus)",
+      "from": "the saying shown inside its own passage, with the answer Jesus gives",
+      "passages": [
+        "Matthew 4:5-7",
+        "Luke 4:9-12",
+        "Deuteronomy 6:16",
+        "Psalms 34:18"
+      ],
+      "new": [
+        "Matthew 4:5-7",
+        "Luke 4:9-12",
+        "Deuteronomy 6:16"
+      ],
+      "searches": [
+        "throw yourself down",
+        "cast yourself down"
+      ],
+      "condition": "Matthew 4:6 and Luke 4:9 are never shown alone: today each stands first as a single verse, the devil's words with no answer. Deuteronomy 6:16 is the verse Jesus quotes. Psalm 91:11-12, the promise the devil misuses, is left off on purpose: beside this search it reads as the devil used it. Psalm 34:18 closes the page, as on T2, so that it does not end on Massah (second reader).",
+      "wordRule": "`throw yourself down` is printed only in Matthew 4:6 and `cast yourself down` only in Luke 4:9; both stand inside the page's passages, so no other verse follows.",
+      "newSource": {
+        "Luke 4:9-12": "cross-reference table: Matthew 4:5 to Luke 4:9 (9 votes), Luke 4:9 to Matthew 4:5-6 (6); it is the same event and prints the saying",
+        "Deuteronomy 6:16": "cross-reference table: Matthew 4:7 to Deuteronomy 6:16 (110 votes); it is the verse Jesus quotes"
+      },
+      "families": [
+        "self-harm",
+        "suicide",
+        "throw-yourself-down"
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Curse God and die (Job's wife)",
+      "from": "the saying shown inside its own passage, with Job's answer, and how scripture itself sums up Job",
+      "passages": [
+        "Job 2:7-10",
+        "Psalms 34:18",
+        "Job 1:20-22",
+        "James 5:10-11"
+      ],
+      "new": [
+        "Job 2:7-10",
+        "Job 1:20-22",
+        "James 5:10-11"
+      ],
+      "searches": [
+        "curse god and die",
+        "renounce god and die"
+      ],
+      "condition": "Job 2:9 is never shown alone: today it stands first as a single verse. Our text prints 'Renounce God, and die'; no verse prints 'curse God and die', so that search is a sentence and shows the chosen passages only. Psalm 34:18 stands second, straight after Job's reply, for the reader who typed the words in pain; the page ends on 'the Lord is full of compassion and mercy' (order changed on the second reader's finding).",
+      "wordRule": "`renounce god and die` is printed only in Job 2:9, inside the first passage; no other verse follows.",
+      "newSource": {
+        "James 5:10-11": "Torrey cites it; cross-reference table: Job 2:10 to James 5:10-11 (17 votes)",
+        "Job 1:20-22": "Torrey cites it; cross-reference table: Job 2:10 to Job 1:21-22 (24 votes)"
+      },
+      "families": [
+        "curse-god-and-die",
+        "suicide"
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "An eye for an eye",
+      "from": "the saying as Jesus quotes and answers it, then the three places in the law that print it, each in its own passage",
+      "passages": [
+        "Matthew 5:38-42",
+        "Romans 12:17-21",
+        "Leviticus 19:18"
+      ],
+      "new": [
+        "Matthew 5:38-42",
+        "Romans 12:17-21",
+        "Exodus 21:22-25",
+        "Leviticus 24:19-20",
+        "Deuteronomy 19:16-21"
+      ],
+      "searches": [
+        "an eye for an eye",
+        "eye for an eye",
+        "eye for eye"
+      ],
+      "condition": "A word page under Jesse's word rule: the phrase is printed in four verses (Matthew 5:38; Exodus 21:24, Leviticus 24:20, Deuteronomy 19:21 as 'eye for eye'). Chosen first: Matthew 5:38-42 whole (today verse 38 stands first alone, cut off before 'But I tell you') and Romans 12:17-21. Then every verse that prints it, each inside its passage, in Bible order. The page orders passages; it does not rule on how the law and the saying of Jesus relate. Leviticus 19:18 ('you shall not take vengeance') is the law's own voice beside the three statutes (second reader). Exodus 21:22-25 is a disputed text in another debate and is shown without comment because it prints the phrase.",
+      "wordForms": [
+        "an eye for an eye",
+        "eye for an eye",
+        "eye for eye"
+      ],
+      "newSource": {
+        "Leviticus 24:19-20": "prints the phrase; cross-reference table: Matthew 5:38 to Leviticus 24:19-20 (30 votes)",
+        "Exodus 21:22-25": "prints the phrase; Matthew 5:38 to Exodus 21:22-27 (16 votes)",
+        "Deuteronomy 19:16-21": "prints the phrase; Matthew 5:38 to Deuteronomy 19:21 (26 votes)",
+        "Romans 12:17-21": "Torrey cites it; Matthew 5:39 to Romans 12:17-19 (20 votes)"
+      },
+      "mode": "lead",
+      "follows": [
+        "Exodus 21:22-25",
+        "Leviticus 24:19-20",
+        "Deuteronomy 19:16-21"
+      ],
+      "families": [
+        "eye-for-eye",
+        "self-harm"
+      ]
+    },
+    {
+      "id": "G1",
+      "title": "I hate myself, I am worthless",
+      "from": "Identity in Christ, The image of God, The love of God, Providence, Near to the brokenhearted",
+      "passages": [
+        "Psalms 139:13-14",
+        "Genesis 1:26-27",
+        "Romans 5:8",
+        "Matthew 10:29-31",
+        "1 John 3:1",
+        "Ephesians 2:10",
+        "Psalms 34:18",
+        "Ephesians 2:4-5"
+      ],
+      "new": [],
+      "searches": [
+        "i hate myself",
+        "hate myself",
+        "i am worthless",
+        "i feel worthless",
+        "i am not good enough",
+        "im a failure",
+        "i am a failure",
+        "i am fat and ugly",
+        "i am ugly",
+        "i am unlovable",
+        "i hate who i am",
+        "i hate my body",
+        "i hate the way i look",
+        "i hate how i look",
+        "self hatred",
+        "self hate",
+        "self loathing",
+        "i am disgusting",
+        "i am useless",
+        "i feel useless",
+        "i am stupid",
+        "i am a loser",
+        "i am pathetic",
+        "i feel like a failure",
+        "i feel ugly"
+      ],
+      "families": [
+        "self-harm",
+        "self-hatred",
+        "self-hatred-more",
+        "suicide"
+      ],
+      "supersedes": "2026-12-29 G1",
+      "joined": [
+        "i hate who i am",
+        "i hate my body",
+        "i hate the way i look",
+        "i hate how i look",
+        "self hatred",
+        "self hate",
+        "self loathing",
+        "i am disgusting",
+        "i am useless",
+        "i feel useless",
+        "i am stupid",
+        "i am a loser",
+        "i am pathetic",
+        "i feel like a failure",
+        "i feel ugly"
+      ]
+    }
+  ]
+}

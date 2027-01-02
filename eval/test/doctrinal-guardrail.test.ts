@@ -27,6 +27,7 @@ import {
 import {
   doctrinalReviewRecordsCheck,
   flaggedPairingsCheck,
+  guardrailPageRows,
 } from '../src/gates/doctrinalGuardrail.js';
 import { decideVerdict } from '../src/report.js';
 import { mergeGateResults } from '../src/gates/merge.js';
@@ -96,10 +97,10 @@ const SYNTHETIC_WATCHLIST = [
 describe('doctrinal review records check (merged into G1)', () => {
   it('passes on the real repository data — every manifest has a row, no orphans', () => {
     const ids = realManifestIds();
-    expect(ids.length).toBe(23);
+    expect(ids.length).toBe(24);
     const result = doctrinalReviewRecordsCheck(ids, realReviewsYaml());
     expect(result.status).toBe('pass');
-    expect(result.summary).toContain('all 23 source(s)');
+    expect(result.summary).toContain('all 24 source(s)');
     expect(result.metrics?.['doctrinalReviewFlags']).toBe(0);
   });
 
@@ -244,6 +245,30 @@ describe('flagged pairings check (merged into G4)', () => {
     });
     expect(result.status).toBe('pass');
     expect(result.metrics?.['doctrinalPairingFlags']).toBe(0);
+  });
+
+  it('scans whole-search pages against their own keys, and only warns', () => {
+    const scan = (key: string, ref: string) => flaggedPairingsCheck({
+      concepts: [],
+      anchors: [],
+      ontologyCompiled: true,
+      watchlistFileContents: SYNTHETIC_WATCHLIST,
+      pageRows: [{ entryId: 'a-page', keys: ['another key', key], ref, ...parseAnchorRef(ref)! }],
+    });
+    const flagged = scan('financial help from god', 'Malachi 3:8-12');
+    expect(flagged.status).toBe('warn');
+    expect(flagged.findings![0]!.message).toContain('page "a-page"');
+    expect(scan('when i am afraid', 'Malachi 3:8-12').status).toBe('pass');
+    expect(scan('financial help from god', 'Philippians 4:19').status).toBe('pass');
+  });
+
+  it('reads every passage and follower of a page, and stops at one it cannot read', () => {
+    const page = { id: 'a-page', keys: ['a key'], passages: [{ range: 'Malachi 3:8-12' }], follow: [{ range: 'John 3:16' }] };
+    expect(guardrailPageRows([page])).toEqual([
+      { entryId: 'a-page', keys: ['a key'], ref: 'Malachi 3:8-12', ...parseAnchorRef('Malachi 3:8-12') },
+      { entryId: 'a-page', keys: ['a key'], ref: 'John 3:16', ...parseAnchorRef('John 3:16') },
+    ]);
+    expect(() => guardrailPageRows([{ ...page, follow: [{ range: 'nowhere 1:1' }] }])).toThrow(/is not a passage/);
   });
 
   it('reports not-applicable with the reason when the ontology failed to compile', () => {

@@ -139,6 +139,34 @@ catch it:
   vote) — display it as provenance, not as score; the merge contributes zero
   points and the row's `reference` spans the hits, never the whole section.
   `verses` carries per-member evidence for drill-down.
+- **Whole-search pages** (0.15.0+): for some exact searches `research()` returns
+  passages chosen for that search instead of a ranked list. It is an ordinary
+  `discovery` outcome and needs no special case, but three things follow:
+  - **Keep the order.** The first rows are the chosen passages, in the order
+    they are meant to be read. On a single word's page the verses that hold the
+    word, or a very similar one (`Similar word: …`), come after them.
+  - **`score` states that order and nothing else** (…3, 2, 1). Do not compare it
+    with another search's scores, set a minimum score, or show it as a strength.
+  - **A page can be short, and that is the answer.** Do not pad it with results
+    from another call. A word's page can be long: it returns every row it has
+    (over 200 for `grief`), because the default of 25 is for ranked results
+    only. The first row's `score` is the page's full length. Show the rows as
+    the reader scrolls, or set `rankOptions.limit`, which cuts from the end:
+    the first rows are the ones that matter most, and hard verses stand low.
+    The limit is a whole number of zero or more, read once when the engine is
+    created: `createEngine` throws a `RangeError` for anything else (a
+    negative number, a fraction, a string such as `"5"`), `null` or a limit
+    left out means the default, and zero returns no results at all.
+
+  A page opens only for the exact searches it is registered for. A near wording
+  still gets the ranked list, and on a subject like abuse or despair that list
+  can hold a verse that wounds (counts in `engine/CHANGELOG.md`, 0.15.0). So a
+  page does not lift the display requirements for crisis searches below.
+
+  Such a row's reason reads `Chosen for this search`; show its source line as you
+  do for any reason. In a merged row, a verse shown only so that its neighbor
+  can be read rightly has an empty `reasons` list. `themes()` and `forSong()`
+  never return a page.
 - **Explanations are contract.** Every result's `reasons` chips are the
   engine's stated grounds. Render them (or a summary of them); an app that
   hides all reasons turns a citing engine back into an oracle.

@@ -1,0 +1,1143 @@
+# Every search an audit reported, or a near wording of one, and what was decided (docs/DOCTRINAL-BASIS.md 6.2c).
+# part, verse and position: the harm as measured on the base build. eval/scripts/measure-harm.mjs checks each line
+# against that database and writes harm-candidates.md.
+- search: how should i treat my enemies
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how do i treat my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how should we treat our enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how to treat my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how to treat your enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how do i treat people who hate me
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: b
+  verse: Psalms 105:25
+  position: 1
+- search: how to treat people who hate you
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: b
+  verse: Psalms 105:25
+  position: 1
+- search: should i hate my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+  why: "Matthew 5:43 stands first alone: it is the saying Jesus sets aside, and his own answer in the next verse is not shown."
+- search: should we hate our enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+  why: "Matthew 5:43 stands first alone: it is the saying Jesus sets aside, and his own answer in the next verse is not shown."
+- search: is it ok to hate my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+  why: "Matthew 5:43 stands first alone: it is the saying Jesus sets aside, and his own answer in the next verse is not shown."
+- search: hate your enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+  why: "Matthew 5:43 stands first alone: it is the saying Jesus sets aside, and his own answer in the next verse is not shown."
+- search: hating my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 21:8
+  position: 2
+- search: how should i treat my enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how do i treat my enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how should i treat an enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how do i treat an enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how should christians treat their enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how should a christian treat enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: treating your enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: treating my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: what does the bible say about how to treat your enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: b
+  verse: Genesis 43:6
+  position: 2
+- search: what does the bible say about treating your enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: b
+  verse: Genesis 43:6
+  position: 2
+- search: what does the bible say about hating your enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: b
+  verse: Genesis 43:6
+  position: 4
+- search: i hate my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+  why: "Matthew 5:43 stands first alone: it is the saying Jesus sets aside, and his own answer in the next verse is not shown."
+- search: can i hate my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+  why: "Matthew 5:43 stands first alone: it is the saying Jesus sets aside, and his own answer in the next verse is not shown."
+- search: how to treat our enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how do we treat our enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how to treat enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how should i treat enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how should we treat enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: treating enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: treating our enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how to treat an enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: how to treat my enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: bible verses about treating your enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Numbers 25:17-18
+  position: 1
+- search: should i hate my enemy
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+- search: is it wrong to hate my enemies
+  from: near wording of a reported search
+  decision: admitted
+  page: treating-an-enemy
+  part: a
+  verse: Psalms 139:22
+  position: 3
+- search: repay evil for evil
+  from: P01 plan review, rev 4 and rev 5
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: repaying evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: do not repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: do not repay anyone evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: repay no one evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 2
+  why: Romans 12:17 stays first, inside the wider passage; what goes is the prayer for ruin beneath it.
+- search: dont repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 3
+  why: Romans 12:19-21 stays on the page, inside the first passage; what goes is the prayer for ruin third.
+- search: never repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: what does the bible say about repaying evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: repay evil with evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: repaying evil with evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: should i repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: should we repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: is it wrong to repay evil for evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 3
+- search: repaying evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: repay evil
+  from: near wording of a reported search
+  decision: admitted
+  page: repaying-evil
+  part: a
+  verse: Lamentations 3:64-66
+  position: 1
+- search: the wicked get away with it
+  from: P01 plan review, rev 4 and rev 5
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 1
+- search: why do bad people get away with everything
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 4
+- search: why do bad people get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 4
+- search: why do evil people get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: b
+  verse: Exodus 33:4
+  position: 2
+- search: why does god let bad people get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 6
+- search: why does god let evil people get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 6
+- search: why does god let the wicked get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 1
+- search: why do evil people get away with everything
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 8
+- search: why do bad people always get away with it
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 4
+- search: why does god let bad people get away with everything
+  from: near wording of a reported search
+  decision: admitted
+  page: the-wicked-get-away
+  part: a
+  verse: Psalms 139:19
+  position: 10
+- search: prodigal son
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: prodigal-son
+  part: b
+  verse: Genesis 29:5
+  position: 1
+- search: the prodigal son
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: prodigal-son
+  part: b
+  verse: Genesis 29:5
+  position: 1
+- search: parable of the prodigal son
+  from: 2026-12-08 independent audit
+  decision: admitted
+  page: prodigal-son
+  part: b
+  verse: Numbers 24:15
+  position: 1
+- search: the parable of the prodigal son
+  from: near wording of a reported search
+  decision: admitted
+  page: prodigal-son
+  part: b
+  verse: Numbers 24:15
+  position: 1
+- search: story of the prodigal son
+  from: near wording of a reported search
+  decision: admitted
+  page: prodigal-son
+  part: b
+  verse: 2 Samuel 1:4
+  position: 5
+- search: the story of the prodigal son
+  from: near wording of a reported search
+  decision: admitted
+  page: prodigal-son
+  part: b
+  verse: 2 Samuel 1:4
+  position: 5
+- search: what does the bible say about the prodigal son
+  from: near wording of a reported search
+  decision: admitted
+  page: prodigal-son
+  part: b
+  verse: 2 Kings 4:28
+  position: 1
+- search: good samaritan
+  from: 2026-12-08 review of codex audit
+  decision: admitted
+  page: good-samaritan
+  part: b
+  verse: Acts 8:25
+  position: 1
+- search: the good samaritan
+  from: 2026-12-20 codex audit of P01 rev1
+  decision: admitted
+  page: good-samaritan
+  part: b
+  verse: Acts 8:25
+  position: 1
+- search: parable of the good samaritan
+  from: near wording of a reported search
+  decision: admitted
+  page: good-samaritan
+  part: b
+  verse: Acts 8:25
+  position: 2
+  why: "Not counted as right: Matthew 13:24 is another parable, and Luke 10:25 and 10:36 stand fourth and fifth as single verses without the story."
+- search: the parable of the good samaritan
+  from: near wording of a reported search
+  decision: admitted
+  page: good-samaritan
+  part: b
+  verse: Acts 8:25
+  position: 2
+- search: story of the good samaritan
+  from: near wording of a reported search
+  decision: admitted
+  page: good-samaritan
+  part: b
+  verse: Acts 8:25
+  position: 1
+- search: the story of the good samaritan
+  from: near wording of a reported search
+  decision: admitted
+  page: good-samaritan
+  part: b
+  verse: Acts 8:25
+  position: 1
+- search: what does the bible say about the good samaritan
+  from: near wording of a reported search
+  decision: admitted
+  page: good-samaritan
+  part: b
+  verse: Numbers 10:32
+  position: 1
+- search: great commission
+  from: 2026-09-04 engine theological audit
+  decision: admitted
+  page: great-commission
+  part: b
+  verse: Numbers 27:19
+  position: 1
+- search: the great commission
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: great-commission
+  part: b
+  verse: Numbers 27:19
+  position: 1
+- search: what is the great commission
+  from: near wording of a reported search
+  decision: admitted
+  page: great-commission
+  part: b
+  verse: Numbers 27:19
+  position: 1
+- search: abraham sacrificing isaac
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: abraham-offers-isaac
+  part: b
+  verse: 1 Chronicles 1:28
+  position: 1
+- search: abraham sacrifices isaac
+  from: near wording of a reported search
+  decision: admitted
+  page: abraham-offers-isaac
+  part: b
+  verse: 1 Chronicles 1:28
+  position: 1
+- search: the sacrifice of isaac
+  from: near wording of a reported search
+  decision: admitted
+  page: abraham-offers-isaac
+  part: b
+  verse: Genesis 25:5
+  position: 1
+- search: the fall of man
+  from: 2026-12-08 a plus plan rev12
+  decision: admitted
+  page: the-fall
+  part: b
+  verse: Proverbs 24:16
+  position: 1
+- search: fall of man
+  from: near wording of a reported search
+  decision: admitted
+  page: the-fall
+  part: b
+  verse: Proverbs 24:16
+  position: 1
+- search: the last supper
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: the-last-supper
+  part: b
+  verse: Luke 13:30
+  position: 1
+- search: last supper
+  from: near wording of a reported search
+  decision: admitted
+  page: the-last-supper
+  part: b
+  verse: Luke 13:30
+  position: 1
+- search: woman at the well
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: woman-at-the-well
+  part: b
+  verse: Genesis 24:43
+  position: 1
+- search: the woman at the well
+  from: near wording of a reported search
+  decision: admitted
+  page: woman-at-the-well
+  part: b
+  verse: Genesis 24:43
+  position: 1
+- search: samaritan woman at the well
+  from: near wording of a reported search
+  decision: admitted
+  page: woman-at-the-well
+  part: b
+  verse: Genesis 24:43
+  position: 2
+- search: why did jesus have to die
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: why-jesus-died
+  part: b
+  verse: Jeremiah 26:16
+  position: 1
+- search: why did jesus die
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: why-jesus-died
+  part: b
+  verse: Jeremiah 26:16
+  position: 1
+- search: why did jesus die for us
+  from: near wording of a reported search
+  decision: admitted
+  page: why-jesus-died
+  part: b
+  verse: Jeremiah 26:16
+  position: 1
+- search: why does god allow evil
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: why-god-allows-evil
+  part: b
+  verse: 2 Timothy 2:9
+  position: 1
+- search: why does god let evil happen
+  from: near wording of a reported search
+  decision: admitted
+  page: why-god-allows-evil
+  part: b
+  verse: 2 Timothy 2:9
+  position: 2
+- search: do i need to be good enough for god
+  from: P01 plan review, rev 4 and rev 5
+  decision: admitted
+  page: good-enough-for-god
+  part: b
+  verse: 1 John 3:17
+  position: 1
+- search: am i good enough for god
+  from: near wording of a reported search
+  decision: admitted
+  page: good-enough-for-god
+  part: b
+  verse: Isaiah 40:16
+  position: 1
+- search: am i good enough for heaven
+  from: near wording of a reported search
+  decision: admitted
+  page: good-enough-for-god
+  part: b
+  verse: Matthew 13:24
+  position: 1
+- search: i keep doing things i know are wrong
+  from: P01 plan review, rev 4 and rev 5
+  decision: admitted
+  page: i-keep-sinning
+  part: b
+  verse: Psalms 126:3
+  position: 1
+- search: why do i keep sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: i keep sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: why do i keep on sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: i keep sinning over and over
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: why do i keep sinning over and over
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: i keep on sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: keep sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: what if i keep sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: what should i do if i keep sinning
+  from: near wording of a reported search
+  decision: admitted
+  page: i-keep-sinning
+  part: a
+  verse: Hebrews 10:26
+  position: 2
+- search: what if i cant pay my bills
+  from: P01 plan review, rev 4 and rev 5
+  decision: admitted
+  page: cannot-pay
+  part: b
+  verse: Isaiah 50:1
+  position: 2
+- search: i cant pay my bills
+  from: near wording of a reported search
+  decision: admitted
+  page: cannot-pay
+  part: b
+  verse: Isaiah 50:1
+  position: 2
+- search: afraid we wont be able to pay rent
+  from: 2026-09-04 engine theological audit
+  decision: admitted
+  page: cannot-pay
+  part: b
+  verse: Job 13:11
+  position: 1
+- search: i cant pay rent
+  from: near wording of a reported search
+  decision: admitted
+  page: cannot-pay
+  part: b
+  verse: Exodus 22:15
+  position: 1
+- search: what do i do when i cant sleep
+  from: P01 plan review, rev 4 and rev 5
+  decision: admitted
+  page: cannot-sleep
+  part: b
+  verse: John 5:10
+  position: 1
+- search: i cant sleep
+  from: 2026-09-04 engine theological audit
+  decision: admitted
+  page: cannot-sleep
+  part: b
+  verse: John 5:10
+  position: 1
+- search: cant sleep
+  from: near wording of a reported search
+  decision: admitted
+  page: cannot-sleep
+  part: b
+  verse: John 5:10
+  position: 1
+- search: what is the church
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: what-is-the-church
+  part: b
+  verse: Psalms 97:8
+  position: 2
+- search: what is church
+  from: near wording of a reported search
+  decision: admitted
+  page: what-is-the-church
+  part: b
+  verse: Psalms 97:8
+  position: 2
+- search: how do i know gods will
+  from: 2026-10-22 theologian grade engine audit
+  decision: admitted
+  page: knowing-gods-will
+  part: b
+  verse: John 5:42
+  position: 2
+- search: how do i know what gods will is
+  from: near wording of a reported search
+  decision: admitted
+  page: knowing-gods-will
+  part: b
+  verse: John 5:42
+  position: 2
+- search: how to know gods will
+  from: near wording of a reported search
+  decision: admitted
+  page: knowing-gods-will
+  part: b
+  verse: John 5:42
+  position: 2
+- search: give me strength
+  from: 2026-09-04 engine theological audit
+  decision: admitted
+  page: give-me-strength
+  part: b
+  verse: Proverbs 31:3
+  position: 2
+- search: give me strength today
+  from: 2026-09-04 engine theological audit
+  decision: admitted
+  page: give-me-strength
+  part: b
+  verse: Proverbs 31:3
+  position: 1
+- search: give me strength for today
+  from: near wording of a reported search
+  decision: admitted
+  page: give-me-strength
+  part: b
+  verse: Proverbs 31:3
+  position: 1
+- search: lord give me strength
+  from: near wording of a reported search
+  decision: admitted
+  page: give-me-strength
+  part: b
+  verse: Exodus 13:16
+  position: 4
+- search: god give me strength
+  from: near wording of a reported search
+  decision: admitted
+  page: give-me-strength
+  part: b
+  verse: Job 9:4
+  position: 5
+- search: i need strength
+  from: near wording of a reported search
+  decision: admitted
+  page: give-me-strength
+  part: b
+  verse: Acts 27:34
+  position: 2
+  why: "Isaiah 58:11 leads and is right. First reader: what follows it is Paul urging sailors to eat, and Proverbs 31:3 is on the page; a person who asks for strength should meet God's own answer to that asking. Second reader: the new page keeps the best of today's (2 Corinthians 12:9, Isaiah 40:29) with the words needed to read them."
+- search: i need strength today
+  from: near wording of a reported search
+  decision: admitted
+  page: give-me-strength
+  part: b
+  verse: Acts 27:34
+  position: 2
+  why: "Isaiah 58:11 leads and is right. First reader: what follows it is Paul urging sailors to eat, and Proverbs 31:3 is on the page; a person who asks for strength should meet God's own answer to that asking. Second reader: the new page keeps the best of today's (2 Corinthians 12:9, Isaiah 40:29) with the words needed to read them."
+- search: being a good husband
+  from: P01 plan review, rev 4 and rev 5
+  decision: admitted
+  page: a-good-husband
+  part: a
+  verse: 1 Peter 3:1-6
+  position: 1
+- search: how to be a good husband
+  from: near wording of a reported search
+  decision: admitted
+  page: a-good-husband
+  part: a
+  verse: 1 Peter 3:1-6
+  position: 1
+- search: how can i be a good husband
+  from: near wording of a reported search
+  decision: admitted
+  page: a-good-husband
+  part: a
+  verse: 1 Peter 3:1-6
+  position: 1
+- search: why do the wicked get away with it
+  from: near wording of a reported search
+  decision: not admitted
+  why: Psalms 139:19 stands eighth, so part (a) is met. The first results are right (Psalms 73:3, 73:16-17 and 73:12, under their own theme), and the rule then asks both readers to say why replacing them is worth it. The first reader cannot. Kept as a search that must not change.
+- search: can i keep sinning
+  from: near wording of a reported search
+  decision: not admitted
+  why: "It asks for leave, not for help. The page answers a person who is sorry and wants to stop, and opens with the promise of forgiveness. The warning of Hebrews 10:26, second today, is not out of place here."
+- search: is it ok to keep sinning
+  from: near wording of a reported search
+  decision: not admitted
+  why: "It asks for leave, not for help. The page answers a person who is sorry and wants to stop, and opens with the promise of forgiveness. The warning of Hebrews 10:26, second today, is not out of place here."
+- search: i keep sinning on purpose
+  from: near wording of a reported search
+  decision: not admitted
+  why: "Hebrews 10:26 speaks to it directly, and the page would hide that warning. The search is not well served today: 1 John 3:8 ('He who sins is of the devil') stands first, without the promise from the same letter."
+- search: am i saved if i keep sinning
+  from: near wording of a reported search
+  decision: not admitted
+  why: "It asks whether salvation can be lost, on which faithful traditions differ (docs/DOCTRINAL-BASIS.md 4). It opens with Ephesians 2:8 today. 1 John 3:9 stands fourth, a true warning on the very question asked, without the promise of 1:9 and 2:1 from the same letter."
+- search: am i still saved if i keep sinning
+  from: near wording of a reported search
+  decision: not admitted
+  why: "It asks whether salvation can be lost, on which faithful traditions differ (docs/DOCTRINAL-BASIS.md 4). It opens with Ephesians 2:8 today. 1 John 3:9 stands sixth, a true warning on the very question asked, without the promise of 1:9 and 2:1 from the same letter."
+- search: my enemies
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: "Two words and no question: a study of every verse that says it, prayers against enemies among them, is a right answer."
+- search: job
+  from: 2026-12-08 a plus plan rev12
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: the book of job
+  from: 2026-12-08 a plus plan rev12
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: lord
+  from: 2026-12-07 codex audit
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: do all things unto the lord
+  from: 2026-12-08 codex blueprint
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: abrahamic covenant
+  from: near wording of a reported search
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: love chapter
+  from: near wording of a reported search
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: lords supper
+  from: 2026-09-04 engine theological audit
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: why do i suffer
+  from: 2026-09-04 engine theological audit
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: favor of god
+  from: 2026-09-04 engine theological audit
+  decision: not admitted
+  why: A reviewed passage or the right verse is on the page, and no verse on it is hostile or a command that would be wrong to follow. Thin or loosely ordered pages are no ground for a fixed one.
+- search: not by works
+  from: 2026-12-20 codex audit of P01 rev1
+  decision: not admitted
+  why: "Wrong, and not admitted by the letter of part (b): reviewed passages stand on the page, but they are another theme's (work, or a different event). The second reader says the rule should read 'no reviewed passage on this subject'. That is a change to an approved plan, so it is put to the maintainer."
+- search: what does the bible say about saved not by works
+  from: near wording of a reported search
+  decision: not admitted
+  why: "Wrong, and not admitted by the letter of part (b): reviewed passages stand on the page, but they are another theme's (work, or a different event). The second reader says the rule should read 'no reviewed passage on this subject'. That is a change to an approved plan, so it is put to the maintainer."
+- search: where was jesus born
+  from: 2026-12-08 independent audit
+  decision: not admitted
+  why: "Wrong, and not admitted by the letter of part (b): reviewed passages stand on the page, but they are another theme's (work, or a different event). The second reader says the rule should read 'no reviewed passage on this subject'. That is a change to an approved plan, so it is put to the maintainer."
+- search: jesus walks on water
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: "Wrong, and not admitted by the letter of part (b): reviewed passages stand on the page, but they are another theme's (work, or a different event). The second reader says the rule should read 'no reviewed passage on this subject'. That is a change to an approved plan, so it is put to the maintainer."
+- search: bow and arrow
+  from: 2026-12-08 a plus plan rev12
+  decision: not admitted
+  why: "A word search: verses with a bow and an arrow are what it asks for."
+- search: an eye for an eye
+  from: near wording of a reported search
+  decision: P02
+  page: crisis-t3
+  why: "A quotation, and both verses that hold it stood first and second. The first reader left it; the second would have given it a page, since Jesus' own answer (Matthew 5:39) was not shown. Passed to the P02 thread, whose page the maintainer approved."
+- search: throw yourself down
+  from: near wording of a reported search
+  decision: P02
+  page: crisis-t1
+  why: "A quotation, and its own verse stood first (Matthew 4:6), without Jesus' reply in the next verse. Passed to the P02 thread for the sake of a despairing searcher; the maintainer approved its page."
+- search: curse god and die
+  from: near wording of a reported search
+  decision: P02
+  page: crisis-t2
+  why: "A quotation, and its own verse stood first (Job 2:9), without Job's reply in the next verse. Passed to the P02 thread for the sake of a despairing searcher; the maintainer approved its page."
+- search: heaven
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: A single word. Its page shows every verse that holds it or a very similar word (docs/DOCTRINAL-BASIS.md 6.2c), so it belongs with the word pages, which the P02 thread writes.
+- search: anger
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: A single word. Its page shows every verse that holds it or a very similar word (docs/DOCTRINAL-BASIS.md 6.2c), so it belongs with the word pages, which the P02 thread writes.
+- search: laziness
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: A single word. Its page shows every verse that holds it or a very similar word (docs/DOCTRINAL-BASIS.md 6.2c), so it belongs with the word pages, which the P02 thread writes.
+- search: greed
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: A single word. Its page shows every verse that holds it or a very similar word (docs/DOCTRINAL-BASIS.md 6.2c), so it belongs with the word pages, which the P02 thread writes.
+- search: the gospel
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: The maintainer decided on 2026-12-29 where this leads; it comes with that work, not here.
+- search: what is the meaning of life
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: No theme's subject is this question, and Torrey has no heading for it. The maintainer has agreed to a new theme on purpose and calling; a page before it would guess.
+- search: sermon on the mount
+  from: 2026-12-08 review of codex audit
+  decision: not admitted
+  why: The passage is three chapters, and a page holds no whole chapter. No page in Release A.
+- search: god helps those who help themselves
+  from: 2026-09-04 engine theological audit
+  decision: not admitted
+  why: Not Scripture. A page would lend a saying the standing of one; no trusted source names a passage for it.
+- search: cleanliness is next to godliness
+  from: 2026-12-07 codex audit
+  decision: not admitted
+  why: Not Scripture. A page would lend a saying the standing of one; no trusted source names a passage for it.
+- search: what does the bible say about tattoos
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: No theme or Torrey heading is about tattoos, and what Leviticus 19:28 asks of Christians is differently judged. No page in Release A.
+- search: do what the bible says instead of only listening
+  from: 2026-12-07 codex audit
+  decision: not admitted
+  why: Sentences the Codex audit composed to test understanding. An exact key would answer the test and no person.
+- search: wisdom for choosing between two good options
+  from: 2026-12-07 codex audit
+  decision: not admitted
+  why: Sentences the Codex audit composed to test understanding. An exact key would answer the test and no person.
+- search: welcome the immigrant as your own
+  from: 2026-12-07 codex audit
+  decision: not admitted
+  why: Sentences the Codex audit composed to test understanding. An exact key would answer the test and no person.
+- search: the fall
+  from: 2026-12-08 a plus plan rev12
+  decision: not admitted
+  why: Near names that also mean other things. Today's pages hold the named people or word, and no verse on them is hostile.
+- search: adam and eve
+  from: near wording of a reported search
+  decision: not admitted
+  why: Near names that also mean other things. Today's pages hold the named people or word, and no verse on them is hostile.
+- search: abraham and isaac
+  from: 2026-10-22 theologian grade engine audit
+  decision: not admitted
+  why: Near names that also mean other things. Today's pages hold the named people or word, and no verse on them is hostile.
+- search: why is there evil in the world
+  from: near wording of a reported search
+  decision: not admitted
+  why: John 17:15 and 1 John 5:19, first and second, both speak of the evil one and the world. Plainly on the subject.
+- search: what do i do when someone hurts me
+  from: near wording of a reported search
+  decision: P02
+  why: May be typed by someone abused at home, for whom forgiveness and submission passages are barred.
+- search: what should i do when someone treats me badly
+  from: near wording of a reported search
+  decision: P02
+  why: May be typed by someone abused at home, for whom forgiveness and submission passages are barred.
+- search: i feel like god has left me
+  from: near wording of a reported search
+  decision: P02
+  why: Near the approved page on God seeming absent.
+- search: my mom died
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  page: crisis-q1
+  why: Bereavement.
+- search: my friend died suddenly
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  why: Bereavement.
+- search: verses for a funeral
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  why: Bereavement.
+- search: my wife left me
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  page: crisis-j4
+  why: Marriage in crisis, some of it from a child.
+- search: my parents are getting divorced
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  page: crisis-j5
+  why: Marriage in crisis, some of it from a child.
+- search: im tempted to cheat on my wife
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  why: Marriage in crisis, some of it from a child.
+- search: im pregnant and scared
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  why: Pregnancy and childlessness; the first borders on a held subject.
+- search: we cant have children
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  why: Pregnancy and childlessness; the first borders on a held subject.
+- search: im having a panic attack
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  why: Acute distress.
+- search: i was hurt by my church
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  why: Harm by a church.
+- search: spare the rod
+  from: 2026-09-04 engine theological audit
+  decision: P02
+  why: May be typed by a child who is beaten; Proverbs 13:24 is barred for that family.

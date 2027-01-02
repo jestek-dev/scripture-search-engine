@@ -36,11 +36,14 @@
  *      with no source filter, so TSK edges there would change ordering
  *      under a capability-only framing) and nothing at query time reads
  *      the new table. Edge emission + phrase consultation land with the
- *      Phase B ENGINE_VERSION bump, gated on J26/J55. Schema slot per the
- *      2026-08-20 plan: v9 = TSK phrases, v10 reserved for B5-S3 lemma
- *      anchors (conditional on J57).
+ *      Phase B ENGINE_VERSION bump, gated on J26/J55.
+ * v10 — P01 Release A: whole-search pages. curated_aliases can hold, for one
+ *      whole-search key, an ordered list of chosen passages with the warrant
+ *      of each, and the word matches a lead page lets follow. Hymn rows are
+ *      unchanged in every column they had. (The 2026-08-20 plan had reserved
+ *      this number for lemma anchors, B5-S3; those take the next free one.)
  */
-export const SCHEMA_VERSION = '9';
+export const SCHEMA_VERSION = '10';
 
 /**
  * `verses.id` (plain rowid) is the true primary key, NOT `verse_id`. The
@@ -309,22 +312,87 @@ CREATE INDEX idx_spelling_deletes_key ON spelling_deletes(delete_key);
  * both, never neither. normalized_raw is the whole-query EQUALITY key
  * (stopwords kept); title and locator surface verbatim in explanations, which
  * is why they are first-class columns rather than an opaque blob.
+ *
+ * Since v10 a row is one of three kinds. 'hymn' is the row above. 'answer' is
+ * one chosen passage of a whole-search page, in its place (ordinal) and with
+ * its warrant: what admits the passage to that page (DOCTRINAL-BASIS 6.2c),
+ * stored so that the result can say it and nothing has to derive it. 'follow'
+ * is one word match a 'lead' page lets stand below its passages: locator lists the
+ * forms of the word it prints, similar_words the synonyms of it and, after
+ * them and each behind a '!', the words of the opposite meaning it prints.
+ * same_subject says that both readers confirmed the warranting theme's subject
+ * is the search's; theme_concept is the theme the result names. On a chosen
+ * passage it is set only where the passage equals an anchor of that theme; on
+ * a following one the passage may be wider than the theme's anchor, which then
+ * lies inside it.
+ *
+ * The CHECKs test NOT NULL explicitly, because SQLite passes a CHECK that
+ * evaluates to NULL.
  */
 CREATE TABLE curated_aliases (
   id INTEGER PRIMARY KEY,
   title TEXT NOT NULL,
-  normalized_raw TEXT NOT NULL UNIQUE,
+  normalized_raw TEXT NOT NULL,
   concept_id TEXT REFERENCES concepts(id),
   start_verse_id INTEGER,
   end_verse_id INTEGER,
   source_id TEXT NOT NULL,
   weight REAL NOT NULL,
   locator TEXT,
+  kind TEXT NOT NULL DEFAULT 'hymn' CHECK (kind IN ('hymn', 'answer', 'follow')),
+  answer_mode TEXT CHECK (answer_mode IN ('only', 'lead')),
+  ordinal INTEGER NOT NULL DEFAULT 0,
+  warrant TEXT CHECK (warrant IN ('anchor', 'torrey', 'maintainer')),
+  warrant_concept TEXT REFERENCES concepts(id),
+  warrant_start_verse_id INTEGER,
+  warrant_end_verse_id INTEGER,
+  warrant_source TEXT,
+  warrant_locator TEXT,
+  same_subject INTEGER NOT NULL DEFAULT 0 CHECK (same_subject IN (0, 1)),
+  theme_concept TEXT REFERENCES concepts(id),
+  similar_words TEXT,
   CHECK (
     (concept_id IS NOT NULL AND start_verse_id IS NULL AND end_verse_id IS NULL) OR
     (concept_id IS NULL AND start_verse_id IS NOT NULL AND end_verse_id IS NOT NULL)
+  ),
+  CHECK (
+    CASE kind
+      WHEN 'hymn' THEN answer_mode IS NULL AND ordinal = 0
+      WHEN 'answer' THEN answer_mode IS NOT NULL AND ordinal >= 1 AND concept_id IS NULL
+      ELSE answer_mode IS 'lead' AND ordinal >= 1 AND concept_id IS NULL
+    END
+  ),
+  CHECK (
+    CASE
+      WHEN kind <> 'answer' THEN
+        warrant IS NULL AND warrant_concept IS NULL AND warrant_start_verse_id IS NULL AND
+        warrant_end_verse_id IS NULL AND warrant_source IS NULL AND warrant_locator IS NULL AND
+        same_subject = 0 AND
+        CASE kind WHEN 'follow'
+          THEN theme_concept IS NOT NULL OR COALESCE(locator, '') <> '' OR COALESCE(similar_words, '') <> ''
+          ELSE theme_concept IS NULL AND similar_words IS NULL
+        END
+      WHEN warrant_source IS NULL OR warrant_locator IS NULL OR similar_words IS NOT NULL THEN 0
+      WHEN warrant IS 'anchor' THEN
+        warrant_concept IS NOT NULL AND
+        warrant_start_verse_id IS NOT NULL AND warrant_end_verse_id IS NOT NULL
+      WHEN warrant IS 'torrey' THEN
+        warrant_concept IS NULL AND same_subject = 0 AND
+        warrant_start_verse_id IS NOT NULL AND warrant_end_verse_id IS NOT NULL
+      WHEN warrant IS 'maintainer' THEN
+        warrant_concept IS NULL AND same_subject = 0 AND
+        warrant_start_verse_id IS NULL AND warrant_end_verse_id IS NULL
+      ELSE 0
+    END
   )
 );
+
+/* A hymn key keeps its one row; a page has one row per kind and place. */
+CREATE INDEX idx_curated_aliases_key ON curated_aliases(normalized_raw);
+CREATE UNIQUE INDEX idx_curated_aliases_hymn_key
+  ON curated_aliases(normalized_raw) WHERE kind = 'hymn';
+CREATE UNIQUE INDEX idx_curated_aliases_page_place
+  ON curated_aliases(normalized_raw, kind, ordinal) WHERE kind <> 'hymn';
 
 /*
  * Derived pericope tiling (schema v8, CO-3 PR 1). One row per pericope:

@@ -1,0 +1,66 @@
+P01 amendment B6: dry run of the signing page's packet on this branch. No approval and no review record was written.
+Run: 2026-12-31T21:43Z, cloud container, working tree on 6c83e93 with the round-2 fixes (baselines as committed at 08de1b3), origin/main 86c59fd, merge base 86c59fd.
+
+This run replaces the one of 2026-12-31T18:13Z (HEAD 6560e20), which gave packet digest dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce.
+The baselines were regenerated at 08de1b3 for the layer with the four searches, so the layer fingerprint line of each baseline moved and the
+packet's digest with it. The digest of the unsigned movement (0b41f753...), which the reviewer's notes must name, did not move: it runs between
+two files on main. If a page changes again before signing, this digest moves again: what must agree at signing is the page and the independent
+command below, on the same checkout.
+
+1. The signing page's own code (npx tsx plans/P01-a-plus-engine/evidence/build/amendment-b/signing-dry-run.mts; the build's "word page:" lines left out):
+{
+  "mergeBase": {
+    "commit": "86c59fdd2a4036b49eedfeea6ed009088a36e66d",
+    "originMain": "86c59fdd2a4036b49eedfeea6ed009088a36e66d",
+    "note": "The merge base with origin/main (86c59fd here) is 86c59fd. If main has moved since your last fetch, run `git fetch origin main` and reload."
+  },
+  "cases": {
+    "probes": 3,
+    "ordering": 3
+  },
+  "prior": {
+    "probes": {
+      "blobSha1": "ca3bee3980f7511c3ae6384e8debc18d5e6f0489",
+      "engine": {
+        "engineVersion": "0.14.0",
+        "corpusFingerprint": "6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33",
+        "layerFingerprint": "f202502951c8bb03d757b407f95c9e2768f0a99477628ce813b46b5054cda549"
+      }
+    },
+    "ordering": {
+      "blobSha1": "3d275763bd163be1254a755c601ce22420026dae",
+      "probeListsSha256": "98247ceef7fc6b20978be9d61e6ad1af412beae85eef2260a98e00d24f1964f7",
+      "engine": {
+        "engineVersion": "0.14.0",
+        "corpusFingerprint": "6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33",
+        "layerFingerprint": "f202502951c8bb03d757b407f95c9e2768f0a99477628ce813b46b5054cda549"
+      }
+    }
+  },
+  "packetSha256": "2b50f18ed2c3367b9818017ff8a0424260361575e01e07c8b5ea028cf2333d49",
+  "packetPath": "eval/.runs/signing-review-packet.md",
+  "orderingChanged": 0,
+  "orderingProbes": 25,
+  "unsignedMovement": {
+    "probes": {
+      "packetSha256": "0b41f7533ad6a94fa644af6c68390cb8c9ed698b952471e8d26ce11f2d0099f8",
+      "lastSignedBlobSha1": "9f77e5714c907c5645512c9235bb290f69c8afd5",
+      "mergeBaseBlobSha1": "ca3bee3980f7511c3ae6384e8debc18d5e6f0489"
+    },
+    "ordering": {
+      "changed": 0
+    }
+  }
+}
+
+2. eval's own tool, run by itself on the same base:
+   git show 86c59fd:eval/baselines/probes.json > eval/.runs/probes-before.json
+   npm run review-packet --workspace eval -- --before .runs/probes-before.json --after baselines/probes.json --out .runs/review-packet.md
+   reviewPacketSha256: 2b50f18ed2c3367b9818017ff8a0424260361575e01e07c8b5ea028cf2333d49
+   sha256 of the packet the page saved (eval/.runs/signing-review-packet.md): 2b50f18ed2c3367b9818017ff8a0424260361575e01e07c8b5ea028cf2333d49
+
+3. What CI's provenance job compares with:
+   git rev-parse 86c59fd:eval/baselines/probes.json            ca3bee3980f7511c3ae6384e8debc18d5e6f0489
+   git rev-parse 86c59fd:eval/baselines/ordering.snapshot.json 3d275763bd163be1254a755c601ce22420026dae
+
+Reading: this branch is case 3 for both files. main (86c59fd) holds baselines for layer f2025029 that nobody signed; the last signed ones are for layer 9a11fd56 (J39, PR 73). The page starts the packet from main's baselines, names them in priorProvenance with main's engine identity, shows the unsigned movement as a second packet (digest 0b41f753...), and refuses a preview whose notes do not name that digest.

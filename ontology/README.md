@@ -40,6 +40,14 @@ related:                            # neighbouring concepts, not synonyms
 sources: [nave, torrey, openbible-topics]   # every source cited above
 ```
 
+## Whole-search pages are not concepts
+
+When one exact search returns something harmful, the answer may be a page fixed for
+that search (`aliases/answers.yaml`, `docs/DOCTRINAL-BASIS.md` 6.2c), not a wider
+concept. See `aliases/README.md`. A page may rest on a concept's anchor, but only on
+one its theme held at the recorded base and still holds, so removing or narrowing an
+anchor breaks the page that rests on it: the build stops until the page is read again.
+
 ## Rules the gates enforce
 
 1. **Every `sources` id must exist in `pipeline/manifests/`** with a license

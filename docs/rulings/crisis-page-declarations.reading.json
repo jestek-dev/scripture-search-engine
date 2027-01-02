@@ -1,0 +1,10 @@
+{
+  "note": "Which bytes of docs/rulings/crisis-page-declarations.yaml a second reader, told to refute them, read whole. The lint (.github/scripts/plan-lints.mjs) refuses the declarations when their sha256 (LF line endings) is not this one: after any change to that file a second reader reads it again, its reading is filed, and this record is renewed with it. The themes that approved pages name on their chosen passages rest on this reading.",
+  "file": "docs/rulings/crisis-page-declarations.yaml",
+  "sha256": "c9440bc4d496d1bbe2a86657cf76e9a02fb3b477c28bc7a82836f242d4f2d0f4",
+  "reader": "P01 second reader (agent a881c6dc9c1c6188e, Opus; wrote none of the file)",
+  "round": 5,
+  "readOn": "2026-12-31",
+  "verdict": "PASS for the declarations at this digest: one sentence changed since round 4, the end of `collisions` under W-miscarriage, which said that Psalm 58:8 stands on the page of `stillbirth`; that page shows Ecclesiastes 6:3-5 and leaves Psalm 58:8 off (found by the coverage sweep critic, SA-9; the reader records that it had passed the false sentence in rounds 1 to 4). Nothing else differs from the text of round 4. Still open, and not in the declarations: R4-1, page D's condition beside Proverbs 27:12, which P02 rewords in its next freeze and which is told to Jesse.",
+  "review": "plans/P01-a-plus-engine/evidence/build/reviews/amendment-b/declarations-round5.md"
+}

@@ -346,6 +346,18 @@ Three design commitments a consumer can rely on:
   table is empty) the pericope arm simply never fires (presence-probed),
   so pinned pairs are unaffected until re-mint; anchor groups then still
   carry `verses`/`grouping`.
+  Since 0.15.0 (artifact schema v10): a `research()` search whose whole text
+  equals a curated key returns that key's page, as an ordinary discovery
+  outcome. An answer-only page holds only the passages chosen for that search;
+  a word's page holds those passages first and then the verses that hold the
+  word or a very similar one. It returns every row it has, unless the app sets
+  `rankOptions.limit`. That limit is a whole number of zero or more: left out
+  (or `null`) it means the default, zero returns no results, and anything else
+  (a negative number, a fraction, `NaN`, `Infinity`, a string) makes
+  `createEngine` throw a `RangeError` before it reads the artifact. The app keeps the order. `score` on a page states that order and
+  nothing else (it is not a sum of points; each verse of a merged row carries its
+  row's number). `themes()` and `forSong()` do not use pages, and over an artifact
+  without page rows nothing changes.
 - **`related()` is not similarity.** Every entry exists because a human
   recorded the link — a cross-reference edge, or a concept whose curated
   anchors include the passage. Similarity is what `research()` does, and

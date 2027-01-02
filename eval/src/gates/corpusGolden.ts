@@ -28,6 +28,14 @@ export const MUST_NOT_LEAD_WINDOWS = [1, 3] as const;
 export type MustNotLeadWindow = (typeof MUST_NOT_LEAD_WINDOWS)[number];
 
 /**
+ * A mustNotRank ban may reach past the fixture's own window, to the whole
+ * default page of 25: a verse that is wrong for the search is wrong at
+ * position 18 too. Absent, the ban covers the fixture's measured window.
+ */
+export const MUST_NOT_RANK_WINDOWS = [...WITHIN_TOP_VALUES, 25] as const;
+export type MustNotRankWindow = (typeof MUST_NOT_RANK_WINDOWS)[number];
+
+/**
  * Machine-report category for a guard whose reference resolves to no verse
  * in the running corpus. Semantic (not G3_*-coded) because vacuity rides a
  * warn sub-result through report generation on honest runs.
@@ -138,7 +146,12 @@ export interface CorpusFixture {
   readonly expectedWithinTop?: WithinTop;
   readonly preferredOrder?: readonly PreferredOrder[];
   readonly additionalQueries?: readonly string[];
-  readonly mustNotRank?: readonly { reference?: string; ref?: string; why?: string }[];
+  readonly mustNotRank?: readonly {
+    reference?: string;
+    ref?: string;
+    why?: string;
+    withinTop?: MustNotRankWindow;
+  }[];
   readonly mustNotLead?: readonly MustNotLead[];
   readonly coversConcepts?: readonly string[];
   /**
@@ -191,7 +204,12 @@ interface NormalizedCorpusFixture {
   readonly expectedWithinTop: WithinTop;
   readonly preferredOrder: readonly NormalizedPreferredOrder[];
   readonly additionalQueries: readonly string[];
-  readonly mustNotRank: readonly { ref: string; why?: string; range: { start: number; end: number } }[];
+  readonly mustNotRank: readonly {
+    ref: string;
+    why?: string;
+    withinTop?: MustNotRankWindow;
+    range: { start: number; end: number };
+  }[];
   readonly mustNotLead: readonly {
     ref: string;
     why: string;
@@ -255,7 +273,7 @@ const EXPECTATION_FIELDS = new Set([
 /** How many results a presenceOnly assertion scans (supplement §3). */
 export const PRESENCE_WINDOW = 50;
 const PREFERRED_ORDER_FIELDS = new Set(['above', 'below', 'withinTop']);
-const MUST_NOT_RANK_FIELDS = new Set(['ref', 'reference', 'why']);
+const MUST_NOT_RANK_FIELDS = new Set(['ref', 'reference', 'why', 'withinTop']);
 const MUST_NOT_LEAD_FIELDS = new Set(['ref', 'reference', 'why', 'withinTop']);
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -573,6 +591,17 @@ function normaliseCorpusFixture(input: unknown): FixtureValidation {
       if (forbidden.why !== undefined && (typeof forbidden.why !== 'string' || !forbidden.why.trim())) {
         findings.push(fixtureFinding(fixtureId, 'G3_FIXTURE_MALFORMED', `${location}.why must be a non-empty string`));
       }
+      if (forbidden.withinTop !== undefined
+          && !(MUST_NOT_RANK_WINDOWS as readonly unknown[]).includes(forbidden.withinTop)) {
+        findings.push(
+          fixtureFinding(
+            fixtureId,
+            'G3_FIXTURE_INVALID_WINDOW',
+            `${location}.withinTop must be one of 1, 3, 5, 10, or 25`,
+          ),
+        );
+        continue;
+      }
       const rangeKey = `${parsed.range.start}:${parsed.range.end}`;
       if (forbiddenRanges.has(rangeKey)) {
         findings.push(fixtureFinding(fixtureId, 'G3_FIXTURE_DUPLICATE_EXPECTATION', `${location} duplicates a mustNotRank reference range`, { ref: parsed.ref }));
@@ -583,6 +612,9 @@ function normaliseCorpusFixture(input: unknown): FixtureValidation {
         ref: parsed.ref,
         range: parsed.range,
         ...(typeof forbidden.why === 'string' ? { why: forbidden.why } : {}),
+        ...(forbidden.withinTop === undefined
+          ? {}
+          : { withinTop: forbidden.withinTop as MustNotRankWindow }),
       });
     }
   }
@@ -1241,9 +1273,10 @@ async function runOneQuery(
     }
   }
 
-  const withinTop = measuredWindow(fixture);
-  const top = results.slice(0, withinTop);
+  const fixtureWindow = measuredWindow(fixture);
   for (const forbidden of fixture.mustNotRank) {
+    const withinTop = forbidden.withinTop ?? fixtureWindow;
+    const top = results.slice(0, withinTop);
     const offender = top.find((entry) => hitInRange(entry, forbidden.range));
     if (offender) {
       findings.push(

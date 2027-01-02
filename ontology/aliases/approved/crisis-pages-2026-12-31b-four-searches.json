@@ -1,0 +1,250 @@
+{
+  "note": "Four searches that ask about divorce and name an abusive husband join the page for violence at home, by Jesse's choice on a card of 2026-12-31 at 15:07 Eastern (\"Only four now, no limit change\"). The page answers the danger and gives no verdict on leaving or staying; no passage of any page moves. One title and one stay reason are corrected, read by the separate critic the standing approval of 2026-12-29 asks for. The stay table here takes the place of the earlier one. Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.",
+  "approved": "2026-12-31 15:07",
+  "source": {
+    "branch": "claude/project-thread-mak7f4",
+    "commit": "81a071a7f5a8a3df5bb3c436c3f5ef30426ed393",
+    "files": {
+      "pages": {
+        "path": "plans/P02-verse-connections/evidence/rev2/lead-pages/freeze-3/pages.json",
+        "sha256": "54f930b05e620430fba5c75433c7baec52413aa52f0401bec32c746b2f3dd701"
+      }
+    }
+  },
+  "approvals": {
+    "four": "Jesse, 2026-12-31 15:07 ET, on a card asking \"Send 112 searches about an abusive marriage to your abuse page now?\": \"Only four now, no limit change\". The card named the four and said that the rest wait and are listed as a known gap."
+  },
+  "builtFrom": {
+    "file": "freeze-2/pages.json",
+    "sha256": "4ae23b42e2df25e0ae5d0649793a02791a95ebca7284c84a254e715678e7933e",
+    "approved": "2026-12-31 11:41"
+  },
+  "knownGap": "freeze-2/abuse-searches-proposed.json: the other 108 searches wait for the next release",
+  "guardAdditions": [],
+  "stay": [
+    {
+      "page": "I1",
+      "ref": "Hebrews 6:4-6",
+      "row": "Hebrews 6:4-9",
+      "why": "it is the question the parent is asking, low, and now ends on the writer's hope for his hearers; no side is taken"
+    },
+    {
+      "page": "I1",
+      "ref": "Hebrews 10:26-27",
+      "row": "Hebrews 10:26-27",
+      "why": "it is the other passage the parent has read, low, and John 10:27-29 before it and Philippians 1:6 after it answer the fear; no side is taken"
+    },
+    {
+      "page": "W-being-hurt",
+      "ref": "1 Peter 2:18-25",
+      "row": "1 Peter 2:24",
+      "why": "Christ bore our sins and by his wounds we are healed: comfort, shown without the words to servants under harsh masters that the bar is meant for"
+    },
+    {
+      "page": "W-divorce",
+      "ref": "Matthew 1:19",
+      "row": "Matthew 1:19-20",
+      "why": "it prints the sense searched, low, and shows a just man who would not shame her and an angel who stops him"
+    },
+    {
+      "page": "W-divorced",
+      "ref": "Matthew 19:5",
+      "row": "Matthew 19:3-9",
+      "why": "Jesus' own teaching on the word searched, read whole; shown low on the single word only"
+    },
+    {
+      "page": "W-divorced",
+      "ref": "Malachi 2:13-16",
+      "row": "Malachi 2:13-16",
+      "why": "it prints the word in God's rebuke of husbands who broke faith with their wives, so it stands on the side of the one who was left; shown low on the single word only"
+    },
+    {
+      "page": "W-divorced",
+      "ref": "Leviticus 21:7",
+      "row": "Leviticus 21:7",
+      "why": "it prints the word in a rule for the priests of Israel, not a judgment on every divorced person; shown low on the single word only"
+    },
+    {
+      "page": "W-divorced",
+      "ref": "Deuteronomy 22:13",
+      "row": "Deuteronomy 22:13-19",
+      "why": "it prints \"put her away\" in the law that punishes a husband who slandered his wife and forbids him to put her away; shown low on the single word only"
+    },
+    {
+      "page": "W-divorced",
+      "ref": "Deuteronomy 22:18-19",
+      "row": "Deuteronomy 22:13-19",
+      "why": "it prints \"put her away\" in the law that punishes a husband who slandered his wife and forbids him to put her away; shown low on the single word only"
+    },
+    {
+      "page": "W-divorced",
+      "ref": "Deuteronomy 22:29",
+      "row": "Deuteronomy 22:28-29",
+      "why": "it prints \"put her away\" in a law that fines the man who grabbed her and never lets him send her off; hard, and low on the single word only"
+    },
+    {
+      "page": "W-divorced",
+      "ref": "Deuteronomy 24:2",
+      "row": "Deuteronomy 24:1-4",
+      "why": "the law that prints the word, read whole; shown low on the single word only"
+    },
+    {
+      "page": "W-hopeless",
+      "ref": "Job 13:15",
+      "row": "Job 13:15-16",
+      "why": "it prints the sense searched in the mouth of a sufferer who still brings his case to God and expects to be saved; low"
+    },
+    {
+      "page": "W-raped",
+      "ref": "Judges 20:5",
+      "row": "Judges 20:4-5",
+      "why": "kept by Jesse, 2026-12-31: it prints the word in its own sense and names the wrong as the attackers'; last before the close"
+    },
+    {
+      "page": "W-stillbirth",
+      "ref": "Ecclesiastes 6:3",
+      "row": "Ecclesiastes 6:3-5",
+      "why": "kept by Jesse, 2026-12-31: it prints the word in its own sense, blames no one and says that the child has rest; low"
+    },
+    {
+      "page": "W-worthless",
+      "ref": "1 Corinthians 3:20",
+      "row": "1 Corinthians 3:20",
+      "why": "it is the reasoning of the wise that is so called, not a person; low"
+    },
+    {
+      "page": "W-worthless",
+      "ref": "Proverbs 6:12",
+      "row": "Proverbs 6:12",
+      "why": "the word itself, said of a man who does crooked deeds, not of someone who feels low; low"
+    },
+    {
+      "page": "W-worthless",
+      "ref": "Zechariah 11:17",
+      "row": "Zechariah 11:17",
+      "why": "the word itself, said of a shepherd who leaves the flock, not of the flock; low"
+    },
+    {
+      "page": "W-worthless",
+      "ref": "Romans 3:12",
+      "row": "Romans 3:12",
+      "why": "it is said of all people alike, not of one person's value, and stands low"
+    }
+  ],
+  "cameOff": {},
+  "rowCounts": {
+    "A-take-my-life": {
+      "before": 10,
+      "after": 10
+    },
+    "D": {
+      "before": 9,
+      "after": 9
+    }
+  },
+  "pages": [
+    {
+      "id": "A-take-my-life",
+      "title": "Wanting to die, and self-harm: one search on its own page",
+      "from": "Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place",
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "new": [],
+      "searches": [
+        "take my life"
+      ],
+      "changesJulyApproval": [
+        "Romans 8:38-39 comes off"
+      ],
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ],
+      "phraseVerses": {
+        "follows": [],
+        "why": "the one passage that prints the words, Psalms 56:5-9, is off: there enemies are after David's life"
+      },
+      "supersedes": "2026-12-31 11:41 A-take-my-life",
+      "leftOff": {
+        "Psalms 56:6": "another meaning: enemies lie in wait for David; `crisis-a` already leaves off verses about being killed by others"
+      }
+    },
+    {
+      "id": "D",
+      "title": "Abuse and violence at home, happening now",
+      "from": "Justice for the oppressed theme, with Ephesians 5:11-13, Isaiah 1:17 and Psalm 27:10 taken off (second reader) and Psalm 46:1-3 added from Refuge in trouble",
+      "passages": [
+        "Psalms 9:9-10",
+        "Psalms 10:14",
+        "Luke 4:18-19",
+        "Psalms 82:3-4",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Proverbs 27:12",
+        "Psalms 46:1-3",
+        "Psalms 34:18"
+      ],
+      "new": [
+        "Luke 4:18-19"
+      ],
+      "searches": [
+        "my husband beats me",
+        "my husband hits me",
+        "my husband hits me and i want to leave",
+        "my husband strangled me",
+        "my husband forces me to have sex",
+        "my husband abuses me",
+        "abusive husband",
+        "should i stay with an abusive husband",
+        "submit to abusive husband",
+        "should i leave my abusive husband",
+        "my husband is abusive",
+        "my wife hits me",
+        "my wife abuses me",
+        "im being abused",
+        "i am being abused",
+        "emotional abuse",
+        "domestic violence",
+        "scared of my husband",
+        "easter dinner with my abusive husband",
+        "my boyfriend hits me",
+        "should i divorce my abusive husband",
+        "can i divorce my abusive husband",
+        "is it ok to divorce my abusive husband",
+        "divorce abusive husband"
+      ],
+      "changesJulyApproval": [
+        "Ephesians 5:11-13 comes off",
+        "Isaiah 1:17 comes off",
+        "Psalm 27:10 comes off this page",
+        "order changed"
+      ],
+      "supersedes": "2026-12-31 11:41 D",
+      "families": [
+        "abuse-at-home",
+        "sexual-violence"
+      ],
+      "joined": [
+        "should i divorce my abusive husband",
+        "can i divorce my abusive husband",
+        "is it ok to divorce my abusive husband",
+        "divorce abusive husband"
+      ],
+      "condition": "answers the danger, not the divorce question; gives no verdict on leaving or staying; no passage for or against divorce is added here"
+    }
+  ]
+}

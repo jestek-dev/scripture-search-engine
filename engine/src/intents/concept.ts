@@ -277,6 +277,66 @@ export function aliasPassageEvidence(alias: CuratedAliasRow, _verse: ScriptureVe
 }
 
 /**
+ * Why a passage stands on a whole-search page (0.15.0): somebody chose it for
+ * this exact search. The source line names the record the choice rests on and
+ * never says that a person reviewed it. `heldRange` is the part of a wider choice
+ * that its source names, so that the source is not credited with the other verses:
+ * the theme's own passage, given only when the theme's own reason is not on the row
+ * and both readers confirmed the theme is the search's subject; or the verses
+ * Torrey cites, given whenever the choice is wider than they are.
+ */
+export function pageChoiceEvidence(
+  alias: CuratedAliasRow,
+  heldRange: string | null,
+  /** The theme's name, for a follower wider than the theme's own passage; a chosen passage carries its own. */
+  followTheme: string | null = null,
+): Evidence {
+  const { warrant, warrantConceptLabel, warrantLocator } = alias.page!;
+  const detail =
+    warrant === 'torrey'
+      ? `; ${heldRange === null ? '' : `includes ${heldRange}, `}named in Torrey's topical textbook under: ${warrantLocator}`
+      : (warrant === 'anchor' || followTheme !== null) && heldRange !== null
+        ? `; includes ${heldRange} from the theme: ${followTheme ?? warrantConceptLabel}`
+        : '';
+  return {
+    family: 'concept_anchor',
+    label: PAGE_CHOICE_LABEL,
+    strength: 1,
+    provenance: {
+      sourceId: alias.sourceId,
+      label: `${sourceLabel(alias.sourceId)}${detail}`,
+      weight: alias.weight,
+    },
+  };
+}
+
+/**
+ * How a follower of a word's page lists a word that means the opposite of the
+ * searched one (`unharmed` on the page of being hurt): in `similar_words`,
+ * behind this mark. The tokenizer never emits it and the list never splits on it.
+ */
+export const OPPOSITE_WORD_MARK = '!';
+
+/**
+ * Why a verse stands below the chosen passages on a word's page (0.15.0): it
+ * holds the word, in the form shown ("Shared"); or a very similar one
+ * ("Similar"), which is never called shared: the reader did not type it; or,
+ * where it holds neither, a word the page lists as meaning the opposite
+ * ("Opposite"), so that a verse that says the reverse is not presented as
+ * agreeing. Weak, as every shared word is.
+ */
+export function pageWordEvidence(relation: 'Shared' | 'Similar' | 'Opposite', forms: readonly string[]): Evidence {
+  const several = forms.length > 1 || forms[0]!.includes(' ');
+  return {
+    family: 'token_overlap',
+    label: `${relation} word${several ? 's' : ''}: ${forms.join(', ')}`,
+    strength: 1,
+  };
+}
+
+export const PAGE_CHOICE_LABEL = 'Chosen for this search';
+
+/**
  * Evidence for a concept reached one hop away in the curated graph.
  *
  * Deliberately filed under the WEAK `concept_lexicon` family rather than
@@ -468,6 +528,9 @@ function sourceLabel(sourceId: string): string {
       // says both halves — whose judgment (ours) and what class of source
       // (a public-domain hymn index) — so a reader can weigh it.
       return 'LH editorial (public-domain hymn index)';
+    case 'standard-curation':
+      // Whole-search pages (P01 Release A): DOCTRINAL-BASIS clause 6.2c.
+      return 'Project curation under the connection standard';
     case 'openbible-topics':
       return 'OpenBible topical votes (CC BY)';
     case 'openbible-xrefs':

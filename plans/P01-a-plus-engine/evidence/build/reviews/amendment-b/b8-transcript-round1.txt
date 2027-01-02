@@ -1,0 +1,486 @@
+B8 transcript, round 1, started Thu Dec 31 18:34:10 UTC 2026
+$ git clone https://github.com/jestek-dev/scripture-search-engine.git
+[dir /tmp/crit-b8] exit 0, 8s; last lines:
+Cloning into 'scripture-search-engine'...
+
+$ git fetch origin main claude/project-thread-vfila3
+git checkout -B claude/project-thread-vfila3 origin/claude/project-thread-vfila3
+[dir clone] exit 0, 1s; last lines:
+From https://github.com/jestek-dev/scripture-search-engine
+ * branch            main       -> FETCH_HEAD
+ * branch            claude/project-thread-vfila3 -> FETCH_HEAD
+Switched to a new branch 'claude/project-thread-vfila3'
+branch 'claude/project-thread-vfila3' set up to track 'origin/claude/project-thread-vfila3'.
+
+$ git rev-parse HEAD; git log --oneline -3
+[dir clone] exit 0, 0s; last lines:
+b8e1d55e8fb96b55fc69d595c282f2d395071081
+b8e1d55 P01: log of the second reader, the measurements and B1, B5 to B8; changed-results regenerated
+ddb6bb9 P01-B8: release steps rewritten, timeouts under test, his eleven answers recorded
+d5941c4 P01-B7: dated exception so Jesse signs 0.15.0 himself (COPY DRAFT, wording his to approve)
+
+$ npm ci && npm ci --prefix curation --ignore-scripts
+[dir clone] exit 0, 5s; last lines:
+8 vulnerabilities (3 moderate, 4 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+
+added 80 packages, and audited 81 packages in 2s
+
+10 packages are looking for funding
+  run `npm fund` for details
+
+6 vulnerabilities (1 moderate, 5 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+$ npm run build:engine
+[dir clone] exit 0, 2s; last lines:
+
+> scripture-search-engine@0.1.0 build:engine
+> npm run build --workspace engine
+
+
+> @jestek-dev/scripture-engine@0.15.0 build
+> tsc
+
+
+$ npm run fetch:sources --workspace pipeline -- --force
+[dir clone] exit 0, 62s; last lines:
+  mhc                      fetching… ok (14.5 MiB)
+  openbible-sections       fetching… ok (0.4 MiB)
+  openbible-topics         fetching… (from archive) ok (0.4 MiB)
+  openbible-xrefs          fetching… (from archive) ok (1.9 MiB)
+  stepbible-tvtms          fetching… ok (5.5 MiB)
+  torrey                   fetching… not found (recorded as removed upstream; the build does not read it)
+  treasury-of-david-01     fetching… ok (2.2 MiB)
+  treasury-of-david-02     fetching… ok (2.5 MiB)
+  treasury-of-david-03     fetching… ok (2.5 MiB)
+  treasury-of-david-04     fetching… ok (2.5 MiB)
+  treasury-of-david-06     fetching… ok (2.4 MiB)
+  tsk-text                 fetching… ok (2.5 MiB)
+  web                      fetching… (from archive) ok (4.1 MiB)
+
+17 fetched, 0 already present
+
+3 source(s) came from their ARCHIVE, not their authoritative URL:
+  openbible-topics: authoritative URL no longer serves the pinned bytes; the archive did. https://a.openbible.info/data/topic-scores.zip: checksum mismatch — expected fee5234ebbc4db49cda493e55222d2e95665d17216c2f47fb38f8c0bbcd316d5, got e3df8e93b1b82f30f9eedf2367948cf1815a5aa4ed5ef7d0fbebffce9f8d27a2; https://github.com/jestek-dev/scripture-search-engine/releases/download/source-snapshots-2026-08/topic-scores-2026-08.zip: ok
+  openbible-xrefs: authoritative URL no longer serves the pinned bytes; the archive did. https://a.openbible.info/data/cross-references.zip: checksum mismatch — expected 2006d1af4af558dc39b4dca77023bc1dc77dabf67d8ad9c98e0af1f86fe05644, got 3885875828b7211fe31c3f7a08fe310a4b866e21a1a534c492b37c4882e72358; https://github.com/jestek-dev/scripture-search-engine/releases/download/source-snapshots-2026-08/cross-references-2026-08.zip: ok
+  web: authoritative URL no longer serves the pinned bytes; the archive did. https://ebible.org/Scriptures/engwebp_vpl.zip: content mismatch: expected 944e3883ca8120cdd6c62c0524ce45f156c9b48bd19d98bc0b7cce8524cf475b, got e520bd5b940f8f27e705c092696d3a38529ebd5e41111f1d81a86f1d46cd2384; https://github.com/jestek-dev/scripture-search-engine/releases/download/source-snapshots-2026-08/engwebp_vpl-2026-08.zip: ok
+The build is reproducible, but upstream has moved. Re-admitting the current upstream file is a reviewed decision worth making deliberately.
+
+1 source(s) are recorded as removed upstream and were not found. The build does not read them:
+  torrey: last checked 2026-12-30. The pinned address answered 404 on 2026-12-25, 2026-12-29 and 2026-12-30, and so did the same path on the default branch on 2026-12-29. On 2026-12-29 no copy was found in the Wayback Machine, in Software Heritage or on the maintainer's machine; the GitHub Actions cache of the sources, which once held it, was already gone on 2026-10-20. What we still hold is the part taken from the file: docs/research/torrey-topical/torrey-miller-topics.json, 311 of its 620 topics. On 2026-12-30 all 21,002 of its references were found in other copies of the 1897 book (plans/P01-a-plus-engine/evidence/build/torrey-1897-check.txt).
+      https://raw.githubusercontent.com/j86schroeder/topical-bible-search/7eac7ebd6ce28030090cf7279aed90068e6114f5/dist/torrey/topics.jsonl: HTTP 404
+
+$ npm run gauntlet -- --update-baseline
+[dir clone] exit 1, 35s; last lines:
+- kindness: "be kind" -> "kind" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 3 (2026-08-26), authored with the pack: "be kind" collapses to bare "kind" ("be" is a stopword) — the imperative as people type it (Eph 4:32's own first words); deliberate, the merciful/be-merciful precedent; fixture-backed (kindness.json). _(kindness)_
+- covetousness: "you shall not covet" -> "covet" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 4 (2026-08-26), authored with the pack: the tenth commandment's own words collapse to bare "covet" (you/shall/not are stopwords) — the same deliberate trigger the single-word entries "covetousness"/"coveting" admit (inventory row); no other concept speaks the stem; fixture-backed (covetousness.json). _(covetousness)_
+- vengeance: "vengeance is mine" -> "vengeance" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 4 (2026-08-26), authored with the pack: the remembered quotation collapses to bare "vengeance" (is/mine are stopwords) — the same deliberate trigger the single-word "vengeance" entry admits (inventory row); fixture-backed (vengeance.json). _(vengeance)_
+- lament: "how to lament" -> "lament" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 5 (2026-08-26), authored with the pack: the how-to phrasing collapses to bare "lament" (how/to are stopwords) — the same deliberate trigger the single-word "lament" entry admits (inventory row); fixture-backed (lament.json). _(lament)_
+
+### G8-noise-probes - Noise probes
+- Probe baseline bytes differ from the independently approved baseline digest. _(probe-baseline-approval)_
+- Probe baseline engineVersion does not match the independently approved engine identity. _(probe-baseline-approval)_
+- Probe baseline layerFingerprint does not match the independently approved engine identity. _(probe-baseline-approval)_
+
+## Unavailable gates
+
+Required gates make the run reject; optional advisory gates are explicitly allowed to be unavailable and never count as a pass.
+- **G1b-reachability** - network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves
+- **G12-battery** - 84 active quer(ies) validated structurally; execution measures the release/candidate artifact and does not run against the fixture subset corpus — run with --release-database or --candidate-* to execute the battery
+
+(node:20509) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+npm error Lifecycle script `gauntlet` failed with error:
+npm error code 1
+npm error path /tmp/crit-b8/scripture-search-engine/eval
+npm error workspace @jestek-dev/scripture-eval@0.1.0
+npm error location /tmp/crit-b8/scripture-search-engine/eval
+npm error command failed
+npm error command sh -c tsx src/gauntlet.ts --update-baseline
+
+$ npm run gauntlet -- --update-ordering-snapshot
+[dir clone] exit 1, 47s; last lines:
+- kindness: "be kind" -> "kind" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 3 (2026-08-26), authored with the pack: "be kind" collapses to bare "kind" ("be" is a stopword) — the imperative as people type it (Eph 4:32's own first words); deliberate, the merciful/be-merciful precedent; fixture-backed (kindness.json). _(kindness)_
+- covetousness: "you shall not covet" -> "covet" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 4 (2026-08-26), authored with the pack: the tenth commandment's own words collapse to bare "covet" (you/shall/not are stopwords) — the same deliberate trigger the single-word entries "covetousness"/"coveting" admit (inventory row); no other concept speaks the stem; fixture-backed (covetousness.json). _(covetousness)_
+- vengeance: "vengeance is mine" -> "vengeance" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 4 (2026-08-26), authored with the pack: the remembered quotation collapses to bare "vengeance" (is/mine are stopwords) — the same deliberate trigger the single-word "vengeance" entry admits (inventory row); fixture-backed (vengeance.json). _(vengeance)_
+- lament: "how to lament" -> "lament" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 5 (2026-08-26), authored with the pack: the how-to phrasing collapses to bare "lament" (how/to are stopwords) — the same deliberate trigger the single-word "lament" entry admits (inventory row); fixture-backed (lament.json). _(lament)_
+
+### G8-noise-probes - Noise probes
+- Probe baseline bytes differ from the independently approved baseline digest. _(probe-baseline-approval)_
+- Probe baseline engineVersion does not match the independently approved engine identity. _(probe-baseline-approval)_
+- Probe baseline layerFingerprint does not match the independently approved engine identity. _(probe-baseline-approval)_
+
+## Unavailable gates
+
+Required gates make the run reject; optional advisory gates are explicitly allowed to be unavailable and never count as a pass.
+- **G1b-reachability** - network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves
+- **G12-battery** - 84 active quer(ies) validated structurally; execution measures the release/candidate artifact and does not run against the fixture subset corpus — run with --release-database or --candidate-* to execute the battery
+
+(node:21480) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+npm error Lifecycle script `gauntlet` failed with error:
+npm error code 1
+npm error path /tmp/crit-b8/scripture-search-engine/eval
+npm error workspace @jestek-dev/scripture-eval@0.1.0
+npm error location /tmp/crit-b8/scripture-search-engine/eval
+npm error command failed
+npm error command sh -c tsx src/gauntlet.ts --update-ordering-snapshot
+
+$ npm run gauntlet -- --update-page-snapshot
+[dir clone] exit 1, 51s; last lines:
+- kindness: "be kind" -> "kind" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 3 (2026-08-26), authored with the pack: "be kind" collapses to bare "kind" ("be" is a stopword) — the imperative as people type it (Eph 4:32's own first words); deliberate, the merciful/be-merciful precedent; fixture-backed (kindness.json). _(kindness)_
+- covetousness: "you shall not covet" -> "covet" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 4 (2026-08-26), authored with the pack: the tenth commandment's own words collapse to bare "covet" (you/shall/not are stopwords) — the same deliberate trigger the single-word entries "covetousness"/"coveting" admit (inventory row); no other concept speaks the stem; fixture-backed (covetousness.json). _(covetousness)_
+- vengeance: "vengeance is mine" -> "vengeance" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 4 (2026-08-26), authored with the pack: the remembered quotation collapses to bare "vengeance" (is/mine are stopwords) — the same deliberate trigger the single-word "vengeance" entry admits (inventory row); fixture-backed (vengeance.json). _(vengeance)_
+- lament: "how to lament" -> "lament" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 5 (2026-08-26), authored with the pack: the how-to phrasing collapses to bare "lament" (how/to are stopwords) — the same deliberate trigger the single-word "lament" entry admits (inventory row); fixture-backed (lament.json). _(lament)_
+
+### G8-noise-probes - Noise probes
+- Probe baseline bytes differ from the independently approved baseline digest. _(probe-baseline-approval)_
+- Probe baseline engineVersion does not match the independently approved engine identity. _(probe-baseline-approval)_
+- Probe baseline layerFingerprint does not match the independently approved engine identity. _(probe-baseline-approval)_
+
+## Unavailable gates
+
+Required gates make the run reject; optional advisory gates are explicitly allowed to be unavailable and never count as a pass.
+- **G1b-reachability** - network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves
+- **G12-battery** - 84 active quer(ies) validated structurally; execution measures the release/candidate artifact and does not run against the fixture subset corpus — run with --release-database or --candidate-* to execute the battery
+
+(node:29405) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+npm error Lifecycle script `gauntlet` failed with error:
+npm error code 1
+npm error path /tmp/crit-b8/scripture-search-engine/eval
+npm error workspace @jestek-dev/scripture-eval@0.1.0
+npm error location /tmp/crit-b8/scripture-search-engine/eval
+npm error command failed
+npm error command sh -c tsx src/gauntlet.ts --update-page-snapshot
+
+$ git status --short; git diff --stat
+[dir clone] exit 0, 0s; last lines:
+
+$ npm run gauntlet
+[dir clone] exit 1, 38s; last lines:
+- redeemer: "my redeemer" -> "redeemer" — acknowledged by pending-J12 (2026-08-27): CORPUS-BLOCKED ROSTER build (2026-08-27), authored with the pack: "my" is a stopword, so the confession's own phrase collapses to bare "redeemer" — deliberate: "who is my redeemer" (the fixture's additionalQuery) normalizes to exactly this token; distinctive (kinsman-redeemer's phrases all carry "kinsman"); fixture-backed (redeemer.json). _(redeemer)_
+- relapse-and-restoration: "failed again" -> "fail" — acknowledged by pending-J12 (2026-08-21): J12 flag: 'fail' is generic ('the money failed', failing crops); confirm the bare trigger or rephrase toward 'relapse'/'fell back into'. _(relapse-and-restoration)_
+- remembered-work-as-for-the-lord: "my job" -> "job" — acknowledged by pending-J12 (2026-08-21): J12 flag: bare 'job' also names the book of Job in queries ('job suffering'); confirm the collapse or rephrase toward 'my work'. _(remembered-work-as-for-the-lord)_
+- remembrance-and-memorials: "my ebenezer" -> "ebenezer" — acknowledged by pending-J12 (2026-08-27): CORPUS-BLOCKED ROSTER build (2026-08-27), authored with the pack: "my" is a stopword, so the hymn phrase collapses to bare "ebenezer" — deliberate: "raise my Ebenezer" (the row's own hymn query) and the bare name both reach 1 Sam 7:12; no other concept speaks it. Fixture-backed (remembrance-and-memorials.json). _(remembrance-and-memorials)_
+- resisting-the-devil: "the devil" -> "devil" — acknowledged by pending-J12 (2026-08-21): Bare 'devil' should reach this concept. _(resisting-the-devil)_
+- restoration: "renew me" -> "renew" — acknowledged by pending-J12 (2026-08-21): Bare 'renew' belongs here; distinctive. _(restoration)_
+- restoration: "restore me" -> "restore" — acknowledged by pending-J12 (2026-08-21): Collapses to the concept's subject verb; bare 'restore' must fire it. _(restoration)_
+- resurrection: "he is risen" -> "risen" — acknowledged by pending-J12 (2026-08-21): Actively useful collapse (the gate docstring's own example): bare 'risen'. _(resurrection)_
+- sacrifice-and-atonement: "the scapegoat" -> "scapegoat" — acknowledged by pending-J12 (2026-08-27): CORPUS-BLOCKED ROSTER build (2026-08-27), authored with the pack: "the scapegoat" collapses to the bare token ("the" is a stopword) — deliberate: the word people type for Lev 16:22, absent from WEB corpus bytes, colliding with no concept; fixture-backed (sacrifice-and-atonement.json). _(sacrifice-and-atonement)_
+- salvation: "how can i be saved" -> "saved" — acknowledged by pending-J12 (2026-08-21): Bare 'saved' reaching salvation is the pastoral default. _(salvation)_
+- salvation: "you must be born again" -> "born" — acknowledged by pending-J12 (2026-08-21): 'born again' collapse-firing salvation is a documented deliberate choice (the new-creation pack design relies on it); 'born' alone is common — J12 flag: confirm. _(salvation)_
+- self-deception: "deceiving yourselves" -> "deceiv" — acknowledged by pending-J12 (2026-08-21): Bare 'deceived'/'deceiving' queries belong here; distinctive stem. _(self-deception)_
+- sharing-your-faith: "be my witnesses" -> "witness" — acknowledged by pending-J12 (2026-08-21): Bare 'witness' should reach this concept. _(sharing-your-faith)_
+- sin: "what is sin" -> "sin" — acknowledged by pending-J12 (2026-08-21): Collapses to the concept's own subject noun; bare 'sin' must fire it. _(sin)_
+- spiritual-gifts: "what are my gifts" -> "gift" — acknowledged by pending-J12 (2026-08-21): Bare 'gifts' should reach spiritual-gifts. _(spiritual-gifts)_
+- surrender-to-god: "deny yourself" -> "deny" — acknowledged by pending-J12 (2026-08-21): Bare 'deny' reaching surrender is useful; moderately distinctive. _(surrender-to-god)_
+- the-cross: "the cross" -> "cross" — acknowledged by pending-J12 (2026-08-21): Bare 'cross' must reach this concept — the concept exists for exactly that query. (Its exact-phrase scoring is P3.3's taper, not this table.) _(the-cross)_
+- truth: "what is truth" -> "truth" — acknowledged by pending-J12 (2026-08-27): CORPUS-BLOCKED ROSTER build (2026-08-27), authored with the pack: what/is are stopwords, so Pilate's question collapses to bare "truth" — deliberate: the question IS the query and the concept is truth itself; the walk-practice and Counselor registers keep their multi-token phrases. Fixture-backed (truth.json). _(truth)_
+- vanity-of-life: "vanity of vanities" -> "vanity" — acknowledged by pending-J12 (2026-08-27): CORPUS-BLOCKED ROSTER build (2026-08-27), authored with the pack: both words share the stem `vanity` ("of" is a stopword), so the book's own thesis phrase collapses to the bare token — deliberate: the phrase IS the query people type, the stem reaches the thesis texts, and no other concept speaks it; fixture-backed (vanity-of-life.json). _(vanity-of-life)_
+- victory-in-christ: "greater is he who is in you" -> "greater" — acknowledged by pending-J12 (2026-08-21): J12 flag: 'greater' is generic and this remembered phrase deserves more width than one token; confirm or rephrase (the quotation keeps meaning while 'greater in you' style forms would widen it). _(victory-in-christ)_
+- victory-in-christ: "he who overcomes" -> "overcom" — acknowledged by pending-J12 (2026-08-21): Bare 'overcome'/'overcomer' queries belong here; distinctive stem. _(victory-in-christ)_
+- victory-in-christ: "more than conquerors" -> "conqueror" — acknowledged by pending-J12 (2026-08-21): Actively useful collapse (the gate docstring's own example): bare 'conqueror'. _(victory-in-christ)_
+- worship: "bow down before him" -> "bow" — acknowledged by pending-J12 (2026-08-21): Bare 'bow' reaching worship is useful. _(worship)_
+- worship: "we exalt you" -> "exalt" — acknowledged by pending-J12 (2026-08-21): Bare 'exalt' belongs here; distinctive. _(worship)_
+- blessing: "blessed to be a blessing" -> "bless" — acknowledged by pending-J12 (2026-08-23): Transcribed from the blessing bare-word row: KEPT-WITH-RESERVATION 2026-08-22 (PR #41 merge) — the pack file does not mark the collapse deliberate, but `bless` is the concept's own subject stem, so plausibly right; recorded because it fires today. Deny-list review candidate if it proves broad. _(blessing)_
+- divine-judgment: "the flood" -> "flood" — acknowledged by pending-J12 (2026-08-23): Transcribed from the divine-judgment bare-word row: PR #41 (2026-08-22 Genesis pilot) — deliberate per the pack's in-file comment (§1.6d option-3 register: the word IS the query), fixture-backed (divine-judgment-flood.json). _(divine-judgment)_
+- envy-and-jealousy: "envious of others" -> "enviou" — acknowledged by pending-J12 (2026-08-23): Transcribed from the envy-and-jealousy bare-word row: PR #41 (2026-08-22 Genesis pilot) — deliberate per the pack's in-file comments; "envious of others" collapses to bare "envious" (stem `enviou`) and the pack comment records it as a fourth bare-word entry alongside envy/jealousy/jealous. _(envy-and-jealousy)_
+- fasting: "when you fast" -> "fast" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 1 (2026-08-26), authored with the pack: Matt 6:16-17's own repeated clause ("when"/"you" are stopwords); the collapse is the pack's deliberate bare trigger — same token the single-word "fasting" entry admits (inventory row) — fixture-backed (fasting.json). _(fasting)_
+- hospitality: "be hospitable" -> "hospitable" — acknowledged by pending-J12 (2026-08-23): Transcribed from the hospitality bare-word row: PR #41 (2026-08-22 Genesis pilot) — "be hospitable" collapses to bare "hospitable" and the pack comment records it as admitted in its inventory-row proposal; fixture-backed (hospitality.json). _(hospitality)_
+- nations-and-peoples: "all nations" -> "nation" — acknowledged by pending-J12 (2026-08-23): Transcribed from the nations-and-peoples bare-word row: PR #41 (2026-08-22 Genesis pilot) — "all nations" collapses to the bare token `nation` ("all" is a stopword), deliberate per the pack's in-file comment; fixture-backed (nations-and-peoples-all-nations.json). _(nations-and-peoples)_
+- providence: "sovereign over all" -> "sovereign" — acknowledged by pending-J12 (2026-08-23): Transcribed from the providence bare-word row: KEPT-WITH-RESERVATION (PR #41 merge, 2026-08-22) — "sovereign over all" collapses to the bare token ("over all" are stopwords); attribute language in the gods-faithfulness register, plausibly right, but the pack file does not mark the collapse deliberate; recorded because it fires today. Deny-list review candidate if it proves broad. _(providence)_
+- mercy: "be merciful" -> "merciful" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 2 (2026-08-26), authored with the pack: "be merciful" (Luke 6:36's own imperative) collapses to bare "merciful" ("be" is a stopword). Deliberate — the bare adjective is a natural query for this exact register and the token is distinctive; fixture-backed (mercy.json). _(mercy)_
+- occult-and-divination: "the occult" -> "occult" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 2 (2026-08-26), authored with the pack: "the occult" collapses to bare "occult" — the subject noun people type, distinctive token with no competing concept; deliberate per the pack's in-file comment, fixture-backed (occult-and-divination.json). _(occult-and-divination)_
+- judging-others: "judge not" -> "judge" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 3 (2026-08-26), authored with the pack: "judge not" collapses to bare "judge" ("not" is a stopword) — but "judge not" IS the query people type, and the measured before-state was chipless token scatter. divine-judgment's lexicon shares neither judge stem, so the bare word reaching Matt 7:1-5 with this chip is the designed fix; fixture-backed (judging-others.json). _(judging-others)_
+- judging-others: "judging others" -> "judg" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 3 (2026-08-26), authored with the pack: "judging others" collapses to the distinct stem "judg" ("others" is a stopword; the shared stemmer keeps judge/judg separate) — the other half of the query family's surface forms; fixture-backed (judging-others.json). _(judging-others)_
+- kindness: "be kind" -> "kind" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 3 (2026-08-26), authored with the pack: "be kind" collapses to bare "kind" ("be" is a stopword) — the imperative as people type it (Eph 4:32's own first words); deliberate, the merciful/be-merciful precedent; fixture-backed (kindness.json). _(kindness)_
+- covetousness: "you shall not covet" -> "covet" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 4 (2026-08-26), authored with the pack: the tenth commandment's own words collapse to bare "covet" (you/shall/not are stopwords) — the same deliberate trigger the single-word entries "covetousness"/"coveting" admit (inventory row); no other concept speaks the stem; fixture-backed (covetousness.json). _(covetousness)_
+- vengeance: "vengeance is mine" -> "vengeance" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 4 (2026-08-26), authored with the pack: the remembered quotation collapses to bare "vengeance" (is/mine are stopwords) — the same deliberate trigger the single-word "vengeance" entry admits (inventory row); fixture-backed (vengeance.json). _(vengeance)_
+- lament: "how to lament" -> "lament" — acknowledged by pending-J12 (2026-08-26): TAG-GAP batch 5 (2026-08-26), authored with the pack: the how-to phrasing collapses to bare "lament" (how/to are stopwords) — the same deliberate trigger the single-word "lament" entry admits (inventory row); fixture-backed (lament.json). _(lament)_
+
+### G8-noise-probes - Noise probes
+- Probe baseline bytes differ from the independently approved baseline digest. _(probe-baseline-approval)_
+- Probe baseline engineVersion does not match the independently approved engine identity. _(probe-baseline-approval)_
+- Probe baseline layerFingerprint does not match the independently approved engine identity. _(probe-baseline-approval)_
+
+## Unavailable gates
+
+Required gates make the run reject; optional advisory gates are explicitly allowed to be unavailable and never count as a pass.
+- **G1b-reachability** - network check is opt-in; run `npm run gauntlet -- --check-sources` to verify every pinned sourceUrl still resolves
+- **G12-battery** - 84 active quer(ies) validated structurally; execution measures the release/candidate artifact and does not run against the fixture subset corpus — run with --release-database or --candidate-* to execute the battery
+
+(node:6921) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+npm error Lifecycle script `gauntlet` failed with error:
+npm error code 1
+npm error path /tmp/crit-b8/scripture-search-engine/eval
+npm error workspace @jestek-dev/scripture-eval@0.1.0
+npm error location /tmp/crit-b8/scripture-search-engine/eval
+npm error command failed
+npm error command sh -c tsx src/gauntlet.ts
+
+$ WORKBENCH_PORT=8812 npm run serve --workspace workbench   (background; page driven with Playwright to /sign, "Generate the review evidence"; nothing written; server stopped by pid)
+--STATUS
+This checkout produces	0.15.0 / 6450b7d79c8c… / 6a1bbcc15044…
+Committed baselines describe	0.15.0 / 6450b7d79c8c… / 6a1bbcc15044…
+Approvals currently bind	0.14.0 / 6450b7d79c8c… / 9a11fd56edd7…
+Git	claude/project-thread-vfila3 @ b8e1d55 — clean
+
+Approvals are stale — they bind engine 0.14.0; signing will bind 0.15.0.
+
+The workbench started read-only (release artifact out of date) — signing still works; it does not use the release artifact.
+REQ POST http://127.0.0.1:8812/api/v2/signing/review-packet
+--REVIEW
+The merge base with origin/main (86c59fd here) is 86c59fd. If main has moved since your last fetch, run `git fetch origin main` and reload.
+
+Probe baseline: main holds a baseline that differs and that nobody signed; it is the earlier one, and what moved before it is shown below (blob ca3bee39).
+
+Ordering snapshot: main holds a baseline that differs and that nobody signed; it is the earlier one, and what moved before it is shown below (blob 3d275763).
+
+Packet generated. Its SHA-256 (which the probe approval will quote as reviewPacketSha256): dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce
+
+Saved for reference at eval/.runs/signing-review-packet.md (prior baseline at eval/.runs/signing-before-probes.json); both live in the gitignored eval/.runs/.
+
+Probe baseline review packet
+
+Read-only evidence for the independent baseline reviewer (docs/governance/probe-baseline-review.md). This packet is generated from the exact before/after baseline documents; it never writes the approval.
+
+Engine identity movement
+	before	after
+engineVersion	0.14.0	0.15.0
+corpusFingerprint	6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33	6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33
+layerFingerprint	f202502951c8bb03d757b407f95c9e2768f0a99477628ce813b46b5054cda549	6a1bbcc15044b7eb6a74fe5a1236ac6620ad4de4c738526f76e025c3bd946f7b
+Probe movement summary
+25 probe(s): 0 changed, 25 unchanged.
+Unchanged: adversarial-common-only, adversarial-nonsense, broad-faith, broad-grace, broad-love, broad-word, medium-fear-not, medium-light-darkness, medium-refuge-trouble, narrow-doers-word, narrow-hearing-doing, narrow-house-rock, ot-adversarial-census, ot-blessing, ot-histories-elijah, ot-histories-humble, ot-law-decalogue, ot-law-neighbour, ot-narrative-ruth, ot-prophets-justly, ot-prophets-plans, ot-prophets-servant, ot-wisdom-time, ot-wisdom-trust, phrase-present-help.
+Changed probes
+
+No probe observation changed between the two baselines.
+
+The approval must bind exactly these values
+
+Copied into eval/baselines/probes.approval.json by the reviewer; the gauntlet recomputes and compares every one of them.
+
+baselineSha256: c7514285e9bfb21e277c71c76941cefdc912882d0768be99327c2273e97a556b (canonical JSON of the after baseline)
+probesSha256: 3d437b030362d5e717a048cf2b163129b7a530a49fc0f2921c0de37e8aaf8d50 (canonical JSON of the probe definitions file)
+engine.engineVersion: 0.15.0
+engine.corpusFingerprint: 6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33
+engine.layerFingerprint: 6a1bbcc15044b7eb6a74fe5a1236ac6620ad4de4c738526f76e025c3bd946f7b
+
+A v2 approval also quotes reviewPacketSha256: the SHA-256 of this packet file exactly as written. The tool prints it on stderr when it generates the packet, and sha256sum on the saved packet reproduces it.
+
+For the review record: the before baseline's canonical-JSON SHA-256 is 965436b9c938ebd0451a390b7facd43a42f43b2e769b89e80abcb84198720657; priorProvenance.baselineGitBlobSha1 comes from git rev-parse <before-revision>:eval/baselines/probes.json.
+
+Ordering snapshot movement
+
+Full-page ordering, before 0.14.0 → after 0.15.0. Top 5 of each changed list:
+
+0 of 25 probe orderings changed.
+
+adversarial-common-onlyunchanged
+adversarial-nonsenseunchanged
+broad-faithunchanged
+
+$ mkdir -p eval/.runs &&
+git show "$(git merge-base HEAD origin/main)":eval/baselines/probes.json > eval/.runs/probes-before.json &&
+npm run review-packet --workspace eval -- --before .runs/probes-before.json --after baselines/probes.json --out .runs/review-packet.md; sha256sum eval/.runs/*packet.md
+[dir clone] exit 0, 0s; last lines:
+
+> @jestek-dev/scripture-eval@0.1.0 review-packet
+> tsx src/baselineReviewPacket.ts --before .runs/probes-before.json --after baselines/probes.json --out .runs/review-packet.md
+
+reviewPacketSha256 (a v2 approval quotes this): dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce
+dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce  eval/.runs/review-packet.md
+dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce  eval/.runs/signing-review-packet.md
+0b41f7533ad6a94fa644af6c68390cb8c9ed698b952471e8d26ce11f2d0099f8  eval/.runs/signing-unsigned-movement-packet.md
+
+$ npm run build:artifact --workspace pipeline -- --release-tag v0.15.0   # logged earlier; here only its result
+[dir /tmp/crit-b8/clone2] exit 0, 43s; last lines:
+artifact : /tmp/crit-b8/clone2/pipeline/output/content.db
+           168.90 MiB
+           sha256 8a112a2841fba00743e633023850781255eaaf2f2961f89a750591ec039a9b86
+descriptor: /tmp/crit-b8/clone2/artifacts/content-artifact.json
+(node:9292) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+$ git status --short
+[dir clone] exit 0, 0s; last lines:
+
+NOTE step 7: the two gh downloads replaced by local copies (no draft release / mint run exists); SMOKE_COMMITTED_DESCRIPTOR_PATH first = the minted descriptor as step 6 would have committed it, then = today's stale committed one (must fail).
+$ MERGE=$(git rev-parse HEAD)
+git fetch origin main && git checkout --detach "$MERGE" &&
+npm ci && npm run build:engine &&
+SMOKE="$(mktemp -d)" && echo "smoke files in $SMOKE" &&
+cp /tmp/crit-b8/clone2/pipeline/output/content.db "$SMOKE/content.db" &&
+cp /tmp/crit-b8/minted-desc.json "$SMOKE/content-artifact.json" &&
+npm pack --workspace engine --pack-destination "$SMOKE" &&
+SMOKE_DB_PATH="$SMOKE/content.db" SMOKE_DESCRIPTOR_PATH="$SMOKE/content-artifact.json" \
+SMOKE_ENGINE_SPEC="$SMOKE/jestek-dev-scripture-engine-0.15.0.tgz" \
+SMOKE_COMMITTED_DESCRIPTOR_PATH="$COMMITTED" \
+node .github/scripts/release-smoke.mjs; rc=$?; ls $SMOKE; exit $rc
+[dir clone] exit 0, 6s; last lines:
+npm notice 9.8kB dist/types.d.ts
+npm notice 503B dist/types.js
+npm notice 1.1kB package.json
+npm notice Tarball Details
+npm notice name: @jestek-dev/scripture-engine
+npm notice version: 0.15.0
+npm notice filename: jestek-dev-scripture-engine-0.15.0.tgz
+npm notice package size: 90.8 kB
+npm notice unpacked size: 295.2 kB
+npm notice shasum: 47608f2e698aeae7ace3a22700b6e730da92b668
+npm notice integrity: sha512-Bah2xO21pujKc[...]OeW6iWB6SgOZw==
+npm notice total files: 35
+npm notice
+jestek-dev-scripture-engine-0.15.0.tgz
+Local mode: /tmp/tmp.W7Z8Hhx7yW/content.db + /tmp/tmp.W7Z8Hhx7yW/content-artifact.json
+sha256 verified: 8a112a2841fba00743e633023850781255eaaf2f2961f89a750591ec039a9b86 (177106944 bytes)
+Committed-descriptor cross-check: PASS (9 identity fields match /tmp/crit-b8/minted-desc.json)
+
+added 1 package in 226ms
+Installed @jestek-dev/scripture-engine@0.15.0 from /tmp/tmp.W7Z8Hhx7yW/jestek-dev-scripture-engine-0.15.0.tgz
+Top 10: Luke 6:46-49; James 1:22-25; Matthew 7:24-27; 1 Samuel 15:22; Romans 2:13; John 14:15; Matthew 7:21; Luke 11:28; John 14:21; Isaiah 1:19-20
+James 1:22 present in the top 10.
+Identity verified: (0.15.0, 6450b7d79c8c7e6254384c628efd63b3baed91fe49f351049f336ac2e782db33, e2c6ccdf7c1b1cf4ff94661916cdb76e3165cddc8dcbe6b49695b28a9bbd0518)
+
+SMOKE PASS
+(node:9616) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+content-artifact.json
+content.db
+jestek-dev-scripture-engine-0.15.0.tgz
+
+$ MERGE=$(git rev-parse HEAD)
+git fetch origin main && git checkout --detach "$MERGE" &&
+npm ci && npm run build:engine &&
+SMOKE="$(mktemp -d)" && echo "smoke files in $SMOKE" &&
+cp /tmp/crit-b8/clone2/pipeline/output/content.db "$SMOKE/content.db" &&
+cp /tmp/crit-b8/minted-desc.json "$SMOKE/content-artifact.json" &&
+npm pack --workspace engine --pack-destination "$SMOKE" &&
+SMOKE_DB_PATH="$SMOKE/content.db" SMOKE_DESCRIPTOR_PATH="$SMOKE/content-artifact.json" \
+SMOKE_ENGINE_SPEC="$SMOKE/jestek-dev-scripture-engine-0.15.0.tgz" \
+SMOKE_COMMITTED_DESCRIPTOR_PATH="$COMMITTED" \
+node .github/scripts/release-smoke.mjs; rc=$?; ls $SMOKE; exit $rc
+[dir clone] exit 1, 6s; last lines:
+  engineVersion: committed "0.14.0", release-served "0.15.0"
+  layerFingerprint: committed "21fb9767f0aab406be5c8806356999bee50e58c503e122988444d2739e64da1f", release-served "e2c6ccdf7c1b1cf4ff94661916cdb76e3165cddc8dcbe6b49695b28a9bbd0518"
+  manifestFingerprint: committed "9388bd631f19a6c2470378c2d28838acf911943de09fac9fae643cd876e292e0", release-served "8c7ee93dee7c95cd3d297440ca1fe003892c723a8ec4c60f37fe70d91625a691"
+  release.tag: committed "v0.14.0", release-served "v0.15.0"
+The release is serving an identity nobody reviewed — do not trust these assets; compare against git history and the mint run before touching anything.
+content-artifact.json
+content.db
+jestek-dev-scripture-engine-0.15.0.tgz
+
+$ npm run typecheck
+[dir clone] exit 0, 20s; last lines:
+> tsc --noEmit
+
+
+> @jestek-dev/scripture-curation@0.1.0 typecheck
+> node ../node_modules/typescript/bin/tsc --noEmit
+
+
+$ npm test
+[dir clone] exit 1, 1175s; last lines:
+  {"seedId":"seed:b2052aa0baf03903","query":"church discipline","stratum":"cell","category":"golden","expectation":{"kind":"concept-anchors","conceptId":"church-discipline","anchors":["Matthew 18:15-17"],"alsoAcceptable":["Titus 3:10-11","2 Corinthians 7:8-12"]}}
+  {"seedId":"seed:b210c5b5fbf8c597","query":"sermon connecting church discipline and rising after a fall","stratum":"cell","register":"pastor","category":"multi-concept","expectation":{"kind":"concept-anchors","conceptId":"church-discipline","anchors":["Matthew 18:15-17","Titus 3:10-11","2 Corinthians 7:8-12","1 Corinthians 5:9-13","2 Corinthians 2:5-11","2 Thessalonians 3:14-15","Micah 7:8","1 John 1:9","Psalms 51:10-12","Galatians 6:1-2","Philippians 1:6","James 5:16"],"alsoAcceptable":["relapse-and-restoration"]}}
+  {"seedId":"seed:b21ce725059d6c28","query":"call to worship about delighting in god's word","stratum":"cell","register":"worship-leader","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"delight-in-the-word","anchors":["Psalms 1:2","Joshua 1:8","Colossians 3:16"]}}
+  {"seedId":"seed:b222efcfb426fb04","query":"asking amiss","stratum":"cell","category":"golden","expectation":{"kind":"concept-anchors","conceptId":"asking-in-gods-will","anchors":["James 4:3","1 John 5:14-15"],"alsoAcceptable":["Matthew 26:39"]}}
+@@ -2754,13 +2755,15 @@
+  {"seedId":"seed:de7a0fd7316f2177","query":"scripture reading on comfort in grief","stratum":"cell","register":"worship-leader","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"grief-and-loss","anchors":["John 11:25-26","1 Thessalonians 4:13-14","Revelation 21:3-4","Psalms 34:18","1 Corinthians 15:54-57","John 11:33-36","Isaiah 25:8","Romans 12:15","John 14:18","John 16:22"]}}
+  {"seedId":"seed:de8b068e8188acc7","query":"call to worship about loving god","stratum":"cell","register":"worship-leader","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"loving-god","anchors":["Matthew 22:36-38","Deuteronomy 6:5","1 John 5:3","Psalms 116:1","Deuteronomy 10:12","John 21:15-17","1 Kings 8:61","1 Kings 11:4","Psalms 86:11-12"]}}
+  {"seedId":"seed:de9e347fb142e263","query":"key passages on prayer for healing","stratum":"cell","register":"pastor","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"prayer-for-healing","anchors":["James 5:13-16","Jeremiah 17:14","Psalms 103:2-3","Mark 1:40-42"]}}
+  {"seedId":"seed:deae0a6e0c69fd2f","query":"verses to memorize about alpha and omega","stratum":"cell","register":"church-member","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"the-first-and-the-last","anchors":["Revelation 1:17-18","Revelation 1:8","Isaiah 41:4","Revelation 21:6","Isaiah 44:6","Isaiah 48:12","Revelation 2:8","Revelation 22:12-13","Revelation 22:20"]}}
+  {"seedId":"seed:deae51320e28686f","query":"scripture reading on plans to give you hope and a future","stratum":"cell","register":"worship-leader","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"hope-in-god","anchors":["Jeremiah 29:11","Hebrews 6:19","Romans 15:13","Romans 5:5","1 Peter 1:3","Psalms 39:7","Psalms 146:5","Hebrews 11:1","Colossians 1:5"]}}
++ {"seedId":"seed:debad56b3409b8bd","query":"should i leave my abusive husband","stratum":"curated","category":"golden","expectation":{"kind":"concept-anchors","conceptId":"pastoral-ending-a-marriage-that-names-violence","anchors":["Psalms 9:9-10"]}}
+  {"seedId":"seed:debe0afd0c3da0c9","query":"scripture reading on the lord reigns","stratum":"cell","register":"worship-leader","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"god-reigns","anchors":["Psalms 10:16","Psalms 24:7-10","Psalms 146:10","Psalms 95:3","Jeremiah 10:10","1 Timothy 6:15","Psalms 93:1-2","Psalms 96:10","Isaiah 52:7"]}}
+  {"seedId":"seed:dec83d57d2e0eb23","query":"what does the bible say about does god want me to enjoy life","stratum":"cell","register":"church-member","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"enjoying-gods-gifts","anchors":["Ecclesiastes 3:12-13","Ecclesiastes 3:22","Ecclesiastes 2:24-26","Ecclesiastes 5:18-20","Ecclesiastes 9:7-9"]}}
+  {"seedId":"seed:def3735d7a0d2696","query":"shepherd","stratum":"cell","register":"church-member","category":"single-word","expectation":{"kind":"concept-anchors","conceptId":"shepherds-and-the-flock","anchors":["Psalms 23:1","Isaiah 40:11","Psalms 100:3","Acts 20:28-31","1 Peter 5:2-3","Zechariah 13:7","Matthew 26:31","Ezekiel 34:11-16","John 10:11-16","John 21:15-17"]}}
++ {"seedId":"seed:df1db1d35269d1d5","query":"my husband hits me and i want to leave","stratum":"curated","category":"golden","expectation":{"kind":"concept-anchors","conceptId":"pastoral-ending-a-marriage-that-names-violence","anchors":["Psalms 9:9-10"]}}
+  {"seedId":"seed:df303b1231f72280","query":"sermon connecting redeeming the time and wisdom from god","stratum":"cell","register":"pastor","category":"multi-concept","expectation":{"kind":"concept-anchors","conceptId":"stewardship-of-days","anchors":["Ephesians 5:15-17","Romans 12:11","Hebrews 6:12","James 1:5","Proverbs 2:6","Proverbs 9:10","Proverbs 2:11"],"alsoAcceptable":["wisdom-from-god"]}}
+  {"seedId":"seed:df4c8d21dd547838","query":"light and darkness in the bible","stratum":"curated","category":"golden","expectation":{"kind":"concept-anchors","conceptId":"light-and-darkness","anchors":["John 3:19-21"]}}
+  {"seedId":"seed:df6075b60bdd9ef6","query":"as far as the east is from the west","stratum":"cell","register":"church-member","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"forgiveness-of-sins","anchors":["Psalms 103:12","Isaiah 1:18","1 John 1:9","Isaiah 43:25","Isaiah 55:7","Micah 7:18","Ephesians 1:7","Acts 13:38-39","Romans 8:1","Psalms 32:5","Psalms 32:1-2","Psalms 51:3-4","Psalms 86:5"]}}
+  {"seedId":"seed:df75f3ea1d63370b","query":"deed","stratum":"cell","register":"church-member","category":"single-word","expectation":{"kind":"concept-anchors","conceptId":"good-works","anchors":["Titus 2:14","Titus 2:7","Titus 3:14","Titus 1:16"]}}
+  {"seedId":"seed:df86da2762f33db5","query":"what does the bible say about the joy of the lord is my strength","stratum":"cell","register":"church-member","category":"felt-need","expectation":{"kind":"concept-anchors","conceptId":"joy-in-the-lord","anchors":["Nehemiah 8:10","Philippians 4:4","Psalms 16:11","John 15:11","Psalms 30:5","Psalms 32:11","Habakkuk 3:17-18","Psalms 37:4","James 1:2","1 Peter 1:8"]}}
+
+ ❯ test/paraphrase.test.ts:27:35
+     25|     const second = selectRepoSeeds();
+     26|     expect(serializeSeeds(second)).toBe(serializeSeeds(first));
+     27|     expect(serializeSeeds(first)).toBe(readFileSync(SEEDS_PATH, 'utf8'…
+       |                                   ^
+     28|   });
+     29|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  test/universe-sources.test.ts > committed grammar universe (MS-3) > is fresh: recompiling from committed inputs reproduces it byte-identically
+AssertionError: expected '2c5884fbad87a7d962116bd28c114d1142d83…' to be '5525b63b0acda02a64b297afc30b7b87e4acd…' // Object.is equality
+
+Expected: "5525b63b0acda02a64b297afc30b7b87e4acda4b2ce0656c5cd99c0a32050996"
+Received: "2c5884fbad87a7d962116bd28c114d1142d83f5e02c4cef8fe1c7bfde2841d89"
+
+ ❯ test/universe-sources.test.ts:32:38
+     30|   it('is fresh: recompiling from committed inputs reproduces it byte-i…
+     31|     const compiled = compileRepoUniverse();
+     32|     expect(sha256Hex(committedBody)).toBe(compiled.fingerprint);
+       |                                      ^
+     33|     expect(compiled.body).toBe(committedBody);
+     34|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 10 passed (12)
+      Tests  2 failed | 167 passed (169)
+   Start at  19:06:46
+   Duration  31.26s (transform 1.12s, setup 0ms, import 2.11s, tests 27.99s, environment 1ms)
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path /tmp/crit-b8/scripture-search-engine/sweep
+npm error workspace @jestek-dev/scripture-sweep@0.1.0
+npm error location /tmp/crit-b8/scripture-search-engine/sweep
+npm error command failed
+npm error command sh -c vitest run
+
+Fresh clone, npm test, all suites:
+ Test Files  10 passed (10)
+      Tests  199 passed (199)
+ Test Files  2 passed (2)
+      Tests  10 passed (10)
+ Test Files  2 passed (2)
+      Tests  9 passed (9)
+ Test Files  28 passed (28)
+      Tests  558 passed (558)
+ FAIL  test/gauntlet-machine-report.test.ts > gauntlet machine report > generates and verifies a real candidate-target report from exact descriptor and SQLite bytes
+ Test Files  1 failed | 42 passed (43)
+      Tests  1 failed | 929 passed (930)
+ Test Files  56 passed (56)
+      Tests  812 passed | 1 skipped (813)
+ FAIL  test/paraphrase.test.ts > seed selection (deterministic, three strata) > selects identically twice and matches the committed seed list byte-for-byte
+ FAIL  test/universe-sources.test.ts > committed grammar universe (MS-3) > is fresh: recompiling from committed inputs reproduces it byte-identically
+ Test Files  2 failed | 10 passed (12)
+      Tests  2 failed | 167 passed (169)
+
+B5 checks (second clone, full database built from the fetched sources, descriptor hash rewritten to match each damaged copy so that only the gates can refuse it):
+$ node eval/scripts/checkReleaseDatabase.mjs <db>
+ undamaged: exit 0, accepted | concepts.label changed: exit 1, G13 fail (45 snapshot-mismatch) + G3 fail | page crisis-w-stillbirth deleted: exit 1, G13 fail (22 findings) only | one key of crisis-d deleted: exit 1, G13 fail (18) only | pages.snapshot.json removed: exit 1, G13 fail | damaged file with the old descriptor: exit 1 (hash)
+
+NOT RUN, and why: step 1 (outside models), step 2 branch rule / ready for review, step 3 write and commit of signatures and the gauntlet after them, step 4 merge, step 5 mint, step 6 descriptor PR, step 7 the two `gh ... download` lines (no draft release or mint run exists; local copies used), step 8 tag, step 10.

@@ -156,6 +156,20 @@ reviews:
       Verse-to-verse cross-reference links carry no topical framing at all;
       correctly budgeted with TSK lineage.
 
+  - source: standard-curation
+    reviewedAt: "2026-12-29"
+    reviewer: "P01 Release A (clause 6.2c, approved by the maintainer 2026-12-29 with plan P01 rev 5; ratified by PR merge)"
+    verdict: compatible
+    criteria: ["DOCTRINAL-BASIS.md §1", "DOCTRINAL-BASIS.md §2", "DOCTRINAL-BASIS.md §3", "DOCTRINAL-BASIS.md §6"]
+    notes: >-
+      The source id under which whole-search pages are stored (6.2c). It names
+      no passage for any subject and so can never warrant a row: each page
+      passage rests on a curated theme held at the recorded base, on a
+      closed-list source, or on the maintainer's own approval of that passage
+      on that page, and the row says which. The manifest states the process as
+      it is: read by two independent AI sessions, merged by the maintainer.
+      §3 and §5 apply through the pairing watchlist, which scans every page.
+
   - source: stepbible-tvtms
     reviewedAt: "2026-08-22"
     reviewer: "P6.4/B5 S1 admission (see pipeline/manifests/stepbible-tvtms.json; ratified by PR merge)"

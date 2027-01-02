@@ -3,11 +3,11 @@
   "schema": "scripture-search-engine/sweep-paraphrase-seeds-manifest/v1",
   "universeVersion": "1.0.0",
   "seed": "scripture-sweep-universe-v1",
-  "fingerprint": "69bc483c36fb2abdf674eae05175ecc828a50d800b6571276a52f0c64b44d129",
-  "seedCount": 3162,
+  "fingerprint": "ec78afa40c30ffc0c8ea5659b9b005830cd4af240859f90bc7a0d9ee7deb1e8b",
+  "seedCount": 3169,
   "countsByStratum": {
-    "cell": 2437,
-    "curated": 671,
+    "cell": 2440,
+    "curated": 675,
     "frame": 54
   },
   "crisisAdjacentCount": 31

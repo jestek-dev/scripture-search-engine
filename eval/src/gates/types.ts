@@ -21,7 +21,9 @@ export type GateId =
   | 'G9-saturation'
   | 'G10-size'
   | 'G11-latency'
-  | 'G12-battery';
+  | 'G12-battery'
+  /** Registered harmful searches show exactly their chosen page. */
+  | 'G13-harm-register';
 
 export type GateStatus =
   /** Ran and passed. */

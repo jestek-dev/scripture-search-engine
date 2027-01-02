@@ -53,6 +53,7 @@ export {
   aliasConceptEvidence,
   aliasPassageEvidence,
   dedupeConceptAnchors,
+  OPPOSITE_WORD_MARK,
   PASSAGE_TERM_PMI_HALF_SATURATION,
   sourceLabel,
 } from './intents/concept.js';
@@ -83,6 +84,7 @@ export {
   editDistanceBudget,
   normalizeBookAlias,
   resolveReference,
+  referenceShape,
   resolveReferenceAttempt,
   SUGGESTION_EDIT1_MAX_KEY_LENGTH,
   SUGGESTION_MIN_KEY_LENGTH,

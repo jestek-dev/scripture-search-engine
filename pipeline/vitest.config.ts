@@ -13,8 +13,12 @@ export default defineConfig({
   //
   // A test that fails on one platform for timing reasons is the same problem
   // as a gate that fires at random: people learn to re-run rather than read.
-  testTimeout: 60_000,
-  hookTimeout: 60_000,
+  // Both live under `test:`. At the top level Vitest ignores them and the 5s
+  // default stays in force (found by the outside audits, 2026-12-31).
+  test: {
+    testTimeout: 60_000,
+    hookTimeout: 60_000,
+  },
   resolve: {
     alias: {
       // The subpath alias must come FIRST: Vite string aliases also match

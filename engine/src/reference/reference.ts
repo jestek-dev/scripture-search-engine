@@ -223,6 +223,24 @@ function parseCandidates(input: string): ParsedCandidates | null {
   return { candidates, explicitSeparator };
 }
 
+/**
+ * What the reference step would try to read in a search: each candidate book
+ * key and whether a chapter:verse separator commits it. Null when it is not
+ * shaped like a reference at all, and the search goes on to discovery. For
+ * the pipeline, which must not curate a page the reference step never lets
+ * through (0.15.0).
+ */
+export function referenceShape(
+  input: string,
+): { readonly bookKeys: readonly string[]; readonly explicitSeparator: boolean } | null {
+  const parsed = parseCandidates(input);
+  if (parsed === null) return null;
+  const bookKeys = parsed.candidates
+    .map((candidate) => normalizeBookAlias(candidate.bookText))
+    .filter((key) => key !== '');
+  return bookKeys.length === 0 ? null : { bookKeys, explicitSeparator: parsed.explicitSeparator };
+}
+
 function verseId(bookId: number, chapter: number, verse: number): number {
   return bookId * 1_000_000 + chapter * 1_000 + verse;
 }

@@ -24,13 +24,26 @@ A reviewer who cannot truthfully write down what they did not author must not
 sign. The approval schema makes that attestation an explicit field, so a
 rubber stamp is at least a visible lie rather than a default.
 
+> **Exception for 0.15.0 (Jesse, 2026-12-31).** Jesse signs the two baselines of 0.15.0
+> himself. He wrote none of its code or data files. He did decide or approve verse placements
+> in it, and his statement says so. They are recorded in full in the `jesseAnswers`,
+> `approvals` and `amended` fields of the files in `ontology/aliases/approved/` and in
+> `docs/rulings/`; among them are his answers of 2026-12-31 on Ecclesiastes 6:3-5, Job 21:10,
+> Judges 20:4-5, 2 Kings 6:29, Deuteronomy 21:18-21, 1 Corinthians 6:10-11, Galatians 6:9 and
+> the search moved from page `crisis-b`. The second pair of eyes for this release is the
+> reviews it carries and his statement names: the filed reviews of readers who did not write
+> the change, the two outside audits, and the outside reread. This exception does not reach
+> later baselines or rank-metric approvals.
+
 ## What the reviewer sees
 
 The reviewer works from the generated review packet, not from raw diffs:
 
 ```
-npm run review-packet --workspace eval -- --before <old-baseline.json> --after eval/baselines/probes.json
+npm run review-packet --workspace eval -- --before .runs/<old-baseline.json> --after baselines/probes.json --out .runs/review-packet.md
 ```
+
+(The command runs inside `eval/`, so its paths start there.)
 
 The packet renders, for every changed probe: the query and its intent, the
 before/after top-10 with each verse id decoded to a human-readable reference

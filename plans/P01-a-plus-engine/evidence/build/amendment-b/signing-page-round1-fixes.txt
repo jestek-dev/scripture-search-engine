@@ -1,0 +1,41 @@
+NOTE, 2026-12-31T21:43Z: this evidence was made before 08de1b3 regenerated the baselines. The packet digest it shows (dafb7ad1...) is the
+one of that time; on the baselines as committed now the page shows 2b50f18e... (signing-dry-run.txt). Since then the page also sends back the
+digest of the ordering snapshot it showed (shownOrderingSnapshotSha256, B6-C8), which the requests below do not yet carry.
+
+P01 amendment B6, round 1 fixes: the sign page driven in a browser, and its routes asked directly.
+2026-12-31, cloud container, Chromium (Playwright), workbench on 127.0.0.1:8799 from this checkout.
+Nothing was written: the write button was not pressed, and `git status` after the run showed only
+the source files of this commit.
+
+1. The page, step 2 ("What changed"), on this branch (case 3 for both files):
+
+   The merge base with origin/main (86c59fd here) is 86c59fd. If main has moved since your last fetch, run `git fetch origin main` and reload.
+   Probe baseline: main holds a baseline that differs and that nobody signed; it is the earlier one, and what moved before it is shown below (blob ca3bee39).
+   Ordering snapshot: main holds a baseline that differs and that nobody signed; it is the earlier one, and what moved before it is shown below (blob 3d275763).
+   Unsigned-movement packet SHA-256: 0b41f7533ad6a94fa644af6c68390cb8c9ed698b952471e8d26ce11f2d0099f8. Your review notes must name this digest, or the preview is refused.
+   The packet below is printed whole so that its digest can be checked. Its section "The approval must bind exactly these values" does not apply to your signature: [...]
+
+2. What the page sent with the preview (the request body's `shown`, read from the browser's own request):
+
+   packetSha256                dafb7ad19050007159b3c04b0b336325eb53db505e5fe33d9e5bedff98182dce
+   unsignedPacketSha256        0b41f7533ad6a94fa644af6c68390cb8c9ed698b952471e8d26ce11f2d0099f8
+   priorProbesBlobSha1         ca3bee3980f7511c3ae6384e8debc18d5e6f0489
+   priorOrderingBlobSha1       3d275763bd163be1254a755c601ce22420026dae
+   lastSignedProbesBlobSha1    9f77e5714c907c5645512c9235bb290f69c8afd5
+   lastSignedOrderingBlobSha1  5f376c58b549e326e949b109d5fc6146ccaeb1d0
+
+   The first two are the digests of signing-dry-run.txt; the two prior blobs are the ones CI's
+   provenance job compares with (the same file, section 3).
+   Requests the page made: review-packet (no `shown`), preview (+shown), preview (+shown).
+   With the unsigned packet's digest named in the notes the preview answered with the three files.
+   Page errors in the browser console: none.
+
+3. The routes asked directly with a complete form and no `shown`:
+
+   POST /api/v2/signing/preview  400  packet_not_shown
+   POST /api/v2/signing/write    400  packet_not_shown
+   "The request does not say which packet was shown. Generate the review packet (step 2) on this page, read it, and preview again."
+
+Not shown here, because it would mean moving this checkout's own origin/main: the refusal when the
+comparison changes between the steps. That is workbench/test/signingOperations.test.ts, "holds the
+preview and the write to the packet that was shown" (three tests), on temporary repositories.

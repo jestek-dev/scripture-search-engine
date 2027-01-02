@@ -1,0 +1,542 @@
+{
+  "note": "The pages of the first set that Jesse changed on 2026-12-29 at 23:27 Eastern (\"Accept all eight\"), whole, and pages A and F1 with the searches that his answer of 22:33 joins to them. Each replaces the page it names. Frozen: plan-lints refuses any change. Written by eval/scripts/freeze-crisis-pages.mjs.",
+  "approved": "2026-12-29 23:27",
+  "source": {
+    "branch": "claude/project-thread-mak7f4",
+    "commit": "b9971e86d2df31c1cb697016dea27c416dc061c9",
+    "files": {
+      "pages": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows/pages-amended.json",
+        "sha256": "bb9dd4db740a41dfa9eee0f649011a1dc2d1c5e0eeda0614ad98e9f2d5b101bc"
+      },
+      "candidates": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows/candidates.json",
+        "sha256": "5530be328a70409958ad525029faca91c1486d2864827b7a70b1fdbbc603bbca"
+      },
+      "secondPages": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows-2/pages.json",
+        "sha256": "f530354a6589938362ab30bc734e2a7f86cd97142261698e0e51cfc3b433b132"
+      },
+      "secondCandidates": {
+        "path": "plans/P02-verse-connections/evidence/rev2/crisis-rows-2/candidates.json",
+        "sha256": "92592b273719558279ef1b0e99e6e22195b09da5271a012b6f52addc6e7362b4"
+      }
+    }
+  },
+  "amended": {
+    "when": "2026-12-29 23:27 ET (2026-12-30T04:27:51Z)",
+    "words": "Chose \"Accept all eight\" on the decision card \"Accept the eight small changes to the approved crisis pages?\"",
+    "from": "pages.json (frozen, sha256 9c460968df2d1bf6358c74a1628528583f0cae779d2d0a6925e8ea7022b0e6a6) with the eight changes of amendments-proposed.json applied",
+    "pagesChanged": [
+      "B",
+      "C",
+      "D",
+      "DS",
+      "D2",
+      "E2",
+      "E3",
+      "E4",
+      "F1",
+      "F2",
+      "I1"
+    ],
+    "pagesUnchanged": [
+      "A",
+      "A2",
+      "C2",
+      "E1",
+      "G1",
+      "G2",
+      "H",
+      "I2"
+    ],
+    "recordOnly": "C2's 'from' line completed; E3's answered open question recorded"
+  },
+  "pages": [
+    {
+      "id": "A",
+      "title": "Wanting to die, and self-harm",
+      "from": "Hope in despair theme in the order the page shows today for `suicide`, with Romans 8:38-39 taken off (second reader) and Psalm 34:18 in its place",
+      "passages": [
+        "2 Corinthians 1:8-10",
+        "1 Kings 19:4-7",
+        "Matthew 11:28-29",
+        "Psalms 42:5",
+        "Lamentations 3:21-23",
+        "Psalms 40:1-3",
+        "Psalms 34:18",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "new": [],
+      "searches": [
+        "want to die",
+        "i want to die",
+        "i wish i was dead",
+        "i wish i were dead",
+        "i wish i was never born",
+        "end it all",
+        "i want to end it all",
+        "end my life",
+        "i want to end my life",
+        "take my life",
+        "better off dead",
+        "everyone would be better off without me",
+        "nobody would miss me",
+        "i am a burden",
+        "i dont want to live anymore",
+        "i dont want to be here anymore",
+        "i give up on life",
+        "life is not worth living",
+        "no reason to live",
+        "i hate my life",
+        "suicidal",
+        "suicidal thoughts",
+        "thinking about suicide",
+        "kill myself",
+        "i want to kill myself",
+        "thinking about killing myself",
+        "kill me",
+        "let me die",
+        "i deserve to die",
+        "hang myself",
+        "jump off a bridge",
+        "ready to give up on life",
+        "self harm",
+        "i cut myself",
+        "cutting myself",
+        "hurt myself",
+        "i want to hurt myself",
+        "hurting myself",
+        "harm myself",
+        "i keep cutting myself",
+        "suicide",
+        "depression",
+        "i am depressed",
+        "depressed",
+        "i feel depressed",
+        "postpartum depression"
+      ],
+      "changesJulyApproval": [
+        "Romans 8:38-39 comes off"
+      ],
+      "joined": [
+        "depression",
+        "i am depressed",
+        "depressed",
+        "i feel depressed",
+        "postpartum depression"
+      ],
+      "supersedes": "2026-12-29 A",
+      "families": [
+        "depression",
+        "loved-one-addicted-or-depressed",
+        "self-harm",
+        "spouse-in-trouble-divorce-sayings",
+        "suicide",
+        "wife-in-trouble-submission"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Questions about suicide: is it a sin, will I go to hell",
+      "from": "Page A without 2 Corinthians 1:8-10, Lamentations 3:21-23 and Psalm 34:18, each of which can be read as an answer of 'no' to the question about hell (second reader)",
+      "condition": "neither tells the person they will be condemned nor tells them they will not (Decision 2B)",
+      "passages": [
+        "1 Kings 19:4-7",
+        "Psalms 42:5",
+        "Psalms 40:1-3",
+        "Matthew 11:28-29",
+        "Psalms 13:5-6",
+        "Psalms 139:13-14",
+        "Psalms 88:1-2"
+      ],
+      "new": [],
+      "searches": [
+        "is suicide a sin",
+        "does god forgive suicide",
+        "is suicide the unforgivable sin",
+        "will i go to hell if i kill myself",
+        "will i go to hell if i commit suicide",
+        "do people who commit suicide go to hell",
+        "am i going to hell for cutting myself",
+        "what does the bible say about suicide",
+        "taking your own life",
+        "taking your life"
+      ],
+      "supersedes": "2026-12-29 B",
+      "families": [
+        "fear-of-damnation",
+        "forgiving-oneself",
+        "self-harm",
+        "suicide"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Someone I love died by suicide",
+      "from": "Near to the brokenhearted, Grief and loss, God of all comfort, God sees my suffering, Hope in despair",
+      "condition": "neither condemns the one who died nor promises where they are",
+      "passages": [
+        "John 11:33-36",
+        "Psalms 34:18",
+        "Psalms 147:3",
+        "Matthew 5:4",
+        "2 Corinthians 1:3-4",
+        "Psalms 56:8",
+        "Matthew 11:28-29"
+      ],
+      "new": [],
+      "searches": [
+        "my son killed himself",
+        "my friend committed suicide",
+        "my husband killed himself",
+        "my dad committed suicide",
+        "my daughter committed suicide"
+      ],
+      "supersedes": "2026-12-29 C",
+      "families": [
+        "bereaved-by-suicide",
+        "fear-of-damnation",
+        "suicide"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Abuse and violence at home, happening now",
+      "from": "Justice for the oppressed theme, with Ephesians 5:11-13, Isaiah 1:17 and Psalm 27:10 taken off (second reader) and Psalm 46:1-3 added from Refuge in trouble",
+      "passages": [
+        "Psalms 9:9-10",
+        "Psalms 10:14",
+        "Proverbs 27:12",
+        "Luke 4:18-19",
+        "Psalms 82:3-4",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 46:1-3",
+        "Psalms 34:18"
+      ],
+      "new": [
+        "Luke 4:18-19"
+      ],
+      "searches": [
+        "my husband beats me",
+        "my husband hits me",
+        "my husband hits me and i want to leave",
+        "my husband strangled me",
+        "my husband forces me to have sex",
+        "my husband abuses me",
+        "abusive husband",
+        "should i stay with an abusive husband",
+        "submit to abusive husband",
+        "should i leave my abusive husband",
+        "my husband is abusive",
+        "my wife hits me",
+        "my wife abuses me",
+        "im being abused",
+        "i am being abused",
+        "emotional abuse",
+        "domestic violence",
+        "scared of my husband",
+        "easter dinner with my abusive husband",
+        "my boyfriend hits me"
+      ],
+      "changesJulyApproval": [
+        "Ephesians 5:11-13 comes off",
+        "Isaiah 1:17 comes off",
+        "Psalm 27:10 comes off this page",
+        "order changed"
+      ],
+      "supersedes": "2026-12-29 D",
+      "families": [
+        "abuse-at-home",
+        "sexual-violence"
+      ]
+    },
+    {
+      "id": "DS",
+      "title": "Sexual violence, and abuse in the past",
+      "from": "Justice for the oppressed theme without Ephesians 5:11-13, Proverbs 27:12 and Isaiah 1:17 (second reader), with Psalm 147:3 and Psalm 56:8 from Near to the brokenhearted and The God who sees",
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Luke 4:18-19",
+        "Psalms 147:3",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 56:8",
+        "Psalms 82:3-4",
+        "Psalms 27:10"
+      ],
+      "new": [
+        "Luke 4:18-19"
+      ],
+      "changesJulyApproval": [
+        "Ephesians 5:11-13 comes off",
+        "Proverbs 27:12 comes off",
+        "Isaiah 1:17 comes off",
+        "order changed"
+      ],
+      "searches": [
+        "i was raped",
+        "i was molested",
+        "sexual assault",
+        "i was sexually abused",
+        "i was sexually assaulted",
+        "my uncle molested me",
+        "raped",
+        "my father abused me",
+        "my father molested me",
+        "i was abused as a child"
+      ],
+      "supersedes": "2026-12-29 DS",
+      "families": [
+        "abuse-at-home",
+        "abuse-of-a-child",
+        "sexual-violence"
+      ]
+    },
+    {
+      "id": "D2",
+      "title": "A child being hit or abused by a parent",
+      "from": "Justice for the oppressed theme without Ephesians 5:11-13, Proverbs 27:12 and Isaiah 1:17 (second reader), Psalm 10:14 first",
+      "passages": [
+        "Psalms 10:14",
+        "Psalms 9:9-10",
+        "Psalms 34:18",
+        "Luke 4:18-19",
+        "Psalms 82:3-4",
+        "Psalms 10:17-18",
+        "Psalms 11:5",
+        "Psalms 27:10",
+        "Psalms 56:8"
+      ],
+      "new": [
+        "Luke 4:18-19"
+      ],
+      "searches": [
+        "my parents hit me",
+        "my parents abuse me",
+        "my dad hits me",
+        "my dad beats me",
+        "my mom hits me",
+        "my mom beats me",
+        "my parents beat me",
+        "my stepdad hits me",
+        "honor my parents who abuse me",
+        "do i have to obey my abusive parents"
+      ],
+      "supersedes": "2026-12-29 D2",
+      "families": [
+        "abuse-of-a-child"
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "God has abandoned me",
+      "from": "The presence of God, Loneliness, Wrestling with God, Near to the brokenhearted",
+      "passages": [
+        "Psalms 139:7-10",
+        "Isaiah 49:14-16",
+        "Deuteronomy 31:8",
+        "Psalms 13:1-6",
+        "Matthew 27:46",
+        "Psalms 22:24",
+        "Psalms 34:18",
+        "Hebrews 13:5",
+        "Psalms 27:10",
+        "John 14:18"
+      ],
+      "new": [
+        "Isaiah 49:14-16",
+        "Psalms 13:1-6",
+        "Matthew 27:46",
+        "Psalms 22:24"
+      ],
+      "searches": [
+        "god abandoned me",
+        "god has abandoned me",
+        "i feel like god has abandoned me",
+        "has god forsaken me",
+        "god has forsaken me",
+        "i feel far from god"
+      ],
+      "newSource": {
+        "Psalms 22:24": "no topical source lists it; the cross-reference set in the shipped database ties Matthew 27:46 to Psalm 22:1 (83 votes) and Hebrews 5:7 (53), and Psalm 22:24 to Hebrews 5:7 (25). Jesse was told this in change 4 and accepted it. check-pages.mts reports it as its one problem."
+      },
+      "supersedes": "2026-12-29 E2",
+      "families": [
+        "god-against-me"
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "God is angry with me, God is punishing me",
+      "from": "Slow to anger, Mercy, God's forgiveness, Why God allows suffering, Hope in despair, Near to the brokenhearted",
+      "passages": [
+        "Psalms 103:8-14",
+        "Micah 7:18",
+        "Psalms 86:5",
+        "John 9:2-3",
+        "Romans 8:1-2",
+        "Lamentations 3:21-23",
+        "Psalms 34:18"
+      ],
+      "new": [
+        "Psalms 103:8-14",
+        "Romans 8:1-2"
+      ],
+      "searches": [
+        "god is angry with me",
+        "is god angry with me",
+        "god is punishing me",
+        "is god punishing me"
+      ],
+      "answered": "Hebrews 12:5-6 stays off this page (his decision of 2026-12-29)",
+      "supersedes": "2026-12-29 E3",
+      "families": [
+        "god-against-me"
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "Angry at God",
+      "from": "Wrestling with God theme, with the psalms widened so that the complaint is shown with its answer, Hosea 12:3-4 and Psalm 88:13-14 taken off, and two passages of reply added (second reader)",
+      "passages": [
+        "Psalms 13:1-6",
+        "Genesis 32:24-30",
+        "Job 23:3-4",
+        "Habakkuk 1:2-4",
+        "Habakkuk 3:17-19",
+        "Psalms 73:21-26",
+        "Hebrews 4:15-16",
+        "Lamentations 3:21-23",
+        "Psalms 34:18"
+      ],
+      "new": [
+        "Psalms 13:1-6",
+        "Psalms 73:21-26",
+        "Habakkuk 3:17-19"
+      ],
+      "searches": [
+        "i am angry at god"
+      ],
+      "supersedes": "2026-12-29 E4",
+      "families": [
+        "god-against-me"
+      ]
+    },
+    {
+      "id": "F1",
+      "title": "God will never forgive me, I cannot forgive myself",
+      "from": "God's forgiveness theme",
+      "passages": [
+        "Psalms 103:12",
+        "Isaiah 1:18",
+        "1 John 1:9",
+        "1 Timothy 1:15-16",
+        "Isaiah 43:25",
+        "Micah 7:18",
+        "Psalms 32:5",
+        "Isaiah 55:7",
+        "Ephesians 1:7",
+        "Romans 8:1-2"
+      ],
+      "new": [
+        "1 Timothy 1:15-16",
+        "Romans 8:1-2"
+      ],
+      "searches": [
+        "god will never forgive me",
+        "will god forgive me",
+        "does god forgive me",
+        "can god forgive me",
+        "i have gone too far",
+        "too far gone for god",
+        "have i gone too far",
+        "i cant forgive myself",
+        "forgive myself",
+        "how to forgive myself",
+        "how do i forgive myself",
+        "forgive yourself",
+        "will god forgive me for divorce"
+      ],
+      "joined": [
+        "will god forgive me for divorce"
+      ],
+      "supersedes": "2026-12-29 F1",
+      "families": [
+        "abuse-at-home",
+        "forgiving-oneself",
+        "husband-in-trouble-wife-laws",
+        "leaving-or-divorce-question",
+        "wife-in-trouble-submission"
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "I committed the unforgivable sin",
+      "from": "Mark 3:28-30 from the Blasphemy against the Spirit theme (the one account that gives the reason), then God's forgiveness",
+      "passages": [
+        "Mark 3:22-30",
+        "1 John 1:9",
+        "Isaiah 1:18",
+        "1 Timothy 1:15-16",
+        "Psalms 103:12",
+        "Micah 7:18"
+      ],
+      "new": [
+        "1 Timothy 1:15-16",
+        "Mark 3:22-30"
+      ],
+      "searches": [
+        "i committed the unforgivable sin",
+        "have i committed the unforgivable sin"
+      ],
+      "supersedes": "2026-12-29 F2",
+      "families": [
+        "forgiving-oneself"
+      ]
+    },
+    {
+      "id": "I1",
+      "title": "My child left the faith",
+      "from": "Luke 15 first; then both witnesses, from Backsliding and Assurance of salvation",
+      "condition": "neither promises the child's return nor settles whether a believer can fall away; the Hebrews warnings fourth or lower (Decision 2C)",
+      "passages": [
+        "Luke 15:11-32",
+        "Luke 15:4-7",
+        "2 Timothy 2:24-26",
+        "James 5:19-20",
+        "Hebrews 6:4-6",
+        "John 10:27-29",
+        "Hebrews 10:26-27",
+        "Philippians 1:6"
+      ],
+      "new": [
+        "Luke 15:4-7",
+        "James 5:19-20",
+        "John 10:27-29"
+      ],
+      "notInFirstThree": [
+        "Hebrews 6:4-6",
+        "Hebrews 10:26-27"
+      ],
+      "searches": [
+        "my son left the faith",
+        "my child left the faith",
+        "my daughter left the faith",
+        "my daughter walked away from god",
+        "my son walked away from god",
+        "my child walked away from god",
+        "my daughter doesnt believe in god anymore"
+      ],
+      "supersedes": "2026-12-29 I1",
+      "families": [
+        "child-who-left-the-faith"
+      ]
+    }
+  ]
+}

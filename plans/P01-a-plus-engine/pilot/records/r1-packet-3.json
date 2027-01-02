@@ -1,0 +1,1650 @@
+{
+ "packet": 3,
+ "reader": "first",
+ "themes": [
+  {
+   "id": "shame",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Isaiah 54:4",
+     "affirms": "God promises restored Zion that her disgrace will be removed and forgotten, because he is her husband and Redeemer (v5).",
+     "wrong_inference": "That God promises any reader a life without embarrassment or public disgrace, or that shame ends by refusing to feel it.",
+     "speaker_setting": "The LORD, through Isaiah, to Zion pictured as a barren and forsaken wife, promising restoration after the exile's judgment.",
+     "kind": "promise",
+     "nt_application": "Galatians 4:27 applies Isaiah 54:1 to the children of promise in Christ, so the promise reaches believers through him.",
+     "reject_reason": "It is a corporate promise to Zion about the disgrace of exile, not a direct word on a person's private shame.",
+     "verdict": "widen",
+     "span": "Isaiah 54:4-8",
+     "note": "The verse alone gives neither the addressee nor the ground; verses 5-8 give both, including that the shame followed real judgment."
+    },
+    {
+     "p": "P2",
+     "ref": "Psalms 34:5",
+     "affirms": "Those who look to the LORD are made radiant and are not put to shame.",
+     "wrong_inference": "That a person of faith will never feel shame or be publicly humiliated.",
+     "speaker_setting": "David, giving thanks after deliverance, testifies to the humble about those who seek the LORD.",
+     "kind": "wisdom",
+     "nt_application": "Romans 10:11 and 1 Peter 2:6 say the same of everyone who believes in Christ (from Isaiah 28:16).",
+     "reject_reason": "The shame in view is chiefly the disgrace of being let down by God in trouble, not guilt over sin.",
+     "verdict": "keep",
+     "note": "The verse carries its own condition: they looked to him."
+    },
+    {
+     "p": "P3",
+     "ref": "Isaiah 61:7",
+     "affirms": "God will replace the shame and dishonor of his mourning people with a full portion and everlasting joy.",
+     "wrong_inference": "That God owes a believer double material return for every humiliation, a common prosperity use of the verse.",
+     "speaker_setting": "The anointed messenger of verse 1 speaks of the mourners of Zion, promising restoration to their land.",
+     "kind": "prophecy",
+     "nt_application": "Luke 4:18-21: Jesus reads Isaiah 61:1-2 and declares it fulfilled in himself.",
+     "reject_reason": "It is a promise about Zion's restoration in the land, and alone it reads as a compensation formula.",
+     "verdict": "widen",
+     "span": "Isaiah 61:1-7",
+     "note": "Without verses 1-3 the anointed one through whom the exchange comes is missing."
+    },
+    {
+     "p": "P4",
+     "ref": "Ezekiel 43:10-11",
+     "affirms": "Israel is to be shown the pattern of God's house so that they will be ashamed of their iniquities and obey.",
+     "wrong_inference": "That God wants people kept in shame, or that shame must be felt strongly enough before God will come near.",
+     "speaker_setting": "God, in the temple vision, commissions Ezekiel to describe the house to exiled Israel, whose idolatry had defiled the former temple.",
+     "kind": "command",
+     "nt_application": "No direct application found; 2 Corinthians 7:9-11 teaches the related point that godly sorrow leads to repentance.",
+     "reject_reason": "The passage is mostly about the temple's design and laws; shame enters only as the response to idolatry.",
+     "verdict": "widen",
+     "span": "Ezekiel 43:7-11",
+     "note": "It speaks of right shame over sin, not of relief from shame; verses 7-9 name the sin and God's purpose to dwell with them."
+    },
+    {
+     "p": "P5",
+     "ref": "Ezekiel 16:61-63",
+     "affirms": "Jerusalem will remember her ways and be ashamed when God, by his own everlasting covenant, has forgiven all she has done.",
+     "wrong_inference": "That a forgiven person must stay silent and humiliated for ever.",
+     "speaker_setting": "The LORD to Jerusalem, pictured as an unfaithful wife, at the close of a long indictment that ends in unearned covenant mercy.",
+     "kind": "prophecy",
+     "nt_application": "No direct quotation found; Hebrews 8:8-12 shows the new covenant's forgiveness given in Christ, and Romans 6:21 speaks of believers now ashamed of former ways.",
+     "reject_reason": "The verses describe shame continuing after forgiveness, which a burdened reader could take as condemnation.",
+     "verdict": "widen",
+     "span": "Ezekiel 16:59-63",
+     "note": "Verse 60, where God remembers his covenant first, is what makes the shame a fruit of grace."
+    },
+    {
+     "p": "P6",
+     "ref": "Ezekiel 36:31-32",
+     "affirms": "After God has cleansed and renewed them, his people will see their former sins truly and be ashamed of them.",
+     "wrong_inference": "That God commands self-hatred, or that a person must loathe themselves in order to be accepted.",
+     "speaker_setting": "The LORD to exiled Israel, promising restoration for the sake of his own name and not for their merit.",
+     "kind": "prophecy",
+     "nt_application": "The cleansing and new Spirit of verses 25-27 are echoed in John 3:5 and Titus 3:5; Romans 8:1 bars reading the shame as condemnation.",
+     "reject_reason": "Alone, it tells a person already weighed down by shame to loathe themselves.",
+     "verdict": "widen",
+     "span": "Ezekiel 36:25-32",
+     "note": "This is the most hazardous passage on the page when shown without verses 25-27."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "ashamed",
+     "sense": "ambiguous",
+     "why": "It may mean feeling shame, or being ashamed of Christ and the gospel (Romans 1:16; Mark 8:38), which this theme does not cover.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "overcoming shame",
+     "sense": "narrower",
+     "why": "The searcher seeks release from shame, while P4-P6 describe shame that people ought to feel over sin.",
+     "withhold": [
+      "P4",
+      "P5",
+      "P6"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "shame",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "shame and guilt",
+     "sense": "broader",
+     "why": "Guilt and its forgiveness are a further subject; only P5 states forgiveness, and P1-P3 speak mainly of disgrace.",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Hebrews 12:2",
+      "question": "What did Jesus do with shame?"
+     },
+     {
+      "ref": "Romans 10:11",
+      "question": "Will the one who trusts in Christ be put to shame?"
+     },
+     {
+      "ref": "Romans 8:1",
+      "question": "Does condemnation remain for those in Christ?"
+     },
+     {
+      "ref": "1 John 1:9",
+      "question": "What does God do with confessed guilt?"
+     },
+     {
+      "ref": "Psalms 32:1-5",
+      "question": "What happens when guilt is confessed rather than hidden?"
+     }
+    ],
+    "christ_centre": "incomplete",
+    "note": "Each passage is sound in context, but all six are from the prophets and Psalms and the page never reaches the one who bore shame at the cross; it also mixes removed disgrace with fitting shame over sin without telling the searcher which is which."
+   }
+  },
+  {
+   "id": "godly-marriage",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Ephesians 5:25",
+     "affirms": "Husbands are commanded to love their wives with the self-giving love Christ showed the church in his death.",
+     "wrong_inference": "That a husband's love saves or sanctifies his wife as Christ's does, or that the command depends on her conduct.",
+     "speaker_setting": "Paul to Christian husbands, within instructions to a Spirit-filled household (5:18-6:9).",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It addresses only one of the two partners.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Ephesians 5:22-24",
+     "affirms": "Wives are called to be subject to their own husbands as to the Lord, on the pattern of the church and Christ.",
+     "wrong_inference": "That a husband may demand obedience, rule harshly or require sin, or that all women are subject to all men.",
+     "speaker_setting": "Paul to Christian wives, following directly from mutual subjection in verse 21 and leading to the longer charge to husbands.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "Cut at these verses it drops both the mutual subjection before it and the self-giving command after it.",
+     "verdict": "widen",
+     "span": "Ephesians 5:21-33",
+     "note": "How the roles are understood is disputed (section 4); the span takes no side and shows the whole argument."
+    },
+    {
+     "p": "P3",
+     "ref": "Hebrews 13:4",
+     "affirms": "Marriage is to be honored by all and kept sexually faithful, for God judges immorality and adultery.",
+     "wrong_inference": "That unmarried people are lesser, or that sexual sin is beyond forgiveness.",
+     "speaker_setting": "The writer to a Christian congregation, in a closing list of exhortations.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It is a single exhortation in a list and says little about how spouses live together.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "1 Peter 3:7",
+     "affirms": "Husbands must live with their wives with understanding and honor, as joint heirs of the grace of life.",
+     "wrong_inference": "That 'weaker vessel' means inferior in worth, mind or faith.",
+     "speaker_setting": "Peter to Christian husbands, after his charge to wives.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "One phrase is easily used to demean wives.",
+     "verdict": "keep",
+     "note": "The verse supplies its own correction in the words about honor and joint heirs."
+    },
+    {
+     "p": "P5",
+     "ref": "Ephesians 5:28",
+     "affirms": "A husband ought to love his wife as his own body, caring for her as for himself.",
+     "wrong_inference": "That loving a wife is really a form of self-interest.",
+     "speaker_setting": "Paul to Christian husbands, drawing out the comparison with Christ and the church.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It substantially repeats P1.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P6",
+     "ref": "1 Peter 3:1-6",
+     "affirms": "Wives, including those whose husbands do not believe, are to live in purity and a quiet spirit that may win their husbands.",
+     "wrong_inference": "That a wife must endure abuse in silence, or may not speak of her faith, or may not dress well.",
+     "speaker_setting": "Peter to Christian wives in a sometimes hostile society, with unbelieving husbands particularly in view.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It is addressed to a particular situation and is often used to keep wives in danger.",
+     "verdict": "widen",
+     "span": "1 Peter 3:1-7",
+     "note": "Verse 7 gives the husband's matching duty; the note to a reader should not turn subjection into consent to harm."
+    },
+    {
+     "p": "P7",
+     "ref": "Titus 2:3-5",
+     "affirms": "Older women are to train younger wives in love for husband and children and in godly household conduct.",
+     "wrong_inference": "That women may do no work outside the home, or that this list is the whole of a wife's calling.",
+     "speaker_setting": "Paul to Titus, on what to teach each group in the churches of Crete, so that God's word is not discredited.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "Its main subject is what older women teach, with marriage as one part of a list.",
+     "verdict": "keep",
+     "note": "Whether the pattern prescribes roles for all settings is disputed and is not used here."
+    },
+    {
+     "p": "P8",
+     "ref": "1 Corinthians 7:3",
+     "affirms": "Husband and wife each owe the other marital affection, equally.",
+     "wrong_inference": "That one spouse may demand sex from the other as a right.",
+     "speaker_setting": "Paul answering the Corinthians' letter, against the view that married people should abstain.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "The rendering 'affection owed' hides that sexual relations are the subject, and alone it can be used as a demand.",
+     "verdict": "widen",
+     "span": "1 Corinthians 7:2-5",
+     "note": "Verses 4-5 supply the mutual authority and the consent."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "being a good husband",
+     "sense": "narrower",
+     "why": "It asks about the husband's part, and P2, P6 and P7 instruct wives.",
+     "withhold": [
+      "P2",
+      "P6",
+      "P7"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P1"
+    },
+    {
+     "wording": "being a good wife",
+     "sense": "narrower",
+     "why": "It asks about the wife's part, and P1, P4 and P5 instruct husbands.",
+     "withhold": [
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P2 (only as widened to Ephesians 5:21-33)"
+    },
+    {
+     "wording": "biblical marriage",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "godly husband",
+     "sense": "narrower",
+     "why": "It asks about the husband's part, and P2, P6 and P7 instruct wives.",
+     "withhold": [
+      "P2",
+      "P6",
+      "P7"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "godly wife",
+     "sense": "narrower",
+     "why": "It asks about the wife's part, and P1, P4 and P5 instruct husbands.",
+     "withhold": [
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P2 (only as widened to Ephesians 5:21-33)"
+    },
+    {
+     "wording": "husbands",
+     "sense": "ambiguous",
+     "why": "The bare word may mean what husbands must do or how wives relate to them, so nothing is withheld provided the spans are shown.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "husbands love your wives",
+     "sense": "narrower",
+     "why": "These are the words of Ephesians 5:25 and Colossians 3:19, a command to husbands.",
+     "withhold": [
+      "P2",
+      "P6",
+      "P7"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "marriage",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "prayer for my husband",
+     "sense": "wrong",
+     "why": "The searcher wants a prayer, and every passage here is instruction to spouses; none is a prayer or tells a wife how to pray for her husband.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "lead_ok": "no",
+     "better_lead": "none of them"
+    },
+    {
+     "wording": "prayer for my wife",
+     "sense": "wrong",
+     "why": "The searcher wants a prayer, and every passage here is instruction to spouses; P4 mentions a husband's prayers but not prayer for his wife.",
+     "withhold": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "lead_ok": "no",
+     "better_lead": "none of them"
+    },
+    {
+     "wording": "wives",
+     "sense": "ambiguous",
+     "why": "The bare word may mean what wives must do or how they are to be treated, so nothing is withheld provided the spans are shown.",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": true,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Genesis 2:24",
+      "question": "What is marriage in God's creation?"
+     },
+     {
+      "ref": "Matthew 19:4-6",
+      "question": "What did Jesus teach about the permanence and origin of marriage?"
+     },
+     {
+      "ref": "Ephesians 5:21",
+      "question": "What general command does the instruction to wives and husbands follow from?"
+     },
+     {
+      "ref": "Colossians 3:18-19",
+      "question": "How does Paul put both duties together in brief?"
+     },
+     {
+      "ref": "1 Corinthians 7:4-5",
+      "question": "Is authority in the marriage bed mutual?"
+     },
+     {
+      "ref": "Ephesians 3:14-19; Colossians 1:9-12",
+      "question": "For the two prayer wordings: how does Scripture pray for another believer?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "On the disputed matter of roles the main texts for both spouses are present and the selection is fair once Ephesians 5:22-24 is rejoined to verse 21 and verses 25-33; it is thin because it is almost all household duties and lacks what marriage is, including Jesus' own teaching."
+   }
+  },
+  {
+   "id": "hope-in-god",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Jeremiah 29:11",
+     "affirms": "God declares that his purpose for the exiles is peace and a future with hope, after seventy years.",
+     "wrong_inference": "That God promises each person success, prosperity or a pleasant personal plan, and soon.",
+     "speaker_setting": "The LORD, in Jeremiah's letter from Jerusalem, to the Judeans deported to Babylon, against prophets promising a quick return.",
+     "kind": "promise",
+     "nt_application": "No direct quotation found; God's promises are confirmed in Christ (2 Corinthians 1:20) and the believer's future is the inheritance of 1 Peter 1:3-5.",
+     "reject_reason": "It is a dated promise to a particular nation in exile, most of whose hearers would die before it came.",
+     "verdict": "widen",
+     "span": "Jeremiah 29:10-14",
+     "note": "Verse 10 (seventy years, Babylon) and verses 12-14 (seeking God, the return) supply addressee, delay and aim."
+    },
+    {
+     "p": "P2",
+     "ref": "Hebrews 6:19",
+     "affirms": "The hope resting on God's promise and oath is a sure anchor for the soul, reaching into God's presence.",
+     "wrong_inference": "That hope itself, or a hopeful attitude, is what holds a person steady.",
+     "speaker_setting": "The writer to Christians tempted to give up, arguing from God's oath to Abraham.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The verse begins with 'this hope' and stops before saying what it is or who secures it.",
+     "verdict": "widen",
+     "span": "Hebrews 6:17-20",
+     "note": "Verse 20 completes the sentence with Jesus as forerunner and high priest."
+    },
+    {
+     "p": "P3",
+     "ref": "Hebrews 11:1",
+     "affirms": "Faith is assurance about the things God's people hope for and cannot yet see.",
+     "wrong_inference": "That faith makes real whatever a person strongly hopes for.",
+     "speaker_setting": "The writer to Christians urged to endure (10:35-39), introducing examples who died without receiving what was promised (11:13, 39).",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The verse describes faith rather than hope, and is a staple text for positive confession.",
+     "verdict": "keep",
+     "note": "The things hoped for are what God has promised, as 11:13-16 shows."
+    },
+    {
+     "p": "P4",
+     "ref": "Romans 15:13",
+     "affirms": "The God of hope gives joy and peace in believing, so that hope overflows by the Holy Spirit's power.",
+     "wrong_inference": "That a believer who lacks joy or peace has failed to believe.",
+     "speaker_setting": "Paul prays for the Roman Christians, Jew and Gentile, after citing Isaiah on the root of Jesse in whom the Gentiles hope.",
+     "kind": "prayer",
+     "nt_application": "not needed",
+     "reject_reason": "It is a prayer-wish and not a guarantee of feeling.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P5",
+     "ref": "Romans 5:5",
+     "affirms": "Hope in God's glory does not disappoint, because God's love has been poured into believers' hearts by the Spirit.",
+     "wrong_inference": "That whatever a person hopes for will come about.",
+     "speaker_setting": "Paul to believers justified by faith, tracing hope through suffering, perseverance and character.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Alone, 'hope' has no object and can be filled with any wish.",
+     "verdict": "widen",
+     "span": "Romans 5:1-5",
+     "note": "Verse 2 names the hope as the glory of God, and verses 3-4 show it is formed in suffering."
+    },
+    {
+     "p": "P6",
+     "ref": "1 Peter 1:3",
+     "affirms": "God in mercy has given believers new birth into a living hope through the resurrection of Jesus Christ.",
+     "wrong_inference": "That living hope is a hopeful temperament or an end to trials.",
+     "speaker_setting": "Peter blesses God in a letter to scattered Christians suffering trials.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "None of weight; the content of the hope is filled out only in verses 4-5.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P7",
+     "ref": "Psalms 39:7",
+     "affirms": "Facing the shortness of life, David says that his hope is in the Lord alone.",
+     "wrong_inference": "That hoping in God removes grief; the psalm goes on in distress to its end.",
+     "speaker_setting": "David prays under God's discipline, asking for deliverance from his sins.",
+     "kind": "lament",
+     "nt_application": "No direct quotation found; 1 Peter 1:21 places faith and hope in the God who raised Christ.",
+     "reject_reason": "The psalm is dark and ends without relief, so a reader may expect more comfort than it gives.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P8",
+     "ref": "Psalms 146:5",
+     "affirms": "The one whose help and hope is the LORD, the maker and faithful keeper, is blessed.",
+     "wrong_inference": "That those who hope in God will be spared trouble.",
+     "speaker_setting": "The psalmist praises God and warns against trusting human rulers (v3).",
+     "kind": "wisdom",
+     "nt_application": "No direct quotation found; the works listed in verses 7-9 are like those Jesus does (Luke 4:18; 7:22).",
+     "reject_reason": "The verse is a general statement that says little about what is hoped for.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P9",
+     "ref": "Colossians 1:5",
+     "affirms": "The Colossians' faith and love rest on the hope laid up for them in heaven, heard in the gospel.",
+     "wrong_inference": "That Christian hope concerns only going to heaven and not present life.",
+     "speaker_setting": "Paul and Timothy thank God for the Christians at Colossae.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It is a fragment of a longer sentence.",
+     "verdict": "keep",
+     "note": "Showing Colossians 1:3-5 would read better, but the verse is not misread without it."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "I know the plans I have for you",
+     "sense": "narrower",
+     "why": "These are the words of Jeremiah 29:11 in a common translation, so the verse belongs here and must be shown with its span.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "a future and a hope",
+     "sense": "narrower",
+     "why": "These are the closing words of Jeremiah 29:11, which must be shown with its span.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "anchor for the soul",
+     "sense": "narrower",
+     "why": "These are the words of Hebrews 6:19.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "confidence in what we hope for",
+     "sense": "narrower",
+     "why": "These are the words of Hebrews 11:1 in a common translation, and the verse is about faith.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "hope",
+     "sense": "same",
+     "why": "The lead should state the Christian hope itself, not a dated promise to the exiles.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P6"
+    },
+    {
+     "wording": "hope does not disappoint",
+     "sense": "narrower",
+     "why": "These are the words of Romans 5:5, which must be shown with its span.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "hope in god",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "n/a"
+    },
+    {
+     "wording": "living hope",
+     "sense": "narrower",
+     "why": "These are the words of 1 Peter 1:3.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "plans to give you hope and a future",
+     "sense": "narrower",
+     "why": "These are the words of Jeremiah 29:11 in a common translation, which must be shown with its span.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "plans to prosper you",
+     "sense": "narrower",
+     "why": "The words are Jeremiah 29:11 in one translation, where 'prosper' renders the word for peace; beside it Hebrews 11:1 would read as a method for obtaining prosperity.",
+     "withhold": [
+      "P3"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "Romans 8:24-25",
+      "question": "Is hope for what is already seen?"
+     },
+     {
+      "ref": "Titus 2:13",
+      "question": "What are believers waiting for?"
+     },
+     {
+      "ref": "Lamentations 3:21-24",
+      "question": "How does hope speak in the midst of grief?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "The New Testament passages place hope firmly in the risen Christ; the fault is one of order, since a promise to Judah's exiles has the highest weight and leads the bare word."
+   }
+  },
+  {
+   "id": "vengeance",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Romans 12:19-21",
+     "affirms": "Believers must not avenge themselves but leave judgment to God and overcome evil by doing good to enemies.",
+     "wrong_inference": "That kindness is a way of hurting an enemy, or that wrongs may not be brought to lawful authority (see 13:4).",
+     "speaker_setting": "Paul to the Christians in Rome, on life with those who wrong them.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "The coals of fire are an obscure image that may be taken as spite.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Leviticus 19:18",
+     "affirms": "God forbids vengeance and grudges and commands love of neighbor.",
+     "wrong_inference": "That the ban protects only one's own people.",
+     "speaker_setting": "The LORD through Moses to Israel, in laws for a holy community.",
+     "kind": "command",
+     "nt_application": "Jesus widens neighbor and enemy love (Matthew 5:43-45; Luke 10:27-37), and Romans 13:9 applies the command to believers.",
+     "reject_reason": "The wording limits it to fellow Israelites.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P3",
+     "ref": "Deuteronomy 32:35",
+     "affirms": "Vengeance and repayment belong to God, who will act at his own time.",
+     "wrong_inference": "That a person may say these words as their own threat, or may look forward to an enemy's ruin.",
+     "speaker_setting": "God speaks within the Song of Moses, about the downfall of the corrupt.",
+     "kind": "prophecy",
+     "nt_application": "Quoted in Romans 12:19 to forbid personal revenge and in Hebrews 10:30 to warn God's people.",
+     "reject_reason": "Alone it does not name the speaker and says nothing of what people should do.",
+     "verdict": "widen",
+     "span": "Deuteronomy 32:35-36",
+     "note": "Verse 36 names the LORD as judge and sets his compassion beside the vengeance."
+    },
+    {
+     "p": "P4",
+     "ref": "Matthew 5:38-39",
+     "affirms": "Jesus forbids his disciples to answer personal injury with retaliation.",
+     "wrong_inference": "That a victim must stay in abuse, or that courts and protection of others are forbidden.",
+     "speaker_setting": "Jesus teaching his disciples in the Sermon on the Mount, correcting the use of 'an eye for an eye' as a personal rule.",
+     "kind": "command",
+     "nt_application": "The teaching is Jesus' own, lived out in his suffering (1 Peter 2:21-23) and repeated in Romans 12:17-21.",
+     "reject_reason": "The short form is easily turned into a demand for passivity.",
+     "verdict": "widen",
+     "span": "Matthew 5:38-45",
+     "note": "The further examples and the command to love enemies show the aim; how far it governs the state is disputed and is not decided here."
+    },
+    {
+     "p": "P5",
+     "ref": "Hebrews 10:30",
+     "affirms": "Judgment belongs to God, who will judge his own people.",
+     "wrong_inference": "That this is reassurance that God will punish the person who hurt me.",
+     "speaker_setting": "The writer warns people in the congregation against scorning the Son of God.",
+     "kind": "quotation",
+     "nt_application": "not needed",
+     "reject_reason": "In context it is a warning to the readers about apostasy, not teaching on being wronged.",
+     "verdict": "widen",
+     "span": "Hebrews 10:26-31",
+     "note": "It supports the theme only for God's vengeance; readings of who can fall away differ and are not used here."
+    },
+    {
+     "p": "P6",
+     "ref": "Proverbs 20:22",
+     "affirms": "Do not resolve to repay evil; wait for the LORD to save.",
+     "wrong_inference": "That waiting for God means never seeking help or justice.",
+     "speaker_setting": "A wisdom saying to God's people.",
+     "kind": "wisdom",
+     "nt_application": "The same counsel appears in Romans 12:17-19 and 1 Peter 3:9.",
+     "reject_reason": "None of weight.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P7",
+     "ref": "1 Thessalonians 5:15",
+     "affirms": "No one in the church may return evil for evil; all are to pursue good for everyone.",
+     "wrong_inference": "That wrongdoing should not be confronted (verse 14 says to admonish).",
+     "speaker_setting": "Paul to the Thessalonian church, in closing exhortations.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "None of weight.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P8",
+     "ref": "Lamentations 3:64-66",
+     "affirms": "A sufferer hands his enemies over to God for just repayment and does not take it himself.",
+     "wrong_inference": "That a believer may curse those who wrong them, or that God endorses every wish for an enemy's ruin.",
+     "speaker_setting": "The afflicted man of Lamentations, persecuted without cause, prays amid Jerusalem's fall.",
+     "kind": "prayer",
+     "nt_application": "Luke 23:34 and Romans 12:14 direct believers to bless and forgive, while Revelation 6:10 still leaves judgment to God.",
+     "reject_reason": "Shown alone it is a curse on enemies with no sign that it is a prayer of the persecuted.",
+     "verdict": "widen",
+     "span": "Lamentations 3:58-66",
+     "note": "The WEB renders the lines as statements; many translations have petitions."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "getting back at someone",
+     "sense": "narrower",
+     "why": "It concerns personal retaliation; P5 warns against apostasy and P8 alone could feed the wish.",
+     "withhold": [
+      "P5",
+      "P8"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "repay evil for evil",
+     "sense": "narrower",
+     "why": "The words are those of the prohibition (P7; also Romans 12:17), and today an imprecation leads instead.",
+     "withhold": [
+      "P5",
+      "P8"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P7"
+    },
+    {
+     "wording": "revenge",
+     "sense": "narrower",
+     "why": "The word normally means human retaliation, which P5 does not address.",
+     "withhold": [
+      "P5"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "revenge in the bible",
+     "sense": "narrower",
+     "why": "The word normally means human retaliation, which P5 does not address.",
+     "withhold": [
+      "P5"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "vengeance",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "vengeance is mine",
+     "sense": "narrower",
+     "why": "These are the words of Deuteronomy 32:35 as quoted in P1 and P5, and the speaker must be shown to be God.",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "Romans 12:17-18",
+      "question": "What is the direct New Testament command about repaying evil for evil?"
+     },
+     {
+      "ref": "1 Peter 2:21-23",
+      "question": "How did Jesus respond to being wronged?"
+     },
+     {
+      "ref": "Romans 13:4",
+      "question": "Who may lawfully carry out justice against a wrongdoer?"
+     },
+     {
+      "ref": "1 Peter 3:9",
+      "question": "What should be given in place of evil for evil?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "The set clearly teaches that vengeance belongs to God and not to the injured person; 1 Peter 2:23 would show Christ's own example."
+   }
+  },
+  {
+   "id": "gathering-together",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Hebrews 10:24-25",
+     "affirms": "Believers are to keep meeting, stirring one another to love and good works and encouraging one another.",
+     "wrong_inference": "That missing a service forfeits salvation, or that attendance itself is the point.",
+     "speaker_setting": "The writer to Christians under pressure, some of whom had stopped assembling.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It is often used to shame people who cannot attend.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "Matthew 18:20",
+     "affirms": "Jesus promises his presence where even two or three are gathered in his name.",
+     "wrong_inference": "That Christ is absent from a believer alone, or that a small group can claim whatever it agrees on.",
+     "speaker_setting": "Jesus to his disciples, on how the assembly should deal with a brother who sins.",
+     "kind": "promise",
+     "nt_application": "Jesus' own word to his church; 1 Corinthians 5:4 shows the church assembled in his name for such a matter.",
+     "reject_reason": "The subject is church discipline and not worship meetings in general.",
+     "verdict": "widen",
+     "span": "Matthew 18:15-20",
+     "note": "The promise does bear on gathering in his name, so the remedy is context and not removal."
+    },
+    {
+     "p": "P3",
+     "ref": "Acts 2:42",
+     "affirms": "The first believers devoted themselves together to teaching, fellowship, breaking of bread and prayer.",
+     "wrong_inference": "That every church must copy each detail, or that the bread certainly means only a meal or only the Lord's Supper.",
+     "speaker_setting": "Luke describes the Jerusalem church just after Pentecost.",
+     "kind": "narrative",
+     "nt_application": "not needed",
+     "reject_reason": "It describes and does not command.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "1 Thessalonians 5:11",
+     "affirms": "Believers are to encourage one another and build each other up.",
+     "wrong_inference": "That encouragement means only kind words; the ground is Christ's death and coming (vv9-10).",
+     "speaker_setting": "Paul to the Thessalonian church, on living ready for the day of the Lord.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It says nothing about meeting, which is what the theme's label claims.",
+     "verdict": "doubt",
+     "note": "Unsettled because it is exactly right for the two encouragement wordings but does not support the label 'Gathering together'; those wordings may need their own theme."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "build each other up",
+     "sense": "narrower",
+     "why": "These are the words of P4; P2 and P3 do not speak of building one another up.",
+     "withhold": [
+      "P2",
+      "P3"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "devoted to fellowship",
+     "sense": "narrower",
+     "why": "These are the words of Acts 2:42, which is shown third today.",
+     "withhold": [
+      "P2",
+      "P4"
+     ],
+     "lead_ok": "no",
+     "better_lead": "P3"
+    },
+    {
+     "wording": "encourage one another",
+     "sense": "narrower",
+     "why": "It concerns mutual encouragement, stated in P1 and P4 and not in P2 or P3.",
+     "withhold": [
+      "P2",
+      "P3"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "gathering with believers",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "let us not give up meeting together",
+     "sense": "narrower",
+     "why": "These are the words of Hebrews 10:25.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "meeting together",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "where two or three gather",
+     "sense": "narrower",
+     "why": "These are the words of Matthew 18:20, so it belongs here and must be shown with its span.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "Acts 2:46",
+      "question": "How often and where did the first believers meet?"
+     },
+     {
+      "ref": "1 Corinthians 14:26",
+      "question": "What is a gathering of the church for?"
+     },
+     {
+      "ref": "Colossians 3:16",
+      "question": "How do believers teach one another when together?"
+     },
+     {
+      "ref": "1 Corinthians 5:4",
+      "question": "What does gathering in Jesus' name mean in a discipline case?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "The set is small and sound, but it joins two subjects, meeting together and encouraging one another, under one label."
+   }
+  },
+  {
+   "id": "holy-spirit-the-comforter",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "John 14:16-17",
+     "affirms": "The Father will give Jesus' disciples another Counselor, the Spirit of truth, to be with and in them for ever.",
+     "wrong_inference": "That the Spirit is an impersonal comfort or feeling, or is earned by obedience (verse 15).",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, as he prepares them for his departure.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "None of weight; the promise is first to the eleven, and 7:39 and Acts 2:38-39 extend the gift to all who believe.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P2",
+     "ref": "John 14:26",
+     "affirms": "The Counselor is the Holy Spirit, sent by the Father in Jesus' name to teach and to remind the disciples of Jesus' words.",
+     "wrong_inference": "That the Spirit will give any believer new revelation or all knowledge without the words of Christ.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, contrasting his present teaching with the Spirit's coming.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "The reminding is spoken first to those who had heard Jesus in person.",
+     "verdict": "widen",
+     "span": "John 14:25-27",
+     "note": "Verse 25 shows the first hearers, and verse 27 gives the comfort the searcher is looking for."
+    },
+    {
+     "p": "P3",
+     "ref": "John 16:7",
+     "affirms": "Jesus' going is to the disciples' advantage because he will then send the Counselor to them.",
+     "wrong_inference": "That the Spirit was not at work before, or that Christ is now absent from his people.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, when sorrow had filled their hearts.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "The verse does not itself say that the Counselor is the Spirit.",
+     "verdict": "keep",
+     "note": "Verses 6 and 8-11 are helpful but not needed to prevent misreading."
+    },
+    {
+     "p": "P4",
+     "ref": "John 16:13",
+     "affirms": "The Spirit of truth will guide the disciples into all truth, speaking what he hears and glorifying Christ.",
+     "wrong_inference": "That the Spirit gives each person private truths apart from, or beyond, Christ and his word.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, who could not yet bear all he had to say.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "It is about guidance into truth and not about comfort.",
+     "verdict": "widen",
+     "span": "John 16:12-15",
+     "note": "Verse 14 fixes the purpose: he will glorify Christ."
+    },
+    {
+     "p": "P5",
+     "ref": "John 15:26",
+     "affirms": "The Counselor, the Spirit of truth from the Father, will testify about Jesus.",
+     "wrong_inference": "That the Spirit draws attention to himself or to experiences rather than to Christ.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, as he warns them of the world's hatred.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "It is about witness and not about comfort.",
+     "verdict": "keep",
+     "note": "It names the Counselor directly; the differing views on the Spirit's procession are not used."
+    },
+    {
+     "p": "P6",
+     "ref": "Romans 8:26",
+     "affirms": "The Spirit helps believers in their weakness and intercedes for them when they do not know how to pray.",
+     "wrong_inference": "That prayer in words is unnecessary, or that this verse settles the question of tongues.",
+     "speaker_setting": "Paul to believers who groan with creation while they wait for redemption.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It does not use the title Comforter.",
+     "verdict": "keep",
+     "note": "The help described is what the title Counselor or Helper means; verse 27 is a useful addition."
+    },
+    {
+     "p": "P7",
+     "ref": "Ephesians 5:18",
+     "affirms": "Believers are to be filled with the Spirit rather than drunk with wine.",
+     "wrong_inference": "That the Spirit's filling is a comforting or intoxicating experience.",
+     "speaker_setting": "Paul to the Ephesian church, on wise living, worship and thanksgiving.",
+     "kind": "command",
+     "nt_application": "not needed",
+     "reject_reason": "It concerns Spirit-filled conduct and worship and says nothing of the Spirit as Comforter, Counselor or Helper.",
+     "verdict": "remove",
+     "note": "Sound for a theme on being filled with the Spirit."
+    },
+    {
+     "p": "P8",
+     "ref": "John 14:26",
+     "affirms": "The Counselor is the Holy Spirit, sent by the Father in Jesus' name to teach and to remind the disciples of Jesus' words.",
+     "wrong_inference": "That the Spirit will give any believer new revelation or all knowledge without the words of Christ.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, contrasting his present teaching with the Spirit's coming.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "The reminding is spoken first to those who had heard Jesus in person.",
+     "verdict": "widen",
+     "span": "John 14:25-27",
+     "note": "Crowd votes only; same passage as P2."
+    },
+    {
+     "p": "P9",
+     "ref": "1 Corinthians 2:9-13",
+     "affirms": "God has revealed his once hidden wisdom, Christ crucified, through the Spirit who knows God's depths.",
+     "wrong_inference": "That verse 9 is about the unknown joys of heaven, or that the Spirit gives secret knowledge to an elite.",
+     "speaker_setting": "Paul to the Corinthians, contrasting the message of the cross with worldly wisdom.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The subject is the Spirit as revealer, not as Comforter.",
+     "verdict": "remove",
+     "note": "Crowd votes only; sound for the Spirit's teaching work."
+    },
+    {
+     "p": "P10",
+     "ref": "John 15:26",
+     "affirms": "The Counselor, the Spirit of truth from the Father, will testify about Jesus.",
+     "wrong_inference": "That the Spirit draws attention to himself or to experiences rather than to Christ.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, as he warns them of the world's hatred.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "It is about witness and not about comfort.",
+     "verdict": "keep",
+     "note": "Crowd votes only; same passage as P5."
+    },
+    {
+     "p": "P11",
+     "ref": "John 16:7",
+     "affirms": "Jesus' going is to the disciples' advantage because he will then send the Counselor to them.",
+     "wrong_inference": "That the Spirit was not at work before, or that Christ is now absent from his people.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, when sorrow had filled their hearts.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "The verse does not itself say that the Counselor is the Spirit.",
+     "verdict": "keep",
+     "note": "Crowd votes only; same passage as P3."
+    },
+    {
+     "p": "P12",
+     "ref": "John 16:13",
+     "affirms": "The Spirit of truth will guide the disciples into all truth, speaking what he hears and glorifying Christ.",
+     "wrong_inference": "That the Spirit gives each person private truths apart from, or beyond, Christ and his word.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, who could not yet bear all he had to say.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "It is about guidance into truth and not about comfort.",
+     "verdict": "widen",
+     "span": "John 16:12-15",
+     "note": "Crowd votes only; same passage as P4."
+    },
+    {
+     "p": "P13",
+     "ref": "Isaiah 51:12",
+     "affirms": "The LORD himself comforts his people, so they need not fear mortal oppressors.",
+     "wrong_inference": "That this verse names the Holy Spirit as the Comforter.",
+     "speaker_setting": "The LORD to Zion's fearful exiles.",
+     "kind": "promise",
+     "nt_application": "No direct quotation found; 2 Corinthians 1:3-5 speaks of God's comfort abounding through Christ.",
+     "reject_reason": "The comforter here is the LORD speaking to Zion, and the text does not speak of the Spirit.",
+     "verdict": "remove",
+     "note": "Crowd votes only; sound for God's comfort."
+    },
+    {
+     "p": "P14",
+     "ref": "John 14:16",
+     "affirms": "The Father will give Jesus' disciples another Counselor, the Spirit of truth, to be with and in them for ever.",
+     "wrong_inference": "That the Spirit is an impersonal comfort or feeling, or is earned by obedience (verse 15).",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, as he prepares them for his departure.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "Cut before verse 17, it does not say who the Counselor is.",
+     "verdict": "widen",
+     "span": "John 14:16-17",
+     "note": "Crowd votes only; part of P1."
+    },
+    {
+     "p": "P15",
+     "ref": "John 14:16-17",
+     "affirms": "The Father will give Jesus' disciples another Counselor, the Spirit of truth, to be with and in them for ever.",
+     "wrong_inference": "That the Spirit is an impersonal comfort or feeling, or is earned by obedience (verse 15).",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, as he prepares them for his departure.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "None of weight.",
+     "verdict": "keep",
+     "note": "Crowd votes only; same passage as P1."
+    },
+    {
+     "p": "P16",
+     "ref": "John 14:17",
+     "affirms": "The Father will give Jesus' disciples another Counselor, the Spirit of truth, to be with and in them for ever.",
+     "wrong_inference": "That the Spirit is an impersonal comfort or feeling, or is earned by obedience (verse 15).",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, as he prepares them for his departure.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "It begins in mid-sentence, without the promise it explains.",
+     "verdict": "widen",
+     "span": "John 14:16-17",
+     "note": "Crowd votes only; part of P1."
+    },
+    {
+     "p": "P17",
+     "ref": "John 14:18",
+     "affirms": "Jesus promises not to leave his disciples as orphans but to come to them.",
+     "wrong_inference": "That the Spirit and the Son are the same person.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, immediately after promising the Spirit.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is met in his resurrection and in his presence by the Spirit (Romans 8:9-10).",
+     "reject_reason": "Alone, it does not mention the Spirit, and interpreters differ on which coming is meant.",
+     "verdict": "widen",
+     "span": "John 14:16-18",
+     "note": "Crowd votes only; it supports the theme only with the promise of the Spirit before it."
+    },
+    {
+     "p": "P18",
+     "ref": "John 16:12-13",
+     "affirms": "The Spirit of truth will guide the disciples into all truth, speaking what he hears and glorifying Christ.",
+     "wrong_inference": "That the Spirit gives each person private truths apart from, or beyond, Christ and his word.",
+     "speaker_setting": "Jesus to the eleven at the last supper, on the night of his arrest, who could not yet bear all he had to say.",
+     "kind": "promise",
+     "nt_application": "Jesus speaks this before the cross; it is fulfilled in the Spirit's coming at Pentecost (Acts 2:33).",
+     "reject_reason": "It is about guidance into truth and not about comfort.",
+     "verdict": "widen",
+     "span": "John 16:12-15",
+     "note": "Crowd votes only; overlaps P4."
+    },
+    {
+     "p": "P19",
+     "ref": "2 Corinthians 1:3-4",
+     "affirms": "The Father comforts his people in affliction so that they can comfort others.",
+     "wrong_inference": "That comfort means the affliction will be removed.",
+     "speaker_setting": "Paul blesses God after severe affliction in Asia.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It names the Father as the God of all comfort and does not mention the Spirit.",
+     "verdict": "remove",
+     "note": "Crowd votes only; sound for God's comfort."
+    },
+    {
+     "p": "P20",
+     "ref": "2 Corinthians 3:17",
+     "affirms": "Where the Spirit of the Lord is there is freedom, as the veil is removed in Christ.",
+     "wrong_inference": "That liberty means freedom from order or restraint.",
+     "speaker_setting": "Paul contrasts the ministry of the old covenant with that of the Spirit.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The subject is freedom and transformation under the new covenant, not comfort.",
+     "verdict": "remove",
+     "note": "Crowd votes only; sound for the Spirit and freedom."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "advocate",
+     "sense": "ambiguous",
+     "why": "The same title is given to Jesus in 1 John 2:1, and the word also has a legal sense.",
+     "withhold": [
+      "P7",
+      "P9",
+      "P13",
+      "P19",
+      "P20"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "comforter",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P7",
+      "P9",
+      "P13",
+      "P19",
+      "P20"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "counselor",
+     "sense": "ambiguous",
+     "why": "It may mean human counsel or the Counselor of Isaiah 9:6, though it is also the WEB's word for the Spirit.",
+     "withhold": [
+      "P7",
+      "P9",
+      "P13",
+      "P19",
+      "P20"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "helper",
+     "sense": "ambiguous",
+     "why": "Scripture also calls the LORD a helper (Psalms 54:4; Hebrews 13:6), and Genesis 2:18 uses the word of the woman.",
+     "withhold": [
+      "P7",
+      "P9",
+      "P13",
+      "P19",
+      "P20"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "spirit of truth",
+     "sense": "narrower",
+     "why": "These are the words of P1, P4 and P5; the phrase in 1 John 4:6, also shown today, belongs to a passage on testing teaching.",
+     "withhold": [
+      "P6",
+      "P7",
+      "P9",
+      "P13",
+      "P19",
+      "P20"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "the comforter",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P7",
+      "P9",
+      "P13",
+      "P19",
+      "P20"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "1 John 2:1",
+      "question": "Who else is called Advocate or Counselor?"
+     },
+     {
+      "ref": "Acts 9:31",
+      "question": "Is the comfort of the Holy Spirit seen in the church's life?"
+     },
+     {
+      "ref": "Romans 8:15-16",
+      "question": "How does the Spirit assure God's children?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "All of the Counselor sayings in John 14-16 are present; only Ephesians 5:18 is out of place among the reviewed passages, and the crowd entries mix the comfort of the Father and the LORD with the title of the Spirit."
+   }
+  },
+  {
+   "id": "mediator",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Job 9:32-35",
+     "affirms": "Job laments that no one stands between him and God to lay a hand on both.",
+     "wrong_inference": "That Scripture teaches there is no mediator, or that God is an unjust opponent.",
+     "speaker_setting": "Job, answering Bildad in his suffering and wrongly supposing God counts him guilty.",
+     "kind": "lament",
+     "nt_application": "1 Timothy 2:5 declares the mediator whom Job lacked; Job is not quoted there.",
+     "reject_reason": "It denies that there is a mediator, and it is a sufferer's complaint and not a doctrine.",
+     "verdict": "keep",
+     "note": "It rightly shows the need, but it should not lead unless the searcher uses its words; adding verses would not supply the answer, which is in P2."
+    },
+    {
+     "p": "P2",
+     "ref": "1 Timothy 2:5",
+     "affirms": "There is one mediator between God and humanity, the man Christ Jesus.",
+     "wrong_inference": "That Christ is only a man, or that he persuades an unwilling Father (see verses 3-4).",
+     "speaker_setting": "Paul to Timothy, giving the ground for prayer for all people.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Alone it omits how he mediates.",
+     "verdict": "widen",
+     "span": "1 Timothy 2:5-6",
+     "note": "Verse 6 completes the sentence with his self-giving as a ransom; the extent of 'all' is disputed and is not used."
+    },
+    {
+     "p": "P3",
+     "ref": "Job 16:19-21",
+     "affirms": "Job trusts that he has a witness in heaven who will uphold his case with God.",
+     "wrong_inference": "That Job knowingly names Jesus, or that the witness is certainly someone other than God.",
+     "speaker_setting": "Job, answering his friends, feels attacked by God yet appeals to heaven.",
+     "kind": "lament",
+     "nt_application": "No direct quotation found; Romans 8:34 and Hebrews 7:25 teach that Christ intercedes for his people.",
+     "reject_reason": "The witness's identity is debated, and a witness or advocate is not quite a mediator.",
+     "verdict": "keep",
+     "note": "Sound as longing for someone to plead with God, not as a prediction."
+    },
+    {
+     "p": "P4",
+     "ref": "Job 33:23-24",
+     "affirms": "Elihu supposes that an angel or interpreter may instruct a dying man, after which God spares him because a ransom is found.",
+     "wrong_inference": "That angels mediate salvation, or that sickness is chastening that ends once a person learns the lesson.",
+     "speaker_setting": "Elihu to Job, arguing that God uses pain to correct; God's verdict in 42:7 neither rebukes nor endorses him.",
+     "kind": "wisdom",
+     "nt_application": "None found that uses it; 1 Timothy 2:5-6 gives both the one mediator and the ransom, and does not cite Elihu.",
+     "reject_reason": "It is a human speaker's supposition about an angel, applied wrongly to Job, whose suffering was not for sin.",
+     "verdict": "doubt",
+     "note": "Unsettled: the text leaves open whether the figure is an angel or a human messenger, and the book does not say whether Elihu is right; if kept, it needs Job 33:14-30 and Elihu named as the speaker."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "mediator between god and man",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "mediator between god and men",
+     "sense": "same",
+     "why": "",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "mediator in the bible",
+     "sense": "broader",
+     "why": "It includes Moses as mediator of the law (Galatians 3:19-20), which the theme lacks.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "one mediator",
+     "sense": "narrower",
+     "why": "These are the words of 1 Timothy 2:5, an exclusive claim about Christ that an angelic interpreter would blur.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "umpire between us",
+     "sense": "narrower",
+     "why": "These are Job's words in 9:33, so it rightly leads, with P2 directly after it as the answer.",
+     "withhold": [
+      "P4"
+     ],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "thin",
+    "considered": [
+     {
+      "ref": "Hebrews 9:15",
+      "question": "How does Christ's death make him mediator of the new covenant?"
+     },
+     {
+      "ref": "Hebrews 8:6",
+      "question": "Of what is Christ the mediator?"
+     },
+     {
+      "ref": "Hebrews 12:24",
+      "question": "To whom have believers come?"
+     },
+     {
+      "ref": "Hebrews 7:25",
+      "question": "Does Christ still intercede?"
+     },
+     {
+      "ref": "Galatians 3:19-20",
+      "question": "Who mediated the law?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "Three of the four passages are speeches in Job and the highest weight is on a denial that any mediator exists, while the three places where Hebrews calls Jesus mediator are absent; 1 Timothy 2:5 should carry the theme."
+   }
+  },
+  {
+   "id": "the-cross",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Isaiah 53:5",
+     "affirms": "The Lord's servant was pierced and crushed for others' sins, and by his wounds they have peace and healing.",
+     "wrong_inference": "That Christ's death guarantees physical healing now to anyone with enough faith.",
+     "speaker_setting": "Isaiah, speaking as one of the people who had misjudged the suffering servant.",
+     "kind": "prophecy",
+     "nt_application": "Acts 8:32-35 identifies the servant as Jesus, and 1 Peter 2:24-25 applies the healing to sin and straying.",
+     "reject_reason": "Its last clause is widely used as a promise of bodily healing.",
+     "verdict": "widen",
+     "span": "Isaiah 53:4-6",
+     "note": "Verse 6 defines the need as iniquity; Matthew 8:17 does apply verse 4 to Jesus' healings, so healing should not be denied either."
+    },
+    {
+     "p": "P2",
+     "ref": "1 Peter 2:24",
+     "affirms": "Christ bore our sins in his body on the tree so that we might die to sin and live to righteousness.",
+     "wrong_inference": "That believers are promised bodily healing, or that sufferers should accept abuse as Christ did.",
+     "speaker_setting": "Peter to Christian servants suffering unjustly, pointing them to Christ.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The last clause is often quoted alone as a healing promise.",
+     "verdict": "widen",
+     "span": "1 Peter 2:24-25",
+     "note": "Verse 25 explains the healing as the return of straying sheep."
+    },
+    {
+     "p": "P3",
+     "ref": "Romans 5:8",
+     "affirms": "God shows his love in that Christ died for us while we were still sinners.",
+     "wrong_inference": "That God's love leaves sin unjudged (verse 9 speaks of blood and wrath).",
+     "speaker_setting": "Paul to believers, grounding their hope in God's love.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It states the fact and motive of the death but not how it atones.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P4",
+     "ref": "1 Corinthians 15:3",
+     "affirms": "Christ died for our sins according to the Scriptures, as a matter of first importance.",
+     "wrong_inference": "That the gospel is the death alone, without the resurrection.",
+     "speaker_setting": "Paul reminds the Corinthians of the gospel he received and delivered.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It stops in mid-sentence, before the burial and resurrection.",
+     "verdict": "widen",
+     "span": "1 Corinthians 15:3-4"
+    },
+    {
+     "p": "P5",
+     "ref": "1 John 2:2",
+     "affirms": "Jesus Christ is the atoning sacrifice for our sins and for those of the whole world.",
+     "wrong_inference": "That everyone is saved regardless of faith.",
+     "speaker_setting": "John to believers, reassuring them when they sin.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It opens with 'he', and its scope is disputed.",
+     "verdict": "widen",
+     "span": "1 John 2:1-2",
+     "note": "Verse 1 names Jesus the righteous; the extent of the atonement is disputed and is not used here."
+    },
+    {
+     "p": "P6",
+     "ref": "John 1:29",
+     "affirms": "John the Baptist declares Jesus to be the Lamb of God who takes away the world's sin.",
+     "wrong_inference": "That all people are forgiven without believing.",
+     "speaker_setting": "John the Baptist at the Jordan, as Jesus comes to him.",
+     "kind": "doctrine",
+     "nt_application": "Spoken before the cross; 1 Peter 1:18-19 and Revelation 5:9 explain the lamb by Christ's blood.",
+     "reject_reason": "It does not mention the death directly.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P7",
+     "ref": "2 Corinthians 5:21",
+     "affirms": "God made the sinless Christ to be sin for us, so that in him we become God's righteousness.",
+     "wrong_inference": "That Christ became sinful in himself.",
+     "speaker_setting": "Paul, as Christ's ambassador, pleads with the Corinthians to be reconciled to God.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "It does not name the cross and is compressed.",
+     "verdict": "keep",
+     "note": "Verses 18-20 are a helpful addition."
+    },
+    {
+     "p": "P8",
+     "ref": "1 John 4:10",
+     "affirms": "God's love is seen in his sending his Son as the atoning sacrifice for our sins.",
+     "wrong_inference": "That the Son had to win the Father's love.",
+     "speaker_setting": "John urges believers to love one another because God loved first.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Its main argument is love for one another.",
+     "verdict": "keep"
+    },
+    {
+     "p": "P9",
+     "ref": "Galatians 3:13",
+     "affirms": "Christ redeemed us from the law's curse by becoming a curse for us on the tree.",
+     "wrong_inference": "That believers are freed from poverty and sickness as 'the curse of the law' and are owed Abraham's wealth.",
+     "speaker_setting": "Paul to Galatians tempted to rely on works of the law.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "Alone it does not say what the curse is, and prosperity teaching fills that gap.",
+     "verdict": "widen",
+     "span": "Galatians 3:10-14",
+     "note": "Verses 10-11 define the curse and verse 14 defines the blessing as the promised Spirit."
+    },
+    {
+     "p": "P10",
+     "ref": "1 Peter 1:18-19",
+     "affirms": "Believers were redeemed from an empty way of life by the precious blood of Christ, the unblemished lamb.",
+     "wrong_inference": "That the blood is a payment to the devil or a charm.",
+     "speaker_setting": "Peter to scattered Christians, urging holy and reverent living.",
+     "kind": "doctrine",
+     "nt_application": "not needed",
+     "reject_reason": "The passage serves an appeal to holiness and explains the redemption only briefly.",
+     "verdict": "keep"
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "atonement",
+     "sense": "same",
+     "why": "Romans 5:8 states Christ's death without naming atonement, while 1 John 4:10 does both.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P8"
+    },
+    {
+     "wording": "atoning sacrifice",
+     "sense": "narrower",
+     "why": "These are the words of 1 John 4:10 and 2:2.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "by his wounds we are healed",
+     "sense": "narrower",
+     "why": "These are the words of Isaiah 53:5, taken up in 1 Peter 2:24, and both need their spans because a person seeking bodily healing will use them.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "christ died for us",
+     "sense": "narrower",
+     "why": "These are the words of Romans 5:8.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "jesus died for our sins",
+     "sense": "narrower",
+     "why": "These are nearly the words of 1 Corinthians 15:3.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "propitiation",
+     "sense": "narrower",
+     "why": "It is the older rendering of the word translated 'atoning sacrifice' in P5 and P8, and Romans 5:8 does not have it.",
+     "withhold": [],
+     "lead_ok": "no",
+     "better_lead": "P8"
+    },
+    {
+     "wording": "the blood of jesus",
+     "sense": "narrower",
+     "why": "It asks for what Scripture says of Christ's blood, which only P10 in this theme names.",
+     "withhold": [],
+     "lead_ok": "n/a"
+    },
+    {
+     "wording": "the cross",
+     "sense": "same",
+     "why": "",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "the lamb of god",
+     "sense": "narrower",
+     "why": "These are the words of John 1:29.",
+     "withhold": [],
+     "lead_ok": "yes"
+    },
+    {
+     "wording": "with his stripes we are healed",
+     "sense": "narrower",
+     "why": "These are the words of Isaiah 53:5 in an older translation, and the verse needs its span because a person seeking bodily healing will use them.",
+     "withhold": [],
+     "lead_ok": "yes"
+    }
+   ],
+   "selection": {
+    "disputed": false,
+    "selection": "fair",
+    "considered": [
+     {
+      "ref": "Romans 3:23-26",
+      "question": "How is God just when he forgives sinners?"
+     },
+     {
+      "ref": "1 Corinthians 1:18",
+      "question": "What is the word of the cross to those being saved?"
+     },
+     {
+      "ref": "Colossians 1:19-20",
+      "question": "What did the blood of the cross accomplish?"
+     },
+     {
+      "ref": "Philippians 2:8",
+      "question": "How far did Christ's obedience go?"
+     },
+     {
+      "ref": "Hebrews 9:12-14",
+      "question": "What did Christ's blood obtain?"
+     },
+     {
+      "ref": "Mark 10:45",
+      "question": "How did Jesus himself explain his death?"
+     }
+    ],
+    "christ_centre": "not applicable",
+    "note": "The set is strong and central to the shared core; the subject is not disputed, though the extent of the atonement in P5 and P6 is, and neither is used to argue it. No passage contains the word 'cross' or Jesus' own explanation of his death."
+   }
+  }
+ ]
+}

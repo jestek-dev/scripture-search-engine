@@ -1,0 +1,276 @@
+{
+ "packet": 4,
+ "reader": "second",
+ "themes": [
+  {
+   "id": "prayer-for-healing",
+   "passages": [
+    {
+     "p": "P2",
+     "ref": "Jeremiah 17:14",
+     "first": "widen (17:14-18)",
+     "mine": "keep",
+     "reason": "The verse is a complete prayer that names the LORD as healer and saviour, and it supports the theme as it stands. The proposed span ends with \"destroy them with double destruction\", so a sick person looking for a prayer would be handed a prayer against enemies; the persecution setting belongs in a note."
+    },
+    {
+     "p": "P3",
+     "ref": "Psalms 103:2-3",
+     "first": "widen (103:1-17)",
+     "mine": "keep",
+     "reason": "Seventeen verses bury the two that the searcher typed (`heals all my diseases`). Verses 14-16 speak of human frailty, not of unhealed sickness, so they do not plainly correct the \"guarantee\" reading; the verses are praise for what the LORD does, make no promise on a condition, and can carry that caution as a note."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "healing for the sick",
+     "issue": "withhold",
+     "first": "P2",
+     "mine": "none",
+     "reason": "The record keeps Jeremiah 17:14 for `prayer for healing` and makes it the lead for `heal me Lord`, which sick people also type. The absence of illness in the setting is the same for all three wordings, so it cannot bar the verse from one; it may rank lower."
+    },
+    {
+     "wording": "heals all my diseases",
+     "issue": "withhold",
+     "first": "P2",
+     "mine": "none",
+     "reason": "Same inconsistency. \"Heal me, O LORD, and I will be healed\" confesses the same healer as Psalm 103:3 and does not mislead here; it is less close, which is a matter of order."
+    }
+   ],
+   "selection": {
+    "first": "one-sided",
+    "mine": "thin",
+    "reason": "The label is prayer for healing, and the set has a prayer, an instruction to pray, a request that says \"if you want to\", and a thanksgiving. No text is slanted; what is missing is a prayer not answered by removal (2 Corinthians 12:7-10), which is a gap and is better called thin.",
+    "considered_rejected": [
+     {
+      "ref": "2 Timothy 4:20",
+      "reason": "It says only that Paul left Trophimus sick at Miletus. It mentions no prayer and draws no lesson, and the question put to it (\"Was every companion of an apostle healed?\") is a stock argument in the dispute over gifts of healing."
+     },
+     {
+      "ref": "Matthew 8:16-17",
+      "reason": "The text is relevant to Jesus as healer, but the question put to it, how healing relates to his bearing our diseases, is the disputed question whether bodily healing now is secured in the atonement. If considered, ask only: \"What did Jesus do for the sick who were brought to him?\""
+     }
+    ]
+   }
+  },
+  {
+   "id": "faith",
+   "passages": [],
+   "wordings": [
+    {
+     "wording": "grow in faith",
+     "issue": "withhold",
+     "first": "P1",
+     "mine": "none",
+     "reason": "Hebrews 11:6 is not only a requirement: it says that God \"is a rewarder of those who seek him\", which directs the searcher to God. It is not the best answer, but it misleads no one and should rank below, not be hidden."
+    },
+    {
+     "wording": "grow in faith",
+     "issue": "lead",
+     "first": "P2",
+     "mine": "none of them",
+     "reason": "Romans 10:17 in context tells how people who have not heard come to believe (10:14-16), not how believers grow. 2 Thessalonians 1:3 (\"your faith grows exceedingly\") is on the subject and lies outside the theme."
+    },
+    {
+     "wording": "how to have more faith",
+     "issue": "withhold",
+     "first": "P1",
+     "mine": "none",
+     "reason": "As for `grow in faith`: seeking the God who rewards those who seek him is a real, if partial, answer. That the verse is uncomfortable for a struggling person is not a misreading of it."
+    },
+    {
+     "wording": "how to have more faith",
+     "issue": "lead",
+     "first": "yes (P2)",
+     "mine": "no; none of them",
+     "reason": "The record names as P2's wrong inference that hearing Bible verses \"builds up a quantity of faith by technique\", then approves it as the lead for the one wording that invites exactly that inference. Luke 17:5-6 meets the question; P2 may be shown with its span, but not as the lead."
+    },
+    {
+     "wording": "increase my faith",
+     "issue": "withhold",
+     "first": "P1",
+     "mine": "none",
+     "reason": "Same ground as `grow in faith`."
+    },
+    {
+     "wording": "increase my faith",
+     "issue": "lead",
+     "first": "P2",
+     "mine": "none of them; Luke 17:5-6 is the passage",
+     "reason": "The request is the apostles' own in Luke 17:5. Romans 10:17 concerns the origin of faith in those who hear the gospel, so naming it the better lead puts a weaker text in place of the searched words."
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "passages": [
+    {
+     "p": "P3",
+     "ref": "John 1:17",
+     "first": "widen (1:14-17)",
+     "mine": "keep",
+     "reason": "The verse says outright that truth came through Jesus Christ, which is the theme, and it does not call the law false. The span adds the Baptist's aside in verse 15 and is meant to settle how law and grace are contrasted, which is not what someone searching Truth asks."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "the truth will set you free",
+     "issue": "withhold",
+     "first": "P1, P2, P3",
+     "mine": "none",
+     "reason": "John 8:31-32 ties knowing the truth to remaining in Jesus' word. John 17:17 (\"Your word is truth\") and 18:37 (\"Everyone who is of the truth listens to my voice\") say what that truth is, and 1:17 says through whom it came. They must rank below John 8:32, but emptying the theme removes sound companions."
+    },
+    {
+     "wording": "the truth will set you free",
+     "issue": "sense",
+     "first": "narrower",
+     "mine": "ambiguous",
+     "reason": "It is also a common saying about owning up or exposing facts. John 8:34-36 speaks of freedom from sin by the Son, so the everyday sense should be recorded as the way this wording misleads."
+    },
+    {
+     "wording": "you will know the truth",
+     "issue": "withhold",
+     "first": "P3",
+     "mine": "none",
+     "reason": "This is the same verse, John 8:32, for which the record withholds a different list. John 1:17 names the one through whom the truth comes, as 8:36 names the Son as the one who frees; not using the word \"know\" is no ground for hiding it."
+    }
+   ]
+  },
+  {
+   "id": "doubt",
+   "passages": [
+    {
+     "p": "P2",
+     "ref": "James 1:5-6",
+     "first": "widen (1:2-8)",
+     "mine": "widen",
+     "span": "James 1:5-8",
+     "reason": "The first reader's reason supports only verses 7-8, which finish the warning and define the doubter as double-minded. Verses 2-4 concern joy in trials and push the promise of verse 5 down the page."
+    }
+   ],
+   "wordings": [],
+   "selection": {
+    "first": "thin",
+    "mine": "thin",
+    "reason": "The verdict stands; one candidate does not.",
+    "considered_rejected": [
+     {
+      "ref": "Jude 1:22",
+      "reason": "In the WEB text that this engine shows, the verse reads \"On some have compassion, making a distinction\" and does not mention doubters; that sense depends on a different Greek reading and translation. A searcher for doubt would not see the connection in the words shown."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bondservants-and-masters",
+   "passages": [],
+   "wordings": [
+    {
+     "wording": "slavery",
+     "issue": "sense",
+     "first": "broader",
+     "mine": "ambiguous",
+     "reason": "Beyond being broader, the bare word also covers Israel's bondage in Egypt and slavery to sin (John 8:34; Romans 6:16-22), which this theme does not touch. The first reader considered only the social institution."
+    },
+    {
+     "wording": "work as unto your master",
+     "issue": "lead",
+     "first": "yes (P1)",
+     "mine": "P5, once widened to Colossians 3:22-4:1",
+     "reason": "The record says that the searcher most likely means Colossians 3:23 (\"whatever you do, work heartily, as for the Lord\") and widens P5 to include it, yet leaves Ephesians 6:5 in the lead. On its own findings P5 should lead."
+    }
+   ]
+  },
+  {
+   "id": "friendship",
+   "passages": [
+    {
+     "p": "P5",
+     "ref": "1 Corinthians 15:33",
+     "first": "widen (15:32-34)",
+     "mine": "keep",
+     "reason": "The verse is the searcher's own words and a general saying which Paul adopts, so it holds as a warning about companions without its argument. The span opens with fighting animals at Ephesus and \"let's eat and drink\", which obscures the verse, and does nothing for the wrong inference recorded (avoiding all unbelievers)."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "a cord of three strands",
+     "issue": "sense",
+     "first": "narrower",
+     "mine": "ambiguous",
+     "reason": "In ordinary use this is a wedding text, with God as the third strand. The record names that wrong inference under P3 but not at the wording that brings it; a searcher with marriage in mind should not have it confirmed, since the passage speaks of companions in toil."
+    }
+   ]
+  },
+  {
+   "id": "jesus-the-only-way",
+   "passages": [
+    {
+     "p": "P8",
+     "ref": "Matthew 7:13-14",
+     "first": "widen (7:13-23)",
+     "mine": "doubt",
+     "reason": "The first reader's own wrong inference, \"that Jesus here calls himself the gate\", is what a searcher will take from seeing it under this label. It does support that not every road leads to life, but not that Jesus is the way. Verses 15-23 do not supply that link plainly: most of them are about false prophets, and verse 21, read under `the only way to heaven`, invites salvation by works. It turns on whether the label covers the negative claim alone."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "the only way to heaven",
+     "issue": "withhold",
+     "first": "none",
+     "mine": "P8",
+     "reason": "For this wording \"narrow gate\" is read as the entry requirement for heaven, and with the proposed span the stated requirement is doing the Father's will (7:21), without the grace that John 14:6 and Acts 4:12 give. Withhold it while its standing is unsettled."
+    }
+   ]
+  },
+  {
+   "id": "prosperity-of-the-wicked",
+   "passages": [
+    {
+     "p": "P1",
+     "ref": "Psalms 73:3",
+     "first": "widen (73:1-20)",
+     "mine": "widen",
+     "span": "Psalms 73:1-3",
+     "reason": "Verses 1-2 already correct the misreading: God is good, and the envy was a near fall. Twenty verses bury the searched words, repeat P2 and P3, and still stop before the psalm's own resolution in verses 23-28; P2 carries the turn."
+    },
+    {
+     "p": "P7",
+     "ref": "Job 21:7",
+     "first": "widen (21:7-16)",
+     "mine": "keep",
+     "reason": "The span is justified by a misreading. In Job's argument \"In an instant they go down to Sheol\" (21:13) belongs to the complaint, an easy end after a prosperous life (compare 21:23 and 21:17-18, \"How often is it that the lamp of the wicked is put out?\"), not a sudden judgment. Showing it as the corrective creates a new error; verse 7 is a plain question and is not misread alone."
+    }
+   ],
+   "wordings": [
+    {
+     "wording": "evil people succeed",
+     "issue": "withhold",
+     "first": "P5",
+     "mine": "none, once P5 is widened to 73:23-28",
+     "reason": "The ground given is that verse 26 \"as curated\" does not mention evil people, but the same record widens it to include verse 27, which does. The withhold should lapse with the span."
+    },
+    {
+     "wording": "the wicked get away with it",
+     "issue": "withhold",
+     "first": "P5",
+     "mine": "none, once P5 is widened to 73:23-28",
+     "reason": "Verse 27 (\"those who are far from you shall perish\") directly answers the complaint of impunity."
+    },
+    {
+     "wording": "the wicked get away with it",
+     "issue": "lead",
+     "first": "n/a",
+     "mine": "P2, in its span 73:16-20",
+     "reason": "The first result is Psalm 139:19, a wish that God would kill the wicked. The first reader says so only in the selection note; the wording record should say that the lead is wrong."
+    },
+    {
+     "wording": "why do the wicked prosper",
+     "issue": "withhold",
+     "first": "P5",
+     "mine": "none, once P5 is widened to 73:23-28",
+     "reason": "Psalm 73 answers this very question by the end of the wicked and by God as the psalmist's portion. Withholding the second half hides the God-centred part of the answer; the record also leaves P5 in place for `prosperity of the wicked`, with no reason for the difference."
+    }
+   ]
+  }
+ ]
+}

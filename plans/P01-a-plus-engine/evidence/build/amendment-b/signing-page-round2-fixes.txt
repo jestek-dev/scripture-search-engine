@@ -1,0 +1,25 @@
+P01 amendment B6, round 2 fixes (B6-C8, C9, C11): the signing page driven in Chromium up to the preview. Nothing was written.
+Run: 2026-12-31T21:55Z, cloud container, working tree on 6c83e93 with the round-2 fixes, origin/main 86c59fd, port 8799 (server started and
+stopped by this session). Reviewer and notes were made up for the run; no approval or review record exists afterwards (git status of
+eval/baselines and docs/reviews: clean).
+
+1. Step 2 on the page, then the form, then "Preview the three files". The page's own POST to /api/v2/signing/preview carried:
+   shown.packetSha256                 2b50f18ed2c3367b9818017ff8a0424260361575e01e07c8b5ea028cf2333d49
+   shown.unsignedPacketSha256         0b41f7533ad6a94fa644af6c68390cb8c9ed698b952471e8d26ce11f2d0099f8
+   shown.priorProbesBlobSha1          ca3bee3980f7511c3ae6384e8debc18d5e6f0489
+   shown.priorOrderingBlobSha1        3d275763bd163be1254a755c601ce22420026dae
+   shown.lastSignedProbesBlobSha1     9f77e5714c907c5645512c9235bb290f69c8afd5
+   shown.lastSignedOrderingBlobSha1   5f376c58b549e326e949b109d5fc6146ccaeb1d0
+   shownOrderingSnapshotSha256        0b27c853a030673a1ec0219434988490887574b52a75aae3da333b965fb833a2   (new, B6-C8)
+   Answer: 200, the three files (docs/reviews/2026-12-31-j39-baseline-signing.md, eval/baselines/probes.approval.json,
+   eval/baselines/ordering.snapshot.approval.json). No page errors.
+
+2. The same form sent directly, nothing else changed:
+   preview without shownOrderingSnapshotSha256           400 packet_not_shown
+   preview with another ordering digest (64 times "a")   409 packet_changed
+   write without shownOrderingSnapshotSha256             400 packet_not_shown
+
+3. Tests: workbench/test/signingOperations.test.ts, 31 passed (3 new: an ordering snapshot edited after the packet was shown, its identity
+   untouched, is refused at the preview and at the write; the digest is read strictly; both routes read and pass both values). With the
+   comparison switched off, with a route no longer passing the values, and with a git listing that prints no object name, tests fail
+   (1, 1 and 10). Whole workbench suite: 826 passed, 1 skipped. `npx tsc --noEmit` in workbench: clean.

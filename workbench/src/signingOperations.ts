@@ -27,10 +27,19 @@
  *     own evidence-path pattern — each canonicalized through realpath before
  *     writing so a symlinked parent cannot redirect a write outside the
  *     repository.
- *  4. **Provenance is derived, never hardcoded.** The prior baseline is
- *     found by walking git history for the blob whose canonical-JSON SHA-256
- *     equals the digest the COMMITTED approval binds — so the flow keeps
- *     working on the next signing cycle without a code change.
+ *  4. **Provenance is derived, never hardcoded.** The earlier baseline is
+ *     the one this change replaces: the file at the merge base with
+ *     origin/main, where that differs from the file being signed (amendment
+ *     B6; `resolvePrior` decides it once for the packet and for both
+ *     records). Only where main already holds the file being signed, or the
+ *     checkout has no remote at all, is it found by walking git history for
+ *     the blob whose canonical-JSON SHA-256 equals the digest the COMMITTED
+ *     approval binds. Where main's file cannot be established the flow
+ *     refuses; it never falls back to another baseline.
+ *  5. **What is signed is what was shown.** The packet step returns the
+ *     digests of what it showed; preview and write take them back and refuse
+ *     when the comparison has changed since (origin/main moves with a fetch,
+ *     without touching the tree).
  */
 
 import { execFile } from 'node:child_process';
@@ -137,7 +146,112 @@ export interface SigningStatus {
   } | null;
 }
 
+/**
+ * How the earlier baseline was chosen for one of the two files (P01 amendment B6):
+ *  1  the file at the merge base with origin/main is the current one (the usual
+ *     train: merged first, signed once): the earlier one is the last signed;
+ *  2  the merge-base file differs and the approval committed there binds it:
+ *     the earlier one is the merge-base file;
+ *  3  the merge-base file differs and nobody signed it: the earlier one is the
+ *     merge-base file, and the movement from the last signed file to it is
+ *     shown as well.
+ */
+export type PriorCase = 1 | 2 | 3;
+
+export interface SigningMergeBase {
+  /** The commit taken as the merge base with origin/main; null where this checkout has no remote `origin`. */
+  readonly commit: string | null;
+  /** What origin/main points at here, so a stale local copy is seen. */
+  readonly originMain: string | null;
+  readonly note: string;
+}
+
+export interface OrderingDiff {
+  readonly identityBefore: SigningIdentity;
+  readonly identityAfter: SigningIdentity;
+  readonly probes: readonly OrderingDiffProbe[];
+}
+
+/**
+ * What the packet step showed the reviewer, by digest. The page sends it back
+ * with the preview and the write, which refuse when any of it has changed.
+ */
+export interface ShownPacket {
+  readonly packetSha256: string;
+  /** The packet of movement nobody signed (probes, case 3), or null where there is none. */
+  readonly unsignedPacketSha256: string | null;
+  readonly priorProbesBlobSha1: string;
+  readonly priorOrderingBlobSha1: string;
+  /** The last signed files the unsigned movement was shown from, per file; null outside case 3. */
+  readonly lastSignedProbesBlobSha1: string | null;
+  readonly lastSignedOrderingBlobSha1: string | null;
+}
+
+const SHOWN_FIELDS = [
+  ['packetSha256', /^[0-9a-f]{64}$/, false],
+  ['unsignedPacketSha256', /^[0-9a-f]{64}$/, true],
+  ['priorProbesBlobSha1', /^[0-9a-f]{40}$/, false],
+  ['priorOrderingBlobSha1', /^[0-9a-f]{40}$/, false],
+  ['lastSignedProbesBlobSha1', /^[0-9a-f]{40}$/, true],
+  ['lastSignedOrderingBlobSha1', /^[0-9a-f]{40}$/, true],
+] as const;
+
+/** The `shown` member of a preview or write request: every field present, each a digest or (where allowed) null. */
+export function parseShownPacket(input: unknown): ShownPacket {
+  const missing = 'The request does not say which packet was shown. Generate the review packet (step 2) on this page, read it, and preview again.';
+  if (!isRecord(input)) fail('packet_not_shown', missing, 400);
+  const shown: Record<string, string | null> = {};
+  for (const [field, pattern, nullable] of SHOWN_FIELDS) {
+    const value = input[field];
+    if (value === null && nullable) { shown[field] = null; continue; }
+    if (typeof value !== 'string' || !pattern.test(value)) fail('packet_not_shown', missing, 400);
+    shown[field] = value;
+  }
+  if (Object.keys(input).some((key) => !SHOWN_FIELDS.some(([field]) => field === key))) fail('packet_not_shown', missing, 400);
+  return shown as unknown as ShownPacket;
+}
+
+/**
+ * The `shownOrderingSnapshotSha256` member of a preview or write request: the
+ * digest of the ordering snapshot as the packet step showed it (B6-C8).
+ */
+export function parseShownOrderingSnapshot(input: unknown): string {
+  if (typeof input !== 'string' || !/^[0-9a-f]{64}$/.test(input)) {
+    fail('packet_not_shown', 'The request does not say which ordering snapshot was shown. Generate the review packet (step 2) on this page, read it, and preview again.', 400);
+  }
+  return input;
+}
+
 export interface ReviewPacketResult {
+  /** Sent back unchanged with the preview and the write. */
+  readonly shown: ShownPacket;
+  /**
+   * Sent back unchanged with the preview and the write, beside `shown`: the
+   * ordering snapshot as it stood in the working tree when its differences
+   * were shown. Without it a snapshot edited after step 2, its identity
+   * untouched, would be signed though the reviewer saw the earlier one.
+   */
+  readonly shownOrderingSnapshotSha256: string;
+  readonly mergeBase: SigningMergeBase;
+  readonly cases: { readonly probes: PriorCase; readonly ordering: PriorCase };
+  /**
+   * Case 3 only, per file: what moved between the last signed baseline and the
+   * one at the merge base, which nobody reviewed. The reviewer's statement
+   * must name the probe packet's digest.
+   */
+  readonly unsignedMovement: {
+    readonly probes: {
+      readonly packetMarkdown: string;
+      readonly packetSha256: string;
+      readonly packetPath: string;
+      readonly lastSignedBlobSha1: string;
+      readonly mergeBaseBlobSha1: string;
+    } | null;
+    readonly ordering: (OrderingDiff & {
+      readonly lastSignedBlobSha1: string;
+      readonly mergeBaseBlobSha1: string;
+    }) | null;
+  };
   readonly packetMarkdown: string;
   readonly packetSha256: string;
   readonly packetPath: string;
@@ -150,11 +264,7 @@ export interface ReviewPacketResult {
       readonly engine: unknown;
     };
   };
-  readonly orderingDiff: {
-    readonly identityBefore: SigningIdentity;
-    readonly identityAfter: SigningIdentity;
-    readonly probes: readonly OrderingDiffProbe[];
-  };
+  readonly orderingDiff: OrderingDiff;
 }
 
 export interface SigningPreview {
@@ -260,7 +370,7 @@ export function parseSigningForm(input: unknown): SigningForm {
     'rationaleProbes', 'rationaleOrdering', 'reviewNotes', 'reviewedAt',
   ]);
   for (const key of Object.keys(input)) {
-    if (!allowed.has(key) && key !== 'confirmDigest') {
+    if (!allowed.has(key) && key !== 'confirmDigest' && key !== 'shown' && key !== 'shownOrderingSnapshotSha256') {
       fail('form_invalid', `Signing form contains an unsupported field: ${key}.`, 400);
     }
   }
@@ -582,81 +692,289 @@ export class SigningOperations {
   }
 
   /**
-   * Generates the review packet with the SAME renderer the review-packet
-   * script runs (`eval/src/baselineReviewPacket.ts`), the `--before` input
-   * extracted from git via the committed approval's own digest binding. The
-   * extracted prior and the rendered packet land in the gitignored
-   * eval/.runs/ so the record's quoted paths stay repository-relative.
+   * The commit this checkout shares with origin/main, shown to the reviewer.
+   * Only a checkout with no remote at all has no main to differ from. One
+   * with remotes and no origin/main cannot say what main holds, and refuses.
    */
-  async reviewPacket(): Promise<ReviewPacketResult> {
-    await this.refuseUnlessSignable();
-    const inputs = await this.loadSigningInputs();
-    const priorProbes = await this.findPriorByCanonicalSha(
-      PROBES_BASELINE_PATH,
-      inputs.committedProbesApproval['baselineSha256'] as string,
-    );
-    const priorOrdering = await this.findPriorByCanonicalSha(
-      ORDERING_SNAPSHOT_PATH,
-      inputs.committedOrderingApproval['snapshotSha256'] as string,
-    );
-    const priorSnapshot = priorOrdering.document as OrderingSnapshot;
+  private async mergeBase(): Promise<SigningMergeBase> {
+    let remotes: string[];
+    try {
+      const listed = await this.git(['remote']);
+      remotes = listed === '' ? [] : listed.split('\n');
+    } catch {
+      fail('git_unavailable', 'git is unavailable in this checkout, so the merge base with origin/main cannot be found.', 409);
+    }
+    if (remotes.length === 0) {
+      return {
+        commit: null, originMain: null,
+        note: 'This checkout has no remote at all, so there is no main to compare with: the earlier baseline is the last signed one. ' +
+          'In a clone of the repository this line never appears; if it does, stop.',
+      };
+    }
+    if (!remotes.includes('origin')) {
+      fail(
+        'merge_base_unavailable',
+        `This checkout has remotes (${remotes.join(', ')}) but none named origin, so the baseline on main cannot be found. ` +
+          'Name the repository\'s remote origin (`git remote rename <name> origin`), run `git fetch origin main` and reload.',
+        409,
+      );
+    }
+    let originMain: string;
+    try {
+      originMain = await this.git(['rev-parse', '--verify', '--quiet', 'refs/remotes/origin/main^{commit}']);
+    } catch {
+      fail(
+        'merge_base_unavailable',
+        'origin/main is not known in this checkout, so the baseline this change replaces cannot be found. Run `git fetch origin main` and reload.',
+        409,
+      );
+    }
+    let commit: string;
+    try {
+      commit = await this.git(['merge-base', 'refs/remotes/origin/main', 'HEAD']);
+    } catch {
+      fail(
+        'merge_base_unavailable',
+        `origin/main (${originMain.slice(0, 7)}) is known, but this checkout holds no commit it shares with HEAD. ` +
+          'A shallow clone lacks the history: run `git fetch --unshallow origin` and reload.',
+        409,
+      );
+    }
+    return {
+      commit, originMain,
+      note: `The merge base with origin/main (${originMain.slice(0, 7)} here) is ${commit.slice(0, 7)}. ` +
+        'If main has moved since your last fetch, run `git fetch origin main` and reload.',
+    };
+  }
+
+  /**
+   * The file as a commit holds it, or null where that commit has no such
+   * file. A file the commit lists and git cannot hand over, or that is not
+   * JSON, is refused: "could not be read" must never be taken for "absent".
+   */
+  private async documentAt(commit: string, relativePath: string): Promise<PriorDocument | null> {
+    let listed: string;
+    try {
+      // The plain listing, "<mode> <type> <object>\t<path>": every git prints it. `--format` came with git 2.36, and
+      // an older one (Ubuntu 22.04 ships 2.34) would be refused here for a reason that is not the real one (B6-C11).
+      listed = await this.git(['ls-tree', commit, '--', relativePath]);
+    } catch {
+      fail('merge_base_unreadable', `git could not list ${relativePath} at ${commit.slice(0, 7)}, so what that commit holds is unknown.`, 409);
+    }
+    if (listed === '') return null;
+    const blobSha1 = /^\d+ blob ([0-9a-f]{40,64})\t/.exec(listed.split('\n')[0]!)?.[1];
+    if (blobSha1 === undefined) {
+      fail('merge_base_unreadable', `${relativePath} at ${commit.slice(0, 7)} is not a file there, so what that commit holds is unknown.`, 409);
+    }
+    try {
+      return { blobSha1, document: JSON.parse(await this.git(['cat-file', 'blob', blobSha1])) as unknown };
+    } catch {
+      fail(
+        'merge_base_unreadable',
+        `${relativePath} at ${commit.slice(0, 7)} (blob ${blobSha1.slice(0, 8)}) could not be read or is not JSON, so the baseline this change replaces is unknown. ` +
+          'A partial clone may lack the object: run `git fetch origin main` in a full clone and reload.',
+        409,
+      );
+    }
+  }
+
+  /**
+   * The earlier baseline of one file, decided for that file by itself, and
+   * used by the packet and by both records alike: there is one place where
+   * "earlier" is decided, so the packet a reviewer reads and the
+   * `priorProvenance` the approval names cannot be two different files.
+   */
+  private async resolvePrior(
+    base: SigningMergeBase,
+    relativePath: string,
+    approvalPath: string,
+    digestField: 'baselineSha256' | 'snapshotSha256',
+    current: unknown,
+    committedApproval: Record<string, unknown>,
+  ): Promise<{
+    readonly priorCase: PriorCase;
+    readonly prior: PriorDocument;
+    readonly priorEngine: SigningIdentity;
+    readonly lastSigned: PriorDocument | null;
+  }> {
+    const atBase = base.commit === null ? null : await this.documentAt(base.commit, relativePath);
+    if (base.commit !== null && atBase === null) {
+      // The first baseline of its kind carries no earlier one at all; CI asks for priorProvenance null there.
+      fail(
+        'bootstrap_unsupported',
+        `${relativePath} is not in the merge base ${base.commit.slice(0, 7)}: this would be its first baseline, which this page does not sign. Stop and ask Claude.`,
+        409,
+      );
+    }
+    // Case 1 only where main's file was read and is the file being signed, or the checkout has no remote at all.
+    if (base.commit === null || atBase === null || canonicalJsonSha256(atBase.document) === canonicalJsonSha256(current)) {
+      const prior = await this.findPriorByCanonicalSha(relativePath, committedApproval[digestField] as string);
+      const priorEngine = engineOfApproval(committedApproval);
+      if (priorEngine === null) {
+        fail('prior_not_found', 'The committed approvals carry no engine identity to chain priorProvenance from.', 409);
+      }
+      return { priorCase: 1, prior, priorEngine, lastSigned: null };
+    }
+    const priorEngine = identityOf(atBase.document);
+    if (priorEngine === null) {
+      fail('prior_not_found', `${relativePath} at the merge base ${base.commit.slice(0, 7)} carries no engine identity.`, 409);
+    }
+    const approvalAtBase = (await this.documentAt(base.commit, approvalPath))?.document;
+    const signed = isRecord(approvalAtBase) &&
+      approvalAtBase[digestField] === canonicalJsonSha256(atBase.document) &&
+      sameIdentity(engineOfApproval(approvalAtBase), priorEngine);
+    if (signed) return { priorCase: 2, prior: atBase, priorEngine, lastSigned: null };
+    // Nobody signed what main holds. The last signed file is the one the
+    // approval at the merge base binds; the movement from it is shown too.
+    const binding = isRecord(approvalAtBase) && typeof approvalAtBase[digestField] === 'string'
+      ? approvalAtBase[digestField] as string
+      : committedApproval[digestField] as string;
+    const lastSigned = await this.findPriorByCanonicalSha(relativePath, binding);
+    if (canonicalJsonSha256(lastSigned.document) === canonicalJsonSha256(atBase.document)) {
+      // The approval binds main's own file, for another engine identity: there is no "last signed" file to show movement from.
+      fail(
+        'prior_not_found',
+        `The approval at the merge base binds the digest of ${relativePath} there but another engine identity, so the last signed baseline cannot be told and the movement nobody signed cannot be shown. Stop and ask Claude.`,
+        409,
+      );
+    }
+    return { priorCase: 3, prior: atBase, priorEngine, lastSigned };
+  }
+
+  private async resolvePriors(inputs: Awaited<ReturnType<SigningOperations['loadSigningInputs']>>) {
+    const base = await this.mergeBase();
+    const probes = await this.resolvePrior(
+      base, PROBES_BASELINE_PATH, PROBES_APPROVAL_PATH, 'baselineSha256', inputs.baseline, inputs.committedProbesApproval);
+    const ordering = await this.resolvePrior(
+      base, ORDERING_SNAPSHOT_PATH, ORDERING_APPROVAL_PATH, 'snapshotSha256', inputs.snapshot, inputs.committedOrderingApproval);
+    const priorSnapshot = ordering.prior.document as OrderingSnapshot;
     const priorLists = computeProbeListsSha256(priorSnapshot.probes);
-    if (priorLists !== inputs.committedOrderingApproval['probeListsSha256']) {
+    if (ordering.priorCase === 1 && priorLists !== inputs.committedOrderingApproval['probeListsSha256']) {
       fail(
         'prior_not_found',
         'The derived prior ordering snapshot does not reproduce the probe-lists digest the committed approval binds — stop and ask Claude.',
         409,
       );
     }
-
     const packet = renderBaselineReviewPacket({
-      before: priorProbes.document as ProbeBaseline,
+      before: probes.prior.document as ProbeBaseline,
       after: inputs.baseline,
       probeFile: inputs.probeFile,
       noise: inputs.noise,
     });
+    // What nobody signed, between the last signed probe baseline and the one this change replaces.
+    const unsignedPacket = probes.lastSigned === null ? null : renderBaselineReviewPacket({
+      before: probes.lastSigned.document as ProbeBaseline,
+      after: probes.prior.document as ProbeBaseline,
+      probeFile: inputs.probeFile,
+      noise: inputs.noise,
+    });
     const packetSha256 = computeReviewPacketSha256(packet);
+    const unsignedPacketSha256 = unsignedPacket === null ? null : computeReviewPacketSha256(unsignedPacket);
+    const shown: ShownPacket = {
+      packetSha256, unsignedPacketSha256,
+      priorProbesBlobSha1: probes.prior.blobSha1,
+      priorOrderingBlobSha1: ordering.prior.blobSha1,
+      lastSignedProbesBlobSha1: probes.lastSigned?.blobSha1 ?? null,
+      lastSignedOrderingBlobSha1: ordering.lastSigned?.blobSha1 ?? null,
+    };
+    // The probe packet covers the probe baseline only: the ordering snapshot the reviewer was shown is held by its own digest.
+    const shownOrderingSnapshotSha256 = canonicalJsonSha256(inputs.snapshot);
+    return { base, probes, ordering, priorSnapshot, priorLists, packet, packetSha256, unsignedPacket, unsignedPacketSha256, shown, shownOrderingSnapshotSha256 };
+  }
 
-    const runsDirectory = this.repoPath(SIGNING_RUNS_DIRECTORY);
-    await mkdir(runsDirectory, { recursive: true });
-    const beforePath = `${SIGNING_RUNS_DIRECTORY}/signing-before-probes.json`;
-    const packetPath = `${SIGNING_RUNS_DIRECTORY}/signing-review-packet.md`;
-    await writeFile(this.repoPath(beforePath), `${JSON.stringify(priorProbes.document, null, 2)}\n`, 'utf8');
-    await writeFile(this.repoPath(packetPath), `${packet}\n`, 'utf8');
+  /** Refuses when what would be signed now is not what the packet step showed. */
+  private refuseUnlessShown(
+    shown: ShownPacket | undefined, now: ShownPacket, shownOrdering: string | undefined, orderingNow: string,
+  ): void {
+    const differing: string[] = shown === undefined ? [] : SHOWN_FIELDS.map(([field]) => field).filter((field) => shown[field] !== now[field]);
+    if (shownOrdering !== undefined && shownOrdering !== orderingNow) differing.push('orderingSnapshotSha256');
+    if (differing.length > 0) {
+      fail(
+        'packet_changed',
+        'The comparison has changed since the packet on this page was generated (' + differing.join(', ') + '): ' +
+          'origin/main moved, or a baseline or the ordering snapshot was regenerated or edited. Nothing is signed from a packet that was not shown. ' +
+          'Generate the review packet again (step 2), read it, and preview again.',
+        409,
+      );
+    }
+  }
 
-    const before = new Map(priorSnapshot.probes.map((probe) => [probe.id, probe.results]));
-    const after = new Map(inputs.snapshot.probes.map((probe) => [probe.id, probe.results]));
-    const orderingProbes: OrderingDiffProbe[] = [...new Set([...before.keys(), ...after.keys()])]
-      .sort()
-      .map((id) => {
-        const previous = before.get(id) ?? [];
-        const current = after.get(id) ?? [];
+  private orderingDiff(before: OrderingSnapshot, after: OrderingSnapshot): OrderingDiff {
+    const earlier = new Map(before.probes.map((probe) => [probe.id, probe.results]));
+    const later = new Map(after.probes.map((probe) => [probe.id, probe.results]));
+    return {
+      identityBefore: identityOf(before) ?? fail('prior_not_found', 'Prior ordering snapshot carries no identity.', 409),
+      identityAfter: identityOf(after) ?? fail('file_unavailable', 'Committed ordering snapshot carries no identity.', 409),
+      probes: [...new Set([...earlier.keys(), ...later.keys()])].sort().map((id) => {
+        const previous = earlier.get(id) ?? [];
+        const current = later.get(id) ?? [];
         return {
           id,
           changed: JSON.stringify(previous) !== JSON.stringify(current),
           beforeTop: topPreview(previous),
           afterTop: topPreview(current),
         };
-      });
+      }),
+    };
+  }
+
+  /**
+   * Generates the review packet with the SAME renderer the review-packet
+   * script runs (`eval/src/baselineReviewPacket.ts`), the `--before` input
+   * being the earlier baseline `resolvePrior()` decides on: the file at the
+   * merge base with origin/main, or in case 1 the last signed one, found in
+   * git by the committed approval's own digest binding. The extracted prior
+   * and the rendered packet land in the gitignored eval/.runs/ so the
+   * record's quoted paths stay repository-relative. `shown` in the answer is
+   * what the page must send back with the preview and the write
+   * (discipline 5).
+   */
+  async reviewPacket(): Promise<ReviewPacketResult> {
+    await this.refuseUnlessSignable();
+    const inputs = await this.loadSigningInputs();
+    const resolved = await this.resolvePriors(inputs);
+    const { probes, ordering, priorSnapshot, priorLists, packet, packetSha256 } = resolved;
+
+    const runsDirectory = this.repoPath(SIGNING_RUNS_DIRECTORY);
+    await mkdir(runsDirectory, { recursive: true });
+    const beforePath = `${SIGNING_RUNS_DIRECTORY}/signing-before-probes.json`;
+    const packetPath = `${SIGNING_RUNS_DIRECTORY}/signing-review-packet.md`;
+    await writeFile(this.repoPath(beforePath), `${JSON.stringify(probes.prior.document, null, 2)}\n`, 'utf8');
+    await writeFile(this.repoPath(packetPath), `${packet}\n`, 'utf8');
+    const unsignedPacketPath = `${SIGNING_RUNS_DIRECTORY}/signing-unsigned-movement-packet.md`;
+    if (resolved.unsignedPacket !== null) {
+      await writeFile(this.repoPath(unsignedPacketPath), `${resolved.unsignedPacket}\n`, 'utf8');
+    }
 
     return {
+      shown: resolved.shown,
+      shownOrderingSnapshotSha256: resolved.shownOrderingSnapshotSha256,
+      mergeBase: resolved.base,
+      cases: { probes: probes.priorCase, ordering: ordering.priorCase },
+      unsignedMovement: {
+        probes: resolved.unsignedPacket === null || probes.lastSigned === null ? null : {
+          packetMarkdown: resolved.unsignedPacket,
+          packetSha256: resolved.unsignedPacketSha256!,
+          packetPath: unsignedPacketPath,
+          lastSignedBlobSha1: probes.lastSigned.blobSha1,
+          mergeBaseBlobSha1: probes.prior.blobSha1,
+        },
+        ordering: ordering.lastSigned === null ? null : {
+          ...this.orderingDiff(ordering.lastSigned.document as OrderingSnapshot, priorSnapshot),
+          lastSignedBlobSha1: ordering.lastSigned.blobSha1,
+          mergeBaseBlobSha1: ordering.prior.blobSha1,
+        },
+      },
       packetMarkdown: packet,
       packetSha256,
       packetPath,
       beforePath,
       prior: {
-        probes: { blobSha1: priorProbes.blobSha1, engine: (inputs.committedProbesApproval['engine'] ?? null) },
-        ordering: {
-          blobSha1: priorOrdering.blobSha1,
-          probeListsSha256: priorLists,
-          engine: (inputs.committedOrderingApproval['engine'] ?? null),
-        },
+        probes: { blobSha1: probes.prior.blobSha1, engine: probes.priorEngine },
+        ordering: { blobSha1: ordering.prior.blobSha1, probeListsSha256: priorLists, engine: ordering.priorEngine },
       },
-      orderingDiff: {
-        identityBefore: identityOf(priorSnapshot) ?? fail('prior_not_found', 'Prior ordering snapshot carries no identity.', 409),
-        identityAfter: identityOf(inputs.snapshot) ?? fail('file_unavailable', 'Committed ordering snapshot carries no identity.', 409),
-        probes: orderingProbes,
-      },
+      orderingDiff: this.orderingDiff(priorSnapshot, inputs.snapshot),
     };
   }
 
@@ -664,8 +982,13 @@ export class SigningOperations {
    * Builds the exact bytes a write would produce — review record and both v2
    * approvals — and validates the approvals with eval's own gate validators
    * before showing them. The returned confirmDigest must accompany the write.
+   *
+   * `shown` and `shownOrderingSnapshotSha256` are what the packet step
+   * returned. The HTTP routes always pass both (a test holds them to it);
+   * with them, a comparison or an ordering snapshot that has changed since is
+   * refused.
    */
-  async preview(form: SigningForm): Promise<SigningPreview> {
+  async preview(form: SigningForm, shown?: ShownPacket, shownOrderingSnapshotSha256?: string): Promise<SigningPreview> {
     await this.refuseUnlessSignable();
     const inputs = await this.loadSigningInputs();
     const derived = await this.deriveIdentity().catch((error: unknown) => {
@@ -677,27 +1000,24 @@ export class SigningOperations {
       fail('not_signable', 'The committed baselines do not describe this checkout\'s identity; regenerate them before signing.', 409);
     }
 
-    const priorProbes = await this.findPriorByCanonicalSha(
-      PROBES_BASELINE_PATH,
-      inputs.committedProbesApproval['baselineSha256'] as string,
-    );
-    const priorOrdering = await this.findPriorByCanonicalSha(
-      ORDERING_SNAPSHOT_PATH,
-      inputs.committedOrderingApproval['snapshotSha256'] as string,
-    );
-    const priorProbesEngine = engineOfApproval(inputs.committedProbesApproval);
-    const priorOrderingEngine = engineOfApproval(inputs.committedOrderingApproval);
-    if (priorProbesEngine === null || priorOrderingEngine === null) {
-      fail('prior_not_found', 'The committed approvals carry no engine identity to chain priorProvenance from.', 409);
+    // Resolved again, by the same code as the packet step, and held to what that step showed:
+    // the record cannot name another earlier baseline than the packet the reviewer read.
+    const resolved = await this.resolvePriors(inputs);
+    this.refuseUnlessShown(shown, resolved.shown, shownOrderingSnapshotSha256, resolved.shownOrderingSnapshotSha256);
+    const { packetSha256 } = resolved;
+    const priorProbes = resolved.probes.prior;
+    const priorOrdering = resolved.ordering.prior;
+    const priorProbesEngine = resolved.probes.priorEngine;
+    const priorOrderingEngine = resolved.ordering.priorEngine;
+    // Movement nobody signed is part of what this signature covers, and the record must say the reviewer saw it.
+    if (resolved.unsignedPacketSha256 !== null && !form.reviewNotes.includes(resolved.unsignedPacketSha256)) {
+      fail(
+        'unsigned_movement_unnamed',
+        'The baseline this change replaces was never signed. The review notes must name the digest of the packet that shows ' +
+          `what moved before it, from the last signed baseline: ${resolved.unsignedPacketSha256}`,
+        422,
+      );
     }
-
-    const packet = renderBaselineReviewPacket({
-      before: priorProbes.document as ProbeBaseline,
-      after: inputs.baseline,
-      probeFile: inputs.probeFile,
-      noise: inputs.noise,
-    });
-    const packetSha256 = computeReviewPacketSha256(packet);
 
     const evidencePath = `docs/reviews/${form.reviewedAt}-j39-baseline-signing.md`;
     if (!APPROVAL_EVIDENCE_PATH_PATTERN.test(evidencePath)) {
@@ -751,7 +1071,7 @@ export class SigningOperations {
       rationale: form.rationaleOrdering,
       priorProvenance: {
         snapshotGitBlobSha1: priorOrdering.blobSha1,
-        probeListsSha256: inputs.committedOrderingApproval['probeListsSha256'] as string,
+        probeListsSha256: resolved.priorLists,
         engine: priorOrderingEngine,
       },
     };
@@ -808,11 +1128,11 @@ export class SigningOperations {
    * exactly (the repository moved otherwise), and only then writes the three
    * files. Never commits; the returned next steps are for the human.
    */
-  async write(form: SigningForm, confirmDigest: string): Promise<SigningWriteResult> {
+  async write(form: SigningForm, confirmDigest: string, shown?: ShownPacket, shownOrderingSnapshotSha256?: string): Promise<SigningWriteResult> {
     if (typeof confirmDigest !== 'string' || !/^[0-9a-f]{64}$/.test(confirmDigest)) {
       fail('form_invalid', 'A write needs the confirmDigest from the preview it is confirming.', 400);
     }
-    const preview = await this.preview(form);
+    const preview = await this.preview(form, shown, shownOrderingSnapshotSha256);
     if (preview.confirmDigest !== confirmDigest) {
       fail('stale_preview', 'The repository changed since this preview was made. Re-preview and read the new diff before confirming.', 409);
     }

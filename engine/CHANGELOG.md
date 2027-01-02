@@ -26,6 +26,85 @@ The release workflow refuses to publish a version that has no entry under
 this format (`.github/scripts/changelog-guard.mjs`) — an unchangelogged
 version cannot ship.
 
+## 0.15.0 — 2026-12-29 — unreleased
+
+- **Ordering: whole-search pages.** When the whole of a `research()` search
+  equals a page's key (`normalizedPhrase` equality, as for hymn aliases: letter
+  case, spacing, punctuation and apostrophes aside, and nothing else), the
+  results are that page's rows in the order the page states, and the discovery
+  ladder is not run. A page is either the passages chosen for that search alone,
+  or, for a word, those passages followed by the verses that hold the word or a
+  very similar one. **A page returns every row it has** (over 200 for some
+  words): the default of 25 is for ranked results only. A `rankOptions.limit`
+  the app sets cuts a page from the end. A page never carries `corrections`.
+- **On a page, `score` restates the order**: 1 for the last row, one more for
+  each row before it. It is not the sum of the reasons' points, and where
+  a limit cut the page the last row's number is higher than 1. Each
+  verse of a merged row carries its row's number. Everywhere else `score` is as
+  it was.
+- **New reason label `Chosen for this search`** (family `concept_anchor`,
+  source `standard-curation`), beside the theme's own reason where the page
+  names a theme. A verse that follows on a word's page carries the existing
+  `Shared word: …` label, or its theme's; one that holds only a very similar
+  word carries the **new label `Similar word: …`**
+  (`Similar words: …` when it holds more than one). In a merged row that follows, a verse
+  shown only as context has an empty `reasons` list in `verses[]`.
+- **New reason label `Opposite word: …`** (`Opposite words: …` when what
+  follows is more than one word, whether one phrase such as `not futile` or
+  several forms), for a verse on a word's page that holds only a word the page
+  lists as the opposite of the search (`unharmed` on `being hurt`). It is shown only
+  where the verse holds neither the word nor a similar one, and it wins over a
+  similar word it contains (`not futile` over `futile`). 0.15.0 was never
+  released with these verses labelled `Similar word`.
+- **A passage that names a theme and is wider than that theme's own passage
+  says so.** This holds for a chosen passage and for a following one. The
+  source line of `Chosen for this search` then reads `…; includes Titus 2:11-12
+  from the theme: Freedom from bondage` on every verse of the row, and no verse
+  of that row carries a separate `Theme: …` reason. A chosen passage that rests
+  on the maintainer's approval alone names no theme and carries no such line,
+  whatever a theme holds inside it (Titus 2:11-14 on `crisis-k1`, Isaiah 54:4-6
+  on `crisis-j1`). A chosen passage wider than the verses Torrey cites says so in
+  the same way: `…; includes Luke 10:30-37, named in Torrey's topical textbook
+  under: Parables of Christ`. Where the two are equal the line has no `includes`.
+- **`rankOptions.limit` must be a whole number of zero or more, or left out.**
+  `createEngine` throws a `RangeError` for anything else (`-1` used to drop the
+  last row of a page). `null` from a plain JavaScript app means the default;
+  zero returns no results.
+  The limit is read once, when the engine is created: an app that writes a new
+  limit to its options object afterwards changes nothing. (The other rank
+  options are still read on each call.)
+- `themes()`, `forSong()`, `passage()` and `related()` never reach a page. A
+  search with no page returns what 0.14.0 returned.
+- **Schema acceptance is now v1–v10.** v10 adds the page columns to
+  `curated_aliases`. Over v9 and older every alias row is a hymn. An error while
+  opening a v10 artifact's alias table is thrown by `createEngine` rather than read as "no
+  aliases": an engine that opened without its pages would answer those searches
+  with word matches and say nothing.
+- **What the database that goes with it adds.** 97 pages for 502
+  searches: 77 on what people search in distress (despair,
+  guilt, God's anger, hell, abuse, grief, marriage, addiction, illness, a child who
+  left the faith and more) and on three hard
+  sayings, and 20 on common questions and well-known passages (among others how to
+  treat an enemy, why Jesus died, the prodigal son, the Great Commission). The `virgin-birth` theme, merged
+  after the 0.14.0 database was built, ships for the first time: `virgin birth`,
+  `born of a virgin` and `conceived by the holy spirit` lead with Matthew 1 and
+  Luke 1.
+- **What a page does not cover.** A page opens for its registered searches and
+  for no other wording, however near. **A rewording of a covered search does
+  not open its page yet**: add a word such as "tonight" or "please", or write
+  out a contraction, and the search is answered as on 0.14.0, which can show a
+  verse the page keeps off (a script made 271 such rewordings from one in four
+  of the sentence searches and ran them on the full database: a barred verse
+  first in 58, among the first five in 114; the same three numbers on 0.14.0). That is the work of the next release. Near wordings made from the registered ones
+  by small changes, many of them ungrammatical, keep the answer of 0.14.0: of
+  3,505, 2,325 show a verse that is barred from the page beside them, 1,728 of
+  those among the first five. On the pages for sentences typed in distress it is
+  1,833 of 2,844, and 1,311 (`docs/rulings/harm-measurements.json`). The most
+  natural were added; ordinary ones remain, `how should we treat our enemy` among
+  them. Exact matching has no end, and the page table is near its size limit.
+- **What did not change.** No weight, cap, tie-break or tokenizer rule. Every
+  outcome kind and result field of 0.14.0 is as it was.
+
 ## 0.14.0 — 2026-08-22 — unreleased
 
 - **Ordering + result shape: passage-level pericope grouping.** Consecutive

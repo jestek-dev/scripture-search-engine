@@ -1,9 +1,9 @@
 /**
  * MS-6 verification: the workflow is workflow_dispatch-only, fails closed
- * on unmet preconditions (2026-08-30 honest state: the v0.14.0 descriptor
- * is committed so the terminus mint exists, but J43 has still signed
- * nothing), keeps AI grading out of CI, and the precondition CLI exits
- * non-zero with the not-applicable reasons.
+ * on unmet preconditions (the terminus mint exists only while the committed
+ * descriptor is not marked stale, and J43 has still signed nothing), keeps
+ * AI grading out of CI, and the precondition CLI exits non-zero with the
+ * not-applicable reasons.
  */
 import { spawnSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
@@ -59,17 +59,30 @@ describe('mega-sweep.yml shape', () => {
 });
 
 describe('certified preconditions (honest current state)', () => {
-  it('reports the terminus precondition met and J43 numbers unmet', () => {
+  it('reports the terminus precondition as the committed descriptor stands, and J43 numbers unmet', () => {
     const findings = checkCertifiedPreconditions();
     const byName = new Map(findings.map((finding) => [finding.name, finding]));
     const terminus = byName.get('terminus-identity')!;
     const numbers = byName.get('j43-numbers')!;
-    // 2026-08-30: the v0.14.0 descriptor is committed, so the terminus mint
-    // exists and the identity precondition is honestly MET. J43 has still
-    // signed nothing (every sweep-block value in eval/budgets.json is null),
-    // so the numbers precondition must remain an honest failure.
-    expect(terminus.ok).toBe(true);
-    expect(terminus.reason).toMatch(/committed descriptor pins engineVersion/);
+    // Between an engine change and its mint the committed descriptor names an
+    // older engine and says so in its `stale` block: then the precondition is
+    // honestly NOT met, for that reason. Without the block the mint exists and
+    // it must be MET. J43 has still signed nothing (every sweep-block value in
+    // eval/budgets.json is null), so the numbers precondition must remain an
+    // honest failure.
+    const descriptor = JSON.parse(
+      readFileSync(join(REPO_ROOT, 'artifacts', 'content-artifact.json'), 'utf8'),
+    ) as { engineVersion: string; stale?: { blocksRelease?: boolean } };
+    if (descriptor.stale === undefined) {
+      expect(terminus.ok).toBe(true);
+      expect(terminus.reason).toMatch(/committed descriptor pins engineVersion/);
+    } else {
+      expect(descriptor.stale.blocksRelease).toBe(true);
+      expect(terminus.ok).toBe(false);
+      expect(terminus.reason).toContain(
+        `not-applicable — terminus identity absent: committed descriptor pins engineVersion ${descriptor.engineVersion} but`,
+      );
+    }
     expect(numbers.ok).toBe(false);
     expect(numbers.reason).toMatch(/not-applicable.*J43/);
   });

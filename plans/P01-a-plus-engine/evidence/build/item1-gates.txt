@@ -1,0 +1,15 @@
+Fixture gauntlet before (86c59fd ontology and engine, tip 898df29) and after Item 1, gate by gate: status, findings, comparison of status, findings, metrics and summary (G11 metrics are wall-clock and left out).
+G1-provenance pass 0 same
+G1b-reachability not-applicable 0 same
+G2-determinism fail 2 same
+G3-golden warn 14 same
+G4-collision pass 68 same
+G5-distinctiveness pass 0 same
+G6-signal-budgets pass 0 same
+G7-correlation pass 0 same
+G8-noise-probes fail 2 same
+G9-saturation pass 0 same
+G10-size pass 0 same
+G11-latency pass 0 same
+G12-battery not-applicable 0 same
+G13-harm-register not-applicable 0 NEW no registered entry {"entries":0,"queries":0,"negatives":0}

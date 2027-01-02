@@ -1,0 +1,11 @@
+{
+  "id": "standard-curation",
+  "label": "LH project curation (connection standard)",
+  "rightsClass": "editorial",
+  "licenseRecord": "Authored for this dataset under docs/DOCTRINAL-BASIS.md 6.2c (P01 Release A, 2026-12-29). LH holds all rights to the page rows themselves. A row stores a search, a verse range and what admits it; it holds no text from any source it names.",
+  "sourceUrl": "",
+  "sha256": "",
+  "bytes": 0,
+  "maxTier": "public_distribution",
+  "attributionNote": "Chosen for one exact search; each passage already held by a curated theme, named by a closed-list source, or approved on that page by the maintainer; read by two independent AI sessions; merged by the maintainer. It is not the church's own editorial judgment, and it is not a claim that a person reviewed each passage. A result names what admits its passage; the engine reports the connection and adjudicates nothing."
+}
