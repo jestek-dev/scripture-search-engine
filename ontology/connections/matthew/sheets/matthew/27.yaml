@@ -171,9 +171,10 @@ records:
       - {id: torrey, locator: "Death of Christ, The", point: "Accompanied by supernatural signs", other_points: ["In the company of malefactors", "Inflicted by the Gentiles"]}
       - {id: mhc, locator: "27:35", sentence: "We have here the crucifixion of our Lord Jesus."}
     search: the cross
-    safe: yes
+    safe: no
     not_for: ["has god abandoned me"]
     names: [crucifixion]
+    unsafe_for: {spiritual-despair: "the taunt that God may not want him, and the cry of being forsaken, stand here without their answer", suicide-and-self-harm: "a death told with mockery, and the cry unanswered in these verses"}
   - at: 27:34-46
     theme: messianic-prophecy
     grade: supporting
