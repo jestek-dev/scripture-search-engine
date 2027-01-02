@@ -103,7 +103,6 @@
 {"record_id":"matthew/10.34-10.36/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Foes in one's own household because Christ came","safe":"no","unsafe_for":["abuse","marriage-crisis"]}
 {"record_id":"matthew/10.37-10.37/loving-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/10.37-10.37/loving-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Love for Christ must be above love for parent or child","safe":"no","unsafe_for":["spiritual-despair","illness-and-loss"]}
-{"record_id":"matthew/10.37-10.37/loving-god","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The text speaks of love for Jesus, \"He who loves father or mother more than me is not worthy of me\", and reaches loving God only by the unstated step that Jesus is God."}
 {"record_id":"matthew/10.37-10.37/putting-god-first","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/10.37-10.37/putting-god-first","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ before father, mother, son or daughter","safe":"no","unsafe_for":["spiritual-despair","illness-and-loss"]}
 {"record_id":"matthew/10.38-10.39/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
@@ -756,7 +755,6 @@
 {"record_id":"matthew/20.1-20.16/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/20.1-20.16/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Master gives the last the same because he is good, not for hours worked","safe":"yes"}
 {"record_id":"matthew/20.1-20.16/grace-not-earned","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"The last receive a full wage by the master's goodness, not hours worked","safe":"yes"}
-{"record_id":"matthew/20.1-20.16/grace-not-earned","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The parable speaks of wages and an owner's freedom, 'It is my desire to give to this last just as much as to you', and never states salvation by grace apart from works; that is an inference from the picture."}
 {"record_id":"matthew/20.1-20.16/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"why: 'not for the work they did' is said by no one in the parable"}
 {"record_id":"matthew/20.1-20.16/grumbling-and-complaining","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/20.1-20.16/grumbling-and-complaining","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"They \"murmured against the master\", and he answers them; the turn of the parable","safe":"yes"}

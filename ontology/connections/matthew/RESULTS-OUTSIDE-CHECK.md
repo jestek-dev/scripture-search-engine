@@ -44,15 +44,24 @@ Jesse, 01-01: "fix what you need to from the Matthew report".
   speaker list does not name him at 26:14-16 (the reason names him); 10:37 loving-god stays supporting, because two
   critics disagree and the lower grade stands.
 
-## Round 2 (2027-01-02), Codex only so far
+## Round 2 (2027-01-02): NOT PASSED (3.9%, limit 2%), no misuse
 
 - Codex read all 293, caught 11 of 11 planted, and objected to 33 real links. A fresh critic ruled: 11 stand (9 whole,
   2 in part), 22 rejected, **no misuse** (`checks/outside/round-2-codex-rulings.jsonl`). 11 of 282 is 3.9%: **over the
-  2% limit, so round 2 does not pass**, whatever Google finds. Round 1 was 8.7%. Ten of the 11 are speaker labels or
+  2% limit, so round 2 does not pass**, and Google's review (below) does not change that. Round 1 was 8.7%. Ten of the 11 are speaker labels or
   verdicts; one is a reason that did not name a disputed reading (26:63-64 second-coming). None is a wrong theme.
 - Its 20 sweep cases: 18 "missing" ones were already linked by hand (the list it was given left those out; fixed).
   Two are graded too low in the critic's view: 14:34-36 prayer-for-healing and 10:21 betrayal.
 - Applied: 9 of the 11, and the same faults in 6 look-alikes (Scripture quoted with only `christ` named; wise men,
   scribes and the centurion called `crowd`).
-- Open: Judas at 27:3-10 and 26:3-16 (the pinned speaker list must change first); the two too-low grades (raising needs
-  the section-10 steps).
+- **Gemini** read all 293, caught 11 of 11 planted, and objected to NO real link, where the critic upheld 11 of Codex's.
+  As in round 1 it is good on gross misuse and weak evidence on small faults. Its 20 sweep cases: 18 already linked by
+  hand (it read the list before that was fixed); 28:18-20 discipleship is ruled out on that theme's card on purpose
+  (the verses are linked to baptism, trinity and nations-and-peoples); 20:1-16 grace-not-earned is graded too low.
+- **Too-low grades, settled by a fresh blind reader** (11 pairs, strong and weak mixed): 20:1-16 grace-not-earned and
+  10:37 loving-god go back to direct (both original readers, the blind reader and an outside reviewer or critic agree;
+  the single re-reader who lowered them is outvoted). 14:34-36 prayer-for-healing and 10:21 betrayal were also called
+  strong, but section 10 allows a raise only for a passage safe in a crisis, and neither is: supporting stands.
+- **Judas** (27:3-10, 26:3-16): left as they are. The reviewed speaker list calls his words at 27:4 doubtful on purpose,
+  "remorse the text reports without calling it repentance", and the more careful verdict stands; the reasons name him.
+- **No true gap was found** by either reviewer's sweep: of 40 cases, no main teaching of Matthew was missing.
