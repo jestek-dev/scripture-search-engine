@@ -13,7 +13,7 @@ records:
     grade: central
     quotes: [Now when Jesus was born in Bethlehem of Judea in the days of King Herod, "Gathering together all the chief priests and scribes of the people, he asked them where the Christ would be born. They said to him, “In Bethlehem of Judea, for this is written through the prophet,", "You Bethlehem, land of Judah, are in no way least among the princes of Judah; for out of you shall come a governor who shall shepherd my people, Israel."]
     why: Jesus is born in Bethlehem, and the chief priests and scribes answer from the prophet, in words found at Micah 5:2, that the Christ would be born there.
-    speakers: [narrator, crowd]
+    speakers: [narrator, crowd, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -27,7 +27,7 @@ records:
     grade: central
     quotes: ["an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt", "He arose and took the young child and his mother by night and departed into Egypt, and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”"]
     why: Matthew says the child's stay in Egypt fulfils the Lord's word through the prophet; in Hosea 11:1 that word speaks of Israel, and he reads it of Jesus.
-    speakers: [narrator, angel]
+    speakers: [narrator, angel, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -55,7 +55,7 @@ records:
     grade: direct
     quotes: ["an angel of the Lord appeared in a dream to Joseph in Egypt", "He arose and took the young child and his mother, and came into the land of Israel.", "lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets that he will be called a Nazarene."]
     why: Matthew says that living in Nazareth fulfilled what was spoken through the prophets; he names no one prophet and quotes no one verse.
-    speakers: [narrator]
+    speakers: [narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -255,7 +255,7 @@ records:
     grade: direct
     quotes: ["Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside", "“A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”"]
     why: After Herod kills the boys of Bethlehem, Matthew lets Jeremiah's words speak, Rachel weeping for her children and refusing comfort because they are no more.
-    speakers: [narrator]
+    speakers: [narrator, prophet-or-apostle-teaching]
     treated: affirmed
     mode: lament
     polarity: laments
@@ -270,7 +270,7 @@ records:
     grade: direct
     quotes: ["Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside", "“A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”"]
     why: Boys of two years old and under are killed, and Jeremiah's Rachel weeps for her children, and will not be comforted, because they are no more.
-    speakers: [narrator]
+    speakers: [narrator, prophet-or-apostle-teaching]
     treated: affirmed
     mode: lament
     polarity: laments

@@ -221,7 +221,7 @@ records:
     grade: central
     quotes: ["Jesus, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all, and commanded them that they should not make him known, that it might be fulfilled which was spoken through Isaiah the prophet, saying, “Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased."]
     why: Matthew says that what Jesus did here, healing and charging people not to make him known, fulfilled what was spoken through Isaiah about God's chosen servant.
-    speakers: [narrator]
+    speakers: [narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -258,7 +258,7 @@ records:
       - Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him. He will proclaim justice to the nations.
       - He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory.
     why: Matthew quotes Isaiah's words about the servant God has chosen, who does not break a bruised reed, and says they are fulfilled in Jesus (12:15-16).
-    speakers: [narrator]
+    speakers: [narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -319,8 +319,8 @@ records:
     quotes:
       - Behold, my servant whom I have chosen
       - In his name, the nations will hope.
-    why: Of his chosen servant God says that the nations will hope in his name; Matthew reads this of Jesus (12:15-17).
-    speakers: [narrator]
+    why: God says through Isaiah of his chosen servant that the nations will hope in his name; Matthew reads this of Jesus (12:15-17).
+    speakers: [god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -337,8 +337,8 @@ records:
       - Behold, my servant whom I have chosen
       - He will proclaim justice to the nations.
       - In his name, the nations will hope.
-    why: God says his chosen servant will proclaim justice to the nations, and that the nations will hope in his name.
-    speakers: [narrator]
+    why: God says through Isaiah (12:17) that his chosen servant will proclaim justice to the nations, and that the nations will hope in his name.
+    speakers: [god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -369,6 +369,7 @@ records:
     label:
       - healing-promised-now
       - not-cited-for-a-side
+    treated_each: {opponent: corrected}
   - at: 12:22-29
     theme: deliverance-from-demons
     grade: central
@@ -387,6 +388,7 @@ records:
     unsafe_for:
       illness-and-loss: It ties a blind and mute man's condition to a demon, which could frighten or blame someone who is ill or disabled.
       acute-anxiety: A frightened person may fear that a demon is in them.
+    treated_each: {opponent: corrected}
   - at: 12:24-28
     theme: slander-and-false-accusation
     grade: direct
@@ -404,6 +406,7 @@ records:
       jfb: says they held out against his claims by ascribing his miracles to Satan
     search: false accusation
     safe: 'yes'
+    treated_each: {opponent: corrected}
   - at: 12:24-28
     theme: holy-spirit
     grade: direct

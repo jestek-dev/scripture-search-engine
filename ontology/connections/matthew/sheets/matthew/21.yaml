@@ -15,7 +15,7 @@ records:
     grade: central
     quotes: ["then Jesus sent two disciples, saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them and bring them to me.", "All this was done that it might be fulfilled which was spoken through the prophet, saying, “Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.”"]
     why: Matthew says Jesus sent for the donkey and its colt so that the prophet's word about Zion's King coming humbly on a donkey might be fulfilled.
-    speakers: [narrator, christ]
+    speakers: [narrator, christ, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -112,7 +112,7 @@ records:
   - at: 21:12-16
     theme: signs-and-wonders
     grade: direct
-    quotes: ["Jesus entered into the temple of God", "The lame and the blind came to him in the temple, and he healed them.", "the chief priests and the scribes saw the wonderful things that he did"]
+    quotes: [Jesus entered into the temple of God, "The lame and the blind came to him in the temple, and he healed them.", "But when the chief priests and the scribes saw the wonderful things that he did, and the children who were crying in the temple and saying, “Hosanna to the son of David!” they were indignant"]
     why: Jesus heals the lame and the blind in the temple; the chief priests and scribes see the wonderful things he did and are indignant.
     speakers: [narrator]
     treated: affirmed
@@ -130,7 +130,7 @@ records:
     grade: central
     quotes: ["the children who were crying in the temple and saying, “Hosanna to the son of David!”", "Jesus said to them, “Yes. Did you never read, ‘Out of the mouth of children and nursing babies, you have perfected praise’?”"]
     why: Children cry Hosanna to the son of David in the temple, and Jesus answers the indignant leaders with the Scripture that God has perfected praise from children's mouths.
-    speakers: [narrator, christ]
+    speakers: [narrator, crowd, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -162,7 +162,7 @@ records:
   - at: 21:18-22
     theme: signs-and-wonders
     grade: direct
-    quotes: ["Seeing a fig tree by the road, he came to it and found nothing on it but leaves.", “Let there be no fruit from you forever!” Immediately the fig tree withered away., "When the disciples saw it, they marveled", Jesus answered them]
+    quotes: ["Seeing a fig tree by the road, he came to it and found nothing on it but leaves.", “Let there be no fruit from you forever!” Immediately the fig tree withered away., "When the disciples saw it, they marveled", "Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done."]
     why: At Jesus' word a fig tree with nothing but leaves withers at once; the disciples marvel and ask how, and he answers about faith.
     speakers: [narrator, christ]
     treated: affirmed
@@ -179,7 +179,7 @@ records:
   - at: 21:20-22
     theme: faith
     grade: direct
-    quotes: ["Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done."]
+    quotes: ["When the disciples saw it, they marveled, saying, “How did the fig tree immediately wither away?”", "Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done."]
     why: Jesus tells the marvelling disciples that with faith, and without doubting, they would do what was done to the fig tree and even move a mountain.
     speakers: [narrator, christ]
     treated: affirmed

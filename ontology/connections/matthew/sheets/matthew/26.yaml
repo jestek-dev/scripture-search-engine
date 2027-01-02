@@ -104,7 +104,7 @@ records:
     quotes: [They took counsel together that they might take Jesus by deceit and kill him., "Then one of the twelve, who was called Judas Iscariot, went to the chief priests and said, “What are you willing to give me if I deliver him to you?” So they weighed out for him thirty pieces of silver. From that time he sought opportunity to betray him."]
     why: Judas, one of the twelve, asks the chief priests what they will give him to hand Jesus over, is paid thirty pieces of silver, and looks for his chance to betray him.
     speakers: [narrator, opponent]
-    treated: doubtful
+    treated: affirmed
     mode: narrative
     polarity: supports
     sources:
@@ -112,6 +112,7 @@ records:
     consulted: {mhc: "one of Christ's twelve chosen friends betrayed him"}
     search: who betrayed jesus
     safe: yes
+    treated_each: {opponent: corrected}
   - at: 26:14-16
     theme: money-and-possessions
     grade: supporting
@@ -272,7 +273,7 @@ records:
     grade: direct
     quotes: ["Then Jesus said to them, “All of you will be made to stumble because of me tonight, for it is written, ‘I will strike the shepherd, and the sheep of the flock will be scattered.’"]
     why: Jesus quotes what is written in Zechariah 13:7 and applies it to himself and to his disciples that night.
-    speakers: [narrator, christ]
+    speakers: [narrator, christ, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -322,6 +323,7 @@ records:
     question: walk.prayer
     safe: yes
     names: [gethsemane]
+    not_for: [does god want me to stay with someone who hurts me]
   - at: 26:36-44
     theme: unanswered-prayer
     grade: supporting
@@ -385,8 +387,9 @@ records:
       - {id: torrey, locator: Resignation, point: "Christ set and example of"}
       - {id: barnes, locator: "26:39", sentence: "Yet he sought to do the will of God."}
     search: surrender to god
-    safe: yes
+    safe: no
     not_for: ["does god want me to stay with someone who hurts me"]
+    unsafe_for: {abuse: 'Shown under "surrender", the words "unless I drink it, your desire be done" can read as a demand to accept harm from another person.'}
   - at: 26:47-54
     theme: vengeance
     grade: supporting
@@ -468,9 +471,9 @@ records:
   - at: 26:59-63
     theme: slander-and-false-accusation
     grade: central
-    quotes: ["the chief priests, the elders, and the whole council sought false testimony against Jesus, that they might put him to death, and they found none", "But Jesus stayed silent."]
+    quotes: ["the chief priests, the elders, and the whole council sought false testimony against Jesus, that they might put him to death, and they found none", "Even though many false witnesses came forward, they found none. But at last two false witnesses came forward", "This man said, ‘I am able to destroy the temple of God, and to build it in three days.’", Have you no answer? What is this that these testify against you?, But Jesus stayed silent.]
     why: The council looks for false testimony so that Jesus can be put to death, false witnesses come forward, and he stays silent.
-    speakers: [narrator]
+    speakers: [narrator, opponent]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -481,6 +484,7 @@ records:
     safe: yes
     not_for: ["should i keep quiet about abuse"]
     names: ["jesus before the high priest"]
+    treated_each: {opponent: corrected}
   - at: 26:57-68
     theme: justice-and-oppression
     grade: direct
@@ -499,7 +503,7 @@ records:
     grade: direct
     label: [millennial-views, not-cited-for-a-side]
     quotes: ["The high priest answered him, “I adjure you by the living God that you tell us whether you are the Christ, the Son of God.” Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power, and coming on the clouds of the sky."]
-    why: On trial, Jesus tells the high priest, "you will see the Son of Man" coming on the clouds of the sky.
+    why: On trial, Jesus says to the high priest, "after this you will see the Son of Man sitting at the right hand of Power, and coming on the clouds of the sky."
     speakers: [narrator, opponent, christ]
     treated: affirmed
     mode: prophecy
@@ -509,10 +513,11 @@ records:
       - {id: mhc, locator: "26:64", sentence: "[2.] He refers himself, for the proof of this, to his second coming, and indeed to his whole estate of exaltation."}
     search: jesus is coming back
     safe: yes
+    treated_each: {opponent: not-judged}
   - at: 26:63-64
     theme: ascension
     grade: direct
-    quotes: ["The high priest answered him, “I adjure you by the living God that you tell us whether you are the Christ, the Son of God.” Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power"]
+    quotes: ["The high priest answered him, “I adjure you by the living God that you tell us whether you are the Christ, the Son of God.” Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power, and coming on the clouds of the sky."]
     why: Jesus, on trial, says he will be seen seated at the right hand of Power; he does not describe how he is taken up.
     speakers: [narrator, opponent, christ]
     treated: affirmed
@@ -522,6 +527,7 @@ records:
       - {id: mhc, locator: "26:64", sentence: "Sit thou at my right hand; which denotes both the dignity and the dominion he is exalted to."}
     search: seated at the right hand
     safe: yes
+    treated_each: {opponent: not-judged}
   - at: 26:63-64
     theme: messianic-prophecy
     grade: supporting

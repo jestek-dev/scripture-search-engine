@@ -19,7 +19,7 @@ records:
     treated: affirmed
     mode: teaching
     to: Pharisees and scribes from Jerusalem who let a vow excuse withholding help from parents
-    reach: Jesus calls it God's own commandment; Ephesians 6:2-3 repeats it to believers. He quotes the penalty against neglectful teachers, not as a threat to a child
+    reach: Jesus calls it God's own commandment; Ephesians 6:2-3 repeats it to believers. He also quotes the law's penalty for one who speaks evil of father or mother, to show the teachers how weighty the command is that they set aside; he is not threatening a child.
     polarity: supports
     sources:
       - {id: torrey, locator: "Children", point: "Sometimes devoted their property to avoid supporting parents"}
@@ -59,7 +59,7 @@ records:
     grade: central
     quotes: ["You hypocrites! Well did Isaiah prophesy of you, saying, ‘These people draw near to me with their mouth, and honor me with their lips; but their heart is far from me. And they worship me in vain, teaching as doctrine rules made by men.’”"]
     why: "Jesus applies Isaiah 29:13 to lips that honor God while the heart is far away, worshiping in vain; the oldest copies lack \"draw near to me with their mouth\" here, but Isaiah 29:13 has it."
-    speakers: [christ]
+    speakers: [christ, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: supports

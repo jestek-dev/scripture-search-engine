@@ -118,9 +118,7 @@ records:
   - at: 18:7-9
     theme: temptation
     grade: direct
-    quotes:
-      - Woe to the world because of occasions of stumbling! For it must be that the occasions come, but woe to that person through whom the occasion comes!
-      - If your hand or your foot causes you to stumble, cut it off and cast it from you
+    quotes: ["Woe to the world because of occasions of stumbling! For it must be that the occasions come, but woe to that person through whom the occasion comes!", "If your hand or your foot causes you to stumble, cut it off and cast it from you. It is better for you to enter into life maimed or crippled, rather than having two hands or two feet to be cast into the eternal fire."]
     why: Jesus says occasions of stumbling must come, pronounces woe on the one who brings them, and in severe pictures tells his hearers to be rid of whatever makes them stumble.
     speakers:
       - christ
@@ -374,6 +372,7 @@ records:
         point: Illustrated
         other_points:
           - To be unlimited
+    treated_each: {faithful-person: corrected}
   - at: 18:23-35
     theme: mercy
     grade: direct

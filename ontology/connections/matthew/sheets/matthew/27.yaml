@@ -43,7 +43,7 @@ records:
     quotes: ["Then Judas, who betrayed him, when he saw that Jesus was condemned, felt remorse, and brought back the thirty pieces of silver to the chief priests and elders, saying, “I have sinned in that I betrayed innocent blood.”"]
     why: The account tells how the betrayal ended for Judas; he says he betrayed innocent blood, throws down the silver and takes his own life.
     speakers: [narrator, judas]
-    treated: doubtful
+    treated: affirmed
     mode: narrative
     polarity: warns
     sources:
@@ -52,12 +52,13 @@ records:
     safe: no
     unsafe_for: {suicide-and-self-harm: "tells of a suicide after guilt, names the method, and offers no help", spiritual-despair: someone who feels beyond forgiveness could see their own end in Judas, illness-and-loss: someone bereaved by suicide meets it without warning}
     names: ["death of judas"]
+    treated_each: {judas: doubtful}
   - at: 27:3-10
     theme: messianic-prophecy
     grade: direct
     quotes: ["Then Judas, who betrayed him, when he saw that Jesus was condemned", "Then that which was spoken through Jeremiah the prophet was fulfilled, saying, “They took the thirty pieces of silver, the price of him upon whom a price had been set"]
     why: Matthew says that the silver paid for Jesus and the potter's field fulfil the prophet; he names Jeremiah, and the silver is in Zechariah 11:12-13.
-    speakers: [narrator]
+    speakers: [narrator, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -103,7 +104,7 @@ records:
     theme: justice-and-oppression
     grade: direct
     quotes: ["But the governor said, “Why? What evil has he done?”", "Then he released Barabbas to them, but Jesus he flogged and delivered to be crucified."]
-    why: The governor calls Jesus righteous and asks what evil he has done, yet has him flogged and hands him over to be crucified.
+    why: Pilate, the governor, calls Jesus righteous and asks what evil he has done, yet has him flogged and hands him over to be crucified.
     speakers: [narrator, bystander]
     treated: affirmed
     mode: narrative

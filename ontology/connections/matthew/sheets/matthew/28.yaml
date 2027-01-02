@@ -41,12 +41,12 @@ records:
     theme: fear-not
     grade: direct
     quotes: ["The angel answered the women, “Don’t be afraid, for I know that you seek Jesus, who has been crucified. He is not here, for he has risen, just like he said.", "Then Jesus said to them, “Don’t be afraid."]
-    why: First the angel and then the risen Jesus tell the women not to be afraid; the angel gives the reason, that Jesus has risen.
+    why: The angel tells the women not to be afraid, for he knows they seek Jesus, and announces that he has risen; then the risen Jesus himself tells them not to be afraid.
     speakers: [narrator, angel, christ]
     treated: affirmed
     mode: command
     to: Mary Magdalene and the other Mary at the tomb
-    reach: The reason given, that Jesus has risen, is the good news preached to all, 1 Corinthians 15:3-4
+    reach: The news the angel gives, that Jesus has risen, is the good news preached to all, 1 Corinthians 15:3-4.
     polarity: supports
     sources:
       - {id: barnes, locator: "28:10", sentence: "He was the same Jesus with whom they had been before his death; and they had no reason now to fear him."}

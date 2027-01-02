@@ -179,7 +179,7 @@ records:
     grade: central
     quotes: ["Now when Jesus heard that John was delivered up, he withdrew into Galilee.", "that it might be fulfilled which was spoken through Isaiah the prophet", "the people who sat in darkness saw a great light"]
     why: Matthew says Jesus went to live by the sea in Zebulun and Naphtali so that Isaiah's word about a great light there, at Isaiah 9:1-2, might be fulfilled.
-    speakers: [narrator]
+    speakers: [narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -193,7 +193,7 @@ records:
     grade: direct
     quotes: ["Now when Jesus heard that John was delivered up, he withdrew into Galilee.", "that it might be fulfilled which was spoken through Isaiah the prophet, saying,", "the people who sat in darkness saw a great light; to those who sat in the region and shadow of death, to them light has dawned."]
     why: When Jesus withdraws into Galilee and lives in Capernaum, Matthew says it is so that Isaiah's word might be fulfilled, that light has dawned on people who sat in darkness.
-    speakers: [narrator]
+    speakers: [narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports

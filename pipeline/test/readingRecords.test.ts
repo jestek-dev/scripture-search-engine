@@ -275,7 +275,7 @@ const rom9Mercy = rec(p('Romans', 9, 14, 18), 'mercy', {
   origins: ['torrey'],
   status: 'proposed',
 });
-const GOOD = [...WORKED, jer31, john14, rom9Mercy];
+const GOOD = [...WORKED, jer31, { ...john14, speakers_treated: { christ: 'affirmed' } }, rom9Mercy];
 
 describe('reading records: the plan\u2019s worked records', () => {
   it('validates the five worked records, the Psalm 73 notes and the wider record together', () => {
@@ -347,6 +347,7 @@ describe('reading records: a bad example of every field', () => {
     ['already_hand_linked', ps73Whole, { already_hand_linked: true, status: 'note' }],
     ['origins', lukeCentral, { origins: ['a hunch'] }],
     ['status', lukeCentral, { status: 'approved' }],
+    ['speakers_treated', lukeCentral, { speakers_treated: 'corrected' }],
   ];
   it.each(bad)('%s is refused', (field, base, change) => {
     expect(fieldsOf([{ ...base, ...change }], lists(), { today: TODAY })).toContain(field);
@@ -466,6 +467,15 @@ describe('reading records: the grade path\u2019s caps the script can see', () =>
     const corrected = validateRecords([{ ...mt4, scripture_treats_words_as: 'corrected' }], lists());
     expect(corrected.errors).toEqual([]);
     expect(corrected.cautions.map((c) => c.field)).toEqual(['grade']);
+  });
+  it('an opponent beside other speakers needs his own verdict, and each verdict is checked', () => {
+    const two = { ...lukeCentral, speakers: ['opponent', 'christ'], scripture_treats_words_as: 'affirmed' };
+    expect(errorsOf([two]).join(' ')).toMatch(/how the text treats the opponent/);
+    expect(errorsOf([{ ...two, speakers_treated: { opponent: 'corrected' } }]).join(' ')).not.toMatch(/speakers_treated/);
+    expect(errorsOf([{ ...two, speakers_treated: { opponent: 'corrected', christ: 'corrected' } }]).join(' ')).toMatch(/the words of christ are affirmed/);
+    expect(errorsOf([{ ...two, speakers_treated: { opponent: 'corrected', crowd: 'not-judged' } }]).join(' ')).toMatch(/"crowd" is not one of this record/);
+    expect(errorsOf([{ ...two, speakers_treated: { opponent: 'sometimes' } }]).join(' ')).toMatch(/"opponent": must be one of/);
+    expect(errorsOf([{ ...two, speakers_treated: 'corrected' }]).join(' ')).toMatch(/must be a map/);
   });
   it('speakers.yaml decides how a listed speaker\u2019s words are treated', () => {
     const l = lists({ speakers: [{ speaker: 'bildad', passage: p('Job', 8, 1, 22), treatedAs: 'corrected' }] });

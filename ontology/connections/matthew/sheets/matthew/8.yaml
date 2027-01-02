@@ -29,9 +29,9 @@ records:
   - at: 8:2-4
     theme: signs-and-wonders
     grade: direct
-    quotes: ["Jesus stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately his leprosy was cleansed.", "go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them"]
+    quotes: ["Behold, a leper came to him and worshiped him, saying, “Lord, if you want to, you can make me clean.”", "Jesus stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately his leprosy was cleansed.", "go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them"]
     why: Jesus cleanses a leper at once by touch and word, and sends him to the priest with the gift Moses commanded, as a testimony to them.
-    speakers: [narrator, christ]
+    speakers: [narrator, faithful-person, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -139,9 +139,9 @@ records:
   - at: 8:5-13
     theme: gentile-inclusion
     grade: direct
-    quotes: ["a centurion came to him, asking him for help", "When Jesus heard it, he marveled and said to those who followed, “Most certainly I tell you, I haven’t found so great a faith, not even in Israel. I tell you that many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven"]
+    quotes: ["a centurion came to him, asking him for help", "The centurion answered, “Lord, I’m not worthy for you to come under my roof. Just say the word, and my servant will be healed.", "When Jesus heard it, he marveled and said to those who followed, “Most certainly I tell you, I haven’t found so great a faith, not even in Israel. I tell you that many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven"]
     why: Of a centurion whose faith he has not found matched in Israel, Jesus says many will come from east and west and sit with Abraham, Isaac and Jacob.
-    speakers: [narrator, christ]
+    speakers: [narrator, faithful-person, christ]
     treated: affirmed
     mode: prophecy
     polarity: supports
@@ -233,7 +233,7 @@ records:
     grade: direct
     quotes: ["When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever. He touched her hand, and the fever left her.", "He cast out the spirits with a word, and healed all who were sick, that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”"]
     why: Jesus casts out spirits with a word and heals the sick, and Matthew says this fulfilled what Isaiah had spoken.
-    speakers: [narrator]
+    speakers: [narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -249,7 +249,7 @@ records:
     grade: direct
     quotes: ["When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever. He touched her hand, and the fever left her.", "He cast out the spirits with a word, and healed all who were sick, that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”"]
     why: Matthew says that Jesus' healings happened so that Isaiah's words, "He took our infirmities and bore our diseases", might be fulfilled.
-    speakers: [narrator]
+    speakers: [narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -287,6 +287,7 @@ records:
     question: walk.obedience
     safe: no
     unsafe_for: {illness-and-loss: "'leave the dead to bury their own dead' is a hard word to someone who has just lost a parent"}
+    treated_each: {faithful-person: corrected, bystander: not-judged}
   - at: 8:21-22
     theme: putting-god-first
     grade: direct
@@ -303,6 +304,7 @@ records:
     search: priorities
     safe: no
     unsafe_for: {illness-and-loss: "'leave the dead to bury their own dead' is a hard word to someone who has just lost a parent"}
+    treated_each: {faithful-person: corrected}
   - at: 8:23-27
     theme: fear-not
     grade: direct
@@ -320,6 +322,7 @@ records:
     names: ["jesus calms the storm"]
     safe: no
     unsafe_for: {acute-anxiety: a person in panic hears his fear called little faith (8:26)}
+    treated_each: {faithful-person: corrected}
   - at: 8:23-27
     theme: signs-and-wonders
     grade: central
@@ -390,9 +393,9 @@ records:
   - at: 8:28-34
     theme: deliverance-from-demons
     grade: central
-    quotes: ["two people possessed by demons met him there, coming out of the tombs, exceedingly fierce, so that nobody could pass that way", "He said to them, “Go!” They came out and went into the herd of pigs", "Those who fed them fled and went away into the city and told everything, including what happened to those who were possessed with demons. Behold, all the city came out to meet Jesus."]
+    quotes: ["two people possessed by demons met him there, coming out of the tombs, exceedingly fierce, so that nobody could pass that way", "The demons begged him, saying, “If you cast us out, permit us to go away into the herd of pigs.”", "He said to them, “Go!” They came out and went into the herd of pigs", "Those who fed them fled and went away into the city and told everything, including what happened to those who were possessed with demons. Behold, all the city came out to meet Jesus. When they saw him, they begged that he would depart from their borders."]
     why: Two fierce people possessed by demons meet Jesus, and at his one word "Go!" the demons come out and go into the herd of pigs.
-    speakers: [narrator, christ]
+    speakers: [narrator, unclean-spirit, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -405,6 +408,7 @@ records:
     safe: no
     not_for: ["what does the bible say about mental illness"]
     unsafe_for: {illness-and-loss: "someone with a mental illness may see themselves here and think it is a demon, not an illness", acute-anxiety: a frightened person may fear that a demon is in them}
+    treated_each: {unclean-spirit: doubtful}
   - at: 8:28-34
     theme: signs-and-wonders
     grade: supporting

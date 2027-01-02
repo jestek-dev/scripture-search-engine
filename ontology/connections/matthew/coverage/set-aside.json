@@ -1842,6 +1842,18 @@
   "reason": "\"Whatever they tell you to observe, observe and do\" can send someone hurt by a controlling religious leader back under him."
  },
  {
+  "record": "matthew/23.13-23.14/empty-worship",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "'Woe to you ... hypocrites! ... you will receive greater condemnation' can land on someone already sure God condemns them"
+ },
+ {
+  "record": "matthew/23.13-23.13/justice-and-oppression",
+  "grade": "direct",
+  "family": "spiritual-despair",
+  "reason": "'Woe to you ... hypocrites! ... you will receive greater condemnation' can land on someone already sure God condemns them"
+ },
+ {
   "record": "matthew/23.25-23.28/empty-worship",
   "grade": "central",
   "family": "spiritual-despair",
@@ -2616,6 +2628,12 @@
   "reason": "someone who feels they have failed Christ takes the woe on Judas as theirs"
  },
  {
+  "record": "matthew/26.36-26.42/surrender-to-god",
+  "grade": "central",
+  "family": "abuse",
+  "reason": "Shown under \"surrender\", the words \"unless I drink it, your desire be done\" can read as a demand to accept harm from another person."
+ },
+ {
   "record": "matthew/26.69-26.75/backsliding",
   "grade": "direct",
   "family": "spiritual-despair",
@@ -2880,19 +2898,19 @@
   "reason": "a mourner may fear this for someone who has died"
  },
  {
-  "record": "matthew/3.11-3.14/witness-testimony",
+  "record": "matthew/3.11-3.15/witness-testimony",
   "grade": "direct",
   "family": "spiritual-despair",
   "reason": "someone who fears being cast off hears that the chaff burns for ever"
  },
  {
-  "record": "matthew/3.11-3.14/witness-testimony",
+  "record": "matthew/3.11-3.15/witness-testimony",
   "grade": "direct",
   "family": "suicide-and-self-harm",
   "reason": "someone who already thinks they deserve to die meets fire or being cast out"
  },
  {
-  "record": "matthew/3.11-3.14/witness-testimony",
+  "record": "matthew/3.11-3.15/witness-testimony",
   "grade": "direct",
   "family": "illness-and-loss",
   "reason": "a mourner may fear this fire for someone who has died"

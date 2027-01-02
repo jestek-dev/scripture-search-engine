@@ -73,10 +73,9 @@ records:
   - at: 13:13-15
     theme: hardness-of-heart
     grade: central
-    quotes: ["for this people’s heart has grown callous, their ears are dull of hearing, and they have closed their eyes; or else perhaps they might perceive with their eyes, hear with their ears, understand with their heart, and would turn again, and I would heal them."]
+    quotes: ["Therefore I speak to them in parables, because seeing they don’t see, and hearing, they don’t hear, neither do they understand.", In them the prophecy of Isaiah is fulfilled, "for this people’s heart has grown callous, their ears are dull of hearing, and they have closed their eyes; or else perhaps they might perceive with their eyes, hear with their ears, understand with their heart, and would turn again, and I would heal them."]
     why: 'Jesus says the crowds see and hear without understanding, and that Isaiah''s words are fulfilled in them: this people''s heart has grown callous and they have closed their eyes.'
-    speakers:
-      - christ
+    speakers: [christ, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: teaching
     polarity: warns
@@ -305,7 +304,7 @@ records:
       - Jesus spoke all these things in parables to the multitudes
       - that it might be fulfilled which was spoken through the prophet, saying, “I will open my mouth in parables; I will utter things hidden from the foundation of the world.”
     why: 'Matthew says Jesus spoke to the multitudes in parables so that what was spoken through the prophet might be fulfilled: ''I will open my mouth in parables.'''
-    speakers: [narrator]
+    speakers: [narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -666,8 +665,7 @@ records:
   - at: 13:54-58
     theme: signs-and-wonders
     grade: direct
-    quotes:
-      - But Jesus said to them, “A prophet is not without honor, except in his own country and in his own house.” He didn’t do many mighty works there because of their unbelief.
+    quotes: ["Coming into his own country, he taught them in their synagogue", "But Jesus said to them, “A prophet is not without honor, except in his own country and in his own house.” He didn’t do many mighty works there because of their unbelief."]
     why: In his own country people ask where Jesus got his wisdom and mighty works and are offended by him, and he does not do many there because of their unbelief.
     speakers:
       - narrator

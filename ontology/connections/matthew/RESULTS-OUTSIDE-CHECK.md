@@ -16,3 +16,26 @@ Reviews: `checks/outside/codex-review.md` (GPT-6) and `google-review.md` (Gemini
 - **The critic also read 51 similar links that nobody flagged:** 8 more lesser faults. The other 200 or so have not been read again.
 - **Main cause:** a record has one value for "the text affirms these words", so a charge Jesus refutes reads as affirmed beside his answer. It needs one value for each speaker.
 - **Google's review is weak evidence on lesser faults:** it found one of the 25. Both reviewers also had the crisis warning list. The key was on GitHub; both say they did not look.
+
+## What was done about it (2027-01-02)
+
+Jesse, 01-01: "fix what you need to from the Matthew report".
+
+- **All 33 rulings applied** (the 25 and the critic's 8), as `checks/outside/rulings.jsonl` words them.
+- **The cause fixed in the desk:** a record can now give one verdict for each speaker (`treated_each` on the sheet,
+  `speakers_treated` in the record), and the desk refuses a record where an opponent speaks beside others under one
+  "affirmed". That rule caught 9 Matthew records and 2 in the trial set (Mark 14:61-62); all corrected.
+  `READERS-RULES` section 12a.
+- **Every other strong link read again** (291 links, four fresh readers, section 12 and 12a only):
+  57 more lesser faults, no misuse. 21 speaker labels (mostly "spoken through the prophet" under `narrator` alone),
+  11 shown words, 13 grades, 8 crisis marks, 3 reasons, 1 note. Findings: `checks/reread/found-*.jsonl`.
+  The critic ruled the 17 unsure grade and crisis findings (`checks/reread/unsure-rulings.jsonl`): 4 applied, 13 kept.
+- **Applied from the re-reading:** every speaker, shown-words and reason fix; lowered to supporting 2:13-15
+  gods-protection, 10:37 loving-god, 20:1-16 grace-not-earned, 24:44-51 hell, 25:34-40 generosity; new crisis bars on
+  both 23:13 links (spiritual despair) and 26:36-42 surrender-to-god (abuse); one more barred search on 26:36-44 prayer.
+  Not applied: the note on 9:10-13 repentance that some words are absent from the oldest manuscripts stays, by the
+  standing rule that such links say so.
+- **Now:** 89 central, 276 direct, 406 supporting; Problems 0; tests 273 passed; no search result changes.
+- **Not proven:** the fixed set has not been to an outside reviewer again. Against the 2% limit the honest reading is
+  that Matthew's first pass held about 82 lesser faults in 374 strong links (25 + 57), found only because outside
+  reviewers and a separate re-reading looked. A second outside check of the fixed set is the proof.

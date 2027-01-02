@@ -312,7 +312,7 @@ const batchFor = (book: string, chapter: number): string => register().find((b) 
 const LIST_KEYS = ['units', 'records', 'words_only', 'proposals', 'questions_for_jesse'];
 const MAP_KEYS = ['not_about', 'excluded', 'link_enough', 'torrey_no'];
 const SHEET_KEYS = ['book', 'chapter', ...LIST_KEYS, ...MAP_KEYS];
-const RECORD_KEYS = ['at', 'theme', 'grade', 'quotes', 'why', 'speakers', 'treated', 'mode', 'to', 'reach', 'polarity', 'sources', 'consulted', 'search', 'not_for', 'names', 'question', 'label', 'safe', 'unsafe_for', 'fulfils', 'because', 'was'];
+const RECORD_KEYS = ['at', 'theme', 'grade', 'quotes', 'why', 'speakers', 'treated', 'treated_each', 'mode', 'to', 'reach', 'polarity', 'sources', 'consulted', 'search', 'not_for', 'names', 'question', 'label', 'safe', 'unsafe_for', 'fulfils', 'because', 'was'];
 /** what a reader states of every theme put under `words_only` (the rules say so) */
 const WORDS_ONLY = 'Shares scattered words only; nothing in the chapter is about this theme.';
 /** why a record stands at supporting; the last two are counted, since a source could raise them */
@@ -379,6 +379,7 @@ function compile(path: string): Compiled {
     put('why', r.why);
     put('speakers', r.speakers);
     put('scripture_treats_words_as', r.treated);
+    put('speakers_treated', r.treated_each);
     put('mode', r.mode);
     put('addressed_to', r.to);
     put('reach', r.reach);

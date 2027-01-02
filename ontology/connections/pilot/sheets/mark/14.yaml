@@ -378,6 +378,7 @@ records:
     consulted: {jfb: "agrees: he confesses that he is the Messiah and the Son of the Blessed One"}
     search: is jesus god
     question: god.jesus
+    treated_each: {opponent: not-judged}
   - at: 14:61-62
     theme: ascension
     grade: supporting
@@ -412,6 +413,7 @@ records:
     search: "testify about jesus"
     safe: yes
     quotes: ["Are you the Christ, the Son of the Blessed?", "I am. You will see the Son of Man sitting at the right hand of Power"]
+    treated_each: {opponent: not-judged}
   - at: 14:66-72
     theme: repentance
     grade: supporting

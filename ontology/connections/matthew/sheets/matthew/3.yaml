@@ -46,7 +46,7 @@ records:
     grade: direct
     quotes: ["John the Baptizer came, preaching in the wilderness of Judea", "For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!”"]
     why: Matthew says John is the voice Isaiah spoke of, crying in the wilderness to make the way of the Lord ready.
-    speakers: [narrator]
+    speakers: [narrator, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -217,12 +217,12 @@ records:
     search: baptism
     safe: yes
     label: [baptism-and-salvation, not-cited-for-a-side]
-  - at: 3:11-14
+  - at: 3:11-15
     theme: witness-testimony
     grade: direct
-    quotes: ["he who comes after me is mightier than I, whose sandals I am not worthy to carry.", "Then Jesus came from Galilee to the Jordan to John, to be baptized by him. But John would have hindered him, saying, “I need to be baptized by you, and you come to me?”"]
-    why: John says the one coming after him is mightier than he is, and when Jesus comes John says he himself needs to be baptized by him.
-    speakers: [prophet-or-apostle-teaching, narrator]
+    quotes: ["he who comes after me is mightier than I, whose sandals I am not worthy to carry.", "Then Jesus came from Galilee to the Jordan to John, to be baptized by him. But John would have hindered him, saying, “I need to be baptized by you, and you come to me?”", "But Jesus, answering, said to him, “Allow it now, for this is the fitting way for us to fulfill all righteousness.”"]
+    why: John says the one coming after him is mightier than he is, and when Jesus comes John says he himself needs to be baptized by him, and Jesus tells him to allow it.
+    speakers: [prophet-or-apostle-teaching, narrator, christ]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -311,7 +311,7 @@ records:
     polarity: supports
     sources:
       - {id: barnes, locator: "3:17", sentence: "It was a public declaration that Jesus was the Messiah."}
-    search: testify about jesus
+    search: witnesses to jesus
     safe: yes
     label: [baptism-mode-or-subjects, not-cited-for-a-side]
   - at: 3:16-17

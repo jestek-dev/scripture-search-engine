@@ -14,7 +14,7 @@ records:
     grade: direct
     quotes: ["The Pharisees and Sadducees came, and testing him, asked him to show them a sign from heaven.", "An evil and adulterous generation seeks after a sign, and there will be no sign given to it, except the sign of the prophet Jonah."]
     why: Pharisees and Sadducees, testing Jesus, ask for a sign from heaven, and he refuses them any sign but the sign of the prophet Jonah.
-    speakers: [narrator, christ]
+    speakers: [narrator, opponent, christ]
     treated: affirmed
     mode: teaching
     polarity: warns
@@ -24,6 +24,7 @@ records:
     search: signs and wonders
     safe: no
     unsafe_for: {spiritual-despair: "someone begging God for a sign hears that only an evil generation asks for one"}
+    treated_each: {opponent: corrected}
   - at: 16:1-4
     theme: temptation
     grade: supporting
@@ -138,9 +139,9 @@ records:
   - at: 16:17-18
     theme: victory-in-christ
     grade: direct
-    quotes: ["Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven. I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it."]
+    quotes: ["I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it."]
     why: Christ promises that he himself will build his assembly and that the gates of Hades will not prevail against it.
-    speakers: [narrator, christ]
+    speakers: [christ]
     treated: affirmed
     mode: promise
     to: Peter, after his confession, about the assembly Christ will build

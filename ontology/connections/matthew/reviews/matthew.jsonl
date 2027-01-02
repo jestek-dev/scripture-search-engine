@@ -103,6 +103,7 @@
 {"record_id":"matthew/10.34-10.36/suffering-for-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Foes in one's own household because Christ came","safe":"no","unsafe_for":["abuse","marriage-crisis"]}
 {"record_id":"matthew/10.37-10.37/loving-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/10.37-10.37/loving-god","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Love for Christ must be above love for parent or child","safe":"no","unsafe_for":["spiritual-despair","illness-and-loss"]}
+{"record_id":"matthew/10.37-10.37/loving-god","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The text speaks of love for Jesus, \"He who loves father or mother more than me is not worthy of me\", and reaches loving God only by the unstated step that Jesus is God."}
 {"record_id":"matthew/10.37-10.37/putting-god-first","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/10.37-10.37/putting-god-first","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ before father, mother, son or daughter","safe":"no","unsafe_for":["spiritual-despair","illness-and-loss"]}
 {"record_id":"matthew/10.38-10.39/surrender-to-god","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
@@ -119,6 +120,7 @@
 {"record_id":"matthew/11.1-11.1/sharing-your-faith","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"A passing line that Jesus went on to teach and preach"}
 {"record_id":"matthew/11.2-11.6/doubt","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/11.2-11.6/doubt","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"John's \"or should we look for another?\" is answered with evidence; doubt not named","safe":"yes"}
+{"record_id":"matthew/11.2-11.6/doubt","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The text gives John's question, \"Are you he who comes, or should we look for another?\", and never says that he doubted; why he asked is inferred, and Christians have differed on it. The link's own reason cannot name doubt."}
 {"record_id":"matthew/11.2-11.6/giving-an-answer","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/11.2-11.6/giving-an-answer","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Jesus answers by his works; nothing on the believer's readiness to answer"}
 {"record_id":"matthew/11.2-11.6/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
@@ -483,6 +485,7 @@
 {"record_id":"matthew/16.8-16.10/remembrance-and-memorials","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Christ asks why they do not remember the loaves he gave","safe":"no","unsafe_for":["financial-ruin","spiritual-despair"]}
 {"record_id":"matthew/16.13-16.17/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/16.13-16.17/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Peter confesses the Son of the living God; Christ says Father revealed it","safe":"yes"}
+{"record_id":"matthew/16.13-16.17/deity-of-christ","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The church rightly confesses Christ's deity from this text, and Jesus says the Father revealed it. But the words stated are \"You are the Christ, the Son of the living God\"; that this Sonship means he is God is a further step, true but not stated in the range. The grade measures the statement, not the doctrine."}
 {"record_id":"matthew/16.15-16.17/blessing","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/16.15-16.17/blessing","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Blessed are you\" is said to Simon; revelation is the point"}
 {"record_id":"matthew/16.15-16.17/faith","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
@@ -531,6 +534,7 @@
 {"record_id":"matthew/16.28-16.28/kingdom-of-heaven","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The Son of Man's coming is the point; his Kingdom is where he comes"}
 {"record_id":"matthew/17.1-17.5/deity-of-christ","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/17.1-17.5/deity-of-christ","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Shining, and the Father's voice: \"This is my beloved Son\"","safe":"yes"}
+{"record_id":"matthew/17.1-17.5/deity-of-christ","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"God's own voice says \"This is my beloved Son, in whom I am well pleased. Listen to him,\" and his face \"shone like the sun.\" This states Sonship, glory and authority; that the Son is God is rightly drawn from it with the rest of Scripture, not stated here."}
 {"record_id":"matthew/17.1-17.5/glory-of-god","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/17.1-17.5/glory-of-god","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Brightness and cloud shown; God's glory is not named here"}
 {"record_id":"matthew/17.1-17.5/honor-the-son","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
@@ -713,6 +717,7 @@
 {"record_id":"matthew/2.13-2.15/dreams-and-visions","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God warns Joseph through an angel in a dream","safe":"yes"}
 {"record_id":"matthew/2.13-2.15/gods-protection","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/2.13-2.15/gods-protection","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"God's warning keeps the child from Herod","safe":"yes"}
+{"record_id":"matthew/2.13-2.15/gods-protection","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The shown words are a warning and an order, “flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him”; the passage narrates a rescue and never states that God protects or keeps."}
 {"record_id":"matthew/2.13-2.15/messianic-prophecy","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
 {"record_id":"matthew/2.13-2.15/messianic-prophecy","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"Out of Egypt I called my son\" said fulfilled","safe":"yes"}
 {"record_id":"matthew/2.13-2.14/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
@@ -751,6 +756,7 @@
 {"record_id":"matthew/20.1-20.16/grace-not-earned","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/20.1-20.16/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Master gives the last the same because he is good, not for hours worked","safe":"yes"}
 {"record_id":"matthew/20.1-20.16/grace-not-earned","role":"third-reader","model":"claude-opus-5-6","grade":"direct","reason":"The last receive a full wage by the master's goodness, not hours worked","safe":"yes"}
+{"record_id":"matthew/20.1-20.16/grace-not-earned","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The parable speaks of wages and an owner's freedom, 'It is my desire to give to this last just as much as to you', and never states salvation by grace apart from works; that is an inference from the picture."}
 {"record_id":"matthew/20.1-20.16/grace-not-earned","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"why: 'not for the work they did' is said by no one in the parable"}
 {"record_id":"matthew/20.1-20.16/grumbling-and-complaining","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/20.1-20.16/grumbling-and-complaining","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"They \"murmured against the master\", and he answers them; the turn of the parable","safe":"yes"}
@@ -1050,6 +1056,7 @@
 {"record_id":"matthew/24.44-24.51/heavenly-reward","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The servant found faithful at his lord's coming is set over all","safe":"no","unsafe_for":["spiritual-despair","addiction"]}
 {"record_id":"matthew/24.44-24.51/hell","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/24.44-24.51/hell","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"The sentence ends where \"weeping and grinding of teeth will be\"","safe":"no","unsafe_for":["spiritual-despair","addiction"]}
+{"record_id":"matthew/24.44-24.51/hell","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The shown words give \"appoint his portion with the hypocrites. That is where the weeping and grinding of teeth will be\" but name none of the theme's referents (hell, Gehenna, Hades, unquenchable fire, outer darkness); the reader must infer the place."}
 {"record_id":"matthew/24.44-24.51/second-coming","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/24.44-24.51/second-coming","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"\"Be ready, for in an hour you don't expect, the Son of Man will come\"","safe":"no","unsafe_for":["spiritual-despair","addiction"]}
 {"record_id":"matthew/24.44-24.51/stewardship","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
@@ -1105,6 +1112,7 @@
 {"record_id":"matthew/25.34-25.40/faith-and-works","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Deeds are named, faith is not; the reader must supply the relation"}
 {"record_id":"matthew/25.34-25.40/generosity","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/25.34-25.40/generosity","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Giving food, drink, clothing and welcome is what the King commends; giver's heart unsaid","safe":"yes"}
+{"record_id":"matthew/25.34-25.40/generosity","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"The shown words name deeds (\"I was hungry and you gave me food to eat\") and the King's counting of them as done to him, but say nothing outright about generosity or the giver's heart; the reader must add that step."}
 {"record_id":"matthew/25.34-25.40/generosity","role":"second-reader","model":"claude-opus-5-6","grade":"direct","row_check":"fix","reason":"quotes: 'to me' is shown without saying who speaks; 25:40 names the King"}
 {"record_id":"matthew/25.34-25.40/good-works","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/25.34-25.40/good-works","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Good deeds to the least are done to Christ; must not read as earning salvation","safe":"yes"}
@@ -1375,8 +1383,8 @@
 {"record_id":"matthew/3.11-3.11/holy-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"\"He will baptize you in the Holy Spirit\": a whole promise","safe":"yes"}
 {"record_id":"matthew/3.11-3.14/humble-exaltation","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/3.11-3.14/humble-exaltation","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"John is humble; God lifting the humble is not said"}
-{"record_id":"matthew/3.11-3.14/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
-{"record_id":"matthew/3.11-3.14/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"John testifies that the coming one is mightier than he","safe":"yes"}
+{"record_id":"matthew/3.11-3.15/witness-testimony","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
+{"record_id":"matthew/3.11-3.15/witness-testimony","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"John testifies that the coming one is mightier than he","safe":"yes"}
 {"record_id":"matthew/3.13-3.17/baptism","role":"first-reader","model":"claude-opus-5-6","grade":"central"}
 {"record_id":"matthew/3.13-3.17/baptism","role":"second-reader","model":"claude-opus-5-6","grade":"central","reason":"The baptism of Jesus, account and meaning","safe":"yes"}
 {"record_id":"matthew/3.13-3.15/obedience-to-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
@@ -1409,6 +1417,7 @@
 {"record_id":"matthew/4.1-4.11/satan","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Shows the tempter at work, lying and leaving; includes \"throw yourself down\"","safe":"no","unsafe_for":["suicide-and-self-harm"]}
 {"record_id":"matthew/4.1-4.4/studying-the-word","role":"first-reader","model":"claude-opus-5-6","grade":"direct"}
 {"record_id":"matthew/4.1-4.4/studying-the-word","role":"second-reader","model":"claude-opus-5-6","grade":"direct","reason":"Verse 4 says man lives by every word from God's mouth","safe":"yes"}
+{"record_id":"matthew/4.1-4.4/studying-the-word","role":"third-reader","model":"claude-opus-5-6","grade":"supporting","reason":"\"Man shall not live by bread alone, but by every word that proceeds out of God’s mouth\" says what man lives by; it does not say to study, or how. Jesus answering \"It is written\" shows Scripture known and used, but the reader must supply the step to studying it."}
 {"record_id":"matthew/4.1-4.1/walking-by-the-spirit","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}
 {"record_id":"matthew/4.1-4.1/walking-by-the-spirit","role":"second-reader","model":"claude-opus-5-6","grade":"supporting","reason":"Christ led into the wilderness; the believer's daily walk is not taught"}
 {"record_id":"matthew/4.5-4.7/gods-protection","role":"first-reader","model":"claude-opus-5-6","grade":"supporting"}

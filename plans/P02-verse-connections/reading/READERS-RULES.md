@@ -351,6 +351,7 @@ records:
     speakers: [christ]        # narrator god christ angel prophet-or-apostle-teaching faithful-person crowd bystander
                               # opponent adversary, or a name the desk lists here
     treated: affirmed         # affirmed | corrected | doubtful | not-judged
+    treated_each: {opponent: corrected}   # one verdict per speaker, wherever they differ from `treated` (section 12)
     mode: parable             # teaching command promise prayer-or-praise lament wisdom-saying
                               # law prophecy parable vision narrative
     to: people who trusted in their own righteousness and despised others   # needed for promise,
@@ -586,3 +587,18 @@ so** (Romans 9:5).
 
 **6. Settling.** An outside reader's objection that a critic upholds, and a
 third reader's lower grade, lower a record as a second reader's does.
+
+## 12a. One verdict for each speaker (added after the Matthew outside check, 2027-01-02)
+
+`treated` is the text's verdict on the words that carry the link. Where more than one person speaks in the shown words
+and the text does not treat them alike, give each his own verdict under `treated_each`. The desk refuses a record where
+an opponent speaks beside others, the record says `affirmed`, and the opponent has no verdict of his own.
+
+- The Pharisees ask why Jesus eats with sinners, and he answers (Matthew 9:10-13): `treated: affirmed`,
+  `treated_each: {opponent: corrected}`.
+- A lawyer tests Jesus with an honest-sounding question and Jesus answers it (22:34-40): `{opponent: not-judged}`.
+- A disciple speaks and is put right (8:21-22; 18:21): `{faithful-person: corrected}`.
+- A prophet quoted with "spoken through the prophet": name `prophet-or-apostle-teaching` beside `narrator`; where the
+  quoted words are God's own ("my servant whom I have chosen"), name `god` too.
+- Crisis marks go by VERSE RANGE: when a passage is barred from a crisis search under one theme, look at every other
+  record whose range holds those verses.

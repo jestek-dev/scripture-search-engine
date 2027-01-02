@@ -200,8 +200,7 @@ records:
       - For John came neither eating nor drinking, and they say, ‘He has a demon.’
       - The Son of Man came eating and drinking, and they say, ‘Behold, a gluttonous man and a drunkard, a friend of tax collectors and sinners!’ But wisdom is justified by her children.
     why: 'Jesus reports what this generation says: that John has a demon, and that he himself is a glutton and a drunkard; he answers that wisdom is justified by her children.'
-    speakers:
-      - christ
+    speakers: [christ, opponent]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -219,6 +218,7 @@ records:
     safe: 'yes'
     not_for:
       - can an alcoholic have one drink
+    treated_each: {opponent: corrected}
   - at: 11:20-24
     theme: divine-judgment
     grade: central
@@ -420,10 +420,8 @@ records:
   - at: 11:27-28
     theme: knowing-god
     grade: central
-    quotes:
-      - No one knows the Son, except the Father; neither does anyone know the Father, except the Son and he to whom the Son desires to reveal him.
-      - Come to me, all you who labor and are heavily burdened
-    why: Jesus says no one knows the Father except the Son and those to whom the Son desires to reveal him, and at once calls all who labor to come to him.
+    quotes: ["No one knows the Son, except the Father; neither does anyone know the Father, except the Son and he to whom the Son desires to reveal him.", "Come to me, all you who labor and are heavily burdened, and I will give you rest."]
+    why: Jesus says no one knows the Father except the Son and those to whom the Son desires to reveal him, and at once calls all who labor to come to him for rest.
     speakers:
       - christ
     treated: affirmed

@@ -85,7 +85,7 @@ records:
     theme: servanthood
     grade: direct
     quotes: ["But you are not to be called ‘Rabbi’, for one is your teacher, the Christ, and all of you are brothers.", "But he who is greatest among you will be your servant."]
-    why: Jesus forbids his hearers the titles of honor, since they are brothers under one teacher, and says the greatest among them will be their servant.
+    why: Jesus tells his hearers not to be called 'Rabbi', since they have one teacher, the Christ, and are all brothers, and says the greatest among them will be their servant.
     speakers: [christ]
     treated: affirmed
     mode: command
@@ -126,7 +126,8 @@ records:
       - {id: jfb, locator: "23:14", sentence: "Woe unto you, scribes and Pharisees, hypocrites! for ye devour widows' houses, &c.-- Taking advantage of the helpless condition and confiding character of \"widows,\" they contrived to obtain possession of their property, while by their \"long prayers\" they made them believe they were raised far above \"filthy lucre.\""}
     search: hypocrites in the bible
     names: [woes to the pharisees]
-    safe: yes
+    safe: no
+    unsafe_for: {spiritual-despair: "'Woe to you ... hypocrites! ... you will receive greater condemnation' can land on someone already sure God condemns them"}
   - at: 23:13
     theme: justice-and-oppression
     grade: direct
@@ -140,7 +141,8 @@ records:
       - {id: mhc, locator: "23:13", sentence: "There is a woe in the Old Testament to those that made widows their prey ( Isa. x. 1, 2 ); and Christ here seconded it with his woe."}
     search: corrupt leaders
     names: [woes to the pharisees]
-    safe: yes
+    safe: no
+    unsafe_for: {spiritual-despair: "'Woe to you ... hypocrites! ... you will receive greater condemnation' can land on someone already sure God condemns them"}
   - at: 23:13
     theme: care-for-widows
     grade: supporting
@@ -192,7 +194,7 @@ records:
     grade: central
     quotes: ["“Woe to you, you blind guides, who say, ‘Whoever swears by the temple, it is nothing; but whoever swears by the gold of the temple, he is obligated.’", "He who swears by the temple, swears by it and by him who has been living in it.", "He who swears by heaven, swears by the throne of God and by him who sits on it."]
     why: Jesus rebukes guides who call some oaths nothing and others binding, and says that to swear by the temple or by heaven is to swear by God.
-    speakers: [christ]
+    speakers: [christ, opponent]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -203,6 +205,7 @@ records:
     question: speech.promises-and-oaths
     names: [woes to the pharisees]
     safe: yes
+    treated_each: {opponent: corrected}
   - at: 23:16-22
     theme: the-house-of-god
     grade: supporting

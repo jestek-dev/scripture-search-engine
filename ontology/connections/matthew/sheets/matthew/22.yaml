@@ -42,7 +42,7 @@ records:
   - at: 22:1-14
     theme: election-and-predestination
     grade: direct
-    quotes: ["“The Kingdom of Heaven is like a certain king, who made a wedding feast for his son, and sent out his servants to call those who were invited to the wedding feast, but they would not come.", "‘The wedding is ready, but those who were invited weren’t worthy.", "For many are called, but few chosen.”"]
+    quotes: ["“The Kingdom of Heaven is like a certain king, who made a wedding feast for his son, and sent out his servants to call those who were invited to the wedding feast, but they would not come.", "‘The wedding is ready, but those who were invited weren’t worthy.", "Those servants went out into the highways and gathered together as many as they found, both bad and good. The wedding was filled with guests.", he saw there a man who didn’t have on wedding clothing, "Bind him hand and foot, take him away, and throw him into the outer darkness.", "For many are called, but few chosen.”"]
     why: Jesus closes the parable of the guests who refused, and the one cast out, with the saying that many are called but few chosen.
     speakers: [christ]
     treated: affirmed
@@ -93,7 +93,7 @@ records:
     grade: central
     quotes: [Sadducees (those who say that there is no resurrection) came to him, "But Jesus answered them, “You are mistaken, not knowing the Scriptures, nor the power of God.", "But concerning the resurrection of the dead, haven’t you read that which was spoken to you by God, saying,", "‘I am the God of Abraham, and the God of Isaac, and the God of Jacob’? God is not the God of the dead, but of the living.”"]
     why: Jesus tells Sadducees who deny the resurrection that they are mistaken, and answers from God's words about Abraham, Isaac and Jacob that God is God of the living.
-    speakers: [narrator, christ]
+    speakers: [narrator, christ, god]
     treated: affirmed
     mode: teaching
     polarity: supports
@@ -185,6 +185,7 @@ records:
     label: [war-and-peace, not-cited-for-a-side]
     names: [greatest commandment]
     safe: yes
+    treated_each: {opponent: not-judged}
   - at: 22:34-40
     theme: obedience-to-the-word
     grade: supporting
@@ -220,6 +221,7 @@ records:
       - {id: mhc, locator: "22:44", sentence: "But that which this verse is quoted for is, that David calls the Messiah his Lord; the Lord, Jehovah, said unto my Lord."}
     search: messianic prophecy
     safe: yes
+    treated_each: {opponent: not-judged}
   - at: 22:41-46
     theme: deity-of-christ
     grade: supporting
@@ -241,6 +243,7 @@ records:
     mode: teaching
     polarity: supports
     because: not-the-main-subject
+    treated_each: {opponent: not-judged}
   - at: 22:41-46
     theme: ascension
     grade: supporting

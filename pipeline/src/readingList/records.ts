@@ -240,6 +240,7 @@ export const FIELDS = [
   'why',
   'speakers',
   'scripture_treats_words_as',
+  'speakers_treated',
   'mode',
   'addressed_to',
   'reach',
@@ -618,7 +619,8 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
             for (const s of lists.speakers) {
               if (!vs.some((v) => overlaps(s.passage, { book: passage!.book, from: v, to: v }))) continue;
               if (!r.speakers.includes(s.speaker)) err('speakers', `speakers.yaml gives "${s.speaker}" as the speaker of quoted words; the record does not name them`);
-              if (r.scripture_treats_words_as !== undefined && r.scripture_treats_words_as !== s.treatedAs)
+              const own = isObj(r.speakers_treated) && typeof r.speakers_treated[s.speaker] === 'string' ? r.speakers_treated[s.speaker] : r.scripture_treats_words_as;
+              if (own !== undefined && own !== s.treatedAs)
                 err('scripture_treats_words_as', `speakers.yaml records the words of "${s.speaker}" here as ${s.treatedAs}`);
             }
         }
@@ -638,6 +640,20 @@ export function validateRecords(records: readonly unknown[], lists: Lists, opts:
     if (r.scripture_treats_words_as === 'not-judged' && grade === 'central') err('grade', 'a speaker the text does not judge is direct at most (grade path, step 7, rule 1)');
     const said = isStrArr(r.speakers) ? r.speakers : [];
     if (said.includes('adversary') && r.scripture_treats_words_as === 'affirmed') err('scripture_treats_words_as', 'the text never stands behind the adversary\u2019s use of words, even where he quotes Scripture (Matthew 4:6)');
+    // Several speakers, several verdicts: one value cannot say that the text affirms Christ's answer and rejects the
+    // charge he answers (Matthew 12:24-28). `scripture_treats_words_as` stands for every speaker not named here.
+    if (r.speakers_treated !== undefined) {
+      if (!isObj(r.speakers_treated)) err('speakers_treated', 'must be a map of speaker to affirmed, corrected, doubtful or not-judged');
+      else
+        for (const [who, how] of Object.entries(r.speakers_treated)) {
+          if (!said.includes(who)) err('speakers_treated', `"${who}" is not one of this record's speakers`);
+          if (!(TREATS as readonly string[]).includes(how as string)) err('speakers_treated', `"${who}": must be one of ${TREATS.join(', ')}`);
+          if ((who === 'god' || who === 'christ') && how !== 'affirmed') err('speakers_treated', `the words of ${who} are affirmed`);
+          if (who === 'adversary' && how === 'affirmed') err('speakers_treated', 'the text never stands behind the adversary\u2019s use of words');
+        }
+    }
+    if (said.includes('opponent') && said.some((x) => x !== 'opponent' && (FIXED_SPEAKERS as readonly string[]).includes(x)) && r.scripture_treats_words_as === 'affirmed' && !(isObj(r.speakers_treated) && 'opponent' in r.speakers_treated))
+      err('speakers_treated', 'an opponent speaks beside others and the record says "affirmed": say under speakers_treated how the text treats the opponent\u2019s words');
     // Rule 1: a corrected or doubtful speaker is supporting, unless the theme is about that speaker or event. The
     // script cannot know the exception, so it asks for the second reader's word before such a record can be shown.
     // Doubtful: words the text corrects; the adversary or an opponent; and ANY verse of the range that speakers.yaml

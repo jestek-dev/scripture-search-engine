@@ -47,7 +47,7 @@ records:
     grade: direct
     quotes: ["don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit. She shall give birth to a son. You shall name him Jesus", "They shall call his name Immanuel,” which is, being interpreted, “God with us.”"]
     why: The child conceived in Mary by the Holy Spirit and born as her son is the one Matthew calls Immanuel, which he explains as God with us.
-    speakers: [angel, narrator]
+    speakers: [angel, narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -61,7 +61,7 @@ records:
     grade: direct
     quotes: ["You shall name him Jesus, for it is he who shall save his people from their sins.", "They shall call his name Immanuel,” which is, being interpreted, “God with us.”"]
     why: Matthew applies to Jesus the name Immanuel and translates it for his readers, God with us.
-    speakers: [angel, narrator]
+    speakers: [angel, god, prophet-or-apostle-teaching, narrator]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -76,7 +76,7 @@ records:
     grade: central
     quotes: ["You shall name him Jesus", "Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,”"]
     why: Matthew says the birth of Jesus happened so that the Lord's word through the prophet, which stands at Isaiah 7:14, might be fulfilled.
-    speakers: [angel, narrator]
+    speakers: [angel, narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -90,7 +90,7 @@ records:
     grade: central
     quotes: ["You shall name him Jesus", "They shall call his name Immanuel,” which is, being interpreted, “God with us.”"]
     why: The prophet's name for the child is Immanuel, and Matthew stops to translate it, God with us.
-    speakers: [angel, narrator]
+    speakers: [angel, narrator, god, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
