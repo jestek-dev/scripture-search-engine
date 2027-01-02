@@ -114,7 +114,7 @@ records:
     grade: direct
     quotes: [Jesus entered into the temple of God, "The lame and the blind came to him in the temple, and he healed them.", "But when the chief priests and the scribes saw the wonderful things that he did, and the children who were crying in the temple and saying, “Hosanna to the son of David!” they were indignant"]
     why: Jesus heals the lame and the blind in the temple; the chief priests and scribes see the wonderful things he did and are indignant.
-    speakers: [narrator]
+    speakers: [narrator, crowd]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -130,7 +130,7 @@ records:
     grade: central
     quotes: ["the children who were crying in the temple and saying, “Hosanna to the son of David!”", "Jesus said to them, “Yes. Did you never read, ‘Out of the mouth of children and nursing babies, you have perfected praise’?”"]
     why: Children cry Hosanna to the son of David in the temple, and Jesus answers the indignant leaders with the Scripture that God has perfected praise from children's mouths.
-    speakers: [narrator, crowd, christ]
+    speakers: [narrator, crowd, christ, prophet-or-apostle-teaching]
     treated: affirmed
     mode: narrative
     polarity: supports
@@ -176,12 +176,13 @@ records:
     names: [cursing of the fig tree]
     safe: no
     unsafe_for: {illness-and-loss: blames the sick or bereaved for believing too little; "no fruit forever" can wound the childless, spiritual-despair: someone full of doubt hears that doubting is why nothing happens, financial-ruin: can be heard as a promise of money to those who believe}
+    not_for: [is my faith too weak]
   - at: 21:20-22
     theme: faith
     grade: direct
     quotes: ["When the disciples saw it, they marveled, saying, “How did the fig tree immediately wither away?”", "Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done."]
     why: Jesus tells the marvelling disciples that with faith, and without doubting, they would do what was done to the fig tree and even move a mountain.
-    speakers: [narrator, christ]
+    speakers: [narrator, faithful-person, christ]
     treated: affirmed
     mode: promise
     to: the disciples, who asked how the fig tree withered
@@ -195,6 +196,7 @@ records:
     names: [cursing of the fig tree]
     safe: no
     unsafe_for: {illness-and-loss: blames the sick or bereaved for believing too little; "no fruit forever" can wound the childless, spiritual-despair: someone full of doubt hears that doubting is why nothing happens, financial-ruin: can be heard as a promise of money to those who believe}
+    treated_each: {faithful-person: not-judged}
   - at: 21:20-22
     theme: prayer
     grade: direct

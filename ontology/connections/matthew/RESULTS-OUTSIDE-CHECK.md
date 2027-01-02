@@ -39,3 +39,7 @@ Jesse, 01-01: "fix what you need to from the Matthew report".
 - **Not proven:** the fixed set has not been to an outside reviewer again. Against the 2% limit the honest reading is
   that Matthew's first pass held about 82 lesser faults in 374 strong links (25 + 57), found only because outside
   reviewers and a separate re-reading looked. A second outside check of the fixed set is the proof.
+- **Every correction checked by a separate critic** (77 changed records, `checks/reread/critic-on-corrections.jsonl`):
+  68 sound, 9 not; 7 corrected as ruled. Two left: 26:3-16 betrayal keeps `opponent` for Judas, since the pinned
+  speaker list does not name him at 26:14-16 (the reason names him); 10:37 loving-god stays supporting, because two
+  critics disagree and the lower grade stands.
