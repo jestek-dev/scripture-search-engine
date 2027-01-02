@@ -1,0 +1,297 @@
+# Every theme, and what it covers
+
+- **abiding-in-christ**: Remaining in union with Christ: 'abide in me', the vine and the branches.
+- **adoption-as-gods-children**: The adoption metaphor: adopted by God, the Spirit of adoption, 'Abba, Father', children of God.
+- **aging-and-old-age**: The aging believer's own side: growing old, strength in old age, 'does God still use me when I'm old'.
+- **angels**: Angels in the Bible: it locates angelic scenes, the angel of the LORD, guardian angels.
+- **antichrist**: The antichrist as the texts describe the figure: the antichrist of 1 John, the man of sin or of lawlessness of 2 Thessalonians 2, the beast of Revelation.
+- **appointed-feasts**: The LORD's festal calendar as a system: the appointed feasts, the feasts of the LORD, the feast of tabernacles or booths.
+- **ascension**: The event between the resurrection and the second coming: Jesus taken up to heaven and seated at the right hand.
+- **asking-in-gods-will**: Confidence in asking that is grounded in God's will, not entitlement: it routes 'name it and claim it' and 'ask amiss' to the canon's actual teaching.
+- **assurance-of-salvation**: 'Am I really saved?': the passages that name assurance, grounded in God's hold.
+- **backsliding**: Drift and apostasy from the faith: backsliding, falling away from the faith, drifting from God, 'left the faith'; Hebrews' warnings described with the texts' own urgency.
+- **baptism**: The passages where Scripture speaks of baptism, and who says so: baptism, baptized into Christ.
+- **benediction**: The scripture benedictions a worship leader reaches for when closing a service: the Aaronic blessing and the New Testament closing blessings.
+- **betrayal**: The general register of betrayal: betrayed by a friend or by family, and the Judas narrative.
+- **betrayal-and-marriage-crisis**: The wound register of betrayal by an intimate: husband cheated, wife cheated, my spouse had an affair, betrayed by my spouse.
+- **blasphemy-against-the-spirit**: It locates the passages that name the saying: blasphemy against the Holy Spirit, the 'unpardonable sin'; each passage leads with what is forgiven ('every sin and blasphemy will be forgiven men').
+- **blessing**: Blessing as lived: God's blessing given, promised and passed on; 'what does it mean to be blessed'.
+- **boldness-in-witness**: Fear and the prayer for boldness: praying for boldness, boldness to share my faith, speaking the word with boldness.
+- **bondservants-and-masters**: What the text actually says about slavery in the New Testament household register: reciprocal duties, work as for the Lord, an impartial 'Master in heaven', and Philemon's brother-not-bondservant turn.
+- **building-on-the-rock**: Building on the rock: the wise and foolish builders, the house built on the rock and the house built on sand, a firm foundation.
+- **care-for-widows**: The care of widows themselves, God's and the assembly's: 'does God care for widows', widows and orphans, the God of the fatherless.
+- **caring-for-aging-parents**: Caring for an aging or dying parent, for a searcher who is grieving or care-burdened: comfort must lead, and the honoring register is kept below it.
+- **caught-up-together**: It locates the passages the word 'rapture' refers to: 'caught up' (1 Thessalonians 4:17) with the parallel mystery text 1 Corinthians 15:51-52; the frame the concept keeps is the passage's own, written as comfort about believers who have died.
+- **christ-the-cornerstone**: The passages where Christ is named the cornerstone: the living-stone and spiritual-house texts, 'the stone the builders rejected'.
+- **church-discipline**: The assembly's handling of sin: 'tell it to the church', restoring a fallen believer, excommunication.
+- **circumcision-of-the-heart**: God's inward surgery in the circumcision vocabulary: 'circumcise your heart', circumcision of the heart.
+- **cities-of-refuge**: The institution of the cities of refuge: refuge pending judgment for the man slayer, the avenger of blood, accidental killing.
+- **clean-and-unclean**: The clean and unclean category system: dietary law and ceremonial purity, and the New Testament texts where Scripture itself takes the system up, stated descriptively.
+- **comforting-others**: The human practice of comforting those in affliction: comfort one another, what to say to a suffering friend, comfort those who mourn.
+- **complacency**: Lukewarm faith and spiritual apathy: 'neither hot nor cold' (Revelation 3:15-16), and Zephaniah's 'settled on their dregs'.
+- **conscience**: God's law written on every human heart: the inner witness that accuses and excuses; acting against your conscience.
+- **contentment**: Contentment: godliness with contentment, with wealth, money, debt and comparison routed to contentment teaching (1 Timothy 6:6-10 leads).
+- **counsel-and-advisers**: The human-advisers register: take counsel, weigh advisers, beware the flatterer's counsel; a multitude of counselors, seeking advice.
+- **courage**: Human courage to act rightly at personal risk where no divine word is recorded: Esther before the king, Nehemiah refusing the temple, the three refusing the image.
+- **covenant**: The covenant institution texts: cutting, sign, mediator, renewal; the covenant with Abraham, the new covenant.
+- **covetousness**: The sin register: coveting what belongs to another; 'you shall not covet'.
+- **craftsmanship-and-creativity**: Craft as calling: craft offered to God, skillful work, Bezalel, God and creativity.
+- **creation**: Creation: in the beginning God created, God made the world, all things were made through him, 'fearfully and wonderfully made'.
+- **creation-testifies**: Creation itself as God's ongoing witness to every person: the heavens, the seasons and providence declare the Creator.
+- **davidic-covenant**: God's promise to David as the text says it: offspring, house, throne established forever, father-son, chastening without abandonment, the lamp not extinguished.
+- **day-of-the-lord**: The day of the LORD: the prophets' named day of reckoning, and the New Testament's use of the same phrase.
+- **death-and-burial**: The practice register: burial charges, the family grave, dying well; funerals and burial in the Bible.
+- **deity-of-christ**: The passages curated sources name for Christ's deity: 'Jesus is God', the Word was God, the fullness of deity.
+- **delight-in-the-word**: The delight and meditation register: loving, meditating on, dwelling in the Word; meditate day and night.
+- **deliverance**: The plain rescue register: 'the LORD delivered me', 'God will deliver you', God will rescue you.
+- **deliverance-from-demons**: The Gospels' deliverance narrative: casting out demons, demon possession, unclean spirits.
+- **design-in-creation**: The world made with wisdom, order and purpose: fixed ordinances govern the heavens, the earth is formed to be inhabited, human beings are deliberately woven together.
+- **discipleship**: Following Jesus in two registers: the Gospels' call-and-cost texts and the epistles' imitation and mentoring chain (2 Timothy 2:2); make disciples, fishers of men.
+- **disputable-matters**: The Romans 14 disputable-matters sense: doubtful things, gray areas, the weaker brother.
+- **divine-judgment**: God's judgment on evil: the narrative judgments (the flood, Babel, Sodom) and the texts that announce a day of righteous judgment.
+- **do-not-lose-heart**: Discouragement, the mild register: 'I'm discouraged', weary in doing good, Galatians 6:9's keep-going word; for a give-up search, perseverance right behind crisis comfort.
+- **doubt**: For the doubter: 'I believe. Help my unbelief!' answered, not rebuked; Jesus meets doubters, he does not scold them.
+- **dreams-and-visions**: Dreams and visions as the Bible describes them: God speaking through dreams in the patriarchal and Daniel narratives, interpretation belonging to God, and the Joel promise quoted at Pentecost.
+- **drunkenness**: The what-does-the-Bible-say teaching register: the texts' warnings against drunkenness; alcohol in the Bible.
+- **election-and-predestination**: What the texts say: foreknew, predestined, called, justified, glorified; chosen before the foundation of the world; election as ground for thanks.
+- **empowered-by-the-spirit**: The Old Testament empowerment-for-a-task refrain: 'The LORD's Spirit came on him'.
+- **empty-worship**: Worship and piety performed for show, or offered while justice and obedience are withheld: why God rejects worship; religion performed for show generally (alms, prayer, fasting).
+- **enjoying-gods-gifts**: Enjoyment as received gift: Ecclesiastes' refrain, eat, drink and enjoy good in all your labor, it is the gift of God; 'does God want me to enjoy life'.
+- **envy-and-jealousy**: Human envy: envy, jealousy, sibling rivalry; struggling with envy.
+- **faith**: Faith in general: what is faith, faith comes by hearing, 'increase my faith', how to have more faith.
+- **faith-and-works**: Faith and works: faith without works, dead faith, 'show me your faith', justified by works.
+- **false-prophets**: Scripture's own tests for anyone who claims to speak for God: fulfillment, fidelity to the true God, confession of Christ, and fruits; and its warnings against false prophets and teachers.
+- **family-and-honoring-parents**: honouring father and mother, as a child and as an adult; the household that serves the Lord; God as the one who sets the lonely in families; the family of those who do God's will
+- **family-reconciliation**: Reconciliation between estranged family members: family estrangement, healing a broken family, reunion with my brother (Esau and Jacob, Joseph and his brothers, the prodigal's father).
+- **famine-of-hearing-gods-word**: The word withheld as judgment: a famine of hearing the words of the LORD, no vision from the LORD.
+- **fasting**: The practice of fasting: Jesus' teaching on secret fasting, fasting in worship and commissioning, and the Old Testament's penitential and petitionary fasts.
+- **favoritism**: Favoritism and showing partiality: James 2:1-9 is Scripture's direct treatment; God shows no partiality.
+- **fear-not**: Do not be afraid: fear not, take courage, be not dismayed, perfect love casts out fear.
+- **fear-of-the-lord**: The piety sense: the reverence Scripture calls the beginning of wisdom and the fitting response to God himself; 'what does it mean to fear God'.
+- **forgiveness-of-sins**: God's forgiveness: God forgives, forgiveness of sins, washed clean; the guilt searcher's no-condemnation answer; what happens when I confess.
+- **forgiving-others**: Forgiving others: forgive as you have been forgiven, seventy times seven, forgiving one another, reconcile with your brother.
+- **freedom-from-bondage**: Freedom from bondage, anchored on grace and a new master, not willpower: addiction, alcoholism, recovery from addiction, relapse; the one pack also carries the doctrine register of freedom in Christ (Christian liberty, Christian freedom, called to freedom).
+- **friendship**: Friendship: a friend loves at all times, bad company corrupts good character, a cord of three strands, choosing friends.
+- **gathering-together**: The assembling of believers: meeting together, 'let us not give up meeting together', where two or three gather, devoted to fellowship.
+- **generosity**: The giver's heart: cheerfulness, blessing in giving, refreshment of others; a cheerful giver, 'more blessed to give than to receive'.
+- **gentile-inclusion**: The Gentiles welcomed without the law: the Jerusalem council, 'do Christians have to be circumcised', keeping the law of Moses.
+- **giving-an-answer**: The believer's readiness to give a gentle, reasoned answer for the hope of the gospel to anyone who asks; the manner is part of the claim.
+- **gloating-over-downfall**: A conscience question about one's own reaction to an enemy's fall: is it wrong to celebrate someone's downfall, rejoicing when your enemy falls.
+- **glory-of-god**: The glory itself: the glory of God, the glory of the LORD, 'show me your glory'; and, by a later extension, living for God's glory.
+- **god-looks-at-the-heart**: Divine scrutiny: God weighs the heart, not the appearance; 'man looks at the outward appearance', God searches the heart.
+- **god-of-all-comfort**: God of all comfort: comfort in hard times, comfort in affliction.
+- **god-reigns**: The kingship and enthronement register: 'The LORD reigns', God is king, the King of glory, King of kings and Lord of lords.
+- **god-relents**: The conditional-prophecy pattern: 'if that nation turns from their evil, I will repent of the evil that I thought to do'; does God change his mind.
+- **god-sees-my-suffering**: The God who sees: God sees my suffering, the God who sees me, does God see me, God hears my cry, God sees my tears.
+- **godly-marriage**: The positive-marriage home: husbands, wives, biblical marriage, a godly husband and a godly wife (one household teaching).
+- **gods-compassion-for-outsiders**: Does God pity those outside the covenant: Jonah and Nineveh, God's own compassion argument, the pagan sailors spared; 'does God love unbelievers', 'does God care about my enemies'.
+- **gods-faithfulness**: God's faithfulness: God is faithful, 'great is your faithfulness', his mercies are new every morning, God keeps his promises.
+- **gods-holy-name**: God acting for his name's sake: the honoring, profaning and sanctifying of the name among the nations; 'for his name's sake', 'hallowed be your name'.
+- **gods-love**: The love of God: God loves you, God so loved the world, unfailing love, nothing can separate us from the love of God, God delights in you.
+- **gods-plan-for-israel**: Romans 9-11's own claims: God has not rejected his people; a remnant by grace; a partial hardening until the fullness of the Gentiles; the gifts and calling irrevocable.
+- **gods-protection**: The protection-prayer register: asking God's keeping over children, travel, daily life; Psalm 91's promise verses with their condition verse and the psalm's own 'with him in trouble' realism.
+- **gods-provision**: God provides needs: provision, 'God will provide', daily bread, 'my God shall supply all your needs'; the honest God-provides-needs frame.
+- **gods-surprising-choice**: God's use of weak and unlikely instruments: God chooses the weak, God uses unlikely and ordinary people, God chose the foolish things.
+- **gods-unchanging-nature**: God is eternally and unchangeably God: from everlasting, not a man, without variation; 'does God change', 'I the LORD do not change'.
+- **good-news-for-the-poor**: The good-news register: God's favor announced to the poor, on Luke's own texts; 'good news to the poor', 'blessed are the poor'.
+- **good-works**: Good works and good deeds: Titus makes good works its refrain, always downstream of grace; 'zealous for good works', 'what does the Bible say about good deeds'.
+- **governing-authorities**: The believer-and-state query family: should Christians pay taxes, render to Caesar, obey God rather than men; submission, and the believer using the law's own protections (Acts 16:35-39, the third pole), each stated as the texts state them.
+- **grace-not-earned**: Grace, not earned: saved by grace, saved not by works, the gift of God, nothing to boast about, unmerited favor.
+- **grief-and-loss**: Grief and loss: grieving, the death of a loved one, comfort in grief, my child died; grief answered with presence before doctrine.
+- **grumbling-and-complaining**: Complaint AGAINST God and his leaders: the wilderness register, 1 Corinthians 10:10's own subject; grumbling, complaining, murmuring in the wilderness.
+- **guidance**: God's guidance: guidance, direction for my life, God's will for my life, 'guide me', 'direct my steps'.
+- **hardness-of-heart**: The hardened heart: Pharaoh hardened his heart, 'do not harden your hearts', and the self-examination query 'is my heart hardened'; the text carries both directions.
+- **harmony-with-others**: The peaceable-relations register: living at peace with everyone, keeping unity, refusing quarrels, bearing with one another.
+- **head-coverings**: The one-passage lookup: head coverings, should women cover their heads, praying with head covered; the whole pericope is one anchor.
+- **heavenly-reward**: The believer's reward: crowns and rewards as one promise family (crown of life, rewards in heaven, eternal reward); every anchor's reward is explicitly eschatological.
+- **hell**: Locates the passages where Scripture itself names the referent: hell, Gehenna, Hades, unquenchable fire, outer darkness.
+- **holiness**: Called to be holy: be holy, set apart, pursue holiness, sanctified, sanctification, and purity as the general call to holiness.
+- **holy-spirit**: The Holy Spirit: the general who-is, filled-with, how-does-he-work query family, with the outpoured-Spirit promise folded in.
+- **holy-spirit-the-comforter**: The Holy Spirit as Comforter: the Counselor, Comforter, Helper, Advocate query family and the John 14-16 titles (Spirit of truth).
+- **honesty**: Honesty: telling the truth, lying, 'do not lie', speak truth.
+- **honor-the-son**: The Father wills that all honor the Son as they honor the Father; the risen Jesus rightly receives worship: 'should we worship Jesus', 'praying to Jesus'.
+- **honoring-god-with-the-body**: the body as God's, bought with a price; caring for it; health, exercise and food held in their place; gluttony and self-control
+- **hope-in-despair**: Hope in despair, one concept for three registers (suicidal crisis, depression, despair): want to give up, feeling hopeless, no reason to live, want to die, thinking about suicide.
+- **hope-in-god**: Hope: hope in God, living hope, an anchor for the soul, hope does not disappoint, a future and a hope.
+- **hospitality**: Hospitality: welcoming and providing for strangers; show hospitality, welcome the stranger, entertain strangers.
+- **human-anger**: a person's own anger: being slow to it, what to do with it, putting it away, whether being angry is itself a sin
+- **humble-exaltation**: God exalts the humble: exaltation comes from God, reached through humility; God opposes the proud and lifts the lowly in his time.
+- **hunger-for-god**: The desire register: longing, thirst, dryness; hunger for God, 'as the deer pants', spiritually dry, spiritual drought.
+- **i-am-sayings**: Jesus' 'I am' declarations in John, the predicated sayings and the absolute uses: a saying-locator pack ('I am the bread of life', 'before Abraham came into existence').
+- **identity-in-christ**: Self-worth and identity in Christ: identity, self worth, God's workmanship, every spiritual blessing; identity conferred, not achieved.
+- **idolatry**: The worship of idols and other gods: the command-law spine, the prophets' idol-satires, the narratives, and the New Testament close; also the widened register, idols taken into the heart (Ezekiel 14:3-7) and stubbornness judged as idolatry (1 Samuel 15:23).
+- **image-of-god**: Humanity made in God's image; human dignity: the whole canonical arc, image conferred, transmitted, grounding dignity, perfectly borne by Christ, restored in the believer.
+- **incarnation**: Locates where Scripture states that the Word became flesh: incarnation, 'the word became flesh', 'God became man'.
+- **individual-responsibility**: 'Am I punished for my parents' sins', generational curses, generational sin, personal responsibility before God: 'the soul who sins shall die'.
+- **inheritance**: Inheritance in both registers, described side by side: the Old Testament land-allotment theme and the New Testament in-Christ inheritance; 'our inheritance in Christ', 'the LORD is my inheritance'.
+- **integrity**: Integrity as whole-life uprightness: 'man of integrity', walk in integrity; the book of Job's own repeated word for its protagonist.
+- **jehovahs-witness-evangelism**: A master (umbrella) concept naming a use-case, not a doctrine: the passages most frequently studied when discussing faith with Jehovah's Witnesses.
+- **jesus-the-only-way**: Salvation is found in Christ alone: the one way to the Father, the one saving name, the one mediator between God and men; the exclusivity register, with the universal offer kept in the same breath (God 'desires all people to be saved'; 'be saved, all the ends of the earth').
+- **joy-in-the-lord**: Joy in the Lord: the joy of the LORD, rejoice in the Lord always, fullness of joy, joy comes in the morning.
+- **judging-others**: The judge-not command itself: 'judge not', judging others, the speck and the beam.
+- **judgment-seat-of-christ**: Locates the two passages where Scripture itself says 'judgment seat of Christ' (2 Corinthians 5:10; Romans 14:10, with 14:11-12 completing the sentence).
+- **justice-and-oppression**: The civic and economic register: justice in the Bible, oppression of the poor, corrupt courts and leaders, dishonest scales, withheld wages, tyrant rulers.
+- **justification-by-faith**: Locates where Scripture states justification by faith: justified by faith, justification, declared righteous, made right with God.
+- **kindness**: Kindness: 'what does the Bible say about kindness', be kind, showing kindness.
+- **kingdom-of-heaven**: The New Testament announcement register of the Kingdom of God: at hand, receive it, enter it, parables of it.
+- **kinsman-redeemer**: The whole goel institution including the levirate duty: kinsman redeemer, near kinsman, levirate marriage, Boaz redeems Ruth.
+- **knowing-god**: Knowing God: the relational, devotional knowledge-of-God register; know the LORD, what does it mean to know God.
+- **lament**: Lament as the biblical practice and form: how to lament, psalms of lament, the composed and communal register (Lamentations, the lament psalms as a genre, the taught dirges); complaint brought TO God.
+- **leadership**: Biblical leadership under one id: servant leadership (Luke 22), the congregation's duty toward leaders, and rule by wisdom; the elder and overseer qualification lists ride the same id.
+- **legalism**: Legalism on Colossians 2's own texts: Paul's own critique of self-imposed religion, the don't-handle-don't-taste texts; 'do Christians have to follow rules', man-made religion.
+- **leviathan-and-behemoth**: The creature descriptions located: leviathan, behemoth, and the dinosaurs-in-the-Bible query answered by locating what the text says.
+- **light-and-darkness**: John's christological light-claims: Jesus the light of the world (John 8:12, the claim itself, lands here), 'the light shines in the darkness', and the verdict passage of John 3:19-21, a judgment text whose own accent is kept: the light has come, and coming to the light is the door it leaves open.
+- **living-water**: Living water and the river of life: a Bible-wide query family (the woman at the well, the spring of living waters, the temple river).
+- **loneliness**: Loneliness and feeling alone: a pastoral-register concept; lonely, feeling alone, never alone; 'God sets the lonely in families'.
+- **lords-supper**: The Lord's Supper: communion, the breaking of bread, 'do this in remembrance of me', the body and blood of Christ.
+- **love-not-the-world**: The worldliness warnings: love not the world, do not love the world, friendship with the world.
+- **loving-god**: Loving God: love the LORD your God with all your heart, the greatest commandment, wholehearted devotion, the divided and undivided heart.
+- **loving-others**: Loving one another: love your neighbor, love your enemies, 'love is patient, love is kind', the golden rule, pray for those who persecute you.
+- **marriage-divorce-teaching**: The teaching register only: what does God say about divorce, is divorce a sin, biblical grounds for divorce, 'what God has joined together'.
+- **mediator**: The go-between longing ('no umpire between us') and its New Testament answer: one mediator between God and men.
+- **men-and-women-in-the-church**: The broader church-practice question, descriptive and routing-only: women in ministry, can women teach in church; it reports where the passage is and what it says, verse by verse; modesty in dress (1 Timothy 2:8-10) rides this row.
+- **mercy**: Mercy: the hesed compassion register; God's mercy, mercy and compassion, loving kindness, be merciful, 'I desire mercy, not sacrifice'.
+- **messianic-prophecy**: Locates passages the New Testament itself cites of Christ, stated as attributed fact ('Acts 2 quotes this psalm'): messianic prophecy, prophecies about Jesus, the Branch.
+- **money-and-possessions**: The danger-of-riches teaching: can a rich person be saved, the rich ruler, the eye of a needle, the deceitfulness of riches, woe to the rich; the rich ruler narrative runs through Jesus' own answer, 'The things which are impossible with men are possible with God'.
+- **mormon-evangelism**: A master (umbrella) concept naming a use-case, not a doctrine: the passages most frequently studied when discussing faith with Latter-day Saints.
+- **mortality**: Mortality itself: why do we die, death in the Bible, life is short, our days are like grass, return to dust; a doctrine question. Sheol and the pit route here, as death, and not to hell.
+- **nations-and-peoples**: The origin and spread of the nations and God's stated purpose for them: the table of nations, the scattering, all families blessed, the commission, every tribe and tongue.
+- **near-to-the-brokenhearted**: Near to the brokenhearted: close to the brokenhearted, heals the brokenhearted, a broken heart, a crushed spirit, binds up their wounds.
+- **new-creation**: A new creation in both senses, one concept: the new creation and the fresh start (new beginnings, starting over), extended with the new-heart vocabulary.
+- **new-heaven-and-earth**: Locates the naming passage of the text's own phrase, 'a new heaven and a new earth'; the new Jerusalem.
+- **no-other-god**: There is one God only: none formed before him, none after, none besides; also the honest answer-ground for humans-becoming-gods queries.
+- **no-other-gospel**: The gospel received from the apostles is final and complete; any different good news, even from an angel from heaven, is rejected: another gospel, a different gospel.
+- **oaths-and-vows**: Binding the future before God: oaths sworn, vows made and paid; Jesus forbidding casual swearing, the Nazirite vow, the vow-psalms.
+- **obedience-to-the-word**: Hearing and doing: the move from receiving the word to acting on it; hearers and doers, doers of the word, hear and obey.
+- **occult-and-divination**: The occult and divination: what the Bible says about mediums, psychics, seances, witchcraft, fortune telling; the engine locates the prohibitions and the narratives.
+- **opposition-to-gods-work**: The opposition-to-the-work playbook: ridicule, conspiracy, rumor, hired prophecy, intimidation; opposition in ministry, enemies of God's work.
+- **parenting**: Raising children: the parenting task of training, teaching, not provoking; 'train up a child', prayer for my child.
+- **passover**: The Passover, the feast itself: Passover in the Bible, the passover lamb, the feast of unleavened bread; the Gospels' Passover-preparation narratives name the feast.
+- **patience**: patience as the Spirit's fruit: with people, in trouble, and in waiting for the Lord; God's patience with us
+- **peace-among-nations**: The peace-between-nations register: swords into plowshares, world peace, 'learn war no more'; the prophets' vision.
+- **peace-of-god**: The peace of God: the peace that passes understanding, perfect peace, do not be anxious, 'peace I leave with you', worry and stress.
+- **persecuted-for-gods-word**: The Old Testament persecuted-prophet and state-power register: persecuted prophets, persecution in the Old Testament, the fiery furnace, Daniel in the lions' den.
+- **pleasing-god-not-people**: People-pleasing and the fear of man, a small concept kept small on purpose: people pleaser, seeking approval, the approval of people.
+- **power-of-gods-word**: God's word endures forever, cannot be broken, and accomplishes what he sends it to do: the permanence and efficacy register.
+- **praise**: Praise: praise the LORD, sing praises to God, make a joyful noise, hallelujah, shout for joy.
+- **prayer**: Prayer: how to pray, pray without ceasing, 'ask and it will be given to you', the Lord's Prayer, pray in secret, intercession.
+- **prayer-for-healing**: Prayer for healing: healing for the sick, 'heal me Lord', verses about healing; James 5 leads as the instruction passage.
+- **praying-for-leaders**: Praying for rulers and the nation, and submitting to and honoring the governing authorities: submit, honor, pray, nothing more.
+- **pregnancy-and-child-loss**: Losing a child: miscarriage, stillbirth, lost my baby, lost the pregnancy, infant loss.
+- **presence-of-god**: The presence of God: draw near to God, Immanuel God with us, 'I will never leave you nor forsake you', in your presence.
+- **priesthood**: The priesthood, one id spanning the Old Testament institution and Christ's high-priestly office, with the believer-priesthood texts at supporting weight.
+- **prosperity-of-the-wicked**: Scripture's open grievance that the wicked flourish, and where the psalmists take that grievance (Psalm 73's sanctuary hinge): why do the wicked prosper.
+- **providence**: God's unseen governance of events toward his purposes: God is in control, God's sovereignty, 'God meant it for good'; counsel standing, boundaries appointed, evil overruled for good.
+- **purpose-and-calling**: what a life is for; being made and saved for God's purpose; God's call to belong to Christ and to live worthily of it
+- **putting-god-first**: Putting God first: priorities, 'seek first the kingdom'; the first-place question Haggai 1 poses and Matthew 6:33 answers.
+- **receiving-correction**: 
+- **redeemer**: The personal 'my redeemer lives' confession and the ransom vocabulary: my redeemer, redeemer of Israel, 'God will redeem my soul'.
+- **refuge-and-justice-for-the-oppressed**: The safety-and-justice register for abuse queries: God sees, the violence is evil, he defends the oppressed, and seeking safety is not a failure of faith; abuse, domestic violence, sexual assault.
+- **refuge-in-trouble**: Refuge in trouble: shelter in the storm, God is our refuge, a hiding place, a stronghold in distress, 'dwells in the shelter of the Most High', 'be still and know'.
+- **relapse-and-restoration**: Rising after a fall: relapse asks 'am I finished?'; relapsed, broke my sobriety, fell back into sin, failed again; Micah 7:8 leads and 1 John 1:9 is the post-failure verse.
+- **remembered-a-way-of-escape**: The remembered wording of one verse (1 Corinthians 10:13), a way of escape under temptation: 'tempted beyond what you can bear', 'he will provide a way of escape'; the lexicon holds the remembered phrasing and the anchor names the verse.
+- **remembered-all-things-for-good**: The remembered phrasing of Romans 8:28, single-anchor by design: 'all things work together for good', 'God works all things for good'.
+- **remembered-anxious-for-nothing**: The remembered wording of one verse (Philippians 4:6-7), anxious for nothing: 'do not be anxious about anything', 'be anxious for nothing', anxiety; the lexicon holds the remembered phrasing and the anchor names the verse.
+- **remembered-calls-things-that-are-not**: The remembered phrase of Romans 4:17, 'calls the things that are not as though they were', in public-domain wording: the phrase names exactly one verse.
+- **remembered-cast-your-care**: The remembered 'care' wording of 1 Peter 5:7 in public-domain translations: 'having cast all your care upon him'; the phrase names exactly one verse.
+- **remembered-faith-as-assurance**: The remembered wording of one verse, faith as assurance of what is hoped for: 'confidence in what we hope for', 'assurance of things hoped for', 'evidence of things not seen'; the lexicon holds the remembered phrasing and the anchor names the verse.
+- **remembered-faith-like-a-mustard-seed**: The remembered wording of one verse, faith like a mustard seed: 'faith as small as a mustard seed', 'mustard seed faith moves mountains'; the lexicon holds the remembered phrasing and the anchor names the verse.
+- **remembered-fruit-of-the-spirit**: The remembered wording of one verse, the fruit of the Spirit: 'the fruit of the Spirit is love', 'love joy peace patience kindness goodness'; the lexicon holds the remembered phrasing and the anchor names the verse.
+- **remembered-full-armor-of-god**: The remembered wording of one passage (Ephesians 6:11, 13-17), the full armor of God: 'put on the full armor of God', 'the whole armor of God', 'stand against the schemes of the devil'; the lexicon holds the remembered phrasing and the anchor names the passage.
+- **remembered-joy-in-trials**: The remembered wording of one passage (James 1:2-4), joy in trials: 'consider it pure joy', 'pure joy when you face trials', 'trials of many kinds', patience, perseverance; the lexicon holds the remembered phrasing and the anchor names the passage.
+- **remembered-looking-to-jesus**: The remembered wording of one passage (Hebrews 12:1-2), looking to Jesus: 'fixing our eyes on Jesus', 'author and finisher of our faith', 'run the race', 'cloud of witnesses'; the lexicon holds the remembered phrasing and the anchor names the passage.
+- **remembered-mind-stayed-on-thee**: The remembered ASV wording of Isaiah 26:3, a mind stayed on God: 'whose mind is stayed on thee', 'thou wilt keep him in perfect peace'.
+- **remembered-no-weapon-shall-prosper**: The remembered ASV wording of Isaiah 54:17: 'no weapon that is formed against thee shall prosper', 'every tongue that shall rise against thee in judgment'; both clauses name exactly one verse.
+- **remembered-transformed-not-conformed**: The remembered wording of one verse, transformed, not conformed: 'do not conform to the pattern of this world', 'be transformed by the renewing of your mind'; the lexicon holds the remembered phrasing and the anchor names the verse.
+- **remembered-wait-for-the-lord**: The remembered wording of Isaiah 40:31, strength for those who wait on the LORD: 'those who wait for the LORD will renew their strength', 'they that wait upon Jehovah shall renew their strength'.
+- **remembered-work-as-for-the-lord**: The remembered wording of one verse (Colossians 3:23), working as for the Lord: 'work at it with all your heart', 'working for the Lord and not for men', and the life-situation aliases new job and my job; the lexicon holds the remembered phrasing and the anchor names the verse.
+- **remembrance-and-memorials**: One practice, monument and command: the memorial practice (Joshua's stones) and the remember-and-do-not-forget discipline (Deuteronomy's spine); memorial stones, 'what do these stones mean', my Ebenezer.
+- **remnant**: The remnant, 'the load-bearing hope word of the prophets': the preserved few through judgment, kept by grace; a remnant will return, the remnant of Israel.
+- **repentance**: Repentance: repent and turn to God, turn from sin, godly sorrow, return to the LORD, change your heart.
+- **resisting-the-devil**: Resisting the devil: the passages that name the adversary and the command to resist; satan, the devil, spiritual warfare, power over Satan.
+- **rest-for-the-weary**: The weariness and burnout register, for the exhausted: 'I am tired', 'come to me all who are weary', 'I will give you rest', rest for your souls, burnout.
+- **restitution**: Restitution as civil remedy: make restitution, pay back what was stolen; Zacchaeus's fourfold restoration as the narrative echo of the law's own multiple, described, not allegorized.
+- **restoration**: Restoration and renewal, the renewal prayer register: 'restore my soul', 'he restores my soul', restore me, renew me.
+- **restoration-of-israel**: The restoration of Israel: return from exile, the regathering, the rebuilt city; national restoration.
+- **resurrection**: He is risen: the resurrection of Jesus, the empty tomb, raised from the dead, 'I am the resurrection and the life'; also resurrection power, being raised with Christ and newness of life, with the bodily-evidence register (witnesses of the resurrection).
+- **resurrection-of-the-dead**: The promised resurrection of the dead, Christ as first fruits, and the believer's embodied hope: the resurrection body, 'what happens to our bodies when we die'.
+- **revival-and-reformation**: Revival and reformation: the corporate returning-together register; revival in the Bible, spiritual awakening, returning to God as a nation, 'if my people humble themselves and pray'.
+- **right-in-their-own-eyes**: The widely-searched thesis line on the book's own texts: 'everyone did what was right in his own eyes', 'no king in Israel'.
+- **romantic-love-and-intimacy**: Romantic love and intimacy in the non-graphic celebration register: the Song's celebration texts and its charge ('do not awaken love'), with waiting and timing in love folded in.
+- **running-from-god**: The flight itself: running from God, flee from God, outrun God, hiding from God.
+- **sabbath-rest**: The hallowed seventh day: what is the sabbath; institution, commandment, delight, Lord of the sabbath, and the remaining sabbath rest.
+- **sacrifice-and-atonement**: Old Testament sacrificial ritual: the sin offering, the Day of Atonement, 'blood makes atonement', the scapegoat.
+- **salvation**: Salvation: how can I be saved, Jesus saves, salvation in Christ, the plan of salvation, 'you must be born again', and eternal life.
+- **satan**: Satan, the who-is register: who is Satan, Satan in the Bible, the devil in the Bible, the father of lies; descriptive of what Scripture shows.
+- **seasons-of-life**: 'A time for everything' (Ecclesiastes 3:1-8), one of the most-searched passages: to everything there is a season, seasons of life.
+- **second-coming**: Jesus is coming back: the second coming, the return of Christ, like a thief in the night, every eye will see him, maranatha.
+- **seeking-god**: Seeking God as covenant devotion met by God's presence: seek the LORD, how to seek God, seek God's face, 'seek him with all your heart'.
+- **self-control**: Self-control: self discipline, self controlled; 2 Timothy 1:7 is dual-homed, this pack naming the self-control half.
+- **self-deception**: Deceiving yourself: deceiving yourselves, deluding your own selves, 'forgets what he looks like', self deception.
+- **serious-illness-and-dying**: God in the valley: cancer, terminal illness, hospice, facing death, and the death-of-a-believer register; presence in the valley, outward decay and inward renewal, belonging to Christ in life and in death.
+- **servant-of-the-lord**: The servant of the LORD, Isaiah's four servant songs: the suffering servant, the man of sorrows; the servant described on the text's own terms.
+- **servanthood**: Servanthood: washing feet, serve one another, 'last of all and servant of all', greatness through serving; the washed feet and the example.
+- **sexual-purity**: Sexual purity: pornography, struggling with lust, a covenant with my eyes, flee sexual immorality, sexual temptation.
+- **shame**: Shame in two registers, both described, neither adjudicated: shame lifted (the comfort register the queries are living) and godly shame as a step toward repentance; ashamed, overcoming shame.
+- **sharing-your-faith**: Sharing your faith, the evangelism sense: witnessing, how to share the gospel, 'be my witnesses', ambassadors for Christ, tell others about Jesus.
+- **shepherds-and-the-flock**: The Shepherd and his flock in three registers: God as shepherd, the elder-charge to shepherd the flock, and the bad-shepherds and good-shepherd texts.
+- **signs-and-wonders**: Miracles as attestation: signs and wonders, miracles in the Bible, miracles of Jesus, 'mighty works and wonders and signs'; what the texts claim the signs did.
+- **sin**: Sin and its wages, the diagnosis itself: what is sin, the wages of sin, consequences of sin, reap what you sow.
+- **singleness**: Singleness: the gift of singleness, stay single, unmarried in the Bible; Paul's unmarried verses and Jesus' word on voluntary singleness for the Kingdom, described not pressed.
+- **slander-and-false-accusation**: Being the target of lies and false accusation, the pastoral situation-query: slander, falsely accused, 'when people lie about you', false witnesses against me.
+- **slow-to-anger**: 'Slow to anger', one of Scripture's most repeated self-descriptions: God's patience, the LORD's patience, the compassionate and gracious God.
+- **sojourners-and-strangers**: Living as a foreigner, the being-the-stranger side, with exile carried in the gist: sojourner, strangers and pilgrims, citizenship in heaven, 'this world is not my home'.
+- **spiritual-adultery**: The relationship register: covenant unfaithfulness as marriage betrayal, Hosea's controlling metaphor; unfaithful to God, adultery against God, Hosea and Gomer.
+- **spiritual-gifts**: Spiritual gifts: gifts of the Spirit, use your gifts, each has received a gift, many members one body; with the speaking-in-tongues query family routed here.
+- **spiritual-growth**: Growing in Christ: spiritual growth, growing spiritually, spiritual maturity, grow in your faith; the texts whose own words name growth.
+- **spiritual-warfare**: The conflict itself that the texts describe: war in heaven, Michael and the dragon, the prince of Persia, the accuser thrown down.
+- **stewardship**: Stewardship as entrusted-resources faithfulness: the parable of the talents, faithful with little, 'well done, good and faithful servant', faithful steward.
+- **stewardship-of-days**: Redeeming the time: time management as stewardship of days, walking wisely because the days are evil; make the best use of the time, procrastination.
+- **strength-in-weakness**: Strength in weakness: 'my grace is sufficient', power made perfect in weakness, strength when I am weak, too weak to keep going.
+- **studying-the-word**: Studying the Word, the scripture-engagement sense: study the Bible, the word of God, rightly dividing the word, how to study the Bible.
+- **suffering-for-christ**: Suffering as a Christian: fiery trial, unjust suffering, sharing Christ's sufferings; why do Christians suffer, persecution, persecuted.
+- **suffering-of-the-righteous**: The righteous do suffer: Scripture's candid witness that affliction is not proportional to godliness; 'many are the afflictions of the righteous', suffering is not punishment.
+- **supporting-gospel-workers**: The send-and-sustain register: missionaries, supporting missionaries, supporting gospel workers, sending out missionaries, partnership in the gospel.
+- **supremacy-of-christ**: Christ preeminent over all: image of the invisible God, agent and goal of creation, head of the church; 'firstborn of all creation', all things created through him.
+- **surrender-to-god**: Surrender: surrender to God, 'all to Jesus I surrender', take up your cross, a living sacrifice, deny yourself, lordship, Jesus is Lord.
+- **taming-the-tongue**: Taming the tongue: gossip, guard my mouth, the power of the tongue, careless words, slow to speak, speak the truth in love.
+- **temptation**: The teaching on temptation itself: where temptation comes from, the first temptation, the Lord's own, the sympathetic high priest; Jesus tempted in the wilderness, how to resist temptation.
+- **testing**: God testing his people: why does God test us, God tested Abraham, the testing of your faith; the refining metaphor (tested by fire, refined, the refiner's fire).
+- **thanksgiving**: Giving thanks: give thanks, thank you Lord, gratitude, a thankful heart, in everything give thanks, count your blessings.
+- **the-breath-of-life**: Human beings live by God-breathed spirit: more than dust, a soul or spirit given by God, distinct from the body and returning to him; do humans have souls, body and soul.
+- **the-cross**: The cross and atonement: Jesus died for our sins, the blood of Jesus, the Lamb of God, 'by his wounds we are healed', Christ died for us, atonement, propitiation.
+- **the-first-and-the-last**: 'The first and the last', 'the Alpha and Omega': the divine self-title of Yahweh in Isaiah, borne by the risen Jesus in Revelation; a title locator.
+- **the-house-of-god**: God's house: the dwelling-of-God theme that runs tabernacle, temple, Haggai's latter-glory promise, the church as habitation; the house of the LORD, God's dwelling place.
+- **the-lords-anointed**: 'Touch not the LORD's anointed' in its actual narrative meaning as attributed fact: David refusing to harm king Saul, and the Psalm protecting the patriarch-prophets.
+- **the-lords-discipline**: The Lord's discipline: discipline-as-sonship, 'the LORD disciplines those he loves', chastening, 'why is God disciplining me'.
+- **the-name-of-god**: The name of God, the name revealed and honored: 'I AM WHO I AM', what is God's name, the meaning of Yahweh and Jehovah, 'hallowed be your name'.
+- **the-ten-commandments**: The Ten Commandments, a lookup concept: the searcher wants the passage itself; the Decalogue.
+- **those-who-never-heard**: God's witness to all: the apologetics question 'what about people who never heard the gospel'; creation's witness, conscience, the Spirit's conviction; general revelation, without excuse.
+- **thought-life**: Thought life: what should I think about, guarding your thoughts, 'take every thought captive', think about these things, set your mind on things above.
+- **tithing**: Tithing and firstfruits: tithe, 'bring the whole tithe'; the honest home where a searcher who actually asks about tithing gets the tithing passages.
+- **trinity**: A locator for the passages where Father, Son, and Holy Spirit appear together: trinity, triune God, 'three persons one God', the Godhead.
+- **trust-in-god**: Trusting God: trust in the LORD, lean not on your own understanding, trust God's plan, commit your way to the LORD, confidence.
+- **trusting-in-man**: Trusting in man instead of God: the failure side, the misplaced-trust register (broken-reed alliances, false confidence); 'do not put your trust in princes'.
+- **trustworthiness-of-scripture**: Scripture is God-breathed, flawless, and true: trustworthy in what it affirms and sufficient to equip God's people; is the Bible reliable, all Scripture is God-breathed.
+- **truth**: Truth, the what-is-truth register: 'what is truth', 'you will know the truth', 'the truth will set you free', Jesus is the truth; what John says truth is.
+- **unanswered-prayer**: Unanswered prayer: why doesn't God answer my prayers, when God doesn't answer; what Scripture says about seasons of unanswered prayer, including answers that are a No or a different provision.
+- **unequally-yoked**: Unequally yoked: yoked with unbelievers, marrying a non-believer, dating a non-believer; the partnership register.
+- **unity-of-the-church**: The church-body register: church unity, one body in Christ, unity of believers, divisions in the church.
+- **vanity-of-life**: Vanity of life: 'vanity of vanities', life feels meaningless, what is the point of life, chasing after wind; the Preacher's own thesis.
+- **vengeance**: Vengeance: revenge in the Bible, 'vengeance is mine', getting back at someone, repay evil for evil; what Scripture says about vengeance (leave it to God's wrath, overcome evil with good).
+- **victory-in-christ**: Victory in Christ: more than conquerors, victory in Jesus, overcome the world, the battle belongs to the LORD, God fights for us, greater is he who is in you.
+- **virgin-birth**: The virgin birth: locates where Scripture states that Jesus was conceived by the Holy Spirit and born of the virgin Mary.
+- **waiting-for-a-child**: Waiting for a child: barrenness and the long wait for promised children; struggling to conceive, infertility, childless, waiting on God for a baby. The waiting register: the ache of the empty crib.
+- **walking-by-the-spirit**: Walking by the Spirit: 'walk in the Spirit', 'led by the Spirit', 'life in the Spirit'; the Spirit-led daily-walk register.
+- **walking-in-the-light**: Walking in the light, deliberately the ethical sense: living and thinking the way the Word says, walking as Jesus walked; walking in truth.
+- **warfare**: War in the Old Testament: rules of war in the Bible, laws of warfare, what does the Bible say about war; the war-law register.
+- **watchman-and-warning**: The watchman's charge: watchman, warn the wicked, responsibility to warn others, blood on your hands; the charge stated twice at length in Ezekiel.
+- **why-god-allows-suffering**: Why God allows suffering: Scripture's own answers, and its refusals to answer, to why a good, sovereign God permits evil and suffering; why do bad things happen to good people, the problem of evil, where is God when it hurts.
+- **wisdom-from-god**: Wisdom and discernment as God's gift, the sense of 'I need wisdom': need wisdom, ask God for wisdom, lacking wisdom, discernment.
+- **witness-testimony**: Witness and testimony to Jesus: John's apologetic framework, testimony to Jesus' identity; the testimony of John the Baptist, witnesses to Jesus, the voice of one crying in the wilderness.
+- **work-and-diligence**: Work and diligence: hard work, work ethic, diligent, what does the Bible say about work; quiet diligent labor.
+- **worship**: Worship: worship the LORD, come let us worship, bow down before him, worship in spirit and in truth, we exalt you, worthy of worship.
+- **wrestling-with-god**: Wrestling with God: struggling with God while refusing to let go of him (Jacob at the Jabbok, the lament psalms' 'how long', Job demanding his hearing); arguing with God, angry at God, when God is silent. The register is engagement, not resignation.
+- **youth**: what the Bible says to the young themselves: remembering God while young, an example in spite of youth, keeping one's way pure, God's call and presence for a young person, mercy for the sins of youth
+- **zeal-for-god**: Zeal for God: zealous for God, zealous for the LORD; the range of what Scripture says about zeal, described, adjudicated by none.
+- **zion-city-of-god**: Zion, the city of God: Zion in the Bible, Mount Zion; Zion as the psalms sing it, the city God dwells in and defends.

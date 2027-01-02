@@ -61,3 +61,49 @@ How the trial, the retest and the repair were run, 2026-12-31 to 2027-01-01. The
   `suffering-for-christ`, `forgiving-others`, `money-and-possessions`, `obedience-to-the-word`, `prayer`; missing themes
   for Christ as King and for his rejection by his own). Not ruled on.
 - Offered to Jesse, never decided: Matthew 2:13-15 as a hand-chosen verse for the abuse page.
+
+## The outside check, through the repository (2027-01-02; replaces step 9 above)
+
+Jesse, 01-01: "Through the skill, your report will automatically get pushed to the repo and a prompt will be given
+with location and instructions." The reviewers (Codex, Google) have repository access, so they are pointed at a
+folder, not handed a paste.
+
+**Layout.** `docs/reviews/REVIEWER-GUIDE.md` (what to look for, their own sweep for what is missing, the answer
+format) and `docs/reviews/THEMES.md` serve every book. Each book and round has `docs/reviews/<set>/round-<n>/`:
+`links.md`, `all-links.md`, `text.md`, `README.md`, and the reviewers' `review-<name>.md`.
+
+**Sealed, outside GitHub:** `/mnt/project-files/reading-sealed/<set>/round-<n>/` holds `controls.json` (the planted
+wrong links, written new for every round, at most one in 25) and `key.json`. For a NEW book the records themselves
+stay off GitHub until the reviews are in: commit locally, and after every stage save
+`git bundle create /mnt/project-files/reading-sealed/<set>/work.bundle origin/main..HEAD`. Push only the review
+folder (build it, then commit it alone on a clean branch from `origin/main`). Matthew's records were already pushed,
+so its round 2 rests on the guide's "open nothing else" and on the reviewer's own statement.
+
+**Publish.** `python3 plans/P02-verse-connections/build/review_folder.py . <set> <Book> <practice chapters or -> <n> <sealed dir>`,
+commit `docs/reviews/`, push, and give Jesse the prompt (fill in the branch, book and round):
+
+> In the repository jestek-dev/scripture-search-engine, on branch `<branch>`, read `docs/reviews/REVIEWER-GUIDE.md`
+> and do both jobs it describes for `docs/reviews/<set>/round-<n>/`. Open nothing else in the repository. Save your
+> answer there as `review-<your name>.md`, or give me the text.
+
+**Process** (when Jesse says the reviews are in; they may be on `main` or pasted):
+1. `python3 plans/P02-verse-connections/build/review_score.py . <set> <n> <sealed dir> /tmp/score`. A reviewer who
+   missed more than 1 planted link in 10, stopped early, or opened other files is reported and not counted.
+2. A fresh critic (an agent who took no part, ideally not told which model objected) rules every objection in
+   `objections.md` from the text: upheld, partly or rejected; misuse or lesser; the exact fix. Then every case in
+   `sweep.md`: a real miss, too low, or neither.
+3. Limits: one confirmed misuse fails; more than 2% lesser faults fails. On a fail, the critic also reads the
+   look-alikes of each upheld fault, and fresh readers re-read every other strong link for the same kinds.
+4. Apply the fixes with `readingPatch.ts`, `check`, `merge`, `write` to 0 problems. A separate critic then checks
+   every changed record (`build` a paper of the changed fields with the text). Tests, type check, inert check.
+5. Write `RESULTS-OUTSIDE-CHECK.md` in the set, refresh Jesse's crisis list (`build/crisis_list.py`), commit, push,
+   and report: pass or not, the counts, what changed, what is not proven. Another round needs NEW planted links.
+
+**Lessons the first Matthew round taught**
+- One "affirmed" for several speakers was the main cause (12 of 25 faults): use `treated_each`.
+- Fulfilment quotations ("spoken through the prophet") name the prophet, and God where the words are his.
+- Crisis marks go by verse range, not by theme.
+- Lengthening shown words brings in new speakers: run `check` after every quote change.
+- Google found 1 of 25 lesser faults; do not count a pass on one reviewer's silence.
+- Inside checks passed (1%, 9%, 5%) while about 82 of 374 strong links held a lesser fault. Inside checks measure
+  grades, not notes. Run step 6 of the order of work (the section-12 re-read) on EVERY strong link before publishing.

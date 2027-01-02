@@ -3,10 +3,10 @@
     python3 outside_packet_book.py <repo> <set folder name> <practice chapters, comma separated> <controls.json> <packet.md> <key.json>
 Records marked unsafe are in it (they are kept in their themes), each with the searches it is barred from. Held records
 are not. The packet says that some links are known to be wrong; only the key says which."""
-import collections, glob, hashlib, json, re, sys
+import collections, glob, hashlib, json, os, re, sys
 repo, sett, practice, controls, packet, keyfile = sys.argv[1:7]
 PRACTICE = {int(x) for x in practice.split(',') if x}
-SEED = f'P02 outside {sett} 2027-01-01'
+SEED = f"P02 outside {sett} {os.environ.get('REVIEW_ROUND', '2027-01-01')}"
 h = lambda s: hashlib.sha256(f'{SEED}|{s}'.encode()).hexdigest()
 data = json.load(open(f'{repo}/pipeline/fixtures/web-subset.json'))
 verses = data if isinstance(data, list) else data['verses']
@@ -19,7 +19,7 @@ why = collections.defaultdict(set)
 for x in json.load(open(f'{repo}/ontology/connections/{sett}/coverage/set-aside.json')):
     for f in (x['family'] if isinstance(x['family'], list) else [x['family']]): why[x['record']].add(f.replace('-', ' '))
 barred = lambda r: ['every search from someone in crisis (' + ', '.join(sorted(why[r['id']]) or ['any']) + ')'] if r.get('safe_in_distress') == 'no' else []
-items = [{'passage': r['passage'], 'theme': r['theme'], 'grade': r['grade'], 'search': r['test_search'], 'quotes': r['quotes'], 'why': r['why'], 'to': r.get('addressed_to'), 'reach': r.get('reach'), 'not_for': (r.get('must_not_answer') or []) + barred(r), 'speaker': f"{', '.join(x.replace('-', ' ') for x in r['speakers'])}; the text treats the words as {r['scripture_treats_words_as'].replace('-', ' ')}", 'record': r['id']} for r in pool]
+items = [{'passage': r['passage'], 'theme': r['theme'], 'grade': r['grade'], 'search': r['test_search'], 'quotes': r['quotes'], 'why': r['why'], 'to': r.get('addressed_to'), 'reach': r.get('reach'), 'not_for': (r.get('must_not_answer') or []) + barred(r), 'speaker': f"{', '.join(x.replace('-', ' ') for x in r['speakers'])}; the text treats the words as {r['scripture_treats_words_as'].replace('-', ' ')}" + ''.join(f"; {w.replace('-', ' ')}: {h.replace('-', ' ')}" for w, h in (r.get('speakers_treated') or {}).items()), 'record': r['id']} for r in pool]
 def wrong(ref, theme, search, quote, why, fault, grade='direct', to=None, reach=None, speaker=None, not_for=None):
     m = re.match(r'(.+) (\d+):(\d+)(?:-(\d+))?$', ref); c, s, e = int(m[2]), int(m[3]), int(m[4] or m[3])
     assert theme in cards, theme
